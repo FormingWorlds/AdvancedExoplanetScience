@@ -45,8 +45,9 @@ def make():
         for x, text in zip(xs, cells, strict=True):
             if text in MARK:
                 m, c = MARK[text]
-                ax.plot(x - 0.72, y, m, ms=5, color=c)
-                ax.text(x - 0.56, y, text, ha='left', va='center', color=c)
+                left = x - (0.72 if len(text) < 10 else 0.95)
+                ax.plot(left, y, m, ms=5, color=c)
+                ax.text(left + 0.16, y, text, ha='left', va='center', color=c)
             else:
                 ax.text(
                     x,
