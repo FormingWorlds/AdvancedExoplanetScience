@@ -175,7 +175,7 @@ The transmission spectrum constrains the temperature only through the scale heig
 
 ### Behind the star: the light of the day side
 
-Half an orbit later the planet goes behind its star, which is called an **eclipse**.
+Half an orbit later the planet goes behind its star, which is called an **eclipse** or secondary eclipse.
 Just before that, we receive the light of the star together with the light of the day side of the planet, while during the eclipse only the light of the star remains.
 The small loss is the brightness of the day side, and in the infrared most of it is the heat of the planet itself.
 The brightness of the planet at many wavelengths is its **emission spectrum**.
@@ -274,7 +274,7 @@ Small haze particles block blue light more strongly than red light, so they prod
 Transmission spectra of the same planet with a clear atmosphere, with a high cloud layer and with haze. Up means that the planet blocks more light. The sketches show which rays of starlight pass the edge of the planet. Simplified calculation for a planet like WASP-39 b with water and carbon dioxide. Course-original figure ({script}`week2/clear_cloudy_hazy`).
 ```
 
-A well-known case is the sub-Neptune GJ 1214 b ({ref}`week 1 <week1>`), whose spectrum from 12 transits with Hubble is flat ({numref}`fig:w2-kreidberg-flat`) {cite:p}`Kreidberg2014`.
+A well-known case is GJ 1214 b, a sub-Neptune as in {ref}`week 1 <week1>`, whose spectrum from 12 transits with Hubble is flat ({numref}`fig:w2-kreidberg-flat`) {cite:p}`Kreidberg2014`.
 A flat spectrum can mean that the planet has no atmosphere, that a heavy gas has a small scale height, or that something blocks the view.
 Here the data were precise enough to reveal even an atmosphere of pure water vapour or pure carbon dioxide without clouds, and neither agrees with them.
 The planet cannot be a bare rock either, because its bulk density is only about 2.3 g/cm³ {cite:p}`Christiansen2025`.
@@ -314,7 +314,7 @@ The spots can also imitate molecules, because a spot on a small star is cool eno
 Two transits of the rocky planet GJ 486 b, observed with JWST, show a spectrum that rises toward short wavelengths {cite:p}`Moran2023`.
 Two very different models fit it equally well: an atmosphere rich in water, and a planet without air in front of a star with spots ({numref}`fig:w2-moran-water-or-star`).
 This signal is weak.
-In a simple test a flat line fits only somewhat worse, although spots are favoured over a flat line by odds of 16 to 255 to 1, depending on how the raw data are processed.
+In a simple test a flat line fits only somewhat worse, although the data are 16 to 255 times more probable with spots than with a flat line, depending on how the raw data are processed.
 Two eclipses in 2023 then offered another view {cite:p}`WeinerMansfield2024`.
 The day side is at 865 K.
 This is almost the highest temperature that a bare rock can reach at this distance from the star, whereas a thick atmosphere would carry heat to the night side and make the day side cooler.
@@ -327,7 +327,7 @@ The eclipses therefore suggest that the spots of the star shaped the signal of t
 :width: 65%
 :align: center
 
-Transmission spectrum of the rocky planet GJ 486 b with JWST (black points). The blue model is an atmosphere rich in water. The orange model is a planet without air and a star with spots. Both agree with the data equally well. Dark and light shading are the 1 and 2 sigma ranges of each model. The two models begin to separate below about 2.5 µm, and they differ strongly only below 0.8 µm. Reproduced from {cite:t}`Moran2023`.
+Transmission spectrum of the rocky planet GJ 486 b with JWST (black points). The blue model is an atmosphere rich in water. The orange model is a planet without air and a star with spots. Both agree with the data equally well. The dark and light shading show where each model lies with a probability of 68 and 95 percent (1 and 2 sigma). The two models begin to separate below about 2.5 µm, and they differ strongly only below 0.8 µm. Reproduced from {cite:t}`Moran2023`.
 ```
 
 ### Noise looks like a signal if we measure only once
@@ -354,13 +354,14 @@ How do we get from a spectrum to the amount of water?
 We cannot calculate it backward, because many different atmospheres can produce nearly the same spectrum.
 We can only calculate forward: we assume an atmosphere, compute its spectrum, and compare it with the data.
 A **retrieval** repeats this for very many possible atmospheres, and assigns each one a weight that says how well it agrees with the data.
-Such a method was also developed for planets of unknown composition {cite:p}`Benneke2012`.
+Early retrievals treated hot Jupiters, whose gas is mostly hydrogen, and the method was then extended to planets whose main gas is unknown {cite:p}`Benneke2012`.
 
 ### An example with two unknowns
 
 We build the smallest possible case: a hot giant planet whose transmission spectrum has one band of water, with two unknowns, the amount of water and the height of a cloud.
-The exact radius of the planet is also unknown.
-Only the differences between the points count, because another radius would shift the overall level of the transit depth.
+Real retrievals have many more unknowns.
+The transit measures the radius of the planet, but it does not tell us the pressure of the gas at this radius.
+If the level of 1 bar were slightly higher, the full spectrum would shift up, so only the differences between the points count.
 {numref}`fig:w2-three-models` shows data that we simulated with 0.1 percent of water, and three models.
 Model A has 1 percent of water, but a high cloud hides most of the band, while model B has 0.01 percent and a cloud that lies much deeper.
 Model C has as much water as A with a cloud between those of A and B, and its band is too large.
@@ -378,13 +379,14 @@ Before we start, we must say which values are possible at all, and this choice i
 In our example, every amount of water between 0.001 and 10 percent and every cloud top between 0.00001 and 1 bar has the same chance, on a logarithmic scale.
 The **posterior** is what remains probable after we use the data ({numref}`fig:w2-posterior-stripe`).
 Here it is not a round spot around one best answer, but a long and narrow stripe: more water is possible if the cloud is higher.
+With a known radius at 1 bar, the overall depth would show the height of the cloud, and the stripe would shrink to a small spot.
 
 ```{figure} ../figures/week2/posterior_stripe.avif
 :name: fig:w2-posterior-stripe
 :width: 75%
 :align: center
 
-Posterior of the example in {numref}`fig:w2-three-models`. The horizontal axis is the amount of water in the gas, and the vertical axis is the pressure at the top of the cloud, with high clouds at the top. Dark blue means probable. The height of the shapes at the sides shows the probability of each unknown alone. The circles are the three models. The stripe appears because the exact radius of the planet is unknown. Course-original figure ({script}`week2/posterior_stripe`).
+Posterior of the example in {numref}`fig:w2-three-models`. The horizontal axis is the amount of water in the gas, and the vertical axis is the pressure at the top of the cloud, with high clouds at the top. Dark blue means probable. The height of the shapes at the sides shows the probability of each unknown alone. The circles are the three models. The stripe appears because the pressure at the measured radius is unknown. Course-original figure ({script}`week2/posterior_stripe`).
 ```
 
 The shapes at the sides of the plot show each unknown alone, and there the amount of water stays open over a factor of more than a thousand.
@@ -393,13 +395,13 @@ Where a posterior ends at the same place as its prior, we see our own choice and
 Taken together, however, water and cloud are tied to each other closely.
 
 What can shorten such a stripe?
-Better data can reject a single model: with error bars four times smaller, the odds would be about 1,000 to 1 for B against A, because much water makes the gas slightly heavier.
+Better data can reject a single model: with error bars four times smaller, the data would be about 1,000 times more probable with B than with A, because much water makes the gas slightly heavier.
 However, as much water as in A with a slightly lower cloud would fit again, and the data would still give no lower limit on the water.
 Information of another kind is therefore required.
 Gas molecules also scatter light, and blue light most of all.
 This effect is called **Rayleigh scattering**.
-In calculations, the slope and strength of this signal can determine the amounts of all gases, if the data also contain at least one band of each absorbing gas {cite:p}`Benneke2012`.
-Real retrievals have many more unknowns, but the idea stays the same.
+Haze adds its own slope at short wavelengths and can hide this signal.
+In calculations without haze, the slope and strength of this signal can determine the amounts of all gases, if the data also contain at least one band of each absorbing gas {cite:p}`Benneke2012`.
 
 ### The real case: WASP-39 b
 
@@ -423,7 +425,6 @@ Transmission spectrum of WASP-39 b with JWST (black points) and the best model (
 
 The bands also constrain how much of each gas is present.
 In astronomy, all elements heavier than helium are called **heavy elements** or **metals**, and their amount relative to hydrogen, compared with the same ratio in the Sun, is the **metallicity**.
-{ref}`Week 3 <week3>` uses the ratio of carbon to oxygen, which such spectra also constrain, as a possible trace of the birth place of a planet.
 For the metallicity of WASP-39 b, the published values do not agree ({numref}`fig:w2-heavy-elements`).
 A retrieval with data from Hubble, the Very Large Telescope and Spitzer found 151 times the value of the Sun, with an uncertainty of about 50 {cite:p}`Wakeford2018`.
 The first models for the JWST data preferred about 10 times the value of the Sun, although their authors stated that they could not provide a reliable error bar {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
@@ -460,11 +461,12 @@ The result depends on the temperature, the pressure and the mix of elements.
 Carbon is the best example, because in an atmosphere of hydrogen a cool gas holds its carbon mostly as methane, while a hot gas holds it mostly as carbon monoxide.
 At 1 bar the change happens near 1150 K ({numref}`fig:w2-balance`).
 A planet with much methane should therefore be cool, whereas a hot planet should have very little.
-The spectrum of WASP-39 b, however, probes the edge of the planet at only about 0.1 to 2 mbar.
+The spectrum of WASP-39 b, however, probes the edge of the planet at only about 0.0001 to 0.002 bar.
 There, models predict about 600 to 900 K instead of the 1100 K used above {cite:p}`Wakeford2018`, and at such low pressures the change happens at only about 650 to 750 K.
 Models with about the elements of the Sun therefore predicted methane, but JWST found no clear sign of it and a strong band of carbon dioxide {cite:p}`Rustamkulov2023`.
-Mixing and starlight can change methane too.
-However, if the chemistry is in balance, the missing methane points to more heavy elements, because they make carbon monoxide and carbon dioxide more common compared with methane.
+However, spectra of this edge suggest 889 K on the morning side and 1068 K on the evening side, with errors of about 50 to 60 K {cite:p}`Espinoza2024`.
+A hotter edge contains less methane, and mixing and starlight can change its amount too.
+If the chemistry is in balance and the edge is as cool as in the models, the missing methane points to more heavy elements, because they make carbon monoxide and carbon dioxide more common compared with methane.
 
 ```{figure} ../figures/week2/balance.avif
 :name: fig:w2-balance
@@ -515,14 +517,19 @@ The bump near 4.05 µm in the spectrum of WASP-39 b. The points are the JWST dat
 
 A telescope measures a spectrum, so a molecule is always inferred.
 We compare two models, one with the molecule and one without it.
-The ratio of how well the two models explain the data is the **Bayes factor**, and a value of 10 means that the data favour one model by odds of 10 to 1.
+For each model we average the agreement with the data over all values that the prior allows.
+The ratio of the two averages is the **Bayes factor**.
+A value of 10 means odds of 10 to 1: the data are ten times more probable with one model than with the other.
 
 Many papers translate this number into **sigma**, which says how rarely noise alone would produce such a signal, counted in standard deviations (3 sigma means 0.27 percent).
 However, {cite:t}`Thorngren2026` showed that the usual translation is wrong and makes results look too strong, with the sulfur dioxide of WASP-39 b as their example ({numref}`fig:w2-evidence-scale`).
 The translation reverses a formula that only limits how large the Bayes factor for a given sigma can be.
-The first analysis of these data reported 2.7 sigma {cite:p}`Rustamkulov2023`.
+The first analysis of these data reported 2.7 sigma, which is also a converted value and corresponds to odds of only about 9 to 1 {cite:p}`Rustamkulov2023`.
 With their own model, {cite:t}`Thorngren2026` prefer the model with sulfur dioxide by odds of 221 to 1, which the usual conversion turns into about 3.7 sigma, above the common limit of 3 sigma.
-The same odds leave a probability of about 0.0045 for the model without the gas (the paper gives 0.0044), but such a probability has no exact equivalent in sigma.
+The two analyses use different parts of the spectrum and different methods.
+We cannot separate these causes here, but the difference shows how strongly the odds depend on the analysis.
+Odds of 221 to 1 leave a probability of about 0.0045 for the model without the gas (the paper gives 0.0044), but such a probability has no exact equivalent in sigma.
+Another prior for the amount of sulfur dioxide could also change the odds substantially.
 Moreover, the probability of 0.0045 holds only if exactly these two models are possible and both had the same chance at the start.
 Silicon monoxide was not one of them.
 The authors conclude that these data alone cannot clearly establish more than 3 sigma.
@@ -553,7 +560,7 @@ Has the signal been seen more than once, and with more than one instrument?
 |---|---|---|---|
 | The atmosphere of WASP-39 b contains water and carbon dioxide {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Rustamkulov2023,Ma2026`. | The transit depth against wavelength, with Hubble (water at 0.95, 1.2 and 1.4 µm) and with JWST (a strong band at 4.3 µm). | The absorption data of the gases are correct, and the star does not make these bands. | **High.** The bands are strong, two telescopes see water, and studies that disagree about other gases still find both. |
 | WASP-39 b has more heavy elements relative to hydrogen than the Sun {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Ma2026`. | The size and the shape of the bands of water and, with JWST, of carbon dioxide. | One mean profile describes the full edge of the planet, clouds are simple, and in many models the gases are in balance. | **Medium.** Many studies find more than the Sun, but the published values range from less than the value of the Sun to 300 times this value. The error bar of one study does not include the choice of the model. |
-| The bump near 4.05 µm in WASP-39 b is sulfur dioxide that starlight makes {cite:p}`Rustamkulov2023,Powell2024,Thorngren2026,Ma2026`. | A small extra absorption near 4.05 µm, and features between 7 and 9 µm with a second instrument. | The list of possible gases is complete, and the model without sulfur dioxide is a fair comparison. | **Medium to high.** Two instruments support it. One study explains the same data with silicon monoxide and silicate clouds, and another shows that sigma values converted from Bayes factors overstate the evidence. The first analysis of these data reported only 2.7 sigma, but later data support the gas more firmly. |
+| The bump near 4.05 µm in WASP-39 b is sulfur dioxide that starlight makes {cite:p}`Rustamkulov2023,Powell2024,Thorngren2026,Ma2026`. | A small extra absorption near 4.05 µm, and features between 7 and 9 µm with a second instrument. | The list of possible gases is complete, and the model without sulfur dioxide is a fair comparison. | **Medium to high.** Two instruments support it. One study explains the same data with silicon monoxide and silicate clouds, and another shows that sigma values converted from Bayes factors overstate the evidence. The first analysis of these data found odds of only about 9 to 1 (2.7 sigma after conversion), but later data support the gas more firmly. |
 | The rocky planet GJ 486 b has an atmosphere rich in water {cite:p}`Moran2023,Rackham2018,WeinerMansfield2024`. | A spectrum from two transits that differs from a flat line by 2.2 to 3.3 sigma (converted Bayes factors, so probably too high). | The light behind the planet is the same as the mean light of the star. | **Low.** A star with spots explains the transits equally well, and the hot day side excludes pure water vapour of more than about 0.1 bar. |
 ```
 
@@ -576,7 +583,8 @@ Has the signal been seen more than once, and with more than one instrument?
 - {ref}`Week 3 <week3>` uses the ratio of carbon to oxygen from such spectra as a possible trace of the birth place of a planet.
 - {ref}`Week 4 <week4>` needs the scale height for the upper end of an atmosphere, and transits in lines of hydrogen and helium show gas that escapes.
 - {ref}`Week 5 <week5>` builds the greenhouse effect on the temperature profile and on the absorption of infrared light. It also explains which gases come out of magma.
-- {ref}`Week 7 <week7>` uses eclipses, emission spectra, clouds and star spots for rocky planets. GJ 1214 b and WASP-39 b return there with new data.
+- {ref}`Week 6 <week6>` applies transmission spectra, star spots and the comparison of models to L 98-59 b, a rocky planet that may have volcanoes.
+- {ref}`Week 7 <week7>` uses eclipses and emission spectra for rocky planets, and clouds and haze for gaseous ones. GJ 1214 b and WASP-39 b return there with new data.
 - {ref}`Week 8 <week8>` returns to the prior, the posterior and the question of when a molecule is detected, with the planet K2-18 b.
 ```
 
