@@ -389,7 +389,7 @@ A transit of a planet and two pairs of stars that imitate it. Top: what happens 
 
 A signal that looks like a planet is called a **candidate**.
 According to one calculation, about 9 percent of all candidates of Kepler and about 18 percent of the giant planets among them are false {cite:p}`Fressin2013` ({numref}`fig:w1-false-positive-rates`).
-Velocity measurements of giant candidates with short periods had found a higher value of about 35 percent.
+Velocity measurements of giant candidates with periods below 25 days had found a higher value of about 35 percent {cite:p}`Fressin2013`.
 Both numbers can be true, because they describe different samples, and a rate has no meaning without the sample that it belongs to.
 
 ```{figure} ../figures/week1/false_positive_rates.avif
