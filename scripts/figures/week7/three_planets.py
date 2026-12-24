@@ -1,4 +1,4 @@
-"""3 planets with no air, some air and thick air, and their phase curves."""
+"""3 planets with no air, medium air and thick air, and their phase curves."""
 
 import matplotlib
 
@@ -23,7 +23,7 @@ def make():
     fig = plt.figure(figsize=(WIDE[0], 3.1), layout="none")
     p = np.linspace(0, 1, 801)
     for i, (h, name) in enumerate(
-        ((0, "No air"), (0.5, "Thin air"), (0.95, "Thick air"))
+        ((0, "No air"), (0.5, "Medium air"), (0.95, "Thick air"))
     ):
         x0 = 0.09 + 0.285 * i
         ax = fig.add_axes([x0, 0.5, 0.25, 0.4])

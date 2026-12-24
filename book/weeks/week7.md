@@ -91,7 +91,8 @@ T_{\rm day} = T_\star\,\sqrt{\frac{R_\star}{a}}\;\left[f\,(1-A_{\rm B})\right]^{
 Here $a$ is the distance of the planet from its star, and $A_{\rm B}$ is the albedo, the part of the starlight that the planet reflects.
 $T_\star$ is the normal surface temperature of the star.
 The factor $f$ describes the **heat transport** from the day side to the night side.
-Without any transport $f = 2/3$, because the day side keeps all its heat.
+Without any transport, each place emits the heat that it absorbs, and the hottest region faces us just before the eclipse, which leads to $f = 2/3$.
+A day side with the same temperature everywhere would have $f = 1/2$.
 Full transport spreads the heat evenly over the planet and leads to $f = 1/4$.
 
 ```{admonition} Example in numbers
@@ -105,7 +106,8 @@ Therefore, the bare rock fits, and the planet with full heat transport does not.
 
 A dark rock without air thus has the hottest day side that is possible in this simple picture.
 Its night side is very cold, so the light of the planet changes strongly during an orbit ({numref}`fig:w7-three-planets`).
-Thin air moves a part of the heat to the night side, and thick air makes both sides almost equally warm, so that the light of the planet hardly changes.
+Very thin air moves almost no heat and looks like bare rock {cite:p}`Kreidberg2019`.
+Air of medium thickness moves a part of the heat to the night side, whereas thick air makes both sides almost equally warm, so that the light of the planet hardly changes.
 
 ```{figure} ../figures/week7/three_planets.avif
 :name: fig:w7-three-planets
@@ -184,7 +186,7 @@ Full heat transport would lead to about 400 K, which does not agree with the dat
 :width: 95%
 :align: center
 
-Secondary eclipse of TRAPPIST-1 b at 15 micrometres, from five observations together. Vertical axis: light of the planet in parts per million of the starlight. Horizontal axis: orbital phase. The grey points are single measurements, the black points are averages, and the red line is the model with a drop of 861 ppm. The panel with the residuals is left out. Reproduced from {cite:t}`Greene2023`.
+Secondary eclipse of TRAPPIST-1 b at 15 micrometres, from five observations together. Vertical axis: light of the planet in parts per million of the starlight. Horizontal axis: orbital phase. The grey points are single measurements, the black points are averages, and the red line is the model with a drop of 861 ppm. The panel with the differences between data and model is left out. Reproduced from {cite:t}`Greene2023`.
 ```
 
 TRAPPIST-1 c receives about half as much light as planet b.
@@ -195,9 +197,10 @@ However, it does not decide between a bare rock and thin air.
 The next step was the search for light from the night side, for which {cite:t}`Gillon2026` observed the system for 59 hours without a break ({numref}`fig:w7-gillon-curve`).
 Planet b has a day side of 490 ± 17 K, no clear light from its night side and no shift of the peak, so it is unlikely to have a substantial atmosphere.
 Planet c is less clear.
-Its day side has 369 ± 23 K, and the light of its night side is 62 ppm with an error of about 50 ppm.
+Its day side has 369 ± 23 K, and its night side is not clearly detected either (62 ppm with an error of about 50 ppm).
+However, the data allow values up to 232 ppm at 3σ, so some heat transport remains possible.
 A surface that reflects more light than that of planet b agrees with these data, and so does thin air of oxygen with little greenhouse gas.
-For both planets, atmospheres of 1 bar or more with a strong greenhouse effect are very unlikely.
+Atmospheres of 1 bar or more with a strong greenhouse effect are disfavoured for both planets, although the errors for planet c are too large to exclude all of them.
 
 <!-- Fig. 1b of Gillon et al. 2026 -->
 ```{figure} ../figures/week7/gillon_2026_curve.avif
@@ -205,7 +208,7 @@ For both planets, atmospheres of 1 bar or more with a strong greenhouse effect a
 :width: 75%
 :align: center
 
-Light of the TRAPPIST-1 system at 15 micrometres against time in days, relative to the star. The curve is the sum of the star and of the planets b and c. It rises and falls because the two day sides turn toward us and away from us. The red line leaves the panel at the transits, whose names stand at the top. Each eclipse makes a short dip ("occultation"), and the steep peaks are small flares of the star. Reproduced from {cite:t}`Gillon2026`.
+Light of the TRAPPIST-1 system at 15 micrometres against time in days, relative to the star. The curve is the sum of the star and of the planets b and c. It rises and falls because the two day sides turn toward us and away from us. The red line leaves the panel at the transits of b, c and g. The label "i" marks a possible eighth planet that is not confirmed, and "c/b" marks times when one planet may cover the other. Each eclipse makes a short dip ("occultation"), and the steep peaks are small flares, which are short bursts of light from the star. Reproduced from {cite:t}`Gillon2026`.
 ```
 
 ### Two hot planets that are too cold
@@ -284,7 +287,7 @@ If the peak comes earlier, the hot spot lies east of this point, and the angle b
 :width: 75%
 :align: center
 
-How to read a phase curve. The light of the planet is zero during the eclipse. The curve gives the day side, the night side, the amplitude between maximum and minimum, and the shift of the peak before phase 0.5. Schematic. Course-original figure ({script}`week7/read_phase_curve`).
+How to read a phase curve. The light of the planet is zero during the eclipse. The curve gives the day side, the night side, the amplitude between maximum and minimum, and the shift of the peak before phase 0.5. The night side faces us at the phases 0 and 1. The minimum comes earlier, because the coldest region is shifted as well. Schematic, without the transit. Course-original figure ({script}`week7/read_phase_curve`).
 ```
 
 Why does an early peak mean east?
@@ -300,7 +303,7 @@ Two times compete: the time that the gas requires to cool, and the time that the
 If the gas cools much faster, the heat never leaves the day side.
 The night side is then cold, and the hot spot stays below the star.
 If the wind is much faster, the whole planet has nearly the same temperature.
-Between these two limits the hot spot moves to the east.
+Between these two limits the hot spot lies clearly east of the point below the star, and the contrast is still large enough to see it.
 
 ```{figure} ../figures/week7/cooling_and_wind.avif
 :name: fig:w7-cooling-and-wind
@@ -348,7 +351,7 @@ Phase curve of HD 189733 b at 8 micrometres (left) and the map of its brightness
 ### GJ 1214 b: a mirror made of haze
 
 JWST extends this method to smaller and cooler planets such as GJ 1214 b, a sub-Neptune with about 2.7 Earth radii.
-Its transmission spectrum had been flat, because clouds or haze hide the gas ({ref}`week 2 <week2>`).
+Its transmission spectrum had been flat, because clouds or haze, the fine particles of {ref}`week 2 <week2>`, hide the gas.
 {cite:t}`Kempton2023` observed it for 41 hours, a little longer than one orbit ({numref}`fig:w7-kempton-curve`), and found 553 ± 9 K on the day side and 437 ± 19 K on the night side.
 Together, the two sides emit much less heat than a dark planet at this place would.
 Therefore, the planet must reflect about half of its starlight.
@@ -360,13 +363,13 @@ Its albedo is 0.51 ± 0.06.
 :width: 80%
 :align: center
 
-Phase curve of GJ 1214 b between 5 and 12 micrometres, in percent of the starlight, against the orbital phase. (a) The full curve with the deep transit at phase 0. (b) The same data with an axis that is about ten times finer. The light of the planet rises and falls by a few hundredths of a percent, and the eclipses are at the phases −0.5 and 0.5. The panel with the residuals is left out. Reproduced from {cite:t}`Kempton2023`.
+Phase curve of GJ 1214 b between 5 and 12 micrometres, in percent of the starlight, against the orbital phase. (a) The full curve with the deep transit at phase 0. (b) The same data with an axis that is about seven times finer. The light of the planet rises and falls by a few hundredths of a percent, and the eclipses are at the phases −0.5 and 0.5. The panel with the differences between data and model is left out. Reproduced from {cite:t}`Kempton2023`.
 ```
 
 To understand the curve, the authors compared it with a **general circulation model (GCM)**.
 Such a model divides the atmosphere into a three-dimensional grid and calculates temperature, light and wind in each cell, as weather and climate models of Earth do.
 {numref}`fig:w7-kempton-models` shows that models with clear air absorb too much starlight and are too bright, and that dark haze like soot makes the fit worse on the day side.
-A thick haze that reflects light, in an atmosphere with more than 100 times the heavy elements of the Sun, comes closest.
+A thick haze that reflects light, in an atmosphere with more than 100 times the heavy elements of the Sun (elements heavier than helium, {ref}`week 2 <week2>`), comes closest.
 No model fits the whole curve.
 
 <!-- Fig. 3 of Kempton et al. 2023 -->
@@ -507,7 +510,7 @@ A spectrograph with a very high resolution can therefore see two opposite shifts
 {cite:t}`Nortmann2025` observed a transit of the hot Jupiter WASP-127 b with the Very Large Telescope and found water and carbon monoxide, each with two signals instead of one ({numref}`fig:w7-nortmann-peaks`).
 One signal moves toward us and the other away from us, both with about 8 km/s.
 If the rotation is locked, the jet moves with 7.7 ± 0.2 km/s relative to the planet.
-The jet is thus faster than sound.
+The speed of sound there is about 3 km/s, so the jet is faster than sound.
 
 <!-- Fig. 2, bottom row, of Nortmann et al. 2025 -->
 ```{figure} ../figures/week7/nortmann_2025_peaks.avif
@@ -526,7 +529,7 @@ Strength of the signal of water (left), carbon monoxide (centre) and both togeth
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
 | LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019,Koll2019`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. | The rotation is locked, and the air is oxygen or nitrogen with carbon dioxide. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, because three results agree. Thin air of some gases is not excluded by the data alone. |
-| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Hammond2025`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the drift of the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where a more reflective rock and thin oxygen both fit. |
+| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Hammond2025`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the slow changes of the signal that come from the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where a more reflective rock and thin oxygen both fit. |
 | 55 Cancri e has an atmosphere with carbon dioxide or carbon monoxide {cite:p}`Hu2024,Patel2024`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium.** The low temperature is hard to explain without air. The type of gas is much less certain. |
 | WASP-43 b has clouds on its night side {cite:p}`Bell2024,Komacek2016`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
 ```
