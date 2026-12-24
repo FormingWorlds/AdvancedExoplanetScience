@@ -502,6 +502,8 @@ Models with clouds there fit better, because the clouds hide the warm layers bel
 This evidence for clouds is indirect.
 The spectrum does not show the clouds themselves or their material, and no single model fits the curve and the spectra at the same time.
 Stronger friction in the atmosphere can also lead to a colder night side {cite:p}`Komacek2016`.
+The wind changes the chemistry too: methane should form on the cool night side but was not found, probably because the wind carries the gas from day to night faster than the chemistry can react {cite:p}`Bell2024`.
+However, clouds could also hide the methane.
 
 <!-- Fig. 2 of Bell et al. 2024 -->
 ```{figure} ../figures/week7/bell_2024_models.avif
