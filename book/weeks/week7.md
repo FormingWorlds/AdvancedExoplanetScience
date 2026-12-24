@@ -471,7 +471,7 @@ Temperature in K (colour) and wind (arrows) in a three-dimensional model of HD 1
 
 ### WASP-43 b: clouds on the night side
 
-The hot Jupiter WASP-43 b is the best test of these models so far in this chapter, because JWST measured a spectrum at each point of its orbit.
+The hot Jupiter WASP-43 b is a good test for these models, because JWST measured its spectrum during a whole orbit.
 {cite:t}`Bell2024` observed it for 26.5 hours ({numref}`fig:w7-bell-curve`).
 The day side has 1524 ± 35 K, the night side 863 ± 23 K, and the hot spot lies 7.34 ± 0.38 degrees east.
 Water vapour absorbs on all sides of the planet.
@@ -524,7 +524,7 @@ A planet with locked rotation in front of its star, as we see it, with north up.
 
 For a long time, transmission spectra were analysed as if both edges were the same.
 {cite:t}`Espinoza2024` separated them for WASP-39 b, the planet of the retrieval example in {ref}`week 2 <week2>`.
-The leading edge touches the star first, and this makes the transit slightly asymmetric.
+The leading edge touches the star first, so two edges of different size make the transit slightly asymmetric.
 The evening edge looks larger by 405 ± 88 ppm on average ({numref}`fig:w7-espinoza-edges`).
 The best explanation is temperature: hot air extends further out, and the evening edge is hotter by about 180 K.
 Models suggest that the morning edge also has more clouds, but the data do not prove it.
@@ -545,7 +545,9 @@ All results so far show the effect of the wind on the temperature.
 The wind itself can be measured with the Doppler effect of {ref}`week 1 <week1>`.
 At the evening edge the jet blows toward us, and at the morning edge it blows away from us.
 A spectrograph with a very high resolution can see this shift in the lines of the planet.
-{cite:t}`Nortmann2025` observed a transit of the hot Jupiter WASP-127 b from the ground and found water and carbon monoxide, each with two signals: one moves toward us and one away from us, both with about 8 km/s ({numref}`fig:w7-nortmann-peaks`).
+{cite:t}`Nortmann2025` observed a transit of the hot Jupiter WASP-127 b with the Very Large Telescope.
+They found water and carbon monoxide, and each gas gave two signals instead of one ({numref}`fig:w7-nortmann-peaks`).
+One signal moves toward us and the other away from us, both with about 8 km/s.
 If the rotation is locked, the jet moves with 7.7 ± 0.2 km/s relative to the planet.
 This is faster than sound in this atmosphere.
 
@@ -556,4 +558,46 @@ This is faster than sound in this atmosphere.
 :align: center
 
 Strength of the signal of water (left), carbon monoxide (centre) and both together (right) in WASP-127 b, against velocity. The dotted lines mark the two peaks near −8 and +8 km/s. A negative velocity points toward us. Without a jet, one peak near zero would be expected. Reproduced from {cite:t}`Nortmann2025`.
+```
+
+## How sure are we?
+
+```{table} Four claims of this week with their evidence.
+:name: tab:w7-evidence
+
+| Claim | What was measured | What was assumed | How sure |
+|---|---|---|---|
+| LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019,Koll2019`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. | The rotation is locked, and the air is oxygen or nitrogen with carbon dioxide. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, because three results agree. Thin air of some gases is not excluded by the data alone. |
+| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Hammond2025`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the drift of the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where a brighter rock and thin oxygen both fit. |
+| 55 Cancri e has an atmosphere with carbon dioxide or carbon monoxide {cite:p}`Hu2024,Patel2024`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium.** The low temperature is hard to explain without air. The type of gas is much less certain. |
+| WASP-43 b has clouds on its night side {cite:p}`Bell2024,Komacek2016`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
+```
+
+## Where beginners get lost
+
+- **"No thick atmosphere" does not mean "no atmosphere".** The data exclude thick air, for example more than 10 bar on LHS 3844 b. Thin air is often still possible.
+- **A cold day side does not always mean that winds carry heat away.** A bright surface or clouds also make the day side colder, and a gas that absorbs in the observed band makes it look colder. TOI-561 b shows this: with 1800 to 2150 K it looks colder than a dark planet with full heat transport, which would have 2310 K.
+- **East and west, morning and evening are easy to mix up.** A hot spot in the east makes the peak come before the eclipse. During a transit, the leading edge is the morning edge with air from the night side, and the trailing edge is the evening edge with air from the day side.
+- **The black body equation does not work for each star.** It works for LHS 3844 b at 4.5 micrometres. For TRAPPIST-1 b at 15 micrometres it gives a depth that is much too small, because this cool star is fainter there than a black body of 2566 K. Real studies use a measured or modelled spectrum of the star.
+
+## Open questions
+
+- **Does any rocky planet of a small red star have an atmosphere, and what observation would prove it?** Start with {cite:t}`Hammond2025`, {cite:t}`Gillon2026`, {cite:t}`Koll2019` and {cite:t}`Zahnle2017`.
+- **Why does the light of 55 Cancri e change within days, and can very hot rocky planets keep an atmosphere for billions of years?** Start with {cite:t}`Patel2024`, {cite:t}`Hu2024` and {cite:t}`Teske2025`.
+- **What are the clouds on hot planets made of, and why do models still not reproduce the night side of WASP-43 b and the two edges of WASP-39 b?** Start with {cite:t}`Bell2024` and {cite:t}`Espinoza2024`.
+
+```{admonition} Links to the other weeks
+:class: seealso
+- {ref}`Week 1 <week1>` explains the albedo, the equilibrium temperature, the transit and locked rotation.
+- {ref}`Week 2 <week2>` explains the spectra, the temperature profile, the eclipse, clouds, star spots and the retrieval. WASP-39 b is the example there.
+- {ref}`Week 4 <week4>` explains the escape of gas and the cosmic shoreline. This week only tests the result.
+- {ref}`Week 5 <week5>` explains the greenhouse effect, the magma ocean and outgassing, which can refill the atmospheres of 55 Cancri e and TOI-561 b.
+- {ref}`Week 6 <week6>` explains lava planets and the density of a planet, the first hint for the atmosphere of TOI-561 b.
+- {ref}`Week 8 <week8>` uses the phase curve, the two time scales and superrotation for the climate of locked planets. The question whether a planet has air at all comes there before each search for life, and the bright rock that imitates air prepares the topic of false signals.
+```
+
+## References
+
+```{bibliography}
+:filter: docname in docnames
 ```
