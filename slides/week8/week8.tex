@@ -1,5 +1,5 @@
 % !TeX program = lualatex
-% Week 8, 45 minutes. The parts follow the chapter book/weeks/week8.md.
+% Week 8. The parts follow the chapter book/weeks/week8.md.
 \documentclass[aspectratio=169]{beamer}
 \usepackage{exoplanets}
 \addbibresource{references.bib}
@@ -14,14 +14,14 @@
 
 \questionframe[The question of this week]{Where can life exist, and how could we \fwlhl{see} it?}
 
-% ---------------------------------------------------------------- Basics, 11 min
+% ---------------------------------------------------------------- Basics
 \sectionframe{What life needs}{Where can water be liquid?}
 
 \wideframe{Life as we know it needs \fwlhl{three things}}
   {life_needs}{We know life from one planet only}
 
 \wideframe{Without its greenhouse effect, Earth would be \fwlhl{frozen}}
-  {earth_balance}{It warms the surface by about 33 K, if the planet reflects 30\,\% in both cases}
+  {earth_balance}{It warms the surface by about 33 K. The left bar assumes a planet that reflects 30\,\%}
 
 \wideframe{Earth is close to the \fwlhl{inner edge}}
   {habitable_zone}{Where a rocky planet with N₂, CO₂ and H₂O in its air can have liquid water. Inner edge: loss of water. Outer edge: largest warming by CO₂. A model without clouds\slideref{Kopparapu2013}}
@@ -35,7 +35,7 @@
   {Mars is inside the limits 0.99 and 1.67 au, but it has very little air, and its surface is cold and dry.\slideref{Kopparapu2013}}
   {zone_checklist}
 
-% ---------------------------------------------------------------- A stable climate, 7 min
+% ---------------------------------------------------------------- A stable climate
 \sectionframe{A stable climate}{Rock, rain and carbon dioxide}
 
 \wideframe{Rock and rain act as a \fwlhl{thermostat}}
@@ -54,7 +54,7 @@
 \wideframe{TRAPPIST-1 e: \fwlhl{rock or air}?}
   {glidden_2025_trappist}{Four transits: a bare rock fits, and an atmosphere of N₂ with a little methane fits too\slideref{Glidden2025}}
 
-% ---------------------------------------------------------------- Signs of life, 12 min
+% ---------------------------------------------------------------- Signs of life
 \sectionframe{Signs of life}{And how nature can imitate them}
 
 \begin{frame}{A biosignature is a \fwlhl{hint}, not a proof}
@@ -78,18 +78,15 @@
 \wideframe{A planet can make O₂ \fwlhl{without life}}
   {oxygen_without_life}{In models: light splits water, hydrogen escapes, and oxygen stays unless rock takes it up\slideref{Luger2015}}
 
-\figureframe{Methane also forms \fwlhl{without life}}
-  {Volcanoes, water with rock, and impacts.\\[8pt]
-   On Earth today, life produces far more.\\[8pt]
-   © 2022 Elena Hartley\slideref{Thompson2022}}
-  {thompson_2022_methane}
+\wideframe{Methane also forms \fwlhl{without life}}
+  {methane_sources}{Idea of the figure: Thompson et al. (2022)\slideref{Thompson2022}}
 
 \wideframe{A third gas \fwlhl{separates} the two cases}
-  {methane_table}{Rocky planet in the habitable zone: much methane with CO₂ and little CO is a possible sign of life\slideref{Thompson2022}}
+  {methane_table}{Rocky planet in the habitable zone of an old star: much methane with CO₂ and little CO is a possible sign of life\slideref{Thompson2022}}
 
 \statementframe{O₂ is a very good sign of life if we also know the \fwlhl{star}, the \fwlhl{other gases} and the \fwlhl{surface}.\slideref{Meadows2018}}
 
-% ---------------------------------------------------------------- K2-18 b, 10 min
+% ---------------------------------------------------------------- K2-18 b
 \sectionframe{Case study}{Which planet is K2-18 b?}
 
 \wideframe{K2-18 b lies \fwlhl{between} Earth and Neptune}
@@ -98,8 +95,22 @@
 \wideframe{One mass, one radius, \fwlhl{three pictures}}
   {three_models}{An ocean of water, an ocean of magma, or gas without a water surface}
 
+\begin{frame}{More data \fwlhl{settled} the question of CO₂}
+  \vspace{14pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.40\textwidth}p{0.50\textwidth}@{}}
+    First spectrum & CO₂ at 3 sigma\\
+    The same data, 60 treatments & CO₂ not confirmed\\
+    \fwlhl{Four more transits} & \fwlhl{CO₂ found}, better than 100 to 1\\
+  \end{tabular}
+
+  \vspace{10pt}
+  The planet is rich in water: in a thick envelope of gas, or as an ocean below thin gas.
+  \slideref{Madhusudhan2023}\slideref{Schmidt2025}\slideref{Hu2025}
+\end{frame}
+
 \wideframe{The \fwlhl{gases} are the test}
-  {models_and_data}{Magma can remove ammonia too, and CO₂ is disputed\slideref{Shorttle2024}\slideref{Rigby2024}\slideref{Schmidt2025}}
+  {models_and_data}{Magma can remove ammonia too. The next test is CO₂ against CO\slideref{Shorttle2024}\slideref{Rigby2024}\slideref{Schmidt2025}\slideref{Hu2025}}
 
 \figureframe{An ocean requires a \fwlhl{bright} planet}
   {In this model it must reflect more than half of the starlight. Earth reflects 30\,\%.\slideref{Leconte2024}}
@@ -111,14 +122,25 @@
   \begin{tabular}{@{}p{0.24\textwidth}p{0.34\textwidth}p{0.32\textwidth}@{}}
     & \fwlhl{One team concludes} & \fwlhl{Another team objects}\\
     Ocean of water & it explains the gases best & too hot, and enough haze\newline would hide the methane\\
-    Ocean of magma & it is as credible as water & it gives too little CO₂\\
+    Ocean of magma & it is as credible as water & it leaves too little CO₂\\
     Gas-rich planet & it is the most likely & the expected ammonia\newline is not found\\
   \end{tabular}
   \slideref{Madhusudhan2025}\slideref{Leconte2024}\slideref{Shorttle2024}\slideref{Rigby2024}\slideref{Schmidt2025}
 \end{frame}
 
-\wideframe{The claimed gas is \fwlhl{not confirmed}}
-  {luque_2025_test}{DMS or DMDS at 3 sigma, but ethane fits the combined data equally well\slideref{Madhusudhan2025}\slideref{Luque2025}}
+\begin{frame}{A claimed \fwlhl{sign of life}}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.24\textwidth}p{0.66\textwidth}@{}}
+    \fwlhl{The gas} & dimethyl sulfide (DMS) or dimethyl disulfide (DMDS)\\
+    \fwlhl{On Earth} & living things make it, mostly in the sea\\
+    \fwlhl{The claim} & one team reported it for K2-18 b at 3 sigma and asked for more data\\
+  \end{tabular}
+  \slideref{Madhusudhan2025}
+\end{frame}
+
+\wideframe{The claim is \fwlhl{not confirmed}}
+  {luque_2025_test}{Ethane (C₂H₆, dashed) forms without life and fits too. Four more transits: no strong evidence\slideref{Luque2025}\slideref{Hu2025}}
 
 \begin{frame}{From a detection to a \fwlhl{probability}}
   \vspace{2pt}
@@ -138,7 +160,7 @@
    We do not even know what kind of planet it is.\slideref{Catling2018}}
   {prior_posterior}
 
-% ---------------------------------------------------------------- Next 20 years, 5 min
+% ---------------------------------------------------------------- Next 20 years
 \sectionframe{The next 20 years}{And our answer}
 
 \figureframe{A second Earth was just out of \fwlhl{reach}}
@@ -146,8 +168,8 @@
    Published numbers of rocky planets in the habitable zone of stars like the Sun differ by more than a factor of 10.\slideref{Bryson2025}}
   {kepler_box}
 
-\wideframe{LIFE could find \fwlhl{25 to 45} rocky planets}
-  {quanz_2022_yield}{0.5 to 1.5 Earth radii, in a wider habitable zone, most at M~dwarfs. Simulated for a concept with four telescopes of 2~m\slideref{Quanz2022}}
+\wideframe{The LIFE mission could find \fwlhl{25 to 45} rocky planets}
+  {quanz_2022_yield}{A concept: four infrared telescopes of 2~m in space. Dark green bars: 27 and 43 rocky planets in a wider habitable zone, most at M~dwarfs\slideref{Quanz2022}}
 
 \questionframe[Talk with your neighbour for one minute.]{We test 25 planets and find \fwlhl{nothing}. What do we learn?}
 
@@ -165,7 +187,7 @@
   \begin{tabular}{@{}p{0.74\textwidth}p{0.16\textwidth}@{}}
     Rocky planet with N₂, CO₂ and H₂O, star like the Sun: liquid water is possible from about 0.99 to 1.67 au & \fwlhl{medium}\\
     On a rocky exoplanet, O₂ can be a sign of life, but only with its context & \fwlhl{medium}\\
-    K2-18 b has methane & \fwlhl{high}\\
+    K2-18 b has methane and CO₂ & \fwlhl{high}\\
     K2-18 b has DMS or DMDS & \fwlhl{low}\\
   \end{tabular}
 \end{frame}

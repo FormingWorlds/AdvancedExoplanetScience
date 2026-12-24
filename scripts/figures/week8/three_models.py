@@ -20,7 +20,7 @@ MODELS = [
     ),
     (
         'Gas-rich planet',
-        [(1.0, GAS, 'hydrogen'), (0.8, DEEP, 'deep gas,\nno surface'), (0.55, ROCK, 'rock and\niron')],
+        [(1.0, GAS, 'hydrogen'), (0.8, DEEP, 'deep gas, no\nwater surface'), (0.55, ROCK, 'rock and\niron')],
     ),
 ]
 

@@ -32,8 +32,8 @@ def make():
             color=c,
             fontweight='bold',
         )
-    ax.text(1.4e-4, 0.72, 'false signals\non 1 in 1000\nplanets', color=BLUE, ha='left', va='center')
-    ax.text(0.035, 0.68, 'on 1 in 10\nplanets', color=ORANGE, ha='left', va='center')
+    ax.text(1.4e-4, 0.72, 'false signals\non 1 in 1000\nlifeless planets', color=BLUE, ha='left', va='center')
+    ax.text(0.035, 0.68, 'on 1 in 10\nlifeless\nplanets', color=ORANGE, ha='left', va='center')
     ax.set(xscale='log', xlim=(1e-4, 1), ylim=(0, 1.04))
     ax.set_xticks([1e-4, 1e-3, 1e-2, 0.1, 1], ['0.0001', '0.001', '0.01', '0.1', '1'])
     ax.set(xlabel='Probability of life before', ylabel='Probability of life after')

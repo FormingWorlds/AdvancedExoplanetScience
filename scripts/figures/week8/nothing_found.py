@@ -22,7 +22,7 @@ def make():
     ax.text(28, 21, '25 planets: 11 %', ha='left', va='center', color=ORANGE, fontweight='bold')
     ax.text(58, 66, 'excluded', ha='center', va='center', color=INK)
     ax.set(xlim=(0, 100), ylim=(0, 100), yticks=[0, 25, 50, 75, 100])
-    ax.set(xlabel='Planets tested, no sign of life', ylabel='Upper limit with life (%)')
+    ax.set(xlabel='Planets tested, no sign of life', ylabel='Upper limit for\nplanets with life (%)')
     return fig
 
 

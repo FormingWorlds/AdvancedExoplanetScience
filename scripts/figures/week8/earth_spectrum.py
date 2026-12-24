@@ -2,7 +2,7 @@
 
 Model: a smooth curve multiplied with exp(-tau) of Gaussian bands. The smooth curve and
 the depths follow the simulated spectrum in Fig. 5 of Meadows et al. (2018), Astrobiology
-18, 630 (read by eye). Positions of O2, O3 and H2O: the same paper. Positions of CH4: the
+18, 630 (read by eye), which ends at 2.0 micrometres. Its bands of CO2 are left out. Positions of O2, O3 and H2O: the same paper. Positions of CH4: the
 labels in Fig. 4 of Glidden et al. (2025), ApJ 990, L53.
 """
 
@@ -23,10 +23,10 @@ BANDS = {
             (1.87, 0.065, 2.6),
         ],
     ),
-    'CH$_4$': (GREEN, [(1.7, 0.03, 0.12), (2.3, 0.06, 0.40)]),
+    'CH$_4$': (GREEN, [(1.7, 0.03, 0.12)]),
 }
 SMOOTH = [(0.30, 0.172), (0.35, 0.170), (0.45, 0.143), (0.55, 0.125), (0.75, 0.125), (1.05, 0.127)]
-SMOOTH += [(1.25, 0.118), (1.60, 0.083), (2.2, 0.050), (2.5, 0.040)]
+SMOOTH += [(1.25, 0.118), (1.60, 0.083), (2.2, 0.050)]
 
 
 def spectrum(w):
@@ -43,13 +43,13 @@ def spectrum(w):
 def make():
     """Return the figure."""
     fig, ax = plt.subplots(figsize=WIDE)
-    w = np.linspace(0.3, 2.5, 3000)
+    w = np.linspace(0.3, 2.0, 3000)
     ax.plot(w, spectrum(w), color=INK, lw=1.2)
     place = {
         'O$_3$': [(0.41, 0.35), (0.585, 0.48)],
         'O$_2$': [(0.69, 0.9), (0.775, 0.24), (1.275, 0.8)],
         'H$_2$O': [(0.95, 0.24), (1.14, 0.18), (1.405, 0.42), (1.87, 0.33)],
-        'CH$_4$': [(1.71, 0.52), (2.3, 0.32)],
+        'CH$_4$': [(1.71, 0.52)],
     }
     for gas, (c, _) in BANDS.items():
         for x, y in place[gas]:
@@ -57,8 +57,8 @@ def make():
     ax.plot([0.69, 0.69], [0.70, 0.84], color=ORANGE, lw=0.7)
     ax.plot([0.4, 0.75], [1.1, 1.1], color=INK, lw=0.8)
     ax.text(0.575, 1.17, 'visible light', ha='center', va='center', color=INK)
-    ax.text(1.6, 1.17, 'near infrared', ha='center', va='center', color=INK)
-    ax.set(xlim=(0.28, 2.5), ylim=(0, 1.25), yticks=[0, 0.5, 1])
+    ax.text(1.4, 1.17, 'near infrared', ha='center', va='center', color=INK)
+    ax.set(xlim=(0.28, 2.02), ylim=(0, 1.25), yticks=[0, 0.5, 1])
     ax.set(xlabel='Wavelength (micrometres)', ylabel='Brightness (highest = 1)')
     return fig
 

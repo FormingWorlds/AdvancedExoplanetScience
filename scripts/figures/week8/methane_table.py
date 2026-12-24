@@ -7,7 +7,7 @@ from scripts.figures.common import BLUE, GREY, INK, MIST, ORANGE, PALE, plt, sav
 
 ROWS = [
     ('Life', 'microbes make methane\nand can use up CO', ('much', 'yes', 'little')),
-    ('Volcanoes', 'only if they give\nmuch methane', ('much', 'yes', 'much')),
+    ('Volcanoes', 'if they release\nmuch methane', ('much', 'yes', 'much')),
 ]
 RADIUS = {'much': 0.42, 'yes': 0.32, 'little': 0.1}
 

@@ -20,7 +20,7 @@ def make():
     ax.text(
         8.0,
         y + h / 2,
-        'ocean possible',
+        'cool enough',
         ha='center',
         va='center',
         color='white',
