@@ -12,7 +12,7 @@ STEPS = [
     ('embryos', 3.47e6, 6.78e6, BLUE),
     ('planets', 1.27e7, 1.4e8, TEAL),
 ]
-WORK = ['surfaces\nstick', 'clumps\ncollapse', 'collisions\nand pebbles', 'giant impacts\nand gas']
+WORK = ['surfaces\nstick', 'clumps\ncollapse', 'collisions\nand pebbles', 'pebbles, impacts\nand gas']
 
 
 def make():
