@@ -25,6 +25,10 @@ def make():
     ax.scatter(p, r, s=3, c=BLUE, alpha=0.4, lw=0, rasterized=True)
     x0, x1, y0, y1 = BOX
     ax.add_patch(plt.Rectangle((x0, y0), x1 - x0, y1 - y0, fc='none', ec=ORANGE, lw=1.4))
+    inside = (p > x0) & (p < x1) & (r > y0) & (r < y1)
+    assert inside.sum() == 1  # Kepler-62 f, 267 days, 1.41 Earth radii
+    ax.plot(p[inside], r[inside], 'D', ms=5, color=BLUE, mec=INK, mew=0.8, zorder=5)
+    ax.text(620, 1.78, 'Kepler-62 f', ha='center', va='center', color=BLUE)
     ax.plot(365.25, 1, 'o', ms=5, color=ORANGE)
     ax.text(365, 0.83, 'Earth', ha='center', va='center', color=ORANGE)
     arrow(ax, (60, 0.6), (225, 0.6), INK, lw=1.3)

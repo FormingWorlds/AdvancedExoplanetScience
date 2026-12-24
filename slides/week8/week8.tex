@@ -1,0 +1,165 @@
+% !TeX program = lualatex
+% Week 8, 45 minutes. The parts follow the chapter book/weeks/week8.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\addbibresource{references.bib}
+
+\title{Habitability and\\biosignatures}
+\author{Tim Lichtenberg}
+\date{Exoplanets, week 8\\30 March 2027}
+
+\begin{document}
+
+\titleframe
+
+\questionframe[The question of this week]{Where can life exist, and how could we \fwlhl{see} it?}
+
+% ---------------------------------------------------------------- Basics, 11 min
+\sectionframe{What life needs}{Where can water be liquid?}
+
+\wideframe{Life as we know it needs \fwlhl{three things}}
+  {life_needs}{We know life from one planet only}
+
+\wideframe{Without its air, Earth would be \fwlhl{frozen}}
+  {earth_balance}{The greenhouse effect warms the surface by about 33 K}
+
+\wideframe{Earth is close to the \fwlhl{inner edge}}
+  {habitable_zone}{Inner edge: loss of water. Outer edge: largest warming by CO₂. A model without clouds\slideref{Kopparapu2013}}
+
+\figureframe{Each star has its \fwlhl{own} zone}
+  {Look at the green area.\\[8pt]
+   Starlight decreases to the right, and cool stars are at the bottom.\slideref{Kopparapu2013}}
+  {kopparapu_2013_zones}
+
+\figureframe{The zone tells us only a \fwlhl{distance}}
+  {Mars is inside these limits, and its surface is cold and dry.\slideref{Kasting1993}}
+  {zone_checklist}
+
+% ---------------------------------------------------------------- A stable climate, 7 min
+\sectionframe{A stable climate}{Rock, rain and carbon dioxide}
+
+\wideframe{Rock and rain act as a \fwlhl{thermostat}}
+  {carbon_cycle}{A warm climate removes CO₂ faster, and a cold climate removes it more slowly\slideref{Walker1981}}
+
+\figureframe{The thermostat can \fwlhl{fail}}
+  {In a climate model, rain decreases when CO₂ increases near the outer edge.\\[8pt]
+   This happens with one of two formulas.\slideref{Graham2024}}
+  {thermostat_curve}
+
+\figureframe{Small stars begin much \fwlhl{brighter}}
+  {A star with 0.1 solar masses.\\[8pt]
+   Its planets can lose several oceans before the habitable zone reaches them.\slideref{Luger2015}}
+  {young_star}
+
+\wideframe{TRAPPIST-1 e: \fwlhl{rock or air}?}
+  {glidden_2025_trappist}{Four transits: a bare rock fits, and an atmosphere of N₂ with a little methane fits too\slideref{Glidden2025}}
+
+% ---------------------------------------------------------------- Signs of life, 12 min
+\sectionframe{Signs of life}{And how nature can imitate them}
+
+\begin{frame}{A biosignature is a \fwlhl{hint}, not a proof}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.27\textwidth}p{0.63\textwidth}@{}}
+    \fwlhl{Biosignature} & life can produce it, and we can observe it\\
+    \fwlhl{False positive} & looks like life, but has another cause\\
+    \fwlhl{False negative} & life is there, but we see no sign\\
+  \end{tabular}
+\end{frame}
+
+\questionframe[Talk with your neighbour for one minute.]{We find O₂ on a rocky planet. Is there \fwlhl{life}?}
+
+\wideframe{Earth had life long before it had \fwlhl{O₂}}
+  {oxygen_history}{A false negative for a large part of the history of Earth\slideref{Gumsley2017}\slideref{Meadows2018}}
+
+\wideframe{Today the air of Earth shows \fwlhl{O₂}}
+  {earth_spectrum}{Look at the narrow band at 0.76 micrometres. A simple model of the reflected sunlight\slideref{Meadows2018}}
+
+\wideframe{A planet can make O₂ \fwlhl{without life}}
+  {oxygen_without_life}{A false positive: light splits water, hydrogen escapes, and oxygen stays\slideref{Luger2015}}
+
+\figureframe{Methane also forms \fwlhl{without life}}
+  {Volcanoes, water with rock, and impacts.\\[8pt]
+   On Earth today, life produces far more.\slideref{Thompson2022}}
+  {thompson_2022_methane}
+
+\wideframe{A third gas \fwlhl{separates} the two cases}
+  {methane_table}{On a rocky planet, methane with CO₂ and little CO is a possible sign of life\slideref{Thompson2022}}
+
+\statementframe{A gas is stronger evidence when we also know the \fwlhl{star}, the \fwlhl{other gases} and the \fwlhl{surface}.\slideref{Meadows2018}}
+
+% ---------------------------------------------------------------- K2-18 b, 10 min
+\sectionframe{Case study}{Which planet is K2-18 b?}
+
+\wideframe{K2-18 b lies \fwlhl{between} Earth and Neptune}
+  {k2_18b_size}{It receives about as much starlight as Earth\slideref{Madhusudhan2023}\slideref{Christiansen2025}}
+
+\wideframe{One mass, one radius, \fwlhl{three pictures}}
+  {three_models}{An ocean of water, an ocean of magma, or gas without a water surface}
+
+\wideframe{The \fwlhl{gases} are the test}
+  {models_and_data}{Magma can remove ammonia too, and CO₂ is disputed\slideref{Shorttle2024}\slideref{Rigby2024}\slideref{Schmidt2025}}
+
+\figureframe{An ocean requires a \fwlhl{bright} planet}
+  {It must reflect more than half of the starlight.\\[8pt]
+   The others have problems too: little CO₂ above magma, and no ammonia for the gas-rich planet.\slideref{Leconte2024}\slideref{Rigby2024}}
+  {ocean_albedo}
+
+\wideframe{The claimed gas is \fwlhl{not confirmed}}
+  {luque_2025_test}{DMS or DMDS at 3 sigma, but ethane fits all data equally well\slideref{Madhusudhan2025}\slideref{Luque2025}}
+
+\begin{frame}{From a detection to a \fwlhl{probability}}
+  \vspace{2pt}
+  {\small\[ P(\mathrm{life}\,|\,D)=\frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D\,|\,\mathrm{life})\,P(\mathrm{life})+P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]} \]}
+  \vspace{2pt}
+
+  Invented numbers: 1\,\% before, and 80\,\% of living planets show the gas.\\[8pt]
+  \begin{tabular}{@{}p{0.6\textwidth}p{0.25\textwidth}@{}}
+    10\,\% of lifeless planets show it too & \fwlhl{7.5\,\%} after\\
+    0.1\,\% of lifeless planets show it too & \fwlhl{89\,\%} after\\
+  \end{tabular}
+  \slideref{Catling2018}
+\end{frame}
+
+\figureframe{The \fwlhl{lifeless} planets decide}
+  {For K2-18 b we do not know this rate, because we do not know what kind of planet it is.\slideref{Catling2018}}
+  {prior_posterior}
+
+% ---------------------------------------------------------------- Next 20 years, 5 min
+\sectionframe{The next 20 years}{And our answer}
+
+\figureframe{A second Earth was just out of \fwlhl{reach}}
+  {One Kepler planet in the box, at a star cooler than the Sun.\\[8pt]
+   The published numbers differ by more than a factor of 10.\slideref{Bryson2025}}
+  {kepler_box}
+
+\wideframe{LIFE could find \fwlhl{25 to 45} rocky planets}
+  {quanz_2022_yield}{In the habitable zone, simulated for a mission concept, most of them at red dwarfs\slideref{Quanz2022}}
+
+\questionframe[Talk with your neighbour for one minute.]{We test 25 planets and find \fwlhl{nothing}. What do we learn?}
+
+\wideframe{How \fwlhl{unique} is Earth?}
+  {unique_answer}{One property of Earth per week, and what we know today}
+
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.74\textwidth}p{0.16\textwidth}@{}}
+    Liquid water is possible from about 0.99 to 1.70 au & \fwlhl{medium}\\
+    O₂ is a sign of life if we know its context & \fwlhl{medium}\\
+    K2-18 b has methane & \fwlhl{high}\\
+    K2-18 b has DMS or DMDS & \fwlhl{low}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{The habitable zone is a distance, not a promise.}
+  \point{2}{A gas is a sign of life only in its context.}
+  \point{3}{First ask which planet it is, then ask about life.}
+\end{frame}
+
+\closingframe[Review: Friday 2 April, 15:00, room 5419.0257. Exam: Tuesday 6 April, 11:45 to 13:45]
+  {Next: the \fwlhl{review session} and the exam}
+
+\end{document}
