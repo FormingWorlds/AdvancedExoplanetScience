@@ -147,3 +147,141 @@ The factor $1-A_{\rm B}$ in Eq. {eq}`eq:w7-day-side` shows the first problem: a 
 Even a hot day side does not prove that air is missing, because some thick atmospheres can look as bright as a black body in one wavelength band.
 They propose a better proof: light from the night side.
 A rock cannot warm its night side, so heat from there needs air.
+
+### LHS 3844 b: a dark bare rock
+
+LHS 3844 b has 1.3 Earth radii and orbits a small red star in only 11 hours.
+{cite:t}`Kreidberg2019` observed it for 100 hours with the space telescope Spitzer, and {numref}`fig:w7-kreidberg-curve` shows the light of the planet during its orbit.
+Three results agree with a rock without air.
+The day side has 1040 ± 40 K, which is the value of a dark bare rock.
+The night side is not detected.
+The curve is symmetric, so the hottest point lies directly below the star (−6 ± 6 degrees).
+
+<!-- Fig. 1 of Kreidberg et al. 2019 -->
+```{figure} ../figures/week7/kreidberg_2019_curve.avif
+:name: fig:w7-kreidberg-curve
+:width: 100%
+:align: center
+
+Light of the planet LHS 3844 b in parts per million of the starlight, against the orbital phase, at 4.5 micrometres (a), and the temperature map that fits it (b). The eclipse is at phase 0.5, where the light falls to zero. The light is also close to zero near the phases 0 and 1, when we see the night side. The data contain no information about north and south. Reproduced from {cite:t}`Kreidberg2019`.
+```
+
+How much air does this exclude?
+{numref}`fig:w7-kreidberg-pressure` compares the measured depth with model atmospheres of oxygen and carbon dioxide.
+More air moves more heat to the night side, and more carbon dioxide absorbs more light at 4.5 micrometres.
+Both make the eclipse shallower.
+All atmospheres with more than 10 bar are excluded, whatever they are made of in this set of models.
+For comparison, Venus has a surface pressure of about 90 bar.
+An atmosphere of pure carbon dioxide is excluded down to 0.006 bar, the pressure on Mars, but thin oxygen with little carbon dioxide still fits.
+The authors use a second argument against such thin air: over the life of the planet, the wind of the star would remove it.
+This step is a model and not a measurement.
+
+<!-- Fig. 3 of Kreidberg et al. 2019 -->
+```{figure} ../figures/week7/kreidberg_2019_pressure.avif
+:name: fig:w7-kreidberg-pressure
+:width: 80%
+:align: center
+
+Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen mixed with different amounts of carbon dioxide. The black line with the grey band is the measured depth with its error. Models with thick air fall far below the band. Reproduced from {cite:t}`Kreidberg2019`.
+```
+
+### TRAPPIST-1 b and c: one clear case and one open case
+
+The seven planets of TRAPPIST-1 ({ref}`week 1 <week1>`) are the best known rocky planets with moderate temperatures.
+{cite:t}`Greene2023` observed five eclipses of the innermost planet with JWST at 15 micrometres, a wavelength at which carbon dioxide absorbs.
+The eclipse appears in each of the five observations, and together they give a depth of 861 ± 99 ppm ({numref}`fig:w7-greene-eclipse`).
+This corresponds to 503 K, and a black rock without heat transport would have 508 K.
+Full heat transport would give about 400 K, which does not agree with the data.
+
+<!-- Fig. 1a of Greene et al. 2023 -->
+```{figure} ../figures/week7/greene_2023_eclipse.avif
+:name: fig:w7-greene-eclipse
+:width: 95%
+:align: center
+
+Secondary eclipse of TRAPPIST-1 b at 15 micrometres, from five observations together. Vertical axis: light of the planet in parts per million of the starlight. Horizontal axis: orbital phase. The grey points are single measurements, the black points are averages, and the red line is the model with a drop of 861 ppm. The panel with the residuals is left out. Reproduced from {cite:t}`Greene2023`.
+```
+
+TRAPPIST-1 c receives half as much light.
+{cite:t}`Zieba2023` measured its eclipse at the same wavelength and found 380 ± 31 K, between the 430 K of a dark rock and the 340 K of a planet with full heat transport.
+This excludes thick carbon dioxide without clouds, down to 0.1 bar for the pure gas.
+It does not decide between a bare rock and thin air.
+
+The next step was to look for the night side.
+{cite:t}`Gillon2026` observed the system for 59 hours without a break ({numref}`fig:w7-gillon-curve`).
+Planet b has a day side of 490 ± 17 K, no clear light from its night side and no shift of the peak.
+It is therefore unlikely to have more than a trace of air.
+Planet c has a day side of 369 ± 23 K, and the light of its night side is 62 ppm with an error of about 50 ppm.
+A rock that is brighter than that of planet b fits, and so does thin air of oxygen with little greenhouse gas.
+For both planets, atmospheres of 1 bar or more with a strong greenhouse effect are very unlikely.
+
+<!-- Fig. 1b of Gillon et al. 2026 -->
+```{figure} ../figures/week7/gillon_2026_curve.avif
+:name: fig:w7-gillon-curve
+:width: 75%
+:align: center
+
+Light of the TRAPPIST-1 system at 15 micrometres against time in days, relative to the star. The curve is the sum of the star and of the planets b and c. It rises and falls because the two day sides turn toward us and away from us. The red line leaves the panel at the transits, whose names stand at the top. Each eclipse makes a short dip ("occultation"), and the steep peaks are small flares of the star. Reproduced from {cite:t}`Gillon2026`.
+```
+
+### Two hot planets that are too cold
+
+55 Cancri e has 1.95 Earth radii and an equilibrium temperature of about 2,000 K, so its day side must be molten rock.
+{ref}`Week 6 <week6>` introduced such lava planets.
+Molten rock is dark, and a dark planet without air would have a day side of 2511 K.
+{cite:t}`Hu2024` measured only 1796 ± 88 K with JWST.
+A thin vapour of hot rock is not enough to explain this difference.
+The spectrum in {numref}`fig:w7-hu-spectrum` is much closer to models with carbon dioxide or carbon monoxide.
+The authors conclude that the planet has an atmosphere that comes out of its magma ocean and is refilled from there, as in the outgassing of {ref}`week 5 <week5>`.
+
+<!-- Fig. 3 of Hu et al. 2024 -->
+```{figure} ../figures/week7/hu_2024_spectrum.avif
+:name: fig:w7-hu-spectrum
+:width: 85%
+:align: center
+
+Eclipse depth of 55 Cancri e against wavelength, from 3 to 12 micrometres. Black points with errors: JWST. Grey: older data of Spitzer. The red model is a lava world with only a vapour of rock, and the other coloured models have an atmosphere with carbon or nitrogen gases. The dashed lines are black bodies. Only the points above 6 micrometres show the absolute depth. The points between 4 and 5 micrometres were moved to a mean of 60 ppm, so that only their shape counts. Reproduced from {cite:t}`Hu2024`.
+```
+
+The picture became less simple when {cite:t}`Patel2024` compared five eclipses at 4.5 micrometres, one of which is the eclipse of Hu and colleagues.
+Four of the five lie within one week.
+The depth grows from 7 ± 9 ppm, which is no detection, to 119 ppm ({numref}`fig:w7-cancri-eclipses`).
+A stable atmosphere does not change like this.
+Gas that comes out of the magma ocean in bursts can be the reason, and so can a patchy ring of dust around the star.
+The low value of the first visit depends on the data analysis: two other methods find about 50 ppm.
+
+```{figure} ../figures/week7/cancri_eclipses.avif
+:name: fig:w7-cancri-eclipses
+:width: 65%
+:align: center
+
+Eclipse depth of 55 Cancri e at 4.5 micrometres for five visits of JWST, with errors. The first depth is consistent with zero. Values from Table 1 of {cite:t}`Patel2024`. Course-original figure ({script}`week7/cancri_eclipses`).
+```
+
+TOI-561 b is a second case.
+Its density of 4.3 g/cm³ is low for a rocky planet, which was the first hint of a thick atmosphere.
+{cite:t}`Teske2025` measured a day side between 1800 and 2150 K, depending on the analysis, but a bare rock would have 2950 K.
+No single gas is detected, so the evidence is the low temperature alone.
+
+### Back to the cosmic shoreline
+
+{ref}`Week 4 <week4>` introduced the cosmic shoreline of {cite:t}`Zahnle2017`.
+In the solar system, a line separates the bodies with air from the bodies without air: the received energy $I$ grows with the fourth power of the escape velocity $v$, $I \propto v^4$.
+Gravity holds the air, and the energy of the star removes it.
+Now we can test the line with rocky exoplanets ({numref}`fig:w7-shoreline`).
+
+```{figure} ../figures/week7/shoreline_today.avif
+:name: fig:w7-shoreline
+:width: 85%
+:align: center
+
+Received energy against escape velocity for the solar system and for the five rocky planets of this section. Both axes are logarithmic. The dashed line is the cosmic shoreline, $I \propto v^4$, at the place where {cite:t}`Zahnle2017` drew it by eye. In the simple picture, planets in the blue area can keep their air. Values of the exoplanets from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week7/shoreline_today`).
+```
+
+The result is mixed.
+LHS 3844 b lies on the side without air, close to the line, and this agrees with the data.
+55 Cancri e and TOI-561 b lie far on the side without air, but they show evidence for it.
+A magma ocean that refills the atmosphere is one possible explanation.
+TRAPPIST-1 b lies on the side with air and shows none.
+One reason can be the kind of light: small stars emit a larger part of their energy as X-rays and ultraviolet light, which drive the escape, and the axis counts all light together.
+The shoreline is thus a trend that we can test, and not a law that tells us which planet has air.
