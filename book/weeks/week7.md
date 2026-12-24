@@ -210,7 +210,7 @@ It does not decide between a bare rock and thin air.
 The next step was to look for the night side.
 {cite:t}`Gillon2026` observed the system for 59 hours without a break ({numref}`fig:w7-gillon-curve`).
 Planet b has a day side of 490 ± 17 K, no clear light from its night side and no shift of the peak.
-It is therefore unlikely to have more than a trace of air.
+It is therefore unlikely to have a substantial atmosphere.
 Planet c has a day side of 369 ± 23 K, and the light of its night side is 62 ppm with an error of about 50 ppm.
 A rock that is brighter than that of planet b fits, and so does thin air of oxygen with little greenhouse gas.
 For both planets, atmospheres of 1 bar or more with a strong greenhouse effect are very unlikely.
@@ -259,7 +259,7 @@ Eclipse depth of 55 Cancri e at 4.5 micrometres for five visits of JWST, with er
 ```
 
 TOI-561 b is a second case.
-Its density of 4.3 g/cm³ is low for a rocky planet, which was the first hint of a thick atmosphere.
+Its density of 4.3 g/cm³ is low for a rocky planet of this size, which was the first hint of a thick atmosphere.
 {cite:t}`Teske2025` measured a day side between 1800 and 2150 K, depending on the analysis, but a bare rock would have 2950 K.
 No single gas is detected, so the evidence is the low temperature alone.
 
@@ -280,8 +280,280 @@ Received energy against escape velocity for the solar system and for the five ro
 
 The result is mixed.
 LHS 3844 b lies on the side without air, close to the line, and this agrees with the data.
-55 Cancri e and TOI-561 b lie far on the side without air, but they show evidence for it.
+55 Cancri e and, even more, TOI-561 b lie far on the side without air, but they show evidence for it.
 A magma ocean that refills the atmosphere is one possible explanation.
-TRAPPIST-1 b lies on the side with air and shows none.
+TRAPPIST-1 b lies on the side with air, but the data show no thick air.
 One reason can be the kind of light: small stars emit a larger part of their energy as X-rays and ultraviolet light, which drive the escape, and the axis counts all light together.
 The shoreline is thus a trend that we can test, and not a law that tells us which planet has air.
+
+## What do phase curves measure?
+
+An eclipse shows one side of a planet.
+A **phase curve** follows the light of the planet during a whole orbit.
+A planet with locked rotation turns all its sides toward us in this time, so the curve is a scan around its equator.
+
+### Three numbers from one curve
+
+{numref}`fig:w7-read-phase-curve` shows what to read from it.
+The depth of the eclipse gives the brightness of the day side.
+The light that remains just before and after the transit gives the brightness of the night side.
+The time of the maximum gives the place of the hottest region, the **hot spot**.
+Without winds, the hot spot lies directly below the star, and the curve has its peak exactly at the eclipse.
+If the peak comes earlier, the hot spot lies east of this point.
+The angle between the two is the **hot spot offset**.
+
+```{figure} ../figures/week7/read_phase_curve.avif
+:name: fig:w7-read-phase-curve
+:width: 75%
+:align: center
+
+How to read a phase curve. The light of the planet is zero during the eclipse. The curve gives the day side, the night side, the amplitude between maximum and minimum, and the shift of the peak before phase 0.5. Schematic. Course-original figure ({script}`week7/read_phase_curve`).
+```
+
+Why does an early peak mean east?
+East is the direction in which the planet rotates.
+Before the eclipse we see the day side together with its evening side, and the evening side is the eastern one.
+A planet that is brightest at this time is therefore hottest in the east.
+
+### The race between cooling and wind
+
+What decides whether the hot spot moves?
+Gas on the day side is heated, and the wind carries it toward the night side.
+On the way it loses its heat to space.
+Two times compete: the time that the gas needs to cool, and the time that the wind needs to carry it around the planet ({numref}`fig:w7-cooling-and-wind`).
+If the gas cools much faster, the heat never leaves the day side.
+The night side is cold and the hot spot stays below the star.
+If the wind is much faster, the whole planet has nearly the same temperature.
+Between these limits the hot spot moves to the east.
+
+```{figure} ../figures/week7/cooling_and_wind.avif
+:name: fig:w7-cooling-and-wind
+:width: 100%
+:align: center
+
+Temperature around the equator of a planet with locked rotation, seen from above the north pole, with the star on the left. From left to right, the cooling time is much shorter than the wind time, similar to it, and much longer. Schematic: calculated from the balance of starlight, heat loss and a steady wind to the east. Idea from {cite:t}`Showman2011`. Course-original figure ({script}`week7/cooling_and_wind`).
+```
+
+The picture is useful, but it is not complete.
+{cite:t}`Komacek2016` showed that waves in the atmosphere, and not only the wind itself, reduce the difference between day and night.
+Strong heating and cooling damp these waves.
+Hotter planets lose their heat faster, so their waves are weaker and their contrast between day and night is larger.
+Friction can strengthen the effect.
+
+{numref}`fig:w7-komacek-contrast` shows this trend for nine hot Jupiters.
+The sample is small, and for two of the planets only a lower limit is known.
+The trend also has an end.
+Above about 2300 K the contrast becomes smaller again, because hydrogen molecules split on the day side and join again on the night side, where they release heat {cite:p}`Showman2020`.
+
+<!-- Fig. 1 of Komacek and Showman 2016 -->
+```{figure} ../figures/week7/komacek_2016_contrast.avif
+:name: fig:w7-komacek-contrast
+:width: 75%
+:align: center
+
+Difference of the brightness temperature between day side and night side, divided by the temperature of the day side, against the equilibrium temperature of nine hot Jupiters. A value of 0 means the same temperature on both sides, and a value of 1 means a night side without any light. The two lines without a symbol are lower limits. Reproduced from {cite:t}`Komacek2016`.
+```
+
+### HD 189733 b: one of the first maps
+
+{cite:t}`Knutson2007` observed the hot Jupiter HD 189733 b with Spitzer for 33 hours, slightly more than half an orbit ({numref}`fig:w7-knutson-map`).
+At 8 micrometres, the faintest side that turned toward us has 973 ± 33 K and the brightest 1212 ± 11 K.
+Both values are averages over the half of the planet that we see.
+The night side is thus far from cold, and the atmosphere must carry heat there.
+The peak comes 2.3 hours before the eclipse, or 16 ± 6 degrees in the orbit.
+The map made from this curve has its brightest region in the east.
+
+<!-- Fig. 1b and Fig. 3a of Knutson et al. 2007 -->
+```{figure} ../figures/week7/knutson_2007_map.avif
+:name: fig:w7-knutson-map
+:width: 100%
+:align: center
+
+Phase curve of HD 189733 b at 8 micrometres (left) and the map of its brightness (right). In the curve, the transit is at phase 0 and the eclipse at phase 0.5. The light rises before the eclipse and has its maximum before phase 0.5. In the map, the point below the star is in the centre and east is to the right. The data contain no information about north and south. Reproduced from {cite:t}`Knutson2007`.
+```
+
+### GJ 1214 b: a mirror made of haze
+
+JWST extends this method to smaller and cooler planets.
+GJ 1214 b is a sub-Neptune with 2.6 Earth radii.
+Its transmission spectrum had been flat, because clouds or haze hide the gas ({ref}`week 2 <week2>`).
+{cite:t}`Kempton2023` observed it for 41 hours, a little longer than one orbit ({numref}`fig:w7-kempton-curve`).
+The day side has 553 ± 9 K and the night side 437 ± 19 K.
+Together, the two sides emit much less heat than a dark planet at this place would.
+The planet must reflect about half of its starlight: its albedo is 0.51 ± 0.06.
+
+<!-- Fig. 1a and 1b of Kempton et al. 2023 -->
+```{figure} ../figures/week7/kempton_2023_curve.avif
+:name: fig:w7-kempton-curve
+:width: 80%
+:align: center
+
+Phase curve of GJ 1214 b between 5 and 12 micrometres, in percent of the starlight, against the orbital phase. (a) The full curve with the deep transit at phase 0. (b) The same data with an axis that is about ten times finer. The light of the planet rises and falls by a few hundredths of a percent, and the eclipses are at the phases −0.5 and 0.5. The panel with the residuals is left out. Reproduced from {cite:t}`Kempton2023`.
+```
+
+To understand the curve, the authors compared it with a **general circulation model (GCM)**.
+Such a model divides the atmosphere into a three-dimensional grid and calculates temperature, light and wind in each cell.
+Weather and climate models of Earth work in the same way.
+{numref}`fig:w7-kempton-models` shows the result.
+Models with clear air absorb too much starlight and are too bright.
+Dark haze like soot makes the fit worse on the day side.
+A thick haze that reflects light, in an atmosphere with more than 100 times the heavy elements of the Sun, comes closest.
+No model fits the whole curve.
+
+<!-- Fig. 3 of Kempton et al. 2023 -->
+```{figure} ../figures/week7/kempton_2023_models.avif
+:name: fig:w7-kempton-models
+:width: 80%
+:align: center
+
+Measured phase curve of GJ 1214 b (black line, with grey error ranges) and models (coloured lines). (a) Clear air with different amounts of heavy elements, in units of the Sun. (b) Three kinds of haze. (c) The most reflective haze with different amounts of heavy elements. The clear models are too bright, and reflective haze with many heavy elements comes closest. Reproduced from {cite:t}`Kempton2023`.
+```
+
+### A map from the edge of an eclipse
+
+A phase curve cannot tell north from south.
+The edges of an eclipse can.
+When the planet slides behind the star, the star covers it strip by strip, and the strips are tilted if the planet does not cross behind the centre of the star.
+This method is **eclipse mapping**.
+{cite:t}`Hammond2024` used it for the hot Jupiter WASP-43 b ({numref}`fig:w7-hammond-map`) and found a hot spot 7.75 ± 0.36 degrees east.
+This small error holds for one way to draw the map.
+A map with more detail gives a smaller shift with a much larger error.
+
+<!-- Fig. 3, first panel, of Hammond et al. 2024 -->
+```{figure} ../figures/week7/hammond_2024_map.avif
+:name: fig:w7-hammond-map
+:width: 65%
+:align: center
+
+Map of the brightness of WASP-43 b, against longitude and latitude in degrees. The point below the star is at the crossing of the dashed lines, and east is to the right. The colour gives the light in parts per million of the starlight. North and south are only measured on the day side, between −90 and 90 degrees. Reproduced from {cite:t}`Hammond2024`.
+```
+
+## How do these atmospheres move?
+
+The large-scale wind pattern of a planet is its **atmospheric circulation**.
+On Earth, the Sun heats all longitudes in turn, because Earth rotates.
+On a planet with locked rotation, the same side is heated without a break.
+This changes the wind pattern completely.
+
+### One hot side makes a jet
+
+One might expect that the air simply flows from the hot side to the cold side in all directions.
+At high altitude this is a part of the answer.
+But the heating pattern also creates waves in the atmosphere that are as large as the planet itself.
+{cite:t}`Showman2011` showed what these waves do ({numref}`fig:w7-waves-make-jet`).
+The rotation of the planet tilts them, in opposite directions north and south of the equator.
+Tilted in this way, they carry momentum from high latitudes to the equator.
+The air at the equator is pushed to the east until a strong wind blows all the way around the planet: a **jet**.
+
+```{figure} ../figures/week7/waves_make_jet.avif
+:name: fig:w7-waves-make-jet
+:width: 100%
+:align: center
+
+How waves make a jet, on a map of the planet with the heated side in the centre. The ovals show the tilt of the waves. The dashed arrows show the momentum that they bring to the equator, and the thick arrow is the jet to the east. Schematic, after Fig. 1 of {cite:t}`Showman2011`. Course-original figure ({script}`week7/waves_make_jet`).
+```
+
+This state is called **superrotation**: the air at the equator moves around the planet faster than the planet itself rotates.
+In models of hot Jupiters the jet reaches typically 2 to 4 km/s {cite:p}`Showman2020`.
+{numref}`fig:w7-showman-jet` shows it in a GCM of HD 189733 b.
+The hottest region lies east of the point below the star, as in the measured map of {numref}`fig:w7-knutson-map`.
+The waves alone already move it a little, and the jet moves it further.
+The review of {cite:t}`Showman2020` is a good place to read more about this theory.
+
+<!-- Fig. 12, top panel, of Showman and Polvani 2011 -->
+```{figure} ../figures/week7/showman_2011_jet.avif
+:name: fig:w7-showman-jet
+:width: 80%
+:align: center
+
+Temperature in K (colour) and wind (arrows) in a three-dimensional model of HD 189733 b, against longitude and latitude. The point below the star is at longitude 0. The model shows the level with a pressure of 30 millibar, close to the layer that we see in the infrared. The wind at the equator blows to the east around the whole planet, and the hottest region is east of the centre. Reproduced from {cite:t}`Showman2011`.
+```
+
+### WASP-43 b: clouds on the night side
+
+The hot Jupiter WASP-43 b is the best test of these models so far in this chapter, because JWST measured a spectrum at each point of its orbit.
+{cite:t}`Bell2024` observed it for 26.5 hours ({numref}`fig:w7-bell-curve`).
+The day side has 1524 ± 35 K, the night side 863 ± 23 K, and the hot spot lies 7.34 ± 0.38 degrees east.
+Water vapour absorbs on all sides of the planet.
+Methane should form on the cool night side, but it was not found.
+The likely reason is the wind: it carries the gas from day to night faster than the chemistry can react.
+
+<!-- Fig. 1b, 1c and 1d of Bell et al. 2024 -->
+```{figure} ../figures/week7/bell_2024_curve.avif
+:name: fig:w7-bell-curve
+:width: 100%
+:align: center
+
+WASP-43 b with JWST. (b) Light of the planet between 5 and 10.5 micrometres, in parts per million of the starlight, against the orbital phase. The transit is at phase 0 and the eclipses are at −0.5 and 0.5. (c) Spectrum of the day side. (d) Spectrum of the night side. The dotted lines are black bodies, and the hatched areas are not reliable. Panel a of the original is left out. Reproduced from {cite:t}`Bell2024`.
+```
+
+The authors compared the curve with 31 runs of GCMs from several groups ({numref}`fig:w7-bell-models`).
+Models with a clear sky are too bright on the night side.
+Models with clouds there fit better, because the clouds hide the warm layers below them, and we see only the cold cloud tops.
+Clouds also make the shift of the hot spot smaller, as observed.
+This is good evidence for clouds, but it is indirect.
+The spectrum does not show the clouds themselves or their material, and no single model fits the curve and the spectra at the same time.
+Stronger friction in the atmosphere can also lead to a colder night side, as we saw in the work of {cite:t}`Komacek2016`.
+
+<!-- Fig. 2 of Bell et al. 2024 -->
+```{figure} ../figures/week7/bell_2024_models.avif
+:name: fig:w7-bell-models
+:width: 80%
+:align: center
+
+Phase curve of WASP-43 b (black points) and 31 runs of circulation models. Red: models without clouds. Blue: models with clouds on the night side. The night side faces us near phase 0, where the red models are too bright. The blue models lie closer to the data, but they differ strongly from each other. The points near zero belong to the eclipses, which the models do not include. Reproduced from {cite:t}`Bell2024`.
+```
+
+### Morning is not evening
+
+The jet also changes what we see during a transit.
+Starlight then passes through the air along the edge of the planet, and this ring has two halves ({numref}`fig:w7-morning-evening`).
+On one half the jet brings air from the hot day side.
+This is the **evening edge**, where the day ends for the air.
+On the other half the air comes from the cold night side.
+This is the **morning edge**.
+In front of the star, the morning edge goes first and the evening edge follows.
+
+```{figure} ../figures/week7/morning_evening.avif
+:name: fig:w7-morning-evening
+:width: 90%
+:align: center
+
+A planet with locked rotation in front of its star, as we see it, with north up. The night side faces us. The jet flows to the east, in the direction in which the planet moves. At the trailing edge the air has just left the day side, and at the leading edge it has crossed the night side. The coloured ring is drawn far too thick. Course-original figure ({script}`week7/morning_evening`).
+```
+
+For a long time, transmission spectra were analysed as if both edges were the same.
+{cite:t}`Espinoza2024` separated them for WASP-39 b, the planet of the retrieval example in {ref}`week 2 <week2>`.
+The leading edge touches the star first, and this makes the transit slightly asymmetric.
+The evening edge looks larger by 405 ± 88 ppm on average ({numref}`fig:w7-espinoza-edges`).
+The best explanation is temperature: hot air extends further out, and the evening edge is hotter by about 180 K.
+Models suggest that the morning edge also has more clouds, but the data do not prove it.
+The method needs a very precise orbit, because a small error in the time of the transit gives a similar asymmetry.
+
+<!-- Fig. 2b of Espinoza et al. 2024 -->
+```{figure} ../figures/week7/espinoza_2024_edges.avif
+:name: fig:w7-espinoza-edges
+:width: 85%
+:align: center
+
+Spectra of the evening edge (red) and of the morning edge (blue) of WASP-39 b, against wavelength in micrometres. The vertical axis is the part of the transit depth that belongs to each half of the planet, in parts per million. The lines are the best models. The evening edge is deeper at almost all wavelengths. The bump at 4.4 micrometres is carbon dioxide. Reproduced from {cite:t}`Espinoza2024`.
+```
+
+### The wind itself
+
+All results so far show the effect of the wind on the temperature.
+The wind itself can be measured with the Doppler effect of {ref}`week 1 <week1>`.
+At the evening edge the jet blows toward us, and at the morning edge it blows away from us.
+A spectrograph with a very high resolution can see this shift in the lines of the planet.
+{cite:t}`Nortmann2025` observed a transit of the hot Jupiter WASP-127 b from the ground and found water and carbon monoxide, each with two signals: one moves toward us and one away from us, both with about 8 km/s ({numref}`fig:w7-nortmann-peaks`).
+If the rotation is locked, the jet moves with 7.7 ± 0.2 km/s relative to the planet.
+This is faster than sound in this atmosphere.
+
+<!-- Fig. 2, bottom row, of Nortmann et al. 2025 -->
+```{figure} ../figures/week7/nortmann_2025_peaks.avif
+:name: fig:w7-nortmann-peaks
+:width: 100%
+:align: center
+
+Strength of the signal of water (left), carbon monoxide (centre) and both together (right) in WASP-127 b, against velocity. The dotted lines mark the two peaks near −8 and +8 km/s. A negative velocity points toward us. Without a jet, one peak near zero would be expected. Reproduced from {cite:t}`Nortmann2025`.
+```
