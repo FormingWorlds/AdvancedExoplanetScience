@@ -1,0 +1,166 @@
+% !TeX program = lualatex
+% Week 2. The parts follow the chapter book/weeks/week2.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\fwlusemath
+\addbibresource{references.bib}
+
+\title{Observations and\\atmospheric retrievals}
+\author{Tim Lichtenberg}
+\date{Exoplanets, week 2\\16 February 2027}
+
+\begin{document}
+
+\titleframe
+
+\questionframe[The question of this week]{How do we know what the air of another world is \fwlhl{made of}?}
+
+% ---------------------------------------------------------------- What an atmosphere is
+\sectionframe{What an atmosphere is}{A thin layer that changes the light}
+
+\wideframe{The \fwlhl{scale height} differs from planet to planet}
+  {pressure_height}{Over one scale height, the pressure falls by a factor of about 2.7}
+
+\begin{frame}{Hot and light gas at low gravity makes a \fwlhl{tall} atmosphere}
+  \vspace{4pt}
+  {\Large\[ H = \frac{k_{\mathrm{B}}\,T}{\mu\, m_{\mathrm{H}}\, g} \]}
+  \vspace{2pt}
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{@{}p{0.2\textwidth}p{0.19\textwidth}p{0.17\textwidth}p{0.17\textwidth}l@{}}
+    & temperature & particle mass & gravity & \fwlhl{scale height}\\
+    WASP-39 b & 1100 K & 2.3 & 4.3 m/s² & \fwlhl{920 km}\\
+    Earth & 288 K & 29 & 9.8 m/s² & \fwlhl{8.4 km}\\
+  \end{tabular}\slideref{Brown2001}
+\end{frame}
+
+\wideframe{Temperature can fall or \fwlhl{rise} with height}
+  {temperature_height}{A layer that absorbs starlight warms the air around it}
+
+\wideframe{Each gas has its own \fwlhl{fingerprint}}
+  {gas_fingerprints}{At 4.3 µm, carbon dioxide is far stronger than water and methane\slideref{Molliere2019}}
+
+\wideframe{A planet looks larger in some \fwlhl{colours}}
+  {ring_two_colours}{Where the gas absorbs, the ring of air blocks more starlight\slideref{Seager2000}}
+
+\begin{frame}{The signal of an atmosphere is \fwlhl{small}}
+  \vspace{4pt}
+  {\Large\[ \Delta \delta \approx \frac{2\, R_{\mathrm{p}}\, n\, H}{R_{\star}^{2}} \]}
+  {\centering\small $R_{\mathrm{p}}$, $R_\star$: radius of planet and star. $n$: number of scale heights\par}
+  \vspace{2pt}
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{@{}p{0.6\textwidth}p{0.34\textwidth}@{}}
+    Change of the depth for \fwlhl{one} scale height & parts per million\\
+    WASP-39 b & \fwlhl{425}\\
+    Earth and the Sun & \fwlhl{0.2}\\
+    Earth and a star of 0.12 solar radii & \fwlhl{15}\\
+  \end{tabular}\slideref{Brown2001}
+\end{frame}
+
+% ---------------------------------------------------------------- Three views
+\sectionframe{Three views of a planet}{In front, behind and next to the star}
+
+\wideframe{Each view shows another \fwlhl{side}}
+  {three_views}{The edge, the day side, or the side that faces us. One planet rarely shows all three}
+
+\wideframe{Behind the star, the light of the day side \fwlhl{disappears}}
+  {charbonneau_2005_eclipse}{TrES-1: 0.066\,\% at 4.5 µm and 0.225\,\% at 8.0 µm. A black body of 1060 K fits only roughly\slideref{Charbonneau2005}}
+
+\wideframe{One gas can make a dip or a \fwlhl{peak}}
+  {dip_or_peak}{It depends on the temperature at the height from which the light comes}
+
+\statementframe{HD 209458 b: early data suggested an inversion. Better data required none, and the spectrum shows water as a \fwlhl{dip}.\slideref{Line2016}}
+
+\figureframe{One image shows \fwlhl{three planets} around HR 8799}
+  {Young giant planets.\\[8pt] They appear 24, 38 and 68 au from the star.\\[8pt] The arrows show the direction of motion, uncertain for d.\slideref{Marois2008}}
+  {marois_2008_planets}
+
+\questionframe[Talk with your neighbour for one minute.]{You want the \fwlhl{temperature} of the day side. Which view do you choose, and why?}
+
+% ---------------------------------------------------------------- What misleads
+\sectionframe{What can mislead us}{Clouds, star spots and noise}
+
+\wideframe{Clouds and haze \fwlhl{hide} the gases}
+  {clear_cloudy_hazy}{A high cloud works like a false ground, and haze adds a slope at short wavelengths}
+
+\wideframe{Why is the spectrum of GJ 1214 b \fwlhl{flat}?}
+  {kreidberg_2014_flat}{12 transits with Hubble: only a high layer of clouds or haze remains as the explanation\slideref{Kreidberg2014}}
+
+\wideframe{Star spots imitate an \fwlhl{atmosphere}}
+  {star_spots}{The planet in this example has no air at all. The pale strip is its path\slideref{Rackham2018}\slideref{Moran2023}}
+
+\figureframe{Water on the planet, or on the \fwlhl{star}?}
+  {GJ 486 b with JWST: both models fit, a flat line somewhat worse.\\[8pt] The models separate only at shorter wavelengths than observed.\slideref{Moran2023}}
+  {moran_2023_water_or_star}
+
+\statementframe{Eclipses of GJ 486 b: 865 K, almost the maximum for \fwlhl{bare rock} at this distance. A thick atmosphere with water or carbon dioxide is excluded.\slideref{WeinerMansfield2024}}
+
+\wideframe{The same planet looks \fwlhl{different} eight days later}
+  {may_2023_two_visits}{GJ 1132 b: the authors consider random noise the most plausible reason for the difference\slideref{May2023}}
+
+% ---------------------------------------------------------------- Retrieval
+\sectionframe{Retrieval from zero}{From a spectrum to an atmosphere}
+
+\statementframe{We can only calculate \fwlhl{forward}: assume an atmosphere, compute its spectrum, compare it with the data.}
+
+\figureframe{Different atmospheres can make the \fwlhl{same} spectrum}
+  {Simulated data, unknown planet radius.\\[8pt] With these error bars, A and B fit equally well, although B has 100 times less water.}
+  {three_models}
+
+\questionframe[Talk with your neighbour for one minute.]{Much water or little water: which new measurement would \fwlhl{decide}?}
+
+\figureframe{Here the answer is a \fwlhl{stripe}, not a point}
+  {Prior: allowed before the data.\\[8pt] Posterior: probable after the data (dark blue).\\[8pt] At the sides: each unknown alone.}
+  {posterior_stripe}
+
+\statementframe{Better data of this band give no lower limit on the water. The slope and strength of \fwlhl{scattered blue light} can decide.\slideref{Benneke2012}}
+
+\figureframe{Which \fwlhl{gases} do we see in WASP-39 b?}
+  {Sodium, water, carbon dioxide and carbon monoxide.\\[8pt] Methane, hydrogen sulfide, potassium: in the model, not detected.\\[8pt] And the bump near 4 µm?\slideref{Rustamkulov2023}}
+  {rustamkulov_2023_spectrum}
+
+\wideframe{Four studies \fwlhl{disagree}: 7 to 151 times the Sun}
+  {heavy_elements}{WASP-39 b, all studies: below 1 to 300. Density: at most about 55. Error bars omit the model choice\slideref{Ma2026}\slideref{JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023}}
+
+% ---------------------------------------------------------------- Chemistry and evidence
+\sectionframe{Which gases do we expect?}{Chemistry, and how strong the evidence is}
+
+\wideframe{Light and mixing break the \fwlhl{balance}}
+  {balance}{In a hydrogen atmosphere in balance: methane when cool, carbon monoxide when hot\slideref{Moses2011}}
+
+\figureframe{Which gas causes the \fwlhl{bump} near 4 µm?}
+  {Usual interpretation: sulfur dioxide, made by starlight.\slideref{Rustamkulov2023}\\[8pt]
+   Rival: silicon monoxide, without photochemistry. Its authors do not exclude sulfur dioxide.\slideref{Ma2026}\\[8pt]
+   The figure cannot show which fits better.\slideref{Thorngren2026}}
+  {one_bump}
+
+\wideframe{Is 221 to 1 a \fwlhl{detection}?}
+  {evidence_scale}{Sulfur dioxide in WASP-39 b: not clearly above 3 sigma here. Later data support it more firmly\slideref{Thorngren2026}}
+
+\begin{frame}{Ask each claim \fwlhl{three questions}}
+  \vspace{16pt}
+  \point{1}{Which models were compared?}
+  \point{2}{Were other gases and the properties of the star tested?}
+  \point{3}{Was the signal seen more than once, and with more than one instrument?}
+\end{frame}
+
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.7\textwidth}p{0.25\textwidth}@{}}
+    WASP-39 b: water and carbon dioxide & \fwlhl{high}\\
+    WASP-39 b: more heavy elements than the Sun & \fwlhl{medium}\\
+    WASP-39 b: sulfur dioxide & \fwlhl{medium to high}\\
+    GJ 486 b: atmosphere rich in water & \fwlhl{low}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{A large scale height, a large planet and a small star make a large signal.}
+  \point{2}{Clouds, star spots and noise can mislead us.}
+  \point{3}{A retrieval tests only our models.}
+\end{frame}
+
+\closingframe[Tutorial: Thursday 18 February, 11:00, room 5419.0257]{Next week: how planets \fwlhl{form}}
+
+\end{document}
