@@ -46,8 +46,8 @@ def make():
     ax.plot(xs[0] + 0.75 * t, 2.62 + 22 * (transit_curve(t, 0.12) - 1), color=BLUE)
     # Radial velocity
     star(ax, xs[1], y + 0.2, 0.32)
-    arrow(ax, (xs[1] - 0.36, y + 0.2), (xs[1] - 0.8, y + 0.2), BLUE, lw=1.3)
-    arrow(ax, (xs[1] + 0.36, y + 0.2), (xs[1] + 0.8, y + 0.2), ORANGE, lw=1.3)
+    arrow(ax, (xs[1], y - 0.16), (xs[1], y - 0.6), BLUE, lw=1.3)
+    arrow(ax, (xs[1], y + 0.56), (xs[1], y + 1.0), ORANGE, lw=1.3)
     ax.plot(xs[1] + 0.75 * t, 2.5 + 0.22 * np.sin(2 * np.pi * t), color=ORANGE)
     # Motion on the sky
     ax.add_patch(Ellipse((xs[2], y - 0.25), 1.2, 0.8, angle=20, fc='none', ec=OCHRE, lw=1.1))

@@ -51,12 +51,12 @@
 \begin{frame}{Three planets to know \fwlhl{by heart}}
   \vspace{16pt}
   \renewcommand{\arraystretch}{1.5}
-  \begin{tabular}{@{}p{0.2\textwidth}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}@{}}
+  \begin{tabular}{@{}p{0.3\textwidth}p{0.2\textwidth}p{0.2\textwidth}p{0.2\textwidth}@{}}
     & \fwlhl{Earth} & \fwlhl{Neptune} & \fwlhl{Jupiter}\\
-    Mass & 1 & 17 & 318\\
-    Radius & 1 & 3.9 & 11\\
+    Mass (Earth = 1) & 1 & 17 & 318\\
+    Radius (Earth = 1) & 1 & 3.9 & 11\\
     Density & 5.5 g/cm³ & 1.6 g/cm³ & 1.3 g/cm³\\
-    Orbit & 1 year & 165 years & 12 years\\
+    Distance from the Sun & 1 au & 30 au & 5.2 au\\
   \end{tabular}
 \end{frame}
 
@@ -100,22 +100,22 @@
   \[ K = \left(\frac{2\pi G}{P}\right)^{1/3} \frac{m_{\rm p}\sin i}{\left(M_\star+m_{\rm p}\right)^{2/3}} \frac{1}{\sqrt{1-e^{2}}} \]
   \vspace{2pt}
 
-  Large for a \fwlhl{heavy} planet ($m_{\rm p}$), a \fwlhl{short} period ($P$) and a \fwlhl{light} star ($M_\star$).\\[4pt]
+  $K$: velocity of the star. It is large for a \fwlhl{heavy} planet ($m_{\rm p}$), a \fwlhl{short} period ($P$) and a \fwlhl{light} star ($M_\star$).\\[4pt]
   $i$: tilt of the orbit, 90° when we see it from the side. $e$: how far the orbit is from a circle.\\[8pt]
-  The Sun, seen from the side: Jupiter 12.5 m/s, Earth 0.089 m/s.
+  The Sun, with orbits seen from the side: Jupiter 12.5 m/s, Earth 0.089 m/s.
   \slideref{Lovis2010}
 \end{frame}
 
 \wideframe{Jupiter is easy, Earth is \fwlhl{not}}
   {earth_jupiter_velocity}{Velocity of the Sun caused by one planet alone}
 
-\statementframe{Earth moves the Sun by 9 centimetres per second, 15 times slower than you walk. The best instruments reach about \fwlhl{30}.\slideref{Luhn2023}}
+\statementframe{Earth moves the Sun by 9 centimetres per second, 15 times slower than you walk. The best instruments reach about \fwlhl{30 centimetres per second}.\slideref{Luhn2023}}
 
 \wideframe{Three different bodies can give the \fwlhl{same curve}}
   {minimum_mass}{Radial velocity gives only a minimum mass}
 
-\figureframe{Seven published “planets” were \fwlhl{not planets}}
-  {True masses, estimated with Gaia: seven are too heavy, 27 are confirmed, about 200 stay open.\\[8pt] 30 Ari B b: from 9.9 to about 147 Jupiter masses, so it is a star.\\[8pt] Dashed line: about 13 Jupiter masses, the usual limit for a planet.\slideref{Kiefer2021}}
+\figureframe{Some published “planets” are \fwlhl{too heavy}}
+  {Estimated with the first Gaia data: seven are too heavy, 27 are confirmed, about 200 stay open.\\[8pt] 30 Ari B b: from 9.9 to about 147 Jupiter masses, so it is a star.\\[8pt] Dashed: about 13 Jupiter masses, the usual limit for a planet. Arrows: upper limits.\slideref{Kiefer2021}}
   {kiefer_2021_true_mass}
 
 \wideframe{A planet in transit makes its star a little \fwlhl{fainter}}
@@ -137,7 +137,7 @@
 \end{frame}
 
 \wideframe{A transit of Earth is almost \fwlhl{invisible}}
-  {transit_depths}{The first three panels have the same axis}
+  {transit_depths}{$k$: radius of the planet divided by the radius of the star. The first three panels have the same axis}
 
 \wideframe{A transit needs \fwlhl{luck}}
   {transit_geometry}{The chance is about the radius of the star divided by the distance of the planet}
@@ -157,19 +157,19 @@
 \questionframe[Talk with your neighbour for one minute.]{A star becomes a little fainter every three days. Is it a \fwlhl{planet}?}
 
 \wideframe{Stars can \fwlhl{imitate} a planet}
-  {impostors}{Not drawn: the most frequent case for Kepler, a larger planet at an unseen second star\slideref{Fressin2013}}
+  {impostors}{Not drawn: the most frequent case for Kepler, a larger planet around an unseen second star\slideref{Fressin2013}}
 
-\figureframe{About \fwlhl{one in ten} candidates is false}
-  {Calculated for Kepler, without signals from noise.\\[8pt] Giant candidates: 18\,\% calculated, about 35\,\% measured for short periods.\slideref{Fressin2013}}
+\figureframe{Calculated: \fwlhl{one in ten} candidates is false}
+  {Calculated for Kepler, without signals from noise.\\[8pt] Giant candidates: 18\,\% calculated. Measured: about 35\,\% below 25 days and about 55\,\% up to 400 days.\slideref{Fressin2013}\slideref{Santerne2016}}
   {false_positive_rates}
 
 \wideframe{Changes of the star can \fwlhl{hide} a planet like Earth}
-  {luhn_2023_noise_top}{Signal divided by noise for Earth-like planets. Grey: quiet star. Orange: realistic star, about 7 times smaller. Blue: noise that is new at each measurement. Each panel is one set of telescopes\slideref{Luhn2023}}
+  {luhn_2023_noise_top}{Signal divided by noise. Grey: quiet star. Orange: realistic star, 4 to 7 times lower. Blue: noise that is new each time. Right of the red line: mass known to 10\,\%\slideref{Luhn2023}}
 
 \begin{frame}{How sure are we that it is a \fwlhl{planet}?}
   \vspace{16pt}
   \point{1}{\fwlhl{Candidate}: it looks like a planet.}
-  \point{2}{\fwlhl{Validated}: other causes are very improbable.}
+  \point{2}{\fwlhl{Validated}: other causes are very improbable, but the mass is not measured.}
   \point{3}{\fwlhl{Confirmed}: a second, independent proof.}
 \end{frame}
 
@@ -196,25 +196,25 @@
   {The first planet around a star like the Sun.\\[8pt] At least about half the mass of Jupiter, at 0.05 au.\slideref{Mayor1995}}
   {mayor_1995_51_pegasi}
 
-\statementframe{“\ldots{} certainly \fwlhl{not predicted} by current models of giant planet formation.”\slideref{Mayor1995}}
+\statementframe{The orbit of 51 Pegasi b was “certainly \fwlhl{not predicted} by current models of giant planet formation”.\slideref{Mayor1995}}
 
-\wideframe{The proof: the planet passes in front \fwlhl{on time}}
-  {charbonneau_2000_transit}{HD 209458 b, September 1999: two transits at the times that the velocities had predicted\slideref{Charbonneau2000}}
+\wideframe{A second proof: the planet passes in front \fwlhl{on time}}
+  {charbonneau_2000_transit}{HD 209458 b, September 1999: two transits at the predicted times. Left: second night shifted down. Dashed: a smaller and a larger planet\slideref{Charbonneau2000}}
 
-\statementframe{0.63 Jupiter masses in 1.27 Jupiter radii give 0.4 g/cm³: too light for rock or ice, so it is a \fwlhl{gas giant}. Today: 0.73 and 1.39.\slideref{Charbonneau2000}\slideref{Christiansen2025}}
+\statementframe{HD 209458 b: 0.63 Jupiter masses and 1.27 Jupiter radii, so 0.4 g/cm³. This is too light for rock or ice: it is a \fwlhl{gas giant}. Values of today: 0.73 and 1.39.\slideref{Charbonneau2000}\slideref{Christiansen2025}}
 
 \begin{frame}{From hundreds of planets to \fwlhl{thousands}}
   \vspace{16pt}
   \renewcommand{\arraystretch}{1.6}
   \begin{tabular}{@{}p{0.24\textwidth}p{0.66\textwidth}@{}}
     \fwlhl{Kepler}, 2009 & watched 156,000 stars at the same time\\
-    \fwlhl{TESS}, 2018 & watches almost the whole sky, at stars that are 10 to 100 times brighter than those of Kepler\\
+    \fwlhl{TESS}, 2018 & watches almost the whole sky, with stars that are 10 to 100 times brighter than those of Kepler\\
   \end{tabular}
   \slideref{Borucki2010}\slideref{Ricker2015}
 \end{frame}
 
 \figureframe{December 2026: thousands of \fwlhl{candidates}}
-  {Gaia measures the motion of stars on the sky.\\[8pt] Gold: 2,110 likely giant planets, most at 1 to 4 au. They are not confirmed yet.\slideref{GaiaCollaboration2026}}
+  {Gaia measures the motion of stars on the sky.\\[8pt] Gold: 2,110 likely giant planets, most at 1 to 4 au. They are not confirmed yet.\\[8pt] The sharp upper edge is the limit of 13 Jupiter masses.\slideref{GaiaCollaboration2026}}
   {gaia_candidates}
 
 % ---------------------------------------------------------------- The planets that we know
@@ -226,7 +226,7 @@
 
 \statementframe{Two of three planets with a measured radius are between Earth and Neptune in size. The solar system has \fwlhl{none}.}
 
-\begin{frame}{The names describe a \fwlhl{size}}
+\begin{frame}{The names do not say what a planet is \fwlhl{made of}}
   \vspace{16pt}
   \point{1}{\fwlhl{Super-Earth}: about 1.25 to 1.75 Earth radii in this course.}
   \point{2}{\fwlhl{Sub-Neptune}: about 1.75 to 3.5 Earth radii.\slideref{Fulton2017}}
@@ -247,13 +247,13 @@
   {small_star}{The same planet in front of a star with 0.12 solar radii: the transit is 70 times deeper}
 
 \wideframe{\fwlhl{Seven} planets orbit one small star}
-  {gillon_2017_transits}{TRAPPIST-1: 0.76 to 1.13 Earth radii, curves shifted. Grey ring: liquid water could exist (estimate)\slideref{Gillon2017}}
+  {gillon_2017_transits}{TRAPPIST-1: 0.76 to 1.13 Earth radii, curves shifted down. Grey ring and dashed lines: liquid water could exist (2 estimates)\slideref{Gillon2017}}
 
 \wideframe{The TRAPPIST-1 system is \fwlhl{tiny}}
   {compact_systems}{All seven planets would fit inside the orbit of Mercury}
 
 \figureframe{The \fwlhl{nearest} star has a planet}
-  {Proxima Centauri b: 1.4 m/s, 11.2 days, at least 1.3 Earth masses in 2016 and about 1.1 today.\\[8pt] No known transit, so no radius.\slideref{AngladaEscude2016}\slideref{Christiansen2025}}
+  {Proxima Centauri b: 1.4 m/s, 11.2 days, minimum mass 1.3 Earth masses in 2016, about 1.1 today.\\[8pt] No known transit, so no radius.\slideref{AngladaEscude2016}\slideref{Christiansen2025}}
   {anglada_2016_proxima}
 
 \wideframe{One side always sees the \fwlhl{star}}
@@ -262,13 +262,13 @@
 \statementframe{For most planets close to their star, locked rotation is \fwlhl{expected} and not measured.}
 
 \figureframe{Each method sees its own \fwlhl{corner}}
-  {Earth lies outside the main part of each region.\\[8pt] Only three microlensing planets are near it, and their stars are smaller than the Sun.\slideref{Christiansen2025}}
+  {Earth lies outside the main part of each region.\\[8pt] Only three microlensing planets are near it. Two orbit very small stars, one probably a dead star.\\[8pt] Dashed: planets that move the Sun by 1 m/s and by 0.1 m/s.\slideref{Christiansen2025}\slideref{Zhang2024}}
   {survey_limits}
 
 \statementframe{We see what exists, multiplied by what we can \fwlhl{detect}.}
 
 \wideframe{Kepler tested \fwlhl{itself}}
-  {thompson_2018_tests}{The figure shows all stars. For stars like the Sun, only 50.5\,\% of the weak candidates with 200 to 500 days are real signals\slideref{Thompson2018}}
+  {thompson_2018_tests}{Left: artificial transits that pass the test. Middle: false alarms that it removes. Right: candidates that are real signals. Weak signals with 200 to 500 days: 37\,\% real for all stars, 50.5\,\% for stars like the Sun\slideref{Thompson2018}}
 
 % ---------------------------------------------------------------- How to read a paper
 \sectionframe{Your work in this course}{How to read a paper}
@@ -279,7 +279,7 @@
 \statementframe{Most papers assume the values of the star. An error in the radius of the star is an error in the radius of the \fwlhl{planet}.}
 
 \wideframe{The numbers of planets like Earth \fwlhl{differ} widely}
-  {fernandes_2025_eta}{How many planets like Earth does a star like the Sun have? From about 0.02 to about 1\slideref{Fernandes2025}}
+  {fernandes_2025_eta}{How many planets like Earth ($\eta_\oplus$) does a star like the Sun have? From about 0.02 to about 1. $P$: period, $R$: radius, $S$: received light\slideref{Fernandes2025}}
 
 \begin{frame}{How \fwlhl{sure} are we?}
   \vspace{12pt}
@@ -288,7 +288,7 @@
     HD 209458 b is a gas giant that transits & \fwlhl{high}\\
     Most Kepler candidates are planets & \fwlhl{medium}\\
     Planets below 1.6 Earth radii are mostly rock & \fwlhl{medium}\\
-    Planets with the size and orbit of Earth are common at stars like the Sun & \fwlhl{low}\\
+    Planets with the size and orbit of Earth are common around stars like the Sun & \fwlhl{low}\\
   \end{tabular}
 \end{frame}
 

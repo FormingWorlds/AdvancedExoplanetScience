@@ -4,7 +4,7 @@ from scripts.figures.common import BLUE, GREY, INK, ORANGE, WIDE, plt, save
 
 # Year, text, height of the label, side of the label
 CLAIMS = [
-    (1963, "1963: a planet at Barnard's star is claimed", 3.2, 'left'),
+    (1963, "1963: a planet of Barnard's star is claimed", 3.2, 'left'),
     (1973, '1973: 2 other telescopes do not see it', 2.45, 'left'),
     (1988, '1988: first hint, gamma Cephei', 1.7, 'left'),
     (1992, '1992: doubt, gamma Cephei', 0.95, 'left'),
