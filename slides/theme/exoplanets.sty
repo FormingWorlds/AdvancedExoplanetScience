@@ -28,6 +28,7 @@
 \fwljournal{Journal of Geophysical Research}{JGR}
 \fwljournal{Earth and Planetary Science Letters}{EPSL}
 \fwljournal{Geophysical Research Letters}{GRL}
+\fwljournal{Geophysical Journal International}{GJI}
 \fwljournal{Nature Astronomy}{Nat. Astron.}
 \fwljournal{Nature Geoscience}{Nat. Geosci.}
 \fwljournal{Nature Communications}{Nat. Commun.}
@@ -48,16 +49,36 @@
   \par\noindent\makebox[26pt][l]{\fwllight\fwlsize{60}\textcolor{fwlSignal500}{#1}}%
   \parbox[t]{0.86\textwidth}{\fwllight\fwlsize{54}#2}\par\vspace{14pt}}
 
-% A wide figure: \wideframe{title}{image}{caption in 1 line}
+% A wide figure: \wideframe{title}{image}{caption, best in 1 line}
+% The figure gets the height that the caption leaves free.
+\newsavebox{\exowidecaption}
+\newlength{\exowideheight}
 \newcommand{\wideframe}[3]{%
+  \begin{frame}{#1}
+    \savebox{\exowidecaption}{\parbox[b]{\fpeval{1640*0.2371}pt}{\centering\fwllight\fwlsize{40}%
+      \color{fwlInk800}#3\par}}%
+    \setlength{\exowideheight}{\dimexpr\fpeval{774*0.2371}pt-\ht\exowidecaption-\dp\exowidecaption\relax}%
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=center,inner sep=0]
+        at ([yshift=\dimexpr-\fpeval{185*0.2371}pt-0.5\exowideheight\relax]current page.north)
+        {\includegraphics[width=\fpeval{1790*0.2371}pt,height=\exowideheight,keepaspectratio]{#2}};
+      \node[anchor=south,inner sep=0]
+        at ([yshift=\fpeval{102*0.2371}pt]current page.south) {\usebox{\exowidecaption}};
+    \end{tikzpicture}
+  \end{frame}}
+
+% Text beside a figure: 10 pt, so that the last row can read it (8 pt in the lab theme)
+\makeatletter
+\renewcommand{\figureframe}[3]{%
   \begin{frame}{#1}
     \begin{tikzpicture}[remember picture,overlay]
       \node[anchor=center,inner sep=0]
-        at ([yshift=-\fpeval{45*0.2371}pt]current page.center)
-        {\includegraphics[width=\fpeval{1790*0.2371}pt,height=\fpeval{770*0.2371}pt,
-          keepaspectratio]{#2}};
-      \node[anchor=south,inner sep=0,text width=\fpeval{1500*0.2371}pt,align=center,
-          font=\fwllight\fwlsize{30},text=fwlInk800]
-        at ([yshift=\fpeval{70*0.2371}pt]current page.south) {#3};
+        at ([xshift=\fpeval{302*0.2371}pt,yshift=-\fpeval{45*0.2371}pt]current page.center)
+        {\includegraphics[width=\fpeval{1190*0.2371}pt,height=\fpeval{790*0.2371}pt,
+          keepaspectratio]{#3}};
+      \node[anchor=west,inner sep=0,text width=\fpeval{545*0.2371}pt,font=\fwllight\fwlsize{42},
+          text=fwlInk800]
+        at ([xshift=15.2pt,yshift=-\fpeval{50*0.2371}pt]current page.west) {#2};
     \end{tikzpicture}
   \end{frame}}
+\makeatother
