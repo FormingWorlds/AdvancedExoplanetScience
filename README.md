@@ -23,3 +23,7 @@ make html       # writes book/_build/html/
 ## Look of the site
 
 `book/_static/fwl-jupyterbook.css` and `book/_static/fwl-fonts/` come from [fwl-visual-language](https://github.com/FormingWorlds/fwl-visual-language) and are not edited here. `book/_static/course.css` holds the additions for this course. The course logo is in `book/_static/exoplanets-logo-ink.svg` (for light ground) and `exoplanets-logo-white.svg` (for dark ground). Its letters are outlines of the [Jost](https://github.com/indestructible-type/Jost) typeface, under the SIL Open Font License.
+
+## License
+
+The course material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures from other sources keep their own licences; the captions name them.
