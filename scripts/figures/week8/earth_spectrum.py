@@ -2,8 +2,9 @@
 
 Model: a smooth curve multiplied with exp(-tau) of Gaussian bands. The smooth curve and
 the depths follow the simulated spectrum in Fig. 5 of Meadows et al. (2018), Astrobiology
-18, 630 (read by eye), which ends at 2.0 micrometres. Its bands of CO2 are left out. Positions of O2, O3 and H2O: the same paper. Positions of CH4: the
-labels in Fig. 4 of Glidden et al. (2025), ApJ 990, L53.
+18, 630 (read by eye), which ends at 2.0 micrometres. Its bands of CO2 are left out.
+Positions of O2, O3 and H2O: the same paper. Position of CH4: the labels in Fig. 4 of
+Glidden et al. (2025), ApJ 990, L53.
 """
 
 from scripts.figures.common import BLUE, GREEN, INK, ORANGE, VIOLET, WIDE, np, plt, save
@@ -16,7 +17,7 @@ BANDS = {
         BLUE,
         [
             (0.72, 0.010, 0.15),
-            (0.85, 0.015, 0.15),
+            (0.82, 0.015, 0.15),
             (0.95, 0.025, 0.80),
             (1.14, 0.030, 0.95),
             (1.4, 0.055, 2.3),
@@ -47,14 +48,16 @@ def make():
     ax.plot(w, spectrum(w), color=INK, lw=1.2)
     place = {
         'O$_3$': [(0.41, 0.35), (0.585, 0.48)],
-        'O$_2$': [(0.69, 0.9), (0.775, 0.24), (1.275, 0.8)],
+        'O$_2$': [(0.69, 0.9), (0.775, 0.24), (1.27, 0.86)],
         'H$_2$O': [(0.95, 0.24), (1.14, 0.18), (1.405, 0.42), (1.87, 0.33)],
         'CH$_4$': [(1.71, 0.52)],
     }
     for gas, (c, _) in BANDS.items():
         for x, y in place[gas]:
             ax.text(x, y, gas, color=c, ha='center', va='center', fontweight='bold')
+    # Pointers to the two weak bands of O2
     ax.plot([0.69, 0.69], [0.70, 0.84], color=ORANGE, lw=0.7)
+    ax.plot([1.27, 1.27], [spectrum(np.array([1.27]))[0] + 0.03, 0.80], color=ORANGE, lw=0.7)
     ax.plot([0.4, 0.75], [1.1, 1.1], color=INK, lw=0.8)
     ax.text(0.575, 1.17, 'visible light', ha='center', va='center', color=INK)
     ax.text(1.4, 1.17, 'near infrared', ha='center', va='center', color=INK)

@@ -55,9 +55,8 @@ Life elsewhere may be different, but then we would not know which signs to look 
 Three needs of life as we know it, and whether we can test each one on a rocky exoplanet today. Water vapour in an atmosphere can show up in a spectrum, but vapour is not an ocean. Course-original figure ({script}`week8/life_needs`).
 ```
 
-Of these three, liquid water depends most directly on the place of a planet, because it requires a surface that is neither too hot nor too cold.
-It also requires air.
-At very low pressure, water either freezes or boils away.
+Of these three, liquid water on the surface depends most directly on the place of a planet, because the surface must be neither too hot nor too cold.
+It also requires air, because at very low pressure water either freezes or boils away.
 
 ### The energy balance, once more
 
@@ -78,19 +77,19 @@ Left: Earth absorbs sunlight and emits heat. Right: the temperature that follows
 ### The habitable zone
 
 The **habitable zone** is the range of distances from a star where a rocky planet with a suitable atmosphere can have liquid water on its surface.
-Suitable means here an atmosphere of N₂, CO₂ and H₂O, in amounts that can be very different from those on Earth.
-The classic definition is that of {cite:t}`Kasting1993`, in which a feedback of CO₂ keeps the climate stable between the two edges.
-{cite:t}`Kopparapu2013` calculated the edges again with better data on how H₂O and CO₂ absorb light.
-Their climate model has one dimension, which means that it follows only the height in the atmosphere, and it contains no clouds.
+Here, suitable means an atmosphere of N₂, CO₂ and H₂O, in amounts that can be very different from those on Earth.
+The classic definition is that of {cite:t}`Kasting1993`, in which the amount of CO₂ adjusts to the temperature and keeps the climate stable between the two edges (next section).
+The edges were calculated again with better data on how H₂O and CO₂ absorb light {cite:p}`Kopparapu2013`.
+The climate model has one dimension, which means that it follows only the height in the atmosphere, and it contains no clouds.
 For the Sun it predicts a habitable zone from 0.99 to 1.67 au ({numref}`fig:w8-habitable-zone`), so that Earth is very close to the inner edge in this model.
-These values include the [erratum](https://doi.org/10.1088/0004-637X/770/1/82) of the paper, which moved the outer edge from 1.70 to 1.67 au.
+These values include an [erratum](https://doi.org/10.1088/0004-637X/770/1/82), which moved the outer edge from 1.70 to 1.67 au.
 
 ```{figure} ../figures/week8/habitable_zone.avif
 :name: fig:w8-habitable-zone
 :width: 100%
 :align: center
 
-The habitable zone of the Sun in a model without clouds. The horizontal axis is the distance from the Sun. The edges at 0.99 and 1.67 au are from {cite:t}`Kopparapu2013`, with the correction of the erratum. The sizes of the Sun and the planets are not to scale. Course-original figure ({script}`week8/habitable_zone`).
+The habitable zone of the Sun in a model without clouds. The horizontal axis is the distance from the Sun. The edges at 0.99 and 1.67 au are from {cite:t}`Kopparapu2013`. The sizes of the Sun and the planets are not to scale. Course-original figure ({script}`week8/habitable_zone`).
 ```
 
 The two edges have different causes.
@@ -98,13 +97,12 @@ Closer to the star the surface is warmer and more water evaporates, which warms 
 When the surface of the model reaches about 340 K, much water vapour rises to the high layers of the atmosphere, where ultraviolet light splits it and the hydrogen escapes, as in {ref}`week 4 <week4>`.
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>`, in which the oceans evaporate completely, begins only a little closer to the star, at 0.97 au.
+The model has no clouds, which reflect sunlight, so the real inner edge is probably closer to the Sun than 0.99 au.
 
 Far from the star, a planet requires more CO₂ to stay warm.
 However, CO₂ has two effects: it absorbs infrared light, and in large amounts it also scatters starlight back to space.
 At a CO₂ pressure of about 8 bar the second effect becomes stronger than the first, and additional CO₂ no longer warms the planet.
 This largest possible warming by CO₂ determines the **outer edge**.
-
-Clouds of water, which the model leaves out, reflect sunlight, so the real inner edge is probably closer to the Sun than 0.99 au.
 
 The habitable zone also depends on the star, because a star that emits less light has a zone that is closer to it.
 The distance $d$ of an edge is
@@ -153,11 +151,11 @@ What the statement "this planet is in the habitable zone" tells us. Course-origi
 ### The carbon cycle as a thermostat
 
 Earth has had liquid water for most of its history, although the young Sun was fainter than today.
-{cite:t}`Walker1981` proposed that its climate is adjusted by a slow chemical cycle between air and rock, which is called the **carbonate-silicate cycle** after the two kinds of rock that take part.
-Silicates are the common rocks of continents and sea floors, while a **carbonate** is a mineral that holds CO₂, with limestone as the best known example.
+One explanation is a slow chemical cycle between air and rock that adjusts the climate {cite:p}`Walker1981`.
+It is called the **carbonate-silicate cycle** after the two kinds of rock that take part.
+Silicates are the common rocks of continents and sea floors, while a **carbonate** is a mineral that holds CO₂, such as limestone.
 
-{numref}`fig:w8-carbon-cycle` follows the CO₂ on its way.
-Volcanoes release it into the air, where rain dissolves a little of it and becomes a weak acid.
+Volcanoes release CO₂ into the air ({numref}`fig:w8-carbon-cycle`), where rain dissolves a little of it and becomes a weak acid.
 This acid attacks the silicate rock on land in a reaction that is called **weathering**.
 Rivers transport the products to the ocean, where they form carbonate that sinks to the sea floor.
 The moving plates of {ref}`week 6 <week6>` take part of the sea floor down into the mantle, where the carbonate becomes hot and releases its CO₂, which returns to the air through volcanoes.
@@ -170,24 +168,23 @@ The moving plates of {ref}`week 6 <week6>` take part of the sea floor down into 
 Left: the path of CO₂ from volcanoes through air, rain, rock and ocean into the mantle and back. Not to scale. Right: why this cycle can act as a thermostat. Idea: {cite:t}`Walker1981`. Course-original figure ({script}`week8/carbon_cycle`).
 ```
 
-The cycle can regulate the climate because one of its steps depends on temperature.
-In a warm climate the reaction with rock is faster and there is more rain, so CO₂ leaves the air faster and the planet cools.
+The cycle can regulate the climate because one of its steps depends on temperature, although the details are speculative and the stabilisation appears to be only partial {cite:p}`Walker1981`.
+In a warm climate the reaction with rock is faster and it rains more.
+The CO₂ then decreases and the planet cools.
 In a cold climate the reaction is slower while the volcanoes continue, so CO₂ accumulates and the planet warms.
-However, the authors call the details speculative, and the cycle appears able to stabilise the temperature only partially {cite:p}`Walker1981`.
 
 The outer edge at 1.67 au assumes that a cold planet accumulates several bar of CO₂, which requires a working carbon cycle.
-{cite:t}`Graham2024` tested the idea with a climate model in three dimensions for planets near the outer edge.
+This idea was tested with a climate model in three dimensions for planets near the outer edge {cite:p}`Graham2024`.
 Evaporation requires energy, and at such distances the sunlight that reaches the ground limits it.
 More CO₂ reflects more sunlight back to space, so less water evaporates and it rains less, although the air is warmer.
 
 Whether the thermostat then fails depends on the formula for the reaction with rock.
 In the older formula, which follows {cite:t}`Walker1981`, the reaction depends mainly on the temperature.
-A warmer planet still removes more CO₂, and the thermostat works in all their simulations.
+A warmer planet still removes more CO₂, and the thermostat works in all simulations.
 In the newer formula the reaction depends mainly on the flow of water, because a given amount of water can carry away only a limited amount of dissolved rock.
 The removal of CO₂ then first rises with the CO₂ in the air and later falls, because it rains less ({numref}`fig:w8-thermostat-curve`).
 The climate is in balance where this removal equals the supply by volcanoes, which happens at two places.
-At the round point, a small change disappears again.
-At the triangle, a small rise of CO₂ leads to a further rise.
+At the round point a small change of CO₂ dies away, whereas at the triangle a small rise of CO₂ leads to a further rise.
 The thermostat then fails.
 
 ```{figure} ../figures/week8/thermostat_curve.avif
@@ -195,7 +192,7 @@ The thermostat then fails.
 :width: 75%
 :align: center
 
-Schematic curve for the newer formula, without a scale: removal of CO₂ by rock against CO₂ in the air. The grey line is the constant supply by volcanoes. The arrows at the bottom show how the CO₂ changes: only on the right of the triangle does it continue to rise. Idea: Fig. 10 of {cite:t}`Graham2024`. Course-original figure ({script}`week8/thermostat_curve`).
+Schematic curve for the newer formula, without a scale: removal of CO₂ by rock against CO₂ in the air. The grey line is the constant supply by volcanoes. The arrows at the bottom show how the CO₂ changes: only on the right of the triangle does it rise without a return to balance. Idea: Fig. 10 of {cite:t}`Graham2024`. Course-original figure ({script}`week8/thermostat_curve`).
 ```
 
 The failure is itself uncertain, because it appears with only one of the two formulas, and the climate model contains no clouds.
@@ -207,10 +204,10 @@ Most rocky planets whose air we can study today orbit M dwarfs, the small red st
 The habitable zone of such a star is very close to it, which has two consequences.
 
 The first consequence may help such a planet to stay cool: its rotation is probably locked, so that one side always faces the star.
-{cite:t}`Yang2013` studied this case with climate models in three dimensions, in which warm and moist air rises continuously below the star and forms thick clouds there ({numref}`fig:w8-yang-clouds`).
-These clouds reflect the starlight before it reaches the ground.
-For a planet that receives 1600 W/m², which is more than Earth receives, they cool the surface of the model by 73 K.
-Thus, a planet with locked rotation can keep a mild surface at twice the starlight that older limits allowed, although the effect becomes weaker when the planet rotates faster.
+In climate models in three dimensions, moist air rises continuously below the star and forms thick clouds ({numref}`fig:w8-yang-clouds`), which reflect the starlight {cite:p}`Yang2013`.
+For a planet that receives 1600 W/m², more than Earth, they cool the surface of the model by 73 K.
+The effect becomes weaker when the planet rotates faster, as locked planets of the smallest stars do.
+Otherwise, a planet with locked rotation can keep a mild surface in these models at twice the starlight that older limits allowed.
 
 <!-- Fig. 1 of Yang et al. 2013 -->
 ```{figure} ../figures/week8/yang_2013_clouds.avif
@@ -218,14 +215,13 @@ Thus, a planet with locked rotation can keep a mild surface at twice the starlig
 :width: 90%
 :align: center
 
-Clouds in a climate model, for a planet with locked rotation (left) and for one that rotates six times per orbit (right). Top: part of the sky covered by high clouds. Bottom: the same for low clouds. The black dot is the place where the star is directly overhead. Both planets receive 1400 W/m². Reproduced from {cite:t}`Yang2013`.
+Clouds in a climate model, for a planet with locked rotation (left) and for one that rotates six times per orbit (right). Top: part of the sky covered by high clouds. Bottom: the same for low clouds. The black dot is the place where the star is directly overhead. The low clouds on the night side (c) receive no starlight. Both planets receive 1400 W/m². Reproduced from {cite:t}`Yang2013`.
 ```
 
 The second consequence is a danger.
 A small star takes a long time to contract to its final size, and during this time it is 10 to 100 times brighter than later {cite:p}`Luger2015`.
-{numref}`fig:w8-young-star` shows the light of a star with 0.1 solar masses.
-As the star becomes fainter, its habitable zone moves inwards.
-A planet that forms after about 10 million years at the place of the later habitable zone receives far too much light at first, so its water evaporates and the hydrogen of the water escapes.
+As the star becomes fainter ({numref}`fig:w8-young-star`), its habitable zone moves inwards.
+A planet that forms after about 10 million years at the place of the later habitable zone receives far too much light at first, so its water evaporates and the hydrogen escapes.
 For the smallest stars this phase lasts up to about 1 billion years.
 In the calculations a planet can then lose tens of times the water of all oceans of Earth if it starts with enough water.
 Therefore, a planet can be in the habitable zone today and still be dry.
@@ -238,14 +234,12 @@ Therefore, a planet can be in the habitable zone today and still be dry.
 Light of a star with 0.1 solar masses against its age. Both axes are logarithmic. The light is given in units of the limit above which the oceans of a planet at the inner edge of the later habitable zone evaporate completely (runaway greenhouse, dashed line). Later the planet receives exactly this limit, so the value is 1. In the shaded time a planet can exist, but it is too hot. Values read from Fig. 8 of {cite:t}`Luger2015`. Course-original figure ({script}`week8/young_star`).
 ```
 
-A good test case is TRAPPIST-1 e, a planet with 0.92 Earth radii in the habitable zone of a very small star, which receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
-Its inner neighbours b and c have no thick atmosphere with a strong greenhouse effect ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
+A good test case is TRAPPIST-1 e, a planet with 0.92 Earth radii that orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
+The two innermost planets, b and c, have no thick atmosphere with a strong greenhouse effect ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
 A transmission spectrum shows how much larger a planet appears in transit at the wavelengths that its gases absorb.
-{cite:t}`Glidden2025` measured it for planet e in four transits with the James Webb Space Telescope (JWST, {ref}`week 2 <week2>`).
-Spots on the star change the spectrum from one transit to the next, and the authors removed these changes first ({numref}`fig:w8-glidden-trappist`).
-What remains excludes an atmosphere of hydrogen with CO₂ and methane, and it weakly disfavours one with much CO₂.
-It is consistent with a bare rock, but also with an atmosphere of N₂ and a little methane.
-The authors conclude that they have no strong evidence for or against an atmosphere.
+For planet e, it was measured in four transits with the James Webb Space Telescope (JWST, {ref}`week 2 <week2>`) and corrected for the spots on the star ({numref}`fig:w8-glidden-trappist`) {cite:p}`Glidden2025`.
+The corrected spectrum excludes an atmosphere of hydrogen with CO₂ and methane, and it weakly disfavours one with much CO₂.
+There is no strong evidence for or against air in general, because a bare rock fits, but also air of N₂ and a little methane.
 
 <!-- Fig. 4, top panel, of Glidden et al. 2025 -->
 ```{figure} ../figures/week8/glidden_2025_trappist.avif
@@ -253,7 +247,7 @@ The authors conclude that they have no strong evidence for or against an atmosph
 :width: 95%
 :align: center
 
-Transmission spectrum of TRAPPIST-1 e from four transits, after a correction for the spots of the star. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. The dotted black line is flat, as for a planet without an atmosphere or with very high clouds, and the coloured curves are models with N₂ and CH₄. The labels with a question mark show where CH₄, or two N₂ molecules that collide (N₂-N₂), would absorb. The points cannot decide between them. Reproduced from {cite:t}`Glidden2025`.
+Transmission spectrum of TRAPPIST-1 e from four transits. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. The dotted black line is flat, as for a planet without an atmosphere or with very high clouds, and the coloured curves are models with N₂ and CH₄. The labels with a question mark show where CH₄, or two N₂ molecules that collide (N₂-N₂), would absorb. The points cannot decide between them. Reproduced from {cite:t}`Glidden2025`.
 ```
 
 ## Signs of life, and how nature can imitate them
@@ -275,10 +269,10 @@ Since O₂ reacts easily with rock and with volcanic gas, it would slowly disapp
 
 However, the history of Earth shows that life and O₂ do not always occur together ({numref}`fig:w8-oxygen-history`).
 Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ for about 3 billion years or longer {cite:p}`Meadows2018`, while the air contained almost no O₂ for a long time.
-{cite:t}`Gumsley2017` dated volcanic rocks in South Africa and concluded that the rise of O₂ began between 2.46 and 2.43 billion years ago.
+The age of volcanic rocks in South Africa indicates that the rise of O₂ began between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 The rise was not smooth.
-For about 200 million years the O₂ crossed the level of one part in 100,000 of the present value several times before it stayed above it.
-Later it was still far below the present value for about a billion years, but above this level {cite:p}`Meadows2018`.
+The O₂ crossed the level of one part in 100,000 of the present value several times, perhaps for about 200 million years.
+After this it stayed above that level, but far below the present value for much of the following 2 billion years {cite:p}`Meadows2018`.
 For a large part of its history, Earth was therefore a living planet without a clear sign of O₂, which is a false negative.
 
 ```{figure} ../figures/week8/oxygen_history.avif
@@ -286,7 +280,7 @@ For a large part of its history, Earth was therefore a living planet without a c
 :width: 100%
 :align: center
 
-O₂ in the air of Earth against time, relative to today. The vertical axis is logarithmic, and the blue area is the range that the data and models allow. The orange line marks the start of the rise {cite:p}`Gumsley2017`. The bars at the top show how long life and photosynthesis have existed. The oldest traces of life are uncertain. The area does not show the repeated crossings at the start of the rise. Ranges after {cite:t}`Meadows2018`. Course-original figure ({script}`week8/oxygen_history`).
+O₂ in the air of Earth against time, relative to today. The vertical axis is logarithmic, and the blue area is the range that the data and models allow. The orange line marks the start of the rise {cite:p}`Gumsley2017`. The bars at the top show how long life and photosynthesis have existed. The area does not show the repeated crossings at the start of the rise. Ranges after {cite:t}`Meadows2018`. Course-original figure ({script}`week8/oxygen_history`).
 ```
 
 {numref}`fig:w8-earth-spectrum` shows a simple model of the sunlight that Earth sends back to space.
@@ -297,11 +291,11 @@ O₂ produces a narrow and deep band at 0.76 micrometres, and ozone (O₃), whic
 :width: 100%
 :align: center
 
-Simple model of the part of the sunlight that Earth reflects, scaled so that the highest value is 1. Horizontal axis: wavelength. The labels mark the main bands, and the small dips without a label at 0.72 and 0.85 micrometres are also water vapour. The bands of CO₂ are left out. The model is a smooth curve with absorption bands, whose positions and depths follow the simulated spectrum in {cite:t}`Meadows2018`. The positions of the methane bands are from {cite:t}`Glidden2025`. Course-original figure ({script}`week8/earth_spectrum`).
+Simple model of the part of the sunlight that Earth reflects, scaled so that the highest value is 1. Horizontal axis: wavelength. The labels mark the main bands, and the small dips without a label at 0.72 and 0.82 micrometres are also water vapour. The bands of CO₂ are left out. The bands follow the simulated spectrum in {cite:t}`Meadows2018`. The methane band at 1.7 micrometres (position from {cite:t}`Glidden2025`) is barely visible, because the air contains little methane. Course-original figure ({script}`week8/earth_spectrum`).
 ```
 
-A lifeless planet can accumulate O₂ too, in a sequence of steps that we already know ({numref}`fig:w8-oxygen-without-life`): ultraviolet light splits water, hydrogen, which is light, escapes, and the oxygen stays.
-On a planet of a young small star this can happen to a whole ocean, and the oxygen in one ocean of Earth corresponds to an atmosphere with about 240 bar of O₂ {cite:p}`Luger2015`.
+A lifeless planet can accumulate O₂ too, in a sequence of steps that we already know ({numref}`fig:w8-oxygen-without-life`): ultraviolet light splits water, the hydrogen escapes because of its low mass, and the oxygen stays.
+On a planet of a young small star this can happen to a whole ocean {cite:p}`Luger2015`.
 How much of it remains depends on the ground, because rock, molten rock (magma, {ref}`week 5 <week5>`) and volcanic gas can take up the oxygen again, and models differ in how fast this happens.
 
 ```{figure} ../figures/week8/oxygen_without_life.avif
@@ -312,8 +306,8 @@ How much of it remains depends on the ground, because rock, molten rock (magma, 
 Three steps that can give a planet much O₂ without life. Schematic, not to scale. Idea: {cite:t}`Luger2015`. Course-original figure ({script}`week8/oxygen_without_life`).
 ```
 
-{cite:t}`Meadows2018` reviewed how O₂ can lead to a false positive or to a false negative.
-They conclude that O₂ remains a very good biosignature if we also know its context, which means the star, the other gases and the surface of the planet.
+O₂ can thus lead to a false positive or to a false negative.
+According to a review of these cases, it remains a very good biosignature if we also know its context, which means the star, the other gases and the surface of the planet {cite:p}`Meadows2018`.
 
 ### Methane, and gases that do not belong together
 
@@ -321,18 +315,17 @@ O₂ and methane destroy each other, so a planet with both requires a source tha
 The pair is stronger evidence than either gas alone.
 
 Before the rise of O₂ the air of the young Earth probably contained another combination, methane together with CO₂.
-{cite:t}`Thompson2022` asked under which conditions methane is a convincing sign of life.
-On a rocky planet in the habitable zone of a star like the Sun, reactions driven by light destroy the methane in less than about 1 million years, with or without CO₂, so it must be replaced.
-Life on Earth, human activity included, releases about 480 million tonnes per year, and volcanoes on land release less than one ten-thousandth of this amount.
+On a rocky planet in the habitable zone of a star like the Sun, reactions driven by light destroy the methane in less than about 1 million years, with or without CO₂, so it must be replaced {cite:p}`Thompson2022`.
+Life on Earth, human activity included, releases about 480 million tonnes per year, and volcanoes on land release less than one ten-thousandth of this.
 Reactions of water with rock and the impacts of asteroids and comets can also produce methane ({numref}`fig:w8-thompson-methane`), although they are small sources on Earth today.
 
 <!-- Fig. 2 of Thompson et al. 2022 -->
 ```{figure} ../figures/week8/thompson_2022_methane.avif
 :name: fig:w8-thompson-methane
-:width: 60%
+:width: 90%
 :align: center
 
-Sources of methane without life: volcanoes, reactions of water with rock, and impacts. "Fe" marks sources of iron, which takes up oxygen ("reducing power") and so allows methane to form. Hydrothermal systems are hot springs. Reproduced from {cite:t}`Thompson2022`, © 2022 Elena Hartley.
+Sources of methane without life: volcanoes, reactions of water with rock, and impacts. "Fe" marks sources of iron, which takes up oxygen ("reducing power") and so allows methane to form. Hydrothermal systems are hot springs. Reproduced from {cite:t}`Thompson2022`, © 2022 Elena Hartley, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
 However, volcanoes on other planets may release much more methane than those on Earth.
@@ -340,7 +333,7 @@ The gas CO helps to separate such volcanoes from life.
 Volcanoes that release much methane probably also release much CO, whereas many microbes use CO as food and remove it ({numref}`fig:w8-methane-table`).
 CO₂ and methane are the forms of carbon with the most and the least oxygen, and a lifeless source of both would probably also release the form in between, CO.
 Therefore, much methane together with CO₂ and with little CO is a possible sign of life on a rocky planet in the habitable zone of an old star.
-This rule does not apply to planets with much hydrogen, such as K2-18 b in the next section.
+The rule does not apply to planets with much hydrogen, such as K2-18 b in the next section.
 
 ```{figure} ../figures/week8/methane_table.avif
 :name: fig:w8-methane-table
@@ -365,7 +358,7 @@ Three pictures of the planet are therefore discussed at the moment ({numref}`fig
 :width: 90%
 :align: center
 
-Earth, K2-18 b and Neptune at the same scale, with their radii in units of Earth. Below: light of the star that arrives at each planet. Radius of K2-18 b from {cite:t}`Madhusudhan2023`, starlight from the NASA Exoplanet Archive {cite:p}`Christiansen2025`. Course-original figure ({script}`week8/k2_18b_size`).
+Earth, K2-18 b and Neptune at the same scale. Below: light of the star that arrives at each planet. Radius of K2-18 b from {cite:t}`Madhusudhan2023`, starlight from the NASA Exoplanet Archive {cite:p}`Christiansen2025`. Course-original figure ({script}`week8/k2_18b_size`).
 ```
 
 The first picture is an ocean of water below a thin layer of hydrogen, which is called a **hycean** planet, from "hydrogen" and "ocean".
@@ -384,48 +377,48 @@ Three pictures of K2-18 b with the same mass and radius, cut open on their right
 ### The gases as a test
 
 We cannot see the surface of the planet, but the surface changes the gases above it.
-In the first JWST spectrum, which covers 0.9 to 5.2 micrometres, {cite:t}`Madhusudhan2023` found methane at 5 sigma and CO₂ at 3 sigma, and they found no ammonia.
+The first JWST spectrum, which covers 0.9 to 5.2 micrometres, showed methane at 5 sigma and CO₂ at 3 sigma, but no ammonia {cite:p}`Madhusudhan2023`.
 As in {ref}`week 2 <week2>`, more sigma means stronger evidence that the data require the gas.
-Ammonia (NH₃) is expected in a deep and cool atmosphere of hydrogen, whereas an ocean of water would dissolve it.
-The authors therefore interpreted the spectrum as consistent with an ocean.
+Ammonia (NH₃) is expected in a deep and cool atmosphere of hydrogen, whereas an ocean of water would dissolve it, and the spectrum was therefore interpreted as consistent with an ocean.
 
 However, magma can have the same effect.
-{cite:t}`Shorttle2024` calculated that nitrogen dissolves very well in magma below hydrogen, so that ammonia disappears from the air in this case too.
-Their models fit the spectrum acceptably, although not perfectly (within about 3 sigma).
+In calculations, nitrogen dissolves very well in magma below hydrogen, so that ammonia disappears from the air too {cite:p}`Shorttle2024`.
+These models fit the spectrum acceptably, although not perfectly (within about 3 sigma).
 
-{cite:t}`Schmidt2025` analysed the same data again in 60 versions, which were processed in different ways, with more than 250 retrievals, the fits of model atmospheres from week 2.
-They confirmed methane at about 4 sigma.
-They did not confirm CO₂.
-A gas-rich planet without an ocean and without life can explain their result.
+The same data were then processed in 60 different ways and analysed with more than 250 retrievals, the fits of model atmospheres from week 2 {cite:p}`Schmidt2025`.
+This confirmed methane at about 4 sigma, but not CO₂.
+A gas-rich planet without an ocean or life can explain this result.
 
-More data then answered the question of CO₂.
-{cite:t}`Hu2025` added four more transits with JWST, and in three independent programs the odds for CO₂ are now better than 100 to 1 (the Bayes factor of week 2).
-CO₂ is about 0.01 to 0.5 percent of the gas.
-Water vapour, ammonia and CO were not found.
-From the amounts of CO₂ and methane the authors conclude that the planet is rich in water.
-This water can be part of a thick envelope of gas, with a share of more than about 10 percent, or it can be an ocean below a thin atmosphere.
-The older data had left the question open after 60 treatments, and only new observations settled it.
+The question of CO₂ was therefore open.
+It required new observations, and a study that is still a preprint added four more transits with JWST {cite:p}`Hu2025`.
+Three retrieval codes, applied to the same data, each find CO₂ with odds better than 100 to 1 (the Bayes factor of week 2).
+CO₂ is about 0.01 to 0.5 percent of the gas, while water vapour, ammonia and CO were not found.
+The amounts of CO₂ and methane suggest that the planet is rich in water.
+This water can be part of a thick envelope of gas, in which more than about 10 percent of the molecules (more than half of the mass) are water, or it can be an ocean below a thin atmosphere.
 
 {numref}`fig:w8-models-and-data` compares the three pictures with the data, and each has a problem.
 For the ocean of water, the first problem is the temperature.
 Hydrogen molecules absorb infrared light when they collide ({ref}`week 5 <week5>`), so a layer of hydrogen under pressure is a strong greenhouse.
-{cite:t}`Leconte2024` calculated that the planet would be too hot for an ocean unless it reflects more than 50 to 60 percent of the starlight, while Earth reflects 30 percent ({numref}`fig:w8-ocean-albedo`).
-Haze, the fine particles of {ref}`week 2 <week2>`, could reflect this much, but in their model it makes the methane bands weaker than those in the observed spectrum.
+In one climate model, the planet is too hot for an ocean unless it reflects more than 50 to 60 percent of the starlight ({numref}`fig:w8-ocean-albedo`) {cite:p}`Leconte2024`.
+Haze, the fine particles of {ref}`week 2 <week2>`, could reflect this much, but in this model it makes the methane bands weaker than observed.
+Another model has its limit at 30 percent, the value of Earth, according to {cite:t}`Hu2025`.
 
 The second problem is the methane, because light destroys it high in the atmosphere.
 In a deep atmosphere, reactions in the hot layers below produce it again.
 In a thin atmosphere above an ocean this does not happen, and much of the carbon ends up as CO₂ and CO {cite:p}`Schmidt2025`.
-The methane would thus be left from the formation of the planet or require another source, and whether chemistry without life could be this source is debated {cite:p}`Hu2025,Madhusudhan2025`.
+The methane would thus be left from the formation of the planet or require another source, such as life, and whether chemistry without life could be this source is debated {cite:p}`Hu2025,Madhusudhan2025`.
 
 For the ocean of magma, the problem is the mixture of gases.
-{cite:t}`Rigby2024` modelled this case again.
-Their magma ocean predicts far less CO₂ than the first analysis had found, and more CO than CO₂, so they conclude that it does not fit.
-The new spectrum supports this argument: magma that removes enough ammonia would leave less than about 0.001 percent of CO₂, which is difficult to reconcile with the observed amount {cite:p}`Hu2025`.
+A second model has far less CO₂ than the first analysis had found, and more CO than CO₂, so its authors conclude that magma does not fit {cite:p}`Rigby2024`.
+The new spectrum supports this argument.
+Magma that removes enough ammonia must be very poor in the element oxygen, which keeps the water vapour above it below about 1 percent and the CO₂ below about 0.001 percent.
+This is difficult to reconcile with the observed CO₂ {cite:p}`Hu2025`.
 
-For the gas-rich planet, the problem is what is missing, because it should show more water vapour, ammonia and CO than the data allow.
-The water vapour can condense to clouds below the layers that we observe if the planet is bright enough.
-{cite:t}`Schmidt2025` also proposed a gas with few atoms of oxygen, but then CO₂ would be almost absent, and it has now been found.
-For the ammonia, most of the nitrogen would have to be in the interior, or the planet formed with little of it.
+For the gas-rich planet, the problem is that it should show more water vapour, ammonia and CO than the data allow.
+The water vapour can condense to clouds below the layers that we observe if the planet reflects enough starlight.
+A gas that is poor in oxygen could also explain the lack of water vapour {cite:p}`Schmidt2025`, but then CO₂ would be almost absent, and it has now been found.
+The lack of ammonia would require that most of the nitrogen is in the interior, or that the planet formed with little nitrogen.
+The lack of CO remains unexplained {cite:p}`Hu2025`.
 
 ```{figure} ../figures/week8/models_and_data.avif
 :name: fig:w8-models-and-data
@@ -447,16 +440,19 @@ The teams draw different conclusions from these comparisons.
 {cite:t}`Madhusudhan2025` conclude that an ocean below hydrogen explains the gases best, and that the other two pictures do not fit.
 {cite:t}`Shorttle2024` considered the magma ocean as credible as the ocean of water.
 {cite:t}`Schmidt2025` consider the gas-rich planet the most likely picture, because an ocean planet with this much methane should also have much CO₂.
-They wrote in advance that a detection of only a little CO₂ would be evidence against an ocean, whereas {cite:t}`Hu2025` find that the measured amount agrees with an ocean and with a thick envelope.
-The next test is the ratio of CO₂ to CO, which should be larger than about 3 above an ocean and about 1 or smaller in most thick envelopes.
+Before CO₂ was found, they wrote that a detection below about 2 percent would be evidence against an ocean.
+The measured amount is below this value, but {cite:t}`Hu2025` argue that it agrees with an ocean and with a thick envelope.
+
+The next test is the ratio of CO₂ to CO.
+Most models predict more than about 3 above an ocean, less than about 1 in a deep envelope of hydrogen, and 0.1 to 1 in an envelope with 10 to 25 percent of water {cite:p}`Hu2025`.
+The ratio can therefore separate an ocean from an envelope that is rich in hydrogen, but not from one with even more water, where the values overlap.
 The present data prefer the larger value.
 They do not exclude the smaller one.
 
 ### A claimed sign of life
 
-{cite:t}`Madhusudhan2025` explained the shape of a new spectrum from 6 to 12 micrometres ({numref}`fig:w8-madhusudhan-claim`) with **dimethyl sulfide** (DMS) or the related dimethyl disulfide (DMDS) at 3 sigma.
+{cite:t}`Madhusudhan2025` found that **dimethyl sulfide** (DMS) or the related dimethyl disulfide (DMDS) explains the shape of a new spectrum from 6 to 12 micrometres at 3 sigma ({numref}`fig:w8-madhusudhan-claim`), and they asked for more observations to test this.
 On Earth these molecules come from living things, mostly in the sea.
-The team itself asked for more observations to test the result.
 
 <!-- Fig. 2 of Madhusudhan et al. 2025 -->
 ```{figure} ../figures/week8/madhusudhan_2025_claim.avif
@@ -467,14 +463,12 @@ The team itself asked for more observations to test the result.
 The spectrum behind the claim of 2025. Horizontal axis: wavelength in micrometres. Vertical axis: transit depth in percent. Brown points with error bars: data. Blue line and shaded bands: model with DMS and DMDS and its uncertainty. Yellow circles: this model at the wavelengths of the data. The black lines mark where these molecules absorb. Reproduced from {cite:t}`Madhusudhan2025`.
 ```
 
-{cite:t}`Luque2025` combined the JWST data of the planet from 0.6 to 12 micrometres ({numref}`fig:w8-luque-test`).
-They compared several models and several data reductions, which are the steps from the raw images to a spectrum.
-They found insufficient evidence for either molecule.
-Ethane, a simple gas that forms without life, fits the data equally well.
-Some of their fits prefer DMS slightly, but only when the model contains few other molecules, and the result changes with small differences between the data reductions.
+{cite:t}`Luque2025` combined the JWST data of the planet from 0.6 to 12 micrometres ({numref}`fig:w8-luque-test`) and compared several models and several data reductions, which are the steps from the raw images to a spectrum.
+Some fits prefer DMS slightly, but only when the model contains few other molecules, and the result changes with small differences between the data reductions.
+The evidence is therefore insufficient for either molecule, and ethane, a simple gas that forms without life, fits the data equally well.
 
-With their four new transits, {cite:t}`Hu2025` find that models with and without DMS explain the spectrum about equally well.
-They also calculated that reactions driven by light can produce DMS without life in a thick atmosphere of hydrogen, so even a sure detection would not prove life.
+With the four new transits, models with and without DMS explain the spectrum about equally well {cite:p}`Hu2025`.
+In the calculations of this study, light can produce DMS without life in a thick atmosphere of hydrogen, so even a sure detection there would not prove life.
 
 <!-- Fig. 3, upper two panels, of Luque et al. 2025 -->
 ```{figure} ../figures/week8/luque_2025_test.avif
@@ -482,14 +476,14 @@ They also calculated that reactions driven by light can produce DMS without life
 :width: 100%
 :align: center
 
-Spectrum of K2-18 b from three JWST instruments together. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. Grey points: data at finer resolution. Open circles: the averaged data. NIRISS, NIRSpec and MIRI are instruments, and exoTEDRF and SPARTA are programs for the data reduction. The two panels use different reductions for two of the three instruments. The curves are models without DMS and DMDS, with them, and with 1 percent of ethane (C₂H₆, dashed), and they differ by less than most of the error bars. Reproduced from {cite:t}`Luque2025`.
+Spectrum of K2-18 b from the JWST instruments NIRISS, NIRSpec and MIRI. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. Grey points: data at finer resolution. Open circles: the averaged data. exoTEDRF and SPARTA are programs for the data reduction. The solid curves are fits without (dark) and with (light) DMS and DMDS, and both include ethane (C₂H₆). Dashed: the fit without DMS, with the ethane then raised to 1 percent by hand. They differ by less than most error bars. Reproduced from {cite:t}`Luque2025`.
 ```
 
 ### From a detection to a probability
 
 Suppose that a molecule is detected without doubt.
 How probable is life then?
-{cite:t}`Catling2018` proposed to answer this question with **Bayes' theorem**, which is new here and uses the prior and the posterior of {ref}`week 2 <week2>`:
+This question can be answered with **Bayes' theorem** {cite:p}`Catling2018`, which is new here and uses the prior and the posterior of {ref}`week 2 <week2>`:
 
 ```{math}
 :label: eq:w8-bayes
@@ -500,7 +494,7 @@ Here $P$ is a probability, the vertical bar means "if", and $D$ is the detection
 The prior $P(\mathrm{life})$ is the probability of life before the detection, and the posterior $P(\mathrm{life}\,|\,D)$ is the probability of life after it.
 $P(D\,|\,\mathrm{life})$ is the probability that a planet with life shows the signal.
 $P(D\,|\,\mathrm{no\ life})$ is the probability that a planet without life shows it, which is the rate of false positives.
-Finally, $1-P(\mathrm{life})$ is the probability before the detection that the planet has no life.
+$1-P(\mathrm{life})$ is the probability before the detection that the planet has no life.
 The upper line is thus the chance of a detection from life, and the lower line is the chance of a detection from any cause.
 
 ```{admonition} Example in numbers
@@ -510,8 +504,8 @@ If 10 percent of the lifeless planets show it too, the probability after the det
 If only 0.1 percent of them show it, the probability is 89 percent.
 ```
 
-The same detection can thus mean very little or a lot, and the prior and the rate of false positives decide this together ({numref}`fig:w8-prior-posterior`).
-With a prior of 0.01 percent instead of 1 percent, even the lower rate of 0.1 percent would lead to only about 7 percent.
+The same detection can thus mean very little or a lot.
+The prior and the rate of false positives decide this together ({numref}`fig:w8-prior-posterior`).
 For K2-18 b we know neither.
 The kind of planet determines which gases it produces without life, so the question "which planet is it?" comes before the question "is there life?".
 
@@ -520,7 +514,7 @@ The kind of planet determines which gases it produces without life, so the quest
 :width: 75%
 :align: center
 
-Probability of life after a detection against the probability before it, from Eq. {eq}`eq:w8-bayes`. In both cases 80 percent of the planets with life show the signal. Solid line: 1 in 1000 lifeless planets shows it too. Dashed line: 1 in 10 does. The two points are the example in the text. Course-original figure ({script}`week8/prior_posterior`).
+Probability of life after a detection against the probability before it, from Eq. {eq}`eq:w8-bayes`. In both cases 80 percent of the planets with life show the signal. Solid line: 1 in 1000 lifeless planets shows it too. Dashed line: 1 in 10 does. The two points are the example above. Course-original figure ({script}`week8/prior_posterior`).
 ```
 
 ## The next 20 years, and our answer
@@ -529,9 +523,8 @@ Probability of life after a detection against the probability before it, from Eq
 
 How many stars like the Sun have a rocky planet in the habitable zone?
 We know from {ref}`week 3 <week3>` how a survey is corrected for the planets that it misses, and for planets like Earth this correction becomes very uncertain.
-{cite:t}`Bryson2025` explain why the published values differ by more than a factor of 10.
-Such planets lie at the detection limit of Kepler.
-Many of the values are thus extrapolated from planets that are larger or hotter.
+The published values differ by more than a factor of 10 {cite:p}`Bryson2025`.
+Such planets lie at the detection limit of Kepler, so many of the values are extrapolated from planets that are larger or hotter.
 The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Kepler planet, and its star is cooler than the Sun.
 
 ```{figure} ../figures/week8/kepler_box.avif
@@ -539,7 +532,7 @@ The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Keple
 :width: 80%
 :align: center
 
-Orbital period and radius of the confirmed Kepler planets up to 5 Earth radii. Both axes are logarithmic. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, the only planet in the box, and the arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
+Orbital period and radius of the confirmed Kepler planets up to 5 Earth radii. Both axes are logarithmic. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, and the arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
 ```
 
 ### Telescopes that could look for life
@@ -547,8 +540,7 @@ Orbital period and radius of the confirmed Kepler planets up to 5 Earth radii. B
 Future telescopes aim to observe small planets directly, which requires that they separate the planet from its far brighter star.
 The Habitable Worlds Observatory (HWO), a planned large space telescope, would look for signs of life on planets of the size of Earth.
 The mission concept LIFE would combine the infrared light of several telescopes in space.
-{cite:t}`Quanz2022` simulated what LIFE could find with four telescopes of 2 m ({numref}`fig:w8-quanz-yield`).
-They expect about 25 to 45 planets of 0.5 to 1.5 Earth radii in a wider version of the habitable zone, most of them around M dwarfs.
+In simulations with four telescopes of 2 m, it would find about 25 to 45 planets of 0.5 to 1.5 Earth radii in a wider version of the habitable zone, most of them around M dwarfs ({numref}`fig:w8-quanz-yield`) {cite:p}`Quanz2022`.
 
 <!-- Fig. 4 of Quanz et al. 2022 -->
 ```{figure} ../figures/week8/quanz_2022_yield.avif
@@ -561,43 +553,45 @@ Number of planets that the mission concept LIFE could detect, when the search ai
 
 A mission that finds no sign of life would still limit how common life is.
 Suppose that 25 such planets can be studied well enough, and that the test never misses life.
+A real test can miss life, as the history of O₂ on Earth shows, and then the limit is weaker.
 If a fraction $f$ of the planets has life, the chance to find nothing is $(1-f)^{25}$, which is about 5 percent for $f = 0.11$.
 Therefore, 25 planets without a sign of life would show, at 95 percent confidence, that fewer than about 11 percent of such planets have life ({numref}`fig:w8-nothing-found`).
-A real test can miss life, as the history of O₂ on Earth shows, and then the limit is weaker.
 
 ```{figure} ../figures/week8/nothing_found.avif
 :name: fig:w8-nothing-found
 :width: 70%
 :align: center
 
-What we learn if we find nothing. Horizontal axis: number of tested planets without a sign of life. Vertical axis: upper limit, at 95 percent confidence, for the percentage of planets with life. The test is assumed never to miss life. Course-original figure ({script}`week8/nothing_found`).
+What we learn if we find nothing. Horizontal axis: number of tested planets without a sign of life. Vertical axis: upper limit, at 95 percent confidence, for the percentage of planets with life. Course-original figure ({script}`week8/nothing_found`).
 ```
 
 ### How unique is Earth?
 
-This was the question of {ref}`week 1 <week1>`, and {numref}`fig:w8-unique-answer` shows one answer per week.
+{ref}`Week 1 <week1>` asked how unique Earth is, and {numref}`fig:w8-unique-answer` shows one answer per week.
 Planets that are slightly larger than Earth are common close to their stars.
-After the correction for missed planets, {cite:t}`Fulton2017` found about 0.16 of them per star like the Sun (4700 to 6500 K), with 1.16 to 1.43 Earth radii and periods below 100 days.
+After the correction for missed planets, there are about 0.16 of them per star like the Sun (4700 to 6500 K), with 1.16 to 1.43 Earth radii and periods below 100 days {cite:p}`Fulton2017`.
 For smaller planets and longer periods the correction is still uncertain.
 Planets between the sizes of Earth and Neptune are frequent, so the processes that build them work around many stars ({ref}`week 3 <week3>`).
 
-The other answers are not known.
+For the other properties, the answer is not known.
 No spectrum shows yet whether another rocky planet has the same mixture of air as Earth ({ref}`week 2 <week2>`).
-We also do not know which planets keep their air, because escape depends on the star and on the mass of the planet ({ref}`week 4 <week4>`).
+Which planets keep their air is also open, because escape depends on the star and on the mass of the planet ({ref}`week 4 <week4>`).
 What we know about the oxygen in the rock of exoplanets comes mostly from models ({ref}`week 5 <week5>`).
 Only Earth is known to have moving plates today, and one case does not show how frequent they are.
 TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect, but two planets of one star do not show how frequent air is.
-Finally, we do not know whether a planet with an ocean, a stable climate and life is common.
-
-However, the archive lists more than 400 planets between 0.8 and 1.25 Earth radii {cite:p}`Christiansen2025`, and for a few of them we can already test whether they have an atmosphere.
+A stable climate and life are known only from Earth.
 
 ```{figure} ../figures/week8/unique_answer.avif
 :name: fig:w8-unique-answer
 :width: 100%
 :align: center
 
-How unique is Earth? One property per week of this course, the answer today, and the reason for it. Circles: common. Squares: not known. Course-original figure ({script}`week8/unique_answer`).
+How unique is Earth? One property per week of this course, the answer today, and the reason for it. Course-original figure ({script}`week8/unique_answer`).
 ```
+
+However, some of these answers can change: the archive lists more than 400 planets between 0.8 and 1.25 Earth radii {cite:p}`Christiansen2025`, and for a few of them we can already test whether they have an atmosphere.
+We know today that planets of nearly the size of Earth are common, at least close to their stars.
+Whether air, oceans and life are common on them is open, but measurements can now begin to answer this question, starting with the air.
 
 ## How sure are we?
 
@@ -607,9 +601,9 @@ How unique is Earth? One property per week of this course, the answer today, and
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
 | A rocky planet with the right atmosphere can have liquid water between about 0.99 and 1.67 au from a star like the Sun {cite:p}`Kopparapu2013,Yang2013,Graham2024`. | The starlight and the climate of Earth, and laboratory data on how H₂O and CO₂ absorb light. | An atmosphere of N₂, CO₂ and H₂O, a model in one dimension without clouds, and a carbon cycle that adjusts the CO₂. | **Medium.** The physics of the edges is well known, but the model has no clouds, which probably move the inner edge closer to the star, and the CO₂ thermostat is not tested on any exoplanet. |
-| O₂ can be a sign of life on a rocky exoplanet, but only together with information about the planet and its star {cite:p}`Gumsley2017,Meadows2018,Luger2015`. | The rise of O₂ in the rocks of Earth about 2.4 billion years ago. | Life on other planets also makes O₂, and models of lifeless planets include all important sources and sinks of O₂. | **Medium.** The case of Earth is strong. The lifeless ways to O₂ come from models, and no O₂ has been detected on any rocky exoplanet. |
-| The atmosphere of K2-18 b contains methane and CO₂ {cite:p}`Hu2025,Madhusudhan2023,Schmidt2025`. | The size of the planet in transit at near infrared wavelengths with JWST. | Star spots, clouds and the noise of the instrument are described well enough in the models. | **High.** Several teams find methane in different data reductions. The evidence for CO₂ is newer, from one study, but it is better than 100 to 1 in three programs. The amounts are less certain. |
-| The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Hu2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of three JWST instruments and a study with four more transits find no strong evidence, and the result depends on the data reduction and on the molecules in the model. In a thick atmosphere of hydrogen, DMS can form without life. |
+| O₂ can be a sign of life on a rocky exoplanet, but only together with information about the planet and its star {cite:p}`Gumsley2017,Meadows2018,Luger2015`. | The rise of O₂ in the rocks of Earth about 2.4 billion years ago. | Life on other planets also makes O₂, and models of lifeless planets include all important ways to make and to remove O₂. | **Medium.** The case of Earth is strong. The lifeless ways to O₂ come from models, and no O₂ has been detected on any rocky exoplanet. |
+| The atmosphere of K2-18 b contains methane and CO₂ {cite:p}`Hu2025,Madhusudhan2023,Schmidt2025`. | The size of the planet in transit at near infrared wavelengths with JWST. | Star spots, clouds and the noise of the instrument are described well enough in the models. | **High** for methane, which several teams find in different data reductions. **Medium** for CO₂: each of three retrieval codes gives odds better than 100 to 1, but in one study, which is still a preprint. The amounts are less certain. |
+| The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Hu2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of three JWST instruments and a study with four more transits find no strong evidence, and the result depends on the data reduction and on the molecules in the model. |
 ```
 
 ## Where beginners get lost
@@ -617,7 +611,7 @@ How unique is Earth? One property per week of this course, the answer today, and
 - **A planet in the habitable zone is not necessarily habitable.** The zone says only that liquid water is possible if the planet has the right atmosphere.
 - **A detection at 3 sigma does not mean life with a probability of 99.7 percent.** The value compares a model with the molecule to a model without it. It does not include errors in the data reduction, molecules that are missing in the model, or lifeless sources of the gas.
 - **O₂ does not prove life, and a planet without O₂ can be alive.** Lifeless planets can accumulate O₂ in some models, and Earth had life for a long time with very little O₂.
-- **K2-18 b is not known to be an ocean planet, and it is not like Earth.** It has 2.6 Earth radii and an atmosphere with much hydrogen. The planet is rich in water, but this water can be an ocean or a part of a thick envelope of gas, and each picture has its own problem.
+- **K2-18 b is not known to be an ocean planet, and it is not like Earth.** It has 2.6 Earth radii and an atmosphere with much hydrogen. A recent study suggests that the planet is rich in water, but this water can be an ocean or a part of a thick envelope of gas, and each picture has its own problem.
 
 ## Open questions
 

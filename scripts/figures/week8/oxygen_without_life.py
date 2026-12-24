@@ -69,8 +69,10 @@ def make():
         arrow(ax, (5.0 + 0.82 * c, 2.75 + 0.82 * q), (5.0 + 1.35 * c, 2.75 + 1.35 * q), INK, lw=1.0)
         atom(ax, 5.0 + 0.8 * c, 2.75 + 0.8 * q, 'H', 0.16)
     ax.text(5.0, 1.55, 'the lightest gas', ha='center', va='center', color=GREY)
-    for a in np.radians(np.arange(20, 380, 60)):
-        atom(ax, 8.25 + 0.8 * np.cos(a), 2.75 + 0.8 * np.sin(a), 'O', 0.17, OXY)
+    # Pairs of atoms, because the gas is O2
+    for a in np.radians([30, 150, 270]):
+        for b in (a - 0.2, a + 0.2):
+            atom(ax, 8.25 + 0.8 * np.cos(b), 2.75 + 0.8 * np.sin(b), 'O', 0.17, OXY)
     ax.text(8.25, 1.55, 'and becomes O$_2$', ha='center', va='center', color=ORANGE)
     ax.add_patch(plt.Rectangle((0.25, 0.25), 9.5, 0.65, fc=MIST, lw=0))
     ax.text(

@@ -1,25 +1,31 @@
 """What 3 models of K2-18 b expect for 4 gases, and what the JWST data show.
 
 Ocean of water: Madhusudhan et al. (2023), Sect. 4, and Schmidt et al. (2025), Sect. 5.1.3
-and Table 4. Ocean of magma: Shorttle et al. (2024), abstract and Fig. 5. "One model" is that of
-Rigby et al. (2024), Fig. 7. Gas-rich planet: Schmidt et al. (2025), Fig. 9 and Table 4.
-CO2 and CO of a gas-rich planet: Hu et al. (2025), arXiv 2507.12622, Sect. 3.2.1 and 5.2.2.
+and Table 4. Ocean of magma: Shorttle et al. (2024), abstract and Fig. 5. "One model" is
+that of Rigby et al. (2024), Fig. 7. Gas-rich planet: Schmidt et al. (2025), Fig. 9 and Table 4.
+CO2 against CO of an ocean and of a gas-rich planet: Hu et al. (2025), arXiv 2507.12622,
+Sect. 1 and 5.2.2.
 Data: Hu et al. (2025), Tables 4 and 5.
 """
 
-from scripts.figures.common import GREEN, GREY, INK, MIST, PALE, RED, plt, save, sketch
+from scripts.figures.common import GREEN, INK, MIST, PALE, RED, plt, save, sketch
 
 COLS = ['methane', 'CO$_2$', 'CO', 'ammonia']
 ROWS = [
     (
         'Ocean of water',
-        ['yes, with a\nsource (debated)', 'yes', 'models\ndisagree', 'little: it goes\ninto the water'],
+        [
+            'yes, with a\nsource (debated)',
+            'yes',
+            'less than CO$_2$\nin most models',
+            'little: it goes\ninto the water',
+        ],
     ),
     (
         'Ocean of magma',
         ['yes', 'little in\none model', 'more than CO$_2$\nin one model', 'little: it goes\ninto the magma'],
     ),
-    ('Gas-rich planet', ['yes', 'yes, if rich\nin water', 'yes, mostly more\nthan CO$_2$', 'yes']),
+    ('Gas-rich planet', ['yes', 'yes, if rich\nin water', 'more than CO$_2$, if\nrich in hydrogen', 'yes']),
     ('JWST data', ['found', 'found', 'not found', 'not found']),
 ]
 MARK = {'found': ('o', GREEN), 'not found': ('^', RED)}
@@ -48,7 +54,7 @@ def make():
                     text,
                     ha='center',
                     va='center',
-                    color=GREY if text == 'models\ndisagree' else INK,
+                    color=INK,
                     fontsize=8,
                     linespacing=1.15,
                 )
