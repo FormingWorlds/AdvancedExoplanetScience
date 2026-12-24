@@ -216,7 +216,7 @@ Otherwise, a planet with locked rotation can keep a mild surface in these models
 :width: 90%
 :align: center
 
-Clouds in a climate model, for a planet with locked rotation (left) and for one that rotates six times per orbit (right). Top: part of the sky covered by high clouds. Bottom: the same for low clouds. The black dot is the place where the star is directly overhead. The low clouds on the night side (c) receive no starlight. Both planets receive 1400 W/m². Reproduced from {cite:t}`Yang2013`.
+Clouds in a climate model, for a planet with locked rotation (left) and for one that rotates six times per orbit (right). Top: part of the sky covered by high clouds. Bottom: the same for low clouds. The black dot is the place where the star is directly overhead, so the night side lies at longitudes below 90 and above 270 degrees. The low clouds on the night side (c) receive no starlight. Both planets receive 1400 W/m². Reproduced from {cite:t}`Yang2013`.
 ```
 
 The second consequence is a danger.
@@ -248,7 +248,7 @@ There is no strong evidence for or against air in general, because a bare rock f
 :width: 95%
 :align: center
 
-Transmission spectrum of TRAPPIST-1 e from four transits. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. The dotted black line is flat, as for a planet without an atmosphere or with very high clouds, and the coloured curves are models with N₂ and CH₄. The labels with a question mark show where CH₄ would absorb, or N₂, whose molecules can absorb infrared light while they collide (N₂-N₂). The points cannot decide between them. Reproduced from {cite:t}`Glidden2025`.
+Transmission spectrum of TRAPPIST-1 e from four transits. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. The yellow points are the data, corrected for the spots of the star ("decontaminated"). The dotted black line is flat, as for a planet without an atmosphere or with very high clouds, and the coloured curves are models with N₂ and CH₄. The labels with a question mark show where CH₄ would absorb, or N₂, whose molecules can absorb infrared light while they collide (N₂-N₂). The points cannot decide between them. Reproduced from {cite:t}`Glidden2025`.
 ```
 
 ## Signs of life, and how nature can imitate them
@@ -325,7 +325,7 @@ Reactions of water with rock and the impacts of asteroids and comets can also pr
 :width: 90%
 :align: center
 
-Sources of methane without life: volcanoes, reactions of water with rock, and impacts. "Fe" marks sources of iron, which takes up oxygen ("reducing power") and so allows methane to form. Hydrothermal systems are hot springs. Reproduced from {cite:t}`Thompson2022`, © 2022 Elena Hartley, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Sources of methane without life: volcanoes, reactions of water with rock, and impacts. "Fe" marks sources of iron, which takes up oxygen ("reducing power") and so allows methane to form. Hydrothermal systems are hot springs. Precambrian shields are very old parts of the continents, and ophiolites are pieces of ocean floor that now lie on land. Metamorphic reactions change rock by heat and pressure without melting it. Reproduced from {cite:t}`Thompson2022`, © 2022 Elena Hartley, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
 However, volcanoes on other planets may release much more methane than those on Earth.
@@ -481,7 +481,7 @@ In the calculations of this study, light can produce DMS without life in a thick
 :width: 100%
 :align: center
 
-Spectrum of K2-18 b from the JWST instruments NIRISS, NIRSpec and MIRI. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. Grey points: data at finer resolution. Open circles: the averaged data. exoTEDRF and SPARTA are programs for the data reduction. The solid curves are fits without (dark) and with (light) DMS and DMDS, and both include ethane (C₂H₆). Dashed: the fit without DMS, with the ethane then raised to 1 percent by hand. They differ by less than most error bars. Reproduced from {cite:t}`Luque2025`.
+Spectrum of K2-18 b from the JWST instruments NIRISS, NIRSpec and MIRI. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. Both panels show the same observations, but with different programs for the data reduction: exoTEDRF for all instruments (top), and SPARTA for NIRSpec and MIRI (bottom, orange points). Grey points: data at finer resolution. Open circles: the averaged data. The solid curves are fits without (dark) and with (light) DMS and DMDS, and both include ethane (C₂H₆). Dashed: the fit without DMS, with the ethane then raised to 1 percent by hand. The curves differ by less than most error bars. Reproduced from {cite:t}`Luque2025`.
 ```
 
 ### From a detection to a probability
@@ -544,7 +544,7 @@ Orbital period and radius of the confirmed Kepler planets up to 5 Earth radii. B
 Future telescopes aim to observe small planets directly, which requires that they separate the planet from its far brighter star.
 The Habitable Worlds Observatory (HWO), a planned large space telescope, would look for signs of life on planets of the size of Earth.
 The mission concept LIFE would combine the infrared light of several telescopes in space.
-In simulations with four telescopes of 2 m, it would find about 25 to 45 planets of 0.5 to 1.5 Earth radii in a wider version of the habitable zone, most of them around M dwarfs ({numref}`fig:w8-quanz-yield`) {cite:p}`Quanz2022`.
+In simulations with four telescopes of 2 m, it would find about 25 to 45 planets of 0.5 to 1.5 Earth radii in a wider version of the habitable zone ({numref}`fig:w8-quanz-yield`), most of them around M dwarfs {cite:p}`Quanz2022`.
 The simulations assume 0.56 such planets per M dwarf and 0.37 per star roughly like the Sun, and the range does not include the uncertainty of these two numbers.
 
 <!-- Fig. 4 of Quanz et al. 2022 -->
@@ -553,7 +553,7 @@ The simulations assume 0.56 such planets per M dwarf and 0.37 per star roughly l
 :width: 100%
 :align: center
 
-Number of planets that the mission concept LIFE could detect, when the search aims at many planets (left) or at rocky planets in the habitable zone (right). "Rocky eHZ" counts rocky planets in the habitable zone with its wide limits, and "Exo-Earth Candidates" is a stricter choice. The other groups are sizes: rocky planets together with super-Earths (0.5 to 1.75 Earth radii), sub-Neptunes (1.75 to 3.5) and sub-Jovians (3.5 to 6). Their colours and patterns show how much starlight they receive. Reproduced from {cite:t}`Quanz2022`.
+Number of planets that the mission concept LIFE could detect with four telescopes of 2 m (D), when the search aims at many planets (left) or at rocky planets in the habitable zone (right). The numbers above the bars are the expected values with their statistical errors. "Rocky eHZ" counts rocky planets in the habitable zone with its wide limits, and "Exo-Earth Candidates" is a stricter choice. The other groups are sizes: rocky planets together with super-Earths (0.5 to 1.75 Earth radii), sub-Neptunes (1.75 to 3.5) and sub-Jovians (3.5 to 6). Their colours and patterns show how much starlight they receive. The planets in the two green bars are also part of the size groups, so the bars cannot be added. Reproduced from {cite:t}`Quanz2022`.
 ```
 
 A mission that finds no sign of life would still limit how common life is.
