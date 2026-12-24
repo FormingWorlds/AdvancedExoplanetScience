@@ -32,7 +32,7 @@ After this week you can
 
 This chapter builds on the spectra of {ref}`week 2 <week2>` and goes one step further.
 A transmission spectrum is the starlight that passes through the edge of the atmosphere during a transit, whereas an emission spectrum is the heat of the planet itself, split by wavelength.
-A retrieval searches for all atmospheres that agree with such a spectrum.
+A retrieval searches for the atmospheres that agree with such a spectrum.
 Until now we treated a planet as one point with one temperature, although its day side and its night side can differ by hundreds of degrees.
 The James Webb Space Telescope (JWST) can now compare the day side of a planet with its night side, and its morning with its evening.
 Two questions lead through the chapter: which rocky planets have air, and how does the air of hot planets move?
@@ -42,7 +42,7 @@ Two questions lead through the chapter: which rocky planets have air, and how do
 Most known rocky planets orbit stars with less than 60 percent of the radius of the Sun {cite:p}`Kreidberg2019`, and the easiest ones to study are very close to a small red star, an M dwarf.
 At such a distance the rotation is expected to be locked ({ref}`week 1 <week1>`).
 One side of the planet then always sees the star, and the other side has permanent night.
-Rock cannot move heat to the night side, whereas air can, so the temperatures of the two sides tell us whether a planet has air.
+Rock cannot move heat to the night side, whereas air can, so the temperatures of the two sides tell us whether a planet has enough air to move heat.
 
 ### An eclipse is a thermometer
 
@@ -133,7 +133,7 @@ Eq. {eq}`eq:w7-day-side` contains the factor $1-A_{\rm B}$, so a bright rock tha
 However, {cite:t}`Hammond2025` simulated eclipses for a range of surfaces and atmospheres, and they found that the two are harder to tell apart than earlier work suggested.
 Even a hot day side does not prove that air is missing, because some thick atmospheres can look as bright as a black body in one wavelength band.
 They therefore propose to search for light from the night side.
-A rock cannot warm its night side, so heat from there requires air.
+Solid rock cannot carry heat to the night side, so light from there is strong evidence for air.
 
 ### LHS 3844 b: a dark bare rock
 
@@ -174,7 +174,7 @@ Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen m
 
 The small star TRAPPIST-1 has seven rocky planets ({ref}`week 1 <week1>`).
 {cite:t}`Greene2023` observed five eclipses of the innermost planet with JWST at 15 micrometres, a wavelength at which carbon dioxide absorbs.
-The eclipse appears in each of the five observations, and together they show a depth of 861 ± 99 ppm ({numref}`fig:w7-greene-eclipse`).
+The eclipse was detected in five separate observations, and together they show a depth of 861 ± 99 ppm ({numref}`fig:w7-greene-eclipse`).
 This corresponds to 503 K, which is close to the 508 K of a black rock without heat transport.
 Full heat transport would lead to about 400 K, which does not agree with the data.
 
@@ -210,11 +210,13 @@ Light of the TRAPPIST-1 system at 15 micrometres against time in days, relative 
 
 ### Two hot planets that are too cold
 
-55 Cancri e has 1.95 Earth radii and an equilibrium temperature of about 2000 K, so its day side must be molten rock, as on the lava planets of {ref}`week 6 <week6>`.
+55 Cancri e has about 1.9 Earth radii, slightly more than the limit between super-Earths and sub-Neptunes in {ref}`week 1 <week1>`.
+However, its mass of about 8 Earth masses makes it denser than Earth, so we count it here as a rocky planet.
+Its equilibrium temperature is about 2000 K, and its day side is expected to be molten rock, as on the lava planets of {ref}`week 6 <week6>`.
 Molten rock is dark, and a dark planet without air would have a day side of 2511 K.
 However, {cite:t}`Hu2024` measured only 1796 ± 88 K with JWST, and a thin vapour of hot rock is not enough to explain this difference.
 The spectrum in {numref}`fig:w7-hu-spectrum` is much closer to models with carbon dioxide or carbon monoxide.
-The authors conclude that the planet has an atmosphere that comes out of its magma ocean and is refilled from there, as in the outgassing of {ref}`week 5 <week5>`.
+The authors conclude that the planet has an atmosphere that is probably rich in one of these gases, and that a magma ocean can produce and refill it by outgassing ({ref}`week 5 <week5>`).
 
 <!-- Fig. 3 of Hu et al. 2024 -->
 ```{figure} ../figures/week7/hu_2024_spectrum.avif
@@ -314,7 +316,8 @@ Hotter planets lose their heat faster, so their waves are weaker and their contr
 Friction can strengthen the effect.
 
 {numref}`fig:w7-komacek-contrast` shows this trend for nine hot Jupiters ({ref}`week 1 <week1>`), although the sample is small and for two of the planets only a lower limit is known.
-Above about 2300 K the contrast becomes smaller again, because hydrogen molecules split on the day side and join again on the night side, where they release heat {cite:p}`Showman2020`.
+Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules split on the day side and join again on the night side, where they release heat {cite:p}`Showman2020`.
+This can explain the small contrast of several very hot planets, although WASP-12 b in the figure still has a large one.
 
 <!-- Fig. 1 of Komacek and Showman 2016 -->
 ```{figure} ../figures/week7/komacek_2016_contrast.avif
@@ -344,7 +347,7 @@ Phase curve of HD 189733 b at 8 micrometres (left) and the map of its brightness
 
 ### GJ 1214 b: a mirror made of haze
 
-JWST extends this method to smaller and cooler planets such as GJ 1214 b, a sub-Neptune with 2.6 Earth radii.
+JWST extends this method to smaller and cooler planets such as GJ 1214 b, a sub-Neptune with about 2.7 Earth radii.
 Its transmission spectrum had been flat, because clouds or haze hide the gas ({ref}`week 2 <week2>`).
 {cite:t}`Kempton2023` observed it for 41 hours, a little longer than one orbit ({numref}`fig:w7-kempton-curve`), and found 553 ± 9 K on the day side and 437 ± 19 K on the night side.
 Together, the two sides emit much less heat than a dark planet at this place would.
@@ -493,7 +496,7 @@ The method requires a very precise orbit, because a small error in the time of t
 :width: 85%
 :align: center
 
-Spectra of the evening edge (red) and of the morning edge (blue) of WASP-39 b, against wavelength in micrometres. The vertical axis is the part of the transit depth that belongs to each half of the planet, in parts per million. The lines are the best models. The evening edge is deeper at almost all wavelengths. The bump at 4.4 micrometres is carbon dioxide. Reproduced from {cite:t}`Espinoza2024`.
+Spectra of the evening edge (red) and of the morning edge (blue) of WASP-39 b, against wavelength in micrometres. The vertical axis is the part of the transit depth that belongs to each half of the planet, in parts per million. The lines are the best models. The evening edge is deeper at most wavelengths. The bump at 4.4 micrometres is carbon dioxide. Reproduced from {cite:t}`Espinoza2024`.
 ```
 
 ### The wind itself
