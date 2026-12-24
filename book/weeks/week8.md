@@ -400,7 +400,7 @@ A gas-rich planet without an ocean and without life can explain their result.
 
 More data then answered the question of CO₂.
 {cite:t}`Hu2025` added four more transits with JWST, and in three independent programs the odds for CO₂ are now better than 100 to 1 (the Bayes factor of week 2).
-CO₂ is about 0.01 to 0.2 percent of the gas.
+CO₂ is about 0.01 to 0.5 percent of the gas.
 Water vapour, ammonia and CO were not found.
 From the amounts of CO₂ and methane the authors conclude that the planet is rich in water.
 This water can be part of a thick envelope of gas, with a share of more than about 10 percent, or it can be an ocean below a thin atmosphere.
