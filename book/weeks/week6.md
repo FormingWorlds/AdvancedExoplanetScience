@@ -48,8 +48,7 @@ Two planets with different interiors can therefore have the same mass and radius
 
 {numref}`fig:w6-mass-radius` shows the mass-radius diagram again, now only for small planets.
 Earth and Venus lie on the curve of a planet that has an iron core like that of Earth.
-Such curves exist for many materials.
-For planets without a substantial atmosphere, they allow us to tell whether iron, rock or water ice dominates if the errors in mass and radius are 5 percent {cite:p}`Seager2007`.
+For planets without a substantial atmosphere, such curves allow us to tell whether iron, rock or water ice dominates if the errors in mass and radius are 5 percent {cite:p}`Seager2007`.
 To distinguish a core of 20 percent of the mass from one of 30 percent, however, such calculations require a radius that is known to better than 2 percent {cite:p}`Zeng2016`.
 
 ```{figure} ../figures/week6/mass_radius_curves.avif
@@ -121,7 +120,6 @@ Pressures inside rocky planets (left) and pressures of laser experiments with si
 
 ### Does the star tell us the mixture?
 
-The star can provide additional information.
 A star and its planets form from the same disk of gas and dust ({ref}`Week 3 <week3>`), and the light of the star records how much iron and magnesium this material contained.
 Because iron collects mostly in the core and magnesium in the rock, their ratio predicts the size of the core.
 
@@ -147,7 +145,7 @@ Core mass fraction of rocky planets (vertical) against the core mass fraction ex
 ### Solid, and still in motion
 
 The mantle of Earth is solid rock, which we know because it transmits a type of earthquake wave that cannot travel through a liquid.
-Hot rock under stress nevertheless deforms slowly, like the ice of a glacier, which is solid and still flows downhill.
+Hot rock under stress nevertheless deforms slowly, like the ice of a glacier.
 The mantle therefore flows by some centimetres per year, about as fast as a fingernail grows.
 
 Heat drives this flow.
@@ -196,7 +194,8 @@ The **Rayleigh number** divides the **buoyancy**, which pushes the warm rock up,
 ```
 
 Here $\rho$ is the density of the rock, $g$ the gravity, and $\alpha$ the **thermal expansion**, the relative increase of the volume per kelvin.
-$\Delta T$ is the difference in temperature between the bottom and the top of the mantle, $D$ is its depth, $\kappa$ is the thermal diffusivity, and $\eta$ is the viscosity.
+$\Delta T$ is the difference in temperature between the bottom and the top of the mantle, without the part that only comes from compression.
+$D$ is the depth of the mantle, $\kappa$ is the thermal diffusivity, and $\eta$ is the viscosity.
 A layer starts to convect when its Rayleigh number exceeds a critical value of about 1,000 {cite:p}`Korenaga2010`.
 
 ```{admonition} Example in numbers
@@ -242,7 +241,7 @@ Heat flux relative to conduction alone, against the Rayleigh number. Both axes a
 ```
 
 The estimate provides only the order of magnitude, because it depends on the values that we choose.
-The 34 TW become 74 TW with a viscosity of $10^{21}$ Pa s, and 67 TW with the factor of 1.7 and the critical Rayleigh number of 650 in {cite:t}`Tachinami2011`.
+The 34 TW become 74 TW with a viscosity of $10^{21}$ Pa s.
 In addition, the measured 47 TW include heat from radioactive elements in the crust.
 
 Convection also changes the temperature inside the planet ({numref}`fig:w6-temperature`).
@@ -269,6 +268,7 @@ However, cold rock is also strong, and the surface can only take part in the flo
 
 On Earth the stress is high enough, and the lithosphere is broken into **plates** that move over the mantle.
 At some borders one plate sinks below another one, which is called **subduction**.
+The sinking plate brings water into the mantle, where water lowers the temperature at which rock melts {cite:p}`Meier2026`, so volcanoes also form above such plates.
 The motion of all plates together is called **plate tectonics**.
 If the lithosphere is too strong, it remains in one piece and does not move, while convection continues below it.
 This state is a **fixed lid**, in the literature a stagnant lid.
@@ -289,7 +289,7 @@ Three ways to lose heat: moving plates, one fixed lid, and a lid that breaks fro
 
 Today, Earth is the only known planet with plate tectonics, and Mars has a fixed lid.
 Venus is almost as large as Earth and has no plates like Earth today, but how its surface moves is disputed.
-Radar images of the spacecraft Magellan from February and October 1991 show a volcanic vent, the opening of a volcano, that grew from 2.2 to 4.0 square kilometres and changed its shape in eight months ({numref}`fig:w6-venus`) {cite:p}`Herrick2023`.
+Radar images of the spacecraft Magellan from February and October 1991 show a volcanic vent, the opening of a volcano, that grew from 2.2 to 4.0 square kilometres and changed shape ({numref}`fig:w6-venus`) {cite:p}`Herrick2023`.
 The two images look at the vent from opposite sides, but simulated images show that the viewing direction alone does not explain the difference.
 The vent may have collapsed without an eruption, and a single vent does not tell us how often volcanoes erupt.
 Nevertheless, Venus is probably volcanically active.
@@ -307,8 +307,9 @@ Radar images of a volcanic vent on Venus from February 1991 (left, looking east)
 
 No observation can show yet whether super-Earths, with about 1.25 to 1.75 Earth radii ({ref}`Week 1 <week1>`), have plates.
 All answers come from models, which disagree ({numref}`fig:w6-models`).
-{cite:t}`ONeill2007` scaled Earth up in a computer model and found that plates become less likely, because the higher pressure in a larger planet strengthens the faults, which are the fractures along which rock slides.
-{cite:t}`Korenaga2010` concluded that the size plays a minor role, and that surface water, which can weaken faults, mainly controls whether plates move.
+An early argument was that a planet with a larger mass has plates more easily, even without water, because the stress of its convection is higher {cite:p}`Korenaga2010`.
+{cite:t}`ONeill2007` scaled Earth up in a computer model and found instead that plates become less likely, because the higher pressure in a larger planet strengthens the faults, which are the fractures along which rock slides.
+{cite:t}`Korenaga2010` tested the early argument again and concluded that the size plays a minor role, and that surface water, which can weaken faults, mainly controls whether plates move.
 {cite:t}`Noack2014` showed how strongly the result depends on the start.
 In their model, a planet of ten Earth masses is less likely than Earth to have plates if the base of its mantle starts at 6,100 K, and more likely if it starts at 8,100 K.
 
@@ -321,6 +322,8 @@ Published models of plate tectonics on planets that are larger than Earth, with 
 ```
 
 A larger planet has a deeper mantle and a higher gravity, and if the viscosity stays the same, the Rayleigh number at five Earth masses is about 12 times that of Earth {cite:p}`Korenaga2010`.
+Stronger convection pulls harder on the lithosphere {cite:p}`Korenaga2010`.
+The lid can then break more easily.
 The higher pressure can work against this gain, because it can make the deep rock so stiff that it hardly moves.
 If this happens in the lower half of the mantle, the effective Rayleigh number falls to one eighth of its value for the whole mantle, because it grows with the third power of the depth {cite:p}`Noack2014`.
 This reduction can remove most of the gain ({numref}`fig:w6-mass`).
@@ -336,7 +339,7 @@ Rayleigh number against planet mass, relative to Earth. The solid line has a con
 The state of a planet can also change with time.
 One model follows a planet with a mantle as deep as that of Earth for more than ten billion years ({numref}`fig:w6-life`) {cite:p}`ONeill2016`.
 When this planet starts hot, it first has a fixed lid, because the soft mantle cannot pull strongly on the lithosphere.
-The lid then breaks from time to time, for one to three billion years according to the summary of the paper, although plates move only after about 3 to 10 billion years in the individual runs.
+The lid then breaks from time to time, and plates move only after about 3 to 10 billion years in the individual runs.
 After it has cooled, it ends with a fixed lid again.
 When the same model starts cold, plates begin to move almost at once.
 Plate tectonics may be only a phase in the life of a planet.
@@ -369,12 +372,12 @@ The rock is therefore deformed again and again, and friction inside the rock tur
 Tidal heating. Left: on an elongated orbit the body is stretched more when it is near its star or planet and less when it is far away. The dotted circles show the round shape. Right: on a circular orbit with locked rotation the shape stays the same, and there is no heat. The stretching and the shape of the orbit are drawn far too large. Course-original figure ({script}`week6/tides`).
 ```
 
-Friction should make the orbit circular with time.
+Friction should make the orbit circular.
 Then the heating would end.
 For Io this does not happen, because Io, Europa and Ganymede move in an orbital resonance ({ref}`Week 3 <week3>`), with periods in ratios close to 1 : 2 : 4.
 The regular pull of the other two moons keeps the orbit of Io elongated.
 {cite:t}`Peale1979` calculated an eccentricity of only 0.0043 and showed that this is probably enough to melt a large part of Io.
-They suggested that images of the spacecraft Voyager 1 could show the consequences at the surface, and their paper appeared only days before the spacecraft passed Io.
+Their paper appeared only days before the spacecraft Voyager 1 passed Io.
 In the same year, {cite:t}`Morabito1979` discovered two volcanic plumes in a Voyager image, the first evidence of active volcanism outside Earth.
 
 It is still disputed where in Io the heat is produced.
@@ -382,8 +385,8 @@ Heating in a soft layer near the top and heating deep in the mantle predict diff
 {cite:t}`Pettine2024` tested these patterns with infrared images of the spacecraft Juno, which also observed the poles ({numref}`fig:w6-io`).
 No model matches their map of the volcanoes well, and a uniform distribution fits better than any combination of the models.
 The map is even anti-correlated with the pattern of shallow heating, so the authors reject this model.
-Another team, however, interprets the same data as a sign of shallow heating.
-The question remains open, because the south pole was seen only twice in these data and many volcanoes change within days or months.
+{cite:t}`Davies2024`, however, find the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
+The question remains open, because the south pole was seen only twice and many volcanoes change within days or months.
 
 <!-- Fig. 1 of Pettine et al. 2024, rows 2 to 4 -->
 ```{figure} ../figures/week6/pettine_2024_io.avif
@@ -412,7 +415,8 @@ Without a supply, an atmosphere with a pressure of 10 bar would escape within ab
 Volcanoes are the proposed supply.
 This scenario requires at least eight times the volcanic activity of Io per unit of mass, and tides on an elongated orbit are assumed to provide the heat.
 This heat grows with the square of the eccentricity, which is uncertain.
-The paper quotes 0.10 and 0.17 from earlier studies, whereas the NASA Exoplanet Archive listed 0.03 in December 2026 {cite:p}`Christiansen2025`.
+The paper quotes 0.10 (between 0.06 and 0.22) and 0.17 (between 0.01 and 0.20) from earlier studies, and the NASA Exoplanet Archive listed 0.03 in December 2026 {cite:p}`Christiansen2025`.
+The errors are so large that these values hardly disagree, but between 0.03 and 0.17 the heat changes by a factor of about 30.
 Neither a volcano nor the tidal heat has been observed directly.
 
 <!-- Fig. 2 of Bello-Arufe et al. 2025 -->
@@ -434,7 +438,7 @@ Look at {numref}`fig:w6-l9859b` before you read on.
 ```
 
 The tidal heat itself is uncertain, because tides can limit themselves.
-Friction is strongest in rock that is neither very stiff nor very soft.
+Friction is strongest in rock that is neither very stiff nor very soft {cite:p}`Nicholls2025`, because stiff rock hardly deforms and soft rock hardly resists.
 When tides heat the mantle strongly, it melts partly and becomes softer, so that the friction decreases and the heating becomes weaker ({numref}`fig:w6-brake`).
 A model of three planets around L 98-59 includes this loop, together with an atmosphere that slows the loss of heat to space {cite:p}`Nicholls2025`.
 In this model, the mantle stays hot and soft under such an atmosphere, and the tidal heat is up to 100 times lower than earlier estimates.
@@ -451,7 +455,7 @@ The loop that limits tidal heating. In a mantle that is already hot and partly m
 ### Starlight: a surface that melts from outside
 
 The day side of a planet that is very close to its star can be hot enough to melt rock, and such a planet is called a **lava planet**.
-One example is K2-141 b, which has about 1.5 Earth radii and 5 Earth masses and orbits its star in less than seven hours.
+One example is K2-141 b, which orbits its star in less than seven hours.
 Infrared observations, summarised by {cite:t}`Meier2026`, show a day side at 2,050 ± 360 K, whereas the night side was not detected.
 
 A surface at 2,000 K radiates about 900,000 W/m², about ten million times the heat flux from the interior of Earth.
@@ -461,7 +465,7 @@ It does not heat the deep mantle.
 Nevertheless, the contrast between day and night can steer the flow of the mantle.
 In a model of K2-141 b, the magma ocean on the day side is only 200 to 300 km deep, or 2 to 3 percent of the radius ({numref}`fig:w6-lava`) {cite:p}`Meier2026`.
 This model has a day side at 3,000 K, which is hotter than the measured value.
-If the lithosphere of the model is strong, hot rock rises below the centres of the day side and of the night side, and cold rock sinks near the border between day and night.
+If the lithosphere of the model is strong, hot rock rises below the centres of both sides, and cold rock sinks near the border between day and night.
 The night side then has a cold solid surface with some melt below it, so that volcanoes can erupt there.
 
 ```{figure} ../figures/week6/lava_planet.avif
@@ -514,7 +518,7 @@ No magnetic field of a rocky exoplanet has been confirmed.
 The search uses radio waves, because electrons that spiral in the magnetic field of a planet emit them.
 A well-studied case is the giant planet tau Bootis b, from whose system the radio telescope LOFAR recorded two possible signals in 2017.
 {cite:t}`Turner2024` observed 70 percent of the orbit again in 2020, including the positions of the first signals, and found no emission ({numref}`fig:w6-radio`).
-Two main explanations remain, namely an error of the instrument in 2017 or an emission that changes with the activity of the star.
+Two main explanations remain: an error of the instrument in 2017 or an emission that changes with the activity of the star.
 A missing signal does not exclude a field, because the highest frequency of these waves is proportional to the strength of the field, and a weak field emits below the observed range.
 
 ```{figure} ../figures/week6/radio_signal.avif
@@ -547,7 +551,8 @@ The same gas can also have another source, but if it comes from volcanoes, rock 
 
 The second test is the infrared light of a planet without air, because each mineral absorbs and emits at its own wavelengths.
 Laboratory measurements of how rocks reflect light allow us to calculate this light for a planet like LHS 3844 b, a hot rocky planet without thick air ({ref}`Week 7 <week7>`) {cite:p}`Paragas2025`.
-The reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder ({numref}`fig:w6-rocks`), and it is therefore a poor guide to the type of rock.
+The total reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder ({numref}`fig:w6-rocks`), and it is therefore a poor guide to the type of rock.
+The wavelengths at which the minerals absorb are a better guide.
 
 <!-- Fig. 8 (middle and lower panel) of Paragas et al. 2025 -->
 ```{figure} ../figures/week6/paragas_2025_rocks.avif
@@ -559,8 +564,9 @@ Calculated infrared light of a planet like LHS 3844 b that is covered by granite
 ```
 
 The type of rock matters, because granite, which is rich in silica, forms on Earth with the help of water and plate tectonics {cite:p}`Zieba2026`.
+However, rock with much silica can also form without water, when a thick crust of basalt, the dark rock of many lava flows, melts again {cite:p}`Zieba2026`.
 Three eclipses of LHS 3844 b, observed with JWST, agree best with a dark surface that is poor in silica ({numref}`fig:w6-lhs3844`) {cite:p}`Zieba2026`.
-One example is basalt, the dark rock of many lava flows, which contains 51 percent silica, whereas a granite with 73 percent silica disagrees with the data.
+One example is basalt, which contains 51 percent silica, whereas a granite with 73 percent silica disagrees with the data.
 
 <!-- Fig. 2 of Zieba et al. 2026 -->
 ```{figure} ../figures/week6/zieba_2026_spectrum.avif
@@ -572,8 +578,8 @@ Infrared light of the planet LHS 3844 b relative to its star, in parts per milli
 ```
 
 Eight more eclipses speak against loose, fine grains {cite:p}`Paragas2026`.
-The eleven eclipses also show a weak feature between 10 and 12 micrometres, which may come from the instrument.
-If this feature is real, none of the earlier rock samples matches well, not even basalt.
+The combined spectrum of all eleven eclipses also shows a weak feature between 10 and 12 micrometres (1.9 to 3.5 sigma), which may come from the instrument.
+If this feature is real, none of the earlier rock samples matches well, not even basalt, whereas fayalite, a mineral rich in iron, could explain it.
 The type of rock therefore remains open.
 Even a surface without granite would not show that a planet lacks plates, because Earth has plates and the crust below its oceans is basalt.
 
@@ -591,14 +597,14 @@ Because each test can mislead us, a convincing case requires more than one of th
 | The iron content of rocky planets follows the iron content of their stars {cite:p}`Brinkman2024`. | Masses and radii of 20 planets, and the iron and magnesium in the light of their stars. | The surface of the star shows the composition of the disk. The planets have only a core and a mantle, without much water or gas. | **Low to medium.** Two methods give slopes of 1.3 ± 1.0 and 5.6 ± 1.6 for the same data. About 75 percent of the planets agree with their star within 1 sigma, but in our reading the large errors help this agreement. |
 | Rocky planets that are larger than Earth have plate tectonics {cite:p}`Korenaga2010,Noack2014,ONeill2016,ONeill2007`. | Nothing on exoplanets. One planet with plates today, and data on the surfaces of Venus and Mars. | The strength of the lithosphere, the amount of water, the viscosity at high pressure and the temperature after formation. | **Low.** The answer changes with the assumptions, and plates may be only a phase in time. |
 | L 98-59 b has volcanoes that are driven by tides and feed an atmosphere of sulfur dioxide {cite:p}`BelloArufe2025,Nicholls2025`. | The transmission spectrum from four transits with JWST. A model with sulfur dioxide is preferred over a flat line by 3.6 sigma, a value that looks too strong ({ref}`Week 2 <week2>`). A second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line. | The signal comes from the planet and not from spots on the star. Volcanoes replace the gas that escapes. The orbit stays slightly elongated. | **Low.** A planet without air also fits the data. Volcanoes and tidal heat are not seen, and models of the tidal heat differ by up to a factor of 100. |
-| The surface of LHS 3844 b is dark and shows no strong sign of silica {cite:p}`Paragas2026,Zieba2026`. | Eleven eclipses with JWST from 5 to 12 micrometres, and an older measurement with Spitzer. In the first three eclipses, slabs of basalt and of a granite with less silica fit, and the granite with the most silica disagrees at 8.9 sigma. | The surface has no air above it and resembles rocks from laboratory collections. | **High for the dark surface, low for the type of rock.** In all eleven eclipses, a weak feature beyond 10 micrometres fits none of the earlier rock samples, unless it comes from the instrument. The first data also fit a powder that small impacts and the stellar wind have darkened. The later data speak against loose grains. |
+| The surface of LHS 3844 b is dark and shows no strong sign of silica {cite:p}`Paragas2026,Zieba2026`. | Eleven eclipses with JWST from 5 to 12 micrometres, and an older measurement with Spitzer. In the first three eclipses, slabs of basalt and of a granite with less silica fit, and the granite with the most silica disagrees at 8.9 sigma. | The surface has no air above it and resembles rocks from laboratory collections. | **High for the dark surface, low for the type of rock.** The combined spectrum of all eleven eclipses has a weak feature beyond 10 micrometres, which none of the earlier rock samples fits, unless it comes from the instrument. The first data also fit a powder that small impacts and the stellar wind have darkened. The later data speak against loose grains. |
 ```
 
 ## Where beginners get lost
 
 - **The mantle of Earth is not liquid magma.** It is almost completely solid, and solid rock flows very slowly when it is hot. Only a small part melts, mostly near the surface. A magma ocean ({ref}`Week 5 <week5>`) is a different state.
-- **A higher Rayleigh number does not mean plate tectonics.** It means strong convection. Plates also need a lithosphere that breaks. On a large planet the number may even rise less than expected, because pressure makes the deep rock stiffer.
-- **Starlight is not one more source of heat for the interior.** It heats the surface, and almost all of it goes back to space. Tides and radioactive elements make heat inside the rock.
+- **A higher Rayleigh number does not mean plate tectonics.** It means strong convection. Plates also need a lithosphere that breaks.
+- **Starlight is not one more source of heat for the interior.** It heats the surface, and almost all of it goes back to space.
 - **A magnetic field is not a proven shield for an atmosphere.** A field stops some types of loss and can help others ({ref}`Week 4 <week4>`). Venus has no strong field of its own today, but it has a thick atmosphere.
 
 ## Open questions
