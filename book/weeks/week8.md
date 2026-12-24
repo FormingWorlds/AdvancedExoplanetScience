@@ -97,7 +97,7 @@ When the surface of the model reaches about 340 K, much water vapour rises to th
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>`, in which the oceans evaporate completely, begins only a little closer to the star, at 0.97 au.
 A planet there receives 1.06 times the sunlight of Earth, less than the 1.4 times of the older model in week 5.
-The model has no clouds.
+One reason is that a hot planet with much water vapour reflects only about 19 percent of the light in this model, which has no clouds.
 Real clouds reflect sunlight, so the inner edge is probably closer to the Sun than 0.99 au.
 
 Far from the star, a planet requires more CO₂ to stay warm.
@@ -232,7 +232,7 @@ Therefore, a planet can be in the habitable zone today and still be dry.
 :width: 75%
 :align: center
 
-Light of a star with 0.1 solar masses against its age. Both axes are logarithmic. The light is given in units of the limit above which the oceans of a planet at the inner edge of the later habitable zone evaporate completely (runaway greenhouse, dashed line). Later the planet receives exactly this limit, so the value is 1. In the shaded time a planet can exist, but it is too hot. Values read from Fig. 8 of {cite:t}`Luger2015`. Course-original figure ({script}`week8/young_star`).
+Light of a star with 0.1 solar masses against its age. Both axes are logarithmic. The light is given in units of the limit for the runaway greenhouse (dashed line), which this study uses as the inner edge of the habitable zone. Later the planet receives exactly this limit, so the value is 1. In the shaded time a planet can exist, but it is too hot. Values read from Fig. 8 of {cite:t}`Luger2015`. Course-original figure ({script}`week8/young_star`).
 ```
 
 A good test case is TRAPPIST-1 e, a planet with 0.92 Earth radii that orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
@@ -527,7 +527,7 @@ Probability of life after a detection against the probability before it, from Eq
 
 How many stars like the Sun have a rocky planet in the habitable zone?
 We know from {ref}`week 3 <week3>` how a survey is corrected for the planets that it misses, and for planets like Earth this correction becomes very uncertain.
-The published values differ by more than a factor of 10 {cite:p}`Bryson2025`.
+The published values range from about 0.02 to about 1 planet per star ({ref}`week 1 <week1>`) {cite:p}`Bryson2025,Fernandes2025`.
 Such planets lie at the detection limit of Kepler, so many of the values are extrapolated from larger or hotter planets.
 The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Kepler planet, and its star is cooler than the Sun.
 
@@ -596,6 +596,11 @@ How unique is Earth? One property per week of this course, the answer today, and
 
 However, some of these answers can change: the archive lists more than 400 planets between 0.8 and 1.25 Earth radii {cite:p}`Christiansen2025`, and for a few of them we can already test whether they have an atmosphere.
 Whether air, oceans and life are common on such planets is open, but measurements can now begin to answer this question, starting with the air.
+
+Week 1 gave four meanings of "like Earth".
+In size and mass Earth is not alone, because TRAPPIST-1 f has 1.04 Earth masses and 1.05 Earth radii {cite:p}`Agol2021`, but its star is an M dwarf.
+The temperature of a small planet can be measured only when it is hotter than Earth, and no spectrum shows air like ours.
+We know no second Earth, but our methods could hardly find one.
 
 ## How sure are we?
 

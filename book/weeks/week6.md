@@ -67,6 +67,7 @@ Even if the planets have no thick atmosphere of light gas, at least three explan
 First, the planets could contain less iron than Earth, about 21 instead of 32 percent of their mass.
 Second, they could contain as much iron as Earth and a layer of water on top, which would be about 5 percent of the mass for the outer four planets.
 The inner three planets are too warm for liquid water, and there a steam atmosphere with less than 0.01 percent of the mass would already explain the size.
+However, newer data speak against thick air on planets b and c ({ref}`week 7 <week7>`), which makes this explanation less likely for them.
 Third, the iron may never have formed a core.
 Iron that has reacted with oxygen, as in rust, is called **oxidised iron**, and it stays in the rock of the mantle instead of sinking to the centre.
 With the added oxygen and without a dense core, a planet with the same amount of iron is a few percent larger.
@@ -551,7 +552,8 @@ The same gas can also have another source, but if it comes from volcanoes, rock 
 
 The second test is the infrared light of a planet without air, because each mineral absorbs and emits at its own wavelengths.
 Laboratory measurements of how rocks reflect light allow us to calculate this light for a planet like LHS 3844 b, a hot rocky planet without thick air ({ref}`week 7 <week7>`) {cite:p}`Paragas2025`.
-The total reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder ({numref}`fig:w6-rocks`), and it is therefore a poor guide to the type of rock.
+The total reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder, and it is therefore a poor guide to the type of rock.
+The infrared light of the rock changes, too ({numref}`fig:w6-rocks`).
 The wavelengths at which the minerals absorb are a better guide.
 
 <!-- Fig. 8 (middle and lower panel) of Paragas et al. 2025 -->
@@ -574,7 +576,7 @@ One example is basalt, which contains 51 percent silica, whereas a granite with 
 :width: 80%
 :align: center
 
-Infrared light of the planet LHS 3844 b relative to its star, in parts per million, against wavelength. Red points: JWST. Blue square: the older measurement with the Spitzer telescope. Curves: calculations for solid slabs of three rocks and for a black body of 1,000 K. Felsic means rich in silica, mafic and ultramafic mean poor in silica. The numbers in brackets are the disagreement with the data. The granite (green) lies too low, above all near 9 micrometres. A second granite with less silica, the rock in {numref}`fig:w6-rocks`, is not shown and still fits as a solid slab (1.7 sigma). The points come from the first three eclipses. Reproduced from {cite:t}`Zieba2026`.
+Infrared light of the planet LHS 3844 b relative to its star, in parts per million, against wavelength. Red points: JWST. Blue square: the older measurement with the Spitzer telescope. Curves: calculations for solid slabs of three rocks and for a black body of 1,000 K. Felsic means rich in silica, mafic and ultramafic mean poor in silica. The numbers in brackets are the disagreement with the data. The granite (green) lies too low, above all near 9 micrometres. A second granite with less silica, the rock in {numref}`fig:w6-rocks`, is not shown and still fits as a solid slab (1.7 sigma). The red points come from the first three eclipses. Reproduced from {cite:t}`Zieba2026`.
 ```
 
 Eight more eclipses speak against loose, fine grains {cite:p}`Paragas2026`.

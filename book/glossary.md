@@ -88,7 +88,7 @@ detection bias
   The difference between the planets that exist and the planets that we find, because some are easier to find than others. ({ref}`week 1 <week1>`)
 
 deuterium
-  Hydrogen with one more neutron, twice as heavy as normal hydrogen. ({ref}`week 5 <week5>`)
+  Hydrogen with one more neutron, twice as heavy as normal hydrogen. ({ref}`week 1 <week1>`)
 
 diffusion
   The slow spreading of particles through many collisions. ({ref}`week 4 <week4>`)
@@ -166,7 +166,7 @@ greenhouse gas
   A gas that lets most of the sunlight pass but absorbs infrared light, for example water vapour or carbon dioxide. ({ref}`week 5 <week5>`)
 
 habitable zone
-  The range of distances from a star where a rocky planet with an atmosphere like that of Earth can have liquid water on its surface. ({ref}`week 8 <week8>`)
+  The range of distances from a star where a rocky planet with a suitable atmosphere can have liquid water on its surface. The amount of carbon dioxide in it can be very different from that on Earth. ({ref}`week 8 <week8>`)
 
 haze
   Fine particles that form when starlight breaks molecules and the fragments combine. ({ref}`week 2 <week2>`)
@@ -250,7 +250,7 @@ morning edge and evening edge
   The two halves of the ring of air that we see during a transit: where the night ends for the air, and where the day ends. ({ref}`week 7 <week7>`)
 
 Neptune desert
-  The lack of planets with the size of Neptune on orbits of a few days. ({ref}`week 4 <week4>`)
+  The lack of planets with about the mass of Neptune on orbits of a few days. ({ref}`week 4 <week4>`)
 
 occurrence rate
   The mean number of planets per star, corrected for the planets that a survey missed. ({ref}`week 3 <week3>`)
@@ -316,7 +316,7 @@ radiation limit
   The largest heat flux that a planet with a thick atmosphere of steam can send to space. ({ref}`week 5 <week5>`)
 
 radius valley
-  The lack of planets with about 1.8 Earth radii, between super-Earths and sub-Neptunes, around stars like the Sun. ({ref}`week 3 <week3>`)
+  The lack of planets between about 1.5 and 2 Earth radii, which separates super-Earths from sub-Neptunes around stars like the Sun. ({ref}`week 3 <week3>`)
 
 Rayleigh number
   The number that tells whether a layer convects: buoyancy divided by viscosity and loss of heat. ({ref}`week 6 <week6>`)
@@ -379,7 +379,7 @@ tidal heating
   The heat from friction inside a body that is deformed again and again by tides. ({ref}`week 6 <week6>`)
 
 tides
-  The deformation of a body by gravity, which pulls more strongly on its near side than on its far side. ({ref}`week 3 <week3>`)
+  The deformation of a body by gravity, which pulls more strongly on its near side than on its far side. ({ref}`week 1 <week1>`)
 
 transit
   The passage of a planet in front of its star. ({ref}`week 1 <week1>`)

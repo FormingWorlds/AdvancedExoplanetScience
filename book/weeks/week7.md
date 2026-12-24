@@ -30,6 +30,7 @@ After this week you can
 - describe how the heating of one side drives winds, and how clouds change what we see.
 ```
 
+The last three weeks explained how a rocky planet loses its air and how its interior can replace it, and now we look for this air.
 In {ref}`week 2 <week2>` we used spectra to find gases, and here we use them to compare places on a planet.
 A transmission spectrum is the starlight that passes through the edge of the atmosphere during a transit, whereas an emission spectrum is the heat of the planet itself, split by wavelength.
 Until now we mostly treated a planet as one point with one temperature.
@@ -47,10 +48,8 @@ Rock cannot move heat to the night side, whereas air can, so the temperatures of
 
 ### An eclipse is a thermometer
 
-A planet that transits its star often also passes behind it half an orbit later, which is the secondary eclipse of {ref}`week 2 <week2>`.
-Just before the eclipse, the day side of the planet faces us, and we receive the light of the star and of the planet together.
-During the eclipse the planet is hidden, and only the light of the star remains ({numref}`fig:w7-orbit-light-curve`).
-Therefore, the size of the drop is the light of the day side alone.
+A planet that transits its star often also passes behind it half an orbit later.
+The drop of the light in this secondary eclipse is the light of the day side alone ({ref}`week 2 <week2>`, {numref}`fig:w7-orbit-light-curve`).
 
 ```{figure} ../figures/week7/orbit_light_curve.avif
 :name: fig:w7-orbit-light-curve
@@ -170,7 +169,7 @@ In a model of the same study, however, the wind of the star removes such thin ai
 :width: 80%
 :align: center
 
-Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen mixed with different amounts of carbon dioxide. The black line with the grey band is the measured depth with its error. Solid blue line: pure carbon dioxide, partly covered by the legend. Other blue lines: oxygen with a little carbon dioxide. Orange arrow: pressures that the data exclude. Pink arrow: thin air that the wind of the star removes in a model. Reproduced from {cite:t}`Kreidberg2019`.
+Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen mixed with different amounts of carbon dioxide. The black line with the grey band is the measured depth with its error. Solid blue line: pure carbon dioxide, partly covered by the legend. Other blue lines: oxygen with a little carbon dioxide. Orange arrow: pressures that the data exclude. Pink arrow: thin air that the wind of the star removes in a model. The symbols of Mars, Earth and Venus mark the surface pressures of these planets. Reproduced from {cite:t}`Kreidberg2019`.
 ```
 
 With JWST, {cite:t}`Zieba2026` measured a day side of 985 K (+16, −17 K), which is colder than the Spitzer value but consistent with it.
@@ -225,7 +224,7 @@ Although the errors for planet c are too large to exclude all of them, atmospher
 :width: 75%
 :align: center
 
-Light of the TRAPPIST-1 system at 15 micrometres against time (BJD, a running count of days), relative to the star. Black points: data. Red line: model. The curve is the sum of the star and of the planets b and c. It rises and falls because the two day sides turn toward us and away from us. The red line leaves the panel at the transits of b, c and g. The label "i" marks a possible eighth planet that is not confirmed, and "c/b" marks times when one planet may cover the other. The dip "b+c" near 2.50 on the time axis is the eclipse ("occultation") of both planets at almost the same time, and the steep peaks are small flares, which are short bursts of light from the star. Reproduced from {cite:t}`Gillon2026`.
+Light of the TRAPPIST-1 system at 15 micrometres against time (BJD, a running count of days), relative to the star. Black points: data, averaged over one hour. Red line: model. The curve is the sum of the star and of the planets b and c. It rises and falls because the two day sides turn toward us and away from us. The red line leaves the panel at the transits of b, c and g. The label "i" marks a possible eighth planet that is not confirmed, and "c/b" marks times when one planet may cover the other. The dip "b+c" near 2.50 on the time axis is the eclipse ("occultation") of both planets at almost the same time, and the steep peaks are small flares, which are short bursts of light from the star. Reproduced from {cite:t}`Gillon2026`.
 ```
 
 ### Two hot planets that are colder than bare rock
@@ -233,7 +232,7 @@ Light of the TRAPPIST-1 system at 15 micrometres against time (BJD, a running co
 The day sides of 55 Cancri e and TOI-561 b are much colder than a dark rock without heat transport would be.
 Is an atmosphere the reason?
 Both planets orbit stars like the Sun.
-55 Cancri e has about 1.9 Earth radii, and its density of 6.7 g/cm³ {cite:p}`Christiansen2025` shows that it is mostly rock.
+With about 1.9 Earth radii, 55 Cancri e has the size of a small sub-Neptune ({ref}`week 1 <week1>`), but its density of 6.7 g/cm³ {cite:p}`Christiansen2025` fits a planet that is mostly rock.
 The planet may have a layer of gas or less iron, because a planet of the same mass, about 8 Earth masses, with the composition of Earth would have about 8 g/cm³ {cite:p}`Zeng2016`.
 The equilibrium temperature is about 2000 K, and the day side is expected to be molten rock, as on the lava planets of {ref}`week 6 <week6>`.
 Molten rock is dark, and a dark planet without heat transport would have a day side of 2511 K.
@@ -511,7 +510,7 @@ However, clouds could also hide the methane.
 :width: 80%
 :align: center
 
-Phase curve of WASP-43 b (black points, processed with the software Eureka!) and 31 runs of circulation models. Red: models without clouds. Blue: models with clouds on the night side. The night side faces us near phase 0, where the red models are too bright. The blue models lie closer to the data, but they differ strongly from each other. The points with almost no light, near the phases −0.5 and 0.5, belong to the eclipses, which the models do not include. Reproduced from {cite:t}`Bell2024`.
+Phase curve of WASP-43 b (black points, processed with the software Eureka!) and 31 runs of circulation models. Red: models without clouds. Blue: models with clouds on the night side. The coloured areas show the full range of each group. The night side faces us near phase 0, where the red models are too bright. The blue models lie closer to the data, but they differ strongly from each other. The points with almost no light, near the phases −0.5 and 0.5, belong to the eclipses, which the models do not include. Reproduced from {cite:t}`Bell2024`.
 ```
 
 ### Morning is not evening

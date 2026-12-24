@@ -166,7 +166,7 @@ Hence, a fair comparison uses the curve at the mass of the planet.
 :width: 75%
 :align: center
 
-Calculated radius of cold planets of different materials against their mass. From top to bottom: hydrogen, hydrogen with helium, water ice, rock (silicate) and iron, with layered planets of two or three materials in between. The triangles are planets of the solar system, and the squares are exoplanets known in 2007. Many of these squares lie above all curves, because hot giant planets are larger than cold ones. Reproduced from {cite:t}`Seager2007`.
+Calculated radius of cold planets of different materials against their mass. From top to bottom: hydrogen, hydrogen with helium, water ice, rock (silicate) and iron, with layered planets of two or three materials in between. The triangles are planets of the solar system, and the squares are transiting exoplanets known in 2007. Mass and radius are in units of Earth. Many of these squares lie above all curves, because hot giant planets are larger than cold ones. Reproduced from {cite:t}`Seager2007`.
 ```
 
 ### Temperature: a balance with an unknown
@@ -311,7 +311,7 @@ One body that is too heavy is 30 Ari B b, which has a minimum mass of 9.9 Jupite
 :width: 75%
 :align: center
 
-True mass, estimated with data of Gaia, against minimum mass from the radial velocity, in Jupiter masses. Only the round points are measured masses, and the arrows are upper limits. A round point far above the diagonal line is a body that is much heavier than its minimum mass. Two of the seven bodies that are too heavy are not shown. The green line marks 13.5 Jupiter masses, a common limit between planets and heavier bodies. Reproduced from {cite:t}`Kiefer2021`.
+True mass, estimated with data of Gaia, against minimum mass from the radial velocity, in Jupiter masses. Only the round points are measured masses, and the arrows are upper limits. For the black symbols Gaia detected a motion of the star, and for the blue ones it did not. A round point far above the diagonal line is a body that is much heavier than its minimum mass. Two of the seven bodies that are too heavy are not shown, and the lowest round point is a body that is only probably too heavy. The green line marks 13.5 Jupiter masses, a common limit between planets and heavier bodies. Reproduced from {cite:t}`Kiefer2021`.
 ```
 
 ### Transit: the planet blocks some light
@@ -486,7 +486,7 @@ In both cases only independent data gave the answer.
 :width: 80%
 :align: center
 
-The same star with 21 years of data. Velocity of gamma Cephei against time, without the motion caused by the second star. The curve is the planet with a period of 906 days and an amplitude of 27.5 m/s. The lower axis counts days and the upper axis shows the year. The colours are four data sets from two observatories. Reproduced from {cite:t}`Hatzes2003`.
+The same star with 21 years of data. Velocity of gamma Cephei against time, without the motion caused by the second star. The curve is the planet with a period of 906 days and an amplitude of 27.5 m/s. The lower axis is the Julian date (JD), a running count of days, and the upper axis shows the year. The colours are four data sets from two observatories. Reproduced from {cite:t}`Hatzes2003`.
 ```
 
 The first planets that the community accepted do not even orbit a normal star.
@@ -501,7 +501,7 @@ Their orbits take 66.6 and 98.2 days and are almost circles.
 :width: 75%
 :align: center
 
-The first accepted planets. Period of the pulses of the pulsar PSR 1257+12 against time. The line is a model with two planets. Reproduced from {cite:t}`Wolszczan1992`.
+The first accepted planets. Period of the pulses of the pulsar PSR 1257+12 against time. The vertical axis shows only the last digits of the period, so the changes are a few hundredths of a nanosecond. The line is a model with two planets. Reproduced from {cite:t}`Wolszczan1992`.
 ```
 
 In 1995 {cite:t}`Mayor1995` found the first planet around a star like the Sun, **51 Pegasi b** ({numref}`fig:w1-mayor-51-pegasi`).
@@ -535,7 +535,7 @@ Today the archive lists 0.73 Jupiter masses and 1.39 Jupiter radii {cite:p}`Chri
 :width: 100%
 :align: center
 
-The first transits of an exoplanet, HD 209458 b, in September 1999. Left: brightness of the star against time for two nights, with the second night shifted down by 0.05. Right: both nights together, with the best model and with models for a slightly smaller and a slightly larger planet. Reproduced from {cite:t}`Charbonneau2000`.
+The first transits of an exoplanet, HD 209458 b, in September 1999. Left: brightness of the star against time for two nights, with the second night shifted down by 0.05. Right: both nights together, with the best model and with models for a slightly smaller and a slightly larger planet (dashed). Time is counted from the middle of the transit. Reproduced from {cite:t}`Charbonneau2000`.
 ```
 
 The next step was the change from single planets to large samples.
@@ -623,7 +623,7 @@ This suggests that larger planets contain more light material, but it does not p
 :width: 75%
 :align: center
 
-Radius against mass in units of Earth for 688 planets. The black line is the fit, and the dashed lines mark the masses at which its slope changes. Reproduced from {cite:t}`Mueller2024`.
+Radius against mass in units of Earth for 688 planets (purple points). The black line is the fit, and the dashed lines mark the masses at which its slope changes. The grey areas show the uncertainty of the fit and of these masses. Reproduced from {cite:t}`Mueller2024`.
 ```
 
 ### Small planets are easier to find around small stars
@@ -650,7 +650,7 @@ The whole system would fit inside the orbit of Mercury, and in size it resembles
 :width: 80%
 :align: center
 
-The seven planets of TRAPPIST-1. Panels a and b: brightness of the star during the observations. The coloured diamonds mark the transits. Panel c: the transits of the planets b to h. Panel d: the orbits. The grey ring shows where the authors estimate that liquid water could exist. Reproduced from {cite:t}`Gillon2017`.
+The seven planets of TRAPPIST-1. Panels a and b: brightness of the star during the observations. The coloured diamonds mark the transits. Panel c: the transits of the planets b to h, where each curve is shifted down so that the curves do not overlap. Panel d: the orbits. The grey ring shows where the authors estimate that liquid water could exist. Reproduced from {cite:t}`Gillon2017`.
 ```
 
 ```{figure} ../figures/week1/compact_systems.avif
@@ -677,7 +677,7 @@ Velocity of Proxima Centauri against the phase of the orbit of 11.2 days, with d
 
 Planets of small stars differ from Earth in one more way.
 A planet that is so close to its star is deformed by the gravity of the star.
-These deformations are called tides, and for an orbit that is almost a circle theory predicts that they change the rotation of the planet until it rotates once per orbit.
+These deformations are called **tides**, and for an orbit that is almost a circle theory predicts that they change the rotation of the planet until it rotates once per orbit.
 This is called **locked rotation** or tidal locking.
 The planet then always shows the same side to the star, as the Moon does to Earth, so one side has permanent day and the other permanent night ({numref}`fig:w1-locked-rotation`).
 For most planets on such close orbits this is expected, but it has not been measured.
@@ -759,7 +759,7 @@ One planet more or less in the sample can change the result by a factor of 2 or 
 :width: 100%
 :align: center
 
-Published numbers of Earth-like planets per star. Each row is one study, and its definition of an Earth-like planet is on the right. The axis is logarithmic, and the horizontal bars show the errors. In the definitions, $P$ is the orbital period, $R$ the radius and $S$ the received light compared with Earth. One study gives two values. Reproduced from {cite:t}`Fernandes2025`.
+Published numbers of Earth-like planets per star, a number that is called $\eta_\oplus$ (eta Earth). Each row is one study, and its definition of an Earth-like planet is on the right. The axis is logarithmic, and the horizontal bars show the errors. In the definitions, $P$ is the orbital period, $R$ the radius and $S$ the received light compared with Earth. One study gives two values. Reproduced from {cite:t}`Fernandes2025`.
 ```
 
 In the first lecture you also choose the paper of your {doc}`talk <../talks>`, and the four questions work for it as well.

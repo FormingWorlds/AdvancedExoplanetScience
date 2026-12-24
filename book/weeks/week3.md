@@ -31,7 +31,7 @@ After this week you can
 - describe the radius valley, and compare the ideas that can explain it.
 ```
 
-{ref}`Week 1 <week1>` showed which planets we know and how strongly our methods select them.
+{ref}`Week 1 <week1>` showed which planets we know and how strongly our methods select them, and {ref}`week 2 <week2>` showed how we study their air.
 This week asks how these planets formed and how common they really are.
 The two questions belong together, because a model of planet formation is only convincing if it produces the planets that exist, and in the right numbers.
 
@@ -339,7 +339,7 @@ The second route is migration through the disk, in which several planets can mov
 These planets often end in an **orbital resonance**, which means that their periods have a simple ratio such as 2 : 1.
 A neighbour in resonance with the hot Jupiter would support this route.
 The third route starts far from the star, where another planet or a star disturbs the giant until its orbit is very long and narrow.
-Each time the giant passes close to the star, the gravity of the star deforms it, and these **tides** take energy from the orbit, which shrinks and becomes round.
+Each time the giant passes close to the star, tides ({ref}`week 1 <week1>`) take energy from the orbit, which shrinks and becomes round.
 For example, a hot Jupiter at 0.04 au today could once have had an orbit with a mean distance of 2 au and an eccentricity of 0.99, where 0 is a circle and values close to 1 mean long and narrow orbits.
 Some hot Jupiters still have an eccentricity of 0.2 to 0.6, which supports this route.
 
@@ -514,6 +514,7 @@ A new survey of stars smaller than the Sun adds an argument for water.
 It contains 8,134 M dwarfs ({ref}`week 1 <week1>`), all below 0.4 solar masses, and 77 planet candidates with periods below 30 days {cite:p}`Gillis2026`.
 Around these stars the valley disappears: the distribution has one peak, at 1.25 Earth radii, and super-Earths are about 5.5 times more common than sub-Neptunes.
 This is one survey, and only measured masses and atmospheres can confirm the water.
+Even then its origin stays open, because hydrogen and magma can also make water ({ref}`week 5 <week5>`).
 Nevertheless, the authors see the result as support for sub-Neptunes with much water, because models with such planets predict that the valley fades toward small stars.
 
 Very young planets could decide between the two ideas.
