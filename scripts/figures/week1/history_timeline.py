@@ -10,12 +10,13 @@ CLAIMS = [
     (1992, '1992: doubt, gamma Cephei', 0.95, 'left'),
 ]
 FOUND = [
-    (1992, '1992: planets of a pulsar', 4.2, 'left'),
-    (1995, '1995: 51 Pegasi b', 3.5, 'left'),
-    (1999, '1999: first transit, HD 209458 b', 2.8, 'left'),
-    (2003, '2003: gamma Cephei b accepted', 2.1, 'left'),
-    (2009, '2009: Kepler', 1.4, 'left'),
-    (2018, '2018: TESS', 0.7, 'left'),
+    (1992, '1992: planets of a pulsar', 4.9, 'left'),
+    (1995, '1995: 51 Pegasi b', 4.2, 'left'),
+    (1999, '1999: first transit, HD 209458 b', 3.5, 'left'),
+    (2003, '2003: gamma Cephei b accepted', 2.8, 'left'),
+    (2009, '2009: Kepler', 2.1, 'left'),
+    (2018, '2018: TESS', 1.4, 'left'),
+    (2026, '2026: candidates of Gaia', 0.7, 'left'),
 ]
 
 
@@ -29,14 +30,20 @@ def make():
             ax.plot(year, 0, 'o', ms=4.5, color=c)
             ax.text(year + (0.6 if side == 'left' else -0.6), sign * h, text, color=c, ha=side, va='center')
     ax.text(1960, 4.0, 'Claims and doubts', color=ORANGE, fontweight='bold', va='center')
-    ax.text(1960, -1.7, 'Accepted discoveries\nand missions', color=BLUE, fontweight='bold', va='center')
+    ax.text(1960, -2.0, 'Accepted discoveries\nand missions', color=BLUE, fontweight='bold', va='center')
     for x in range(1960, 2030, 10):
         ax.plot([x, x], [-0.12, 0.12], color=INK, lw=0.8)
-        if x != 1990:
-            ax.text(
-                x, -0.45 if x < 1990 else 0.45, str(x), ha='center', va='center', color=GREY, fontsize=7.5
-            )
-    ax.set(xlim=(1958, 2030), ylim=(-4.6, 4.4))
+        below = x <= 1990
+        ax.text(
+            x + (1.3 if x == 1990 else 0),
+            -0.45 if below else 0.45,
+            str(x),
+            ha='right' if x == 1990 else 'center',
+            va='center',
+            color=GREY,
+            fontsize=7.5,
+        )
+    ax.set(xlim=(1958, 2044), ylim=(-5.3, 4.4))
     ax.axis('off')
     return fig
 

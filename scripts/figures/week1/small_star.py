@@ -46,7 +46,7 @@ def make():
     bx.set(
         ylim=(-0.72, 0.08),
         xticks=[-1, 0, 1],
-        xlabel='Time, in units of the time to cross',
+        xlabel='Time (1 = time to cross the star)',
         ylabel='Change of brightness (%)',
     )
     return fig

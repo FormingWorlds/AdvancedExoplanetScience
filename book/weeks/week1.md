@@ -43,8 +43,8 @@ The page {doc}`Words of the course <../glossary>` lists the terms of all weeks.
 People have asked for more than two thousand years whether other worlds like ours exist, but only since the 1990s have there been measurements that can answer the question.
 On 24 December 2026 the NASA Exoplanet Archive {cite:p}`Christiansen2025`, which lists the confirmed planets, contained 6,488 of them, and most do not look like any planet of the solar system.
 {numref}`fig:w1-earth-among-thousands` shows the planets with a measured size and orbit, and Earth as one more point.
-Earth stands almost alone, either because planets like Earth are rare or because our methods rarely find them.
-A large part of this chapter is about telling these two explanations apart.
+Earth stands almost alone, because planets like Earth are rare, because our methods rarely find them, or both.
+A large part of this chapter is about telling these explanations apart.
 
 ```{figure} ../figures/week1/earth_among_thousands.avif
 :name: fig:w1-earth-among-thousands
@@ -57,7 +57,7 @@ Known planets with a measured orbital period and a measured radius (only values 
 Before we can say how unique Earth is, we have to say what "like Earth" means.
 A planet can have the size of Earth, its mass, its temperature or its air, and these are four different statements that need four different methods ({numref}`fig:w1-four-meanings`).
 The size of a small planet can be measured today.
-The mass can be measured when the star is small or the orbit is very short, and the heat of the day side when the planet is hotter than Earth, whereas the composition of an atmosphere like that of Earth is still out of reach.
+The mass can be measured when the star is small or the orbit is very short, and the heat of the day side when the planet is hotter than Earth and orbits a very small star, whereas the composition of an atmosphere like that of Earth is still out of reach.
 No confirmed planet has the size, the mass and the orbit of Earth and also a star like the Sun.
 When a news article reports an "Earth-like planet", the first question is therefore: like Earth in what?
 
@@ -90,13 +90,13 @@ Both methods are explained below.
 :width: 100%
 :align: center
 
-Number of known planets at the end of each year, for all methods together and for the five most frequent methods, which are explained in the next section. The first planets, in 1992, were found with another method, the timing of a pulsar. The vertical axis is logarithmic. The dashed lines mark the start of the space telescopes Kepler and TESS. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/planets_per_year`).
+Number of known planets at the end of each year, for all methods together, for the four most frequent methods and for the motion of the star on the sky, which are explained later in this chapter. The candidates of the space telescope Gaia, which are not confirmed, are not included. The first planets, in 1992, were found with another method, the timing of a pulsar. The vertical axis is logarithmic. The dashed lines mark the start of the space telescopes Kepler and TESS. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/planets_per_year`).
 ```
 
 ## Planets in numbers: the solar system as the ruler
 
 Astronomers describe planets in units of Earth and Jupiter, because kilograms and kilometres give numbers that nobody can picture.
-One Jupiter mass is 318 Earth masses and one Jupiter radius is 11 Earth radii, while Neptune lies between Earth and Jupiter with 17 Earth masses and 3.9 Earth radii.
+One Jupiter mass is 318 Earth masses and one Jupiter radius is 11 Earth radii, while Neptune, with 17 Earth masses and 3.9 Earth radii, is between the two in mass and size.
 Distances are given in **astronomical units** (au), where 1 au is the mean distance between Earth and the Sun.
 The Sun has a radius of 109 Earth radii ({numref}`fig:w1-sun-planets-scale`), so Earth covers less than one part in ten thousand of its disk, which is one reason why a second Earth is so hard to find.
 
@@ -110,12 +110,12 @@ The Sun, Jupiter, Neptune, Earth and Mars at the same scale. The numbers are rad
 
 {numref}`tab:w1-solar-system` lists the values of the solar system that we use as a ruler for all other planets, and the rows for Earth, Neptune and Jupiter are worth learning by heart.
 
-```{table} The planets of the solar system. The equilibrium temperature is explained below and calculated from the measured fraction of light that each planet reflects. The last column is the mean temperature of the surface, or of the level with a pressure of 1 bar for the four giant planets. Mercury has almost no air, so its surface has no single temperature: the side toward the Sun reaches 590 to 725 K, and the night side is far colder. Values from the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html).
+```{table} The planets of the solar system. The equilibrium temperature is explained below and calculated from the measured fraction of light that each planet reflects. The last column is the mean temperature of the surface, or of the level with a pressure of 1 bar for the four giant planets. This level lies below the level from which most of their heat escapes to space, and it is warmer for this reason too. Mercury has almost no air, so its surface has no single temperature: the side toward the Sun reaches 590 to 725 K, and the night side is far colder. Values from the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html).
 :name: tab:w1-solar-system
 
 | Planet | Mass (Earth = 1) | Radius (Earth = 1) | Density (g/cm³) | Distance from the Sun (au) | Equilibrium temperature (K) | Measured temperature (K) |
 |---|---|---|---|---|---|---|
-| Mercury | 0.055 | 0.38 | 5.4 | 0.39 | 440 | 440 |
+| Mercury | 0.055 | 0.38 | 5.4 | 0.39 | 440 | no single value |
 | Venus | 0.82 | 0.95 | 5.2 | 0.72 | 227 | 737 |
 | Earth | 1 | 1 | 5.5 | 1 | 255 | 288 |
 | Mars | 0.11 | 0.53 | 3.9 | 1.5 | 210 | 214 |
@@ -129,7 +129,7 @@ The Sun, Jupiter, Neptune, Earth and Mars at the same scale. The numbers are rad
 
 The **bulk density** of a planet is its mass divided by its volume.
 It is the first hint of the material inside, and for an exoplanet often the only one.
-Earth has 5.5 g/cm³, Neptune 1.6, Jupiter 1.3 and Saturn only 0.7, so the four inner planets are small and dense, whereas the four outer planets are large and light ({numref}`fig:w1-density-bars`).
+The four inner planets are small and dense with 3.9 to 5.5 g/cm³, whereas the four outer planets are large and light with only 0.7 to 1.6 g/cm³ ({numref}`fig:w1-density-bars`).
 
 ```{figure} ../figures/week1/density_bars.avif
 :name: fig:w1-density-bars
@@ -141,7 +141,7 @@ Bulk density of the eight planets. The dashed lines show water, a typical rock f
 
 Three building materials are enough for a first sketch of every planet ({numref}`fig:w1-building-materials`).
 The first is rock and metal, which make up almost all of Earth.
-The second is water with other compounds of light elements, which planetary scientists call **ice**, although the word describes a material and not a state: the ice inside Neptune is a hot fluid.
+The second is water with other compounds of light elements, which planetary scientists call **ice**, although the word describes a material and not a state: the ice inside Neptune is hot, and much of it is a fluid.
 The third is hydrogen and helium, which make up most of Jupiter and Saturn.
 
 ```{figure} ../figures/week1/building_materials.avif
@@ -149,7 +149,7 @@ The third is hydrogen and helium, which make up most of Jupiter and Saturn.
 :width: 100%
 :align: center
 
-Three simple planets, cut open on their right side: a planet of rock and metal, a planet with much water, and a planet with thick hydrogen and helium. Real planets do not have such sharp borders, as {ref}`week 5 <week5>` and {ref}`week 6 <week6>` show. Not to scale. Course-original figure ({script}`week1/building_materials`).
+Three simple planets, cut open on their right side: a planet of rock and metal, a planet with much water, and a planet with thick hydrogen and helium. Real planets do not always have such sharp borders, as {ref}`week 5 <week5>` shows. Not to scale. Course-original figure ({script}`week1/building_materials`).
 ```
 
 The density of a planet cannot be compared directly with the density of a stone in the laboratory, because the weight of the outer layers compresses the inside.
@@ -292,11 +292,13 @@ Some cases, however, are extreme.
 Three orbits with different tilt that give the same velocity curve. The same minimum mass of 1 Jupiter mass can belong to a planet with 1 or 2 Jupiter masses, or in a rare case to a small star. Not to scale. Course-original figure ({script}`week1/minimum_mass`).
 ```
 
-{cite:t}`Kiefer2021` used data of the space telescope Gaia, which measures the positions of stars on the sky, to estimate the true mass of published planets that had only a minimum mass ({numref}`fig:w1-kiefer-true-mass`).
-They confirmed 27 of them as planets, but seven companions are too heavy for a planet and two more probably are.
+The space telescope Gaia measures the positions of stars on the sky, and the motion of a star on the sky shows how strongly the orbit is tilted.
+{cite:t}`Kiefer2021` used this to estimate the true mass of published planets that had only a minimum mass ({numref}`fig:w1-kiefer-true-mass`).
+They confirmed 27 of them as planets, but seven of the bodies are too heavy for a planet and two more probably are.
 For about 200 others the data did not give a clear answer.
-One example is 30 Ari B b, whose mass went from a minimum of 9.9 to about 147 Jupiter masses.
+One example of a body that is too heavy is 30 Ari B b, whose mass went from a minimum of 9.9 to about 147 Jupiter masses.
 It is a star.
+(A planet is named after its star with a small letter, and the first one gets the letter b.)
 
 <!-- Fig. 13 of Kiefer et al. 2021 -->
 ```{figure} ../figures/week1/kiefer_2021_true_mass.avif
@@ -304,7 +306,7 @@ It is a star.
 :width: 75%
 :align: center
 
-True mass, estimated with data of Gaia, against minimum mass from the radial velocity, in Jupiter masses. Only the round points are measured masses, and the arrows are upper limits. A round point far above the diagonal line is a body that is much heavier than its minimum mass. The green line marks 13.5 Jupiter masses, a common limit between planets and heavier bodies. Reproduced from {cite:t}`Kiefer2021`.
+True mass, estimated with data of Gaia, against minimum mass from the radial velocity, in Jupiter masses. Only the round points are measured masses, and the arrows are upper limits. A round point far above the diagonal line is a body that is much heavier than its minimum mass. Two of the seven bodies that are too heavy are not shown. The green line marks 13.5 Jupiter masses, a common limit between planets and heavier bodies. Reproduced from {cite:t}`Kiefer2021`.
 ```
 
 ### Transit: the planet blocks some light
@@ -339,7 +341,7 @@ Earth with 6,371 km blocks 0.0084 percent, or 84 parts per million.
 ```
 
 Next to a transit of Jupiter, a transit of Earth is invisible ({numref}`fig:w1-transit-depths`).
-Telescopes on the ground cannot see it at a star like the Sun, because the air above them changes the brightness of a star by more than this, and Kepler was built as a space telescope for this reason.
+Telescopes on the ground cannot see it at a star like the Sun, because the air above them changes the brightness of a star by more than these 84 parts per million, and Kepler was built as a space telescope for this reason.
 
 ```{figure} ../figures/week1/transit_depths.avif
 :name: fig:w1-transit-depths
@@ -362,14 +364,14 @@ The solution is to watch very many stars at once.
 Observers in the coloured zone see the transit of the planet. The zone is wide for a planet close to its star and narrow for a distant planet. Not to scale. Course-original figure ({script}`week1/transit_geometry`).
 ```
 
-The two methods complete each other.
+The two methods complement each other.
 The transit gives the radius and shows that the tilt is close to 90°, so the radial velocity then gives the true mass, and mass and radius together give the density.
 Most of what this course says about the composition of planets comes from this combination.
 
 ### Signals that are not planets
 
 A dip in the light of a star does not prove a planet, because pairs of stars can produce almost the same signal ({numref}`fig:w1-impostors`).
-In a pair of stars, one star can cover only the edge of the other, and this causes a small dip with the shape of a V.
+In a pair of stars, one star may cover just the edge of the other, which causes a small dip with the shape of a V.
 A pair of stars that eclipse each other can also stand close to the target star on the sky, and the light of the target then makes their deep eclipse look weak.
 
 ```{figure} ../figures/week1/impostors.avif
@@ -394,9 +396,10 @@ Calculated fraction of false signals among the planet candidates of Kepler, for 
 ```
 
 The star itself is the other source of false signals.
-Its surface moves, and **active regions**, which are areas with strong magnetic fields, dark spots and bright patches, rotate with it, and this changes the lines of the spectrum by more than a planet like Earth does.
+The surface of a star moves, and it carries **active regions**, where strong magnetic fields produce dark spots and bright patches.
+Both change the lines of the spectrum by more than a planet like Earth does.
 {cite:t}`Luhn2023` simulated surveys that watch Sun-like stars for ten years ({numref}`fig:w1-luhn-noise`).
-Compared with a star that does not change, active regions reduce the ratio of signal to noise for a planet like Earth by a factor of about 5.5, and even the best survey of the study measured only 17 percent of the masses to within 10 percent, although all orbits were seen from the side.
+These changes make the ratio of signal to noise for a planet like Earth about seven times smaller than at a quiet star, mostly because of the active regions, and even the best survey of the study measured only 17 percent of the masses to within 10 percent, although all orbits were seen from the side.
 Better instruments alone therefore do not solve this problem, and we also have to understand the stars.
 
 <!-- Fig. 6 of Luhn et al. 2023 -->
@@ -405,7 +408,7 @@ Better instruments alone therefore do not solve this problem, and we also have t
 :width: 95%
 :align: center
 
-How well simulated surveys measure the mass of a planet like Earth. Each column is a survey with another telescope design. The horizontal axis is the signal divided by the noise, so good measurements are on the right. Grey: a star without changes. Blue: noise that is new at each measurement. Orange: noise that lasts for some time, as on a real star. Right of the dashed red line the mass is known to 10 percent or better, and the numbers give the share of these planets (in brackets: 20 percent or better). The top row includes all sources of noise, and each lower row only one of them: active regions (AR), rising and sinking gas at the surface (Gran) and vibrations of the star (Osc). Reproduced from {cite:t}`Luhn2023`.
+How well simulated surveys measure the mass of a planet like Earth. Each column is a survey with another telescope design. The horizontal axis is the signal divided by the noise, so good measurements are on the right. Grey (only in the top row): a star without changes. Blue: noise that is new at each measurement. Orange: noise that lasts for some time, as on a real star. Where blue and orange overlap, the bars look brownish grey. The small drawings show the mirrors of the telescopes. Right of the dashed red line the mass is known to 10 percent or better, and the numbers give the share of these planets (in brackets: 20 percent or better). The top row includes all sources of noise, and each lower row only one of them: active regions (AR), rising and sinking gas at the surface (Gran) and vibrations of the star (Osc). Reproduced from {cite:t}`Luhn2023`.
 ```
 
 Astronomers therefore use different words for how sure they are.
@@ -414,10 +417,10 @@ A **confirmed** planet has a second, independent proof, which is usually its mas
 
 ### The other methods
 
-Three other methods find fewer planets, but they reach planets that the first two cannot reach ({numref}`fig:w1-all-methods`).
+Three other methods have found fewer confirmed planets, but they reach planets that the first two cannot reach ({numref}`fig:w1-all-methods`).
 **Astrometry** measures the motion of the star on the sky, and it gives the true mass.
 In **microlensing**, the gravity of a star and its planet bends the light of a more distant star, which becomes brighter for some weeks.
-This finds cold planets far away in the Galaxy, but each event happens only once.
+This finds cold planets far away in the Galaxy, but each event happens only once, and it usually gives only the mass compared with the star.
 A **direct image** shows the planet itself, which today works mostly for young, hot giant planets on wide orbits.
 {ref}`Week 2 <week2>` explains what the light of a planet tells us.
 
@@ -426,7 +429,7 @@ A **direct image** shows the planet itself, which today works mostly for young, 
 :width: 100%
 :align: center
 
-Five methods to find a planet, and the main quantity that each one measures. Course-original figure ({script}`week1/all_methods`).
+Five methods to find a planet, and the main quantity that each one measures. For the direct image, a mask in the camera covers the star. Course-original figure ({script}`week1/all_methods`).
 ```
 
 ## A brief history: from false alarms to thousands of planets
@@ -445,7 +448,7 @@ Claims, doubts and accepted discoveries in the history of exoplanets. The refere
 The best known false alarm is **Barnard's star**, one of the nearest stars.
 {cite:t}`vandeKamp1963` reported that a small regular motion of this star on the sky showed a planet, and a later analysis repeated the claim.
 {cite:t}`Gatewood1973` measured the star again with two other telescopes.
-The claimed motion had an amplitude of 0.028 seconds of arc in the analysis of 1969, but they found $0.004 \pm 0.003$, which is consistent with no motion at all.
+The claimed motion had an amplitude of 0.028 seconds of arc in the analysis of 1969, but Gatewood and Eichhorn found $0.004 \pm 0.003$, which is consistent with no motion at all.
 They could only speculate about the cause, for example small changes of the first telescope over the years.
 Today four small planets with orbits of a few days are known at Barnard's star, the first since 2024 and the others since 2025 {cite:p}`Christiansen2025`, but they have nothing to do with the old claim.
 
@@ -465,7 +468,7 @@ An early hint of a planet. Velocity of gamma Cephei against time, after the auth
 
 {cite:t}`Hatzes2003` added more years, and with 21 years of data the signal was still there with a period of 906 days, or 2.5 years, while the activity of the star did not follow this period ({numref}`fig:w1-hatzes-gamma-cephei`).
 The planet has at least 1.7 Jupiter masses, and it had been in the data all the time.
-Barnard's star and gamma Cephei are thus two sides of the same problem: one planet was claimed too early, and the other was real but could not be proven.
+Barnard's star and gamma Cephei are thus two sides of the same problem: one claimed planet did not exist, and the other was real but could not be proven at first.
 In both cases only independent data gave the answer.
 
 <!-- Hatzes et al. 2003, residual velocities with the orbital solution -->
@@ -474,12 +477,13 @@ In both cases only independent data gave the answer.
 :width: 80%
 :align: center
 
-The same star with 21 years of data. Velocity of gamma Cephei against time, without the motion caused by the second star. The curve is the planet with a period of 906 days and an amplitude of 27.5 m/s. Reproduced from {cite:t}`Hatzes2003`.
+The same star with 21 years of data. Velocity of gamma Cephei against time, without the motion caused by the second star. The curve is the planet with a period of 906 days and an amplitude of 27.5 m/s. The lower axis counts days and the upper axis shows the year. The colours are four data sets from two observatories. Reproduced from {cite:t}`Hatzes2003`.
 ```
 
 The first planets that the community accepted do not even orbit a normal star.
 {cite:t}`Wolszczan1992` found them around a **pulsar**, the rotating remnant of a star that exploded, which sends radio pulses with the precision of a clock.
 Two planets with at least 3.4 and 2.8 Earth masses move the pulsar forward and back, so the pulses arrive a little early and a little late ({numref}`fig:w1-wolszczan-periods`).
+Later data gave true masses of 4.3 and 3.9 Earth masses {cite:p}`Christiansen2025`.
 Their orbits take 66.6 and 98.2 days and are almost circles.
 
 <!-- Fig. 3 of Wolszczan and Frail 1992 -->
@@ -507,7 +511,7 @@ Velocity of the star 51 Pegasi against the phase of the orbit: all measurements 
 
 Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`.
 The proof came in September 1999.
-The radial velocities of the star HD 209458 predicted when its planet could pass in front of it, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
+Radial velocities had revealed a planet at the star HD 209458 and predicted when it could pass in front of the star, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
 {cite:t}`Henry2000` independently observed a part of a transit of the same planet.
 The planet had 0.63 Jupiter masses and 1.27 Jupiter radii in this study, and thus a density of only about 0.4 g/cm³.
 No rock and no ice is so light, so the planet has to be a gas giant.
@@ -528,13 +532,32 @@ Its first five planets had periods of 3 to 5 days, and thousands followed.
 Since 2018 the space telescope TESS has searched for transits over almost the whole sky, at stars that are 10 to 100 times brighter than those of Kepler {cite:p}`Ricker2015`.
 Other telescopes can therefore study its planets in detail.
 
+Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
+On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates {cite:p}`GaiaCollaboration2026`.
+{numref}`fig:w1-gaia-candidates` shows 2,110 of them that are probably planets.
+Almost all of these are giant planets at 1 to 4 au from their star, a region where only about 400 such planets were known before.
+However, they are candidates: a pair of two similar stars can imitate the small motion, and each planet requires a second proof.
+
+```{figure} ../figures/week1/gaia_candidates.avif
+:name: fig:w1-gaia-candidates
+:width: 85%
+:align: center
+
+Mass and distance from the star of the confirmed planets (grey) and of the candidates of Gaia that are planets with a probability above 50 percent (gold). For the candidates, the figure shows the lower limit of the mass and leaves out all bodies with a limit above 13 Jupiter masses, which causes the sharp upper edge. Black points: planets of the solar system. Data: {cite:t}`GaiaCollaboration2026` and {cite:t}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/gaia_candidates`).
+```
+
+Two more space telescopes will extend the search.
+[Roman](https://science.nasa.gov/mission/roman-space-telescope/exoplanets/), which was launched on 30 August 2026, will look for cold planets with microlensing.
+[PLATO](https://www.esa.int/missions/about-us/directorates/science/plato), with a launch planned for April 2027, will look for transits of small planets at bright stars like the Sun {cite:p}`Rauer2025`.
+
 ## The planets that we know
 
 ### The period-radius diagram
 
 {numref}`fig:w1-period-radius` is the most used diagram of the field, and we need it in almost every week.
-It shows four groups: hot Jupiters, cold giants, sub-Neptunes and super-Earths.
-Hot Jupiters are in the upper left corner, and cold giants are in the upper right, where only few are known because one orbit takes a long time: 12 years for Jupiter and 165 years for Neptune.
+Four groups are important in this course: hot Jupiters, cold giants, sub-Neptunes and super-Earths.
+Hot Jupiters are in the upper left corner, and cold giants are in the upper right.
+Only few cold giants appear here, because a planet on a wide orbit rarely transits and its radius then stays unknown, but other methods have found hundreds of them ({numref}`fig:w1-survey-limits`).
 The lower part belongs to the small planets.
 **Sub-Neptunes** have radii between about 1.75 and 3.5 Earth radii {cite:p}`Fulton2017`, and in this course **super-Earths** have radii between about 1.25 and 1.75 Earth radii.
 Two of three planets with a measured radius have a size between that of Earth and that of Neptune, and the solar system has no such planet.
@@ -545,12 +568,12 @@ This count alone does not show that such planets are common, because it also dep
 :width: 85%
 :align: center
 
-Radius of the known planets against their orbital period, with the names of the size classes on the right, for the same planets as in {numref}`fig:w1-earth-among-thousands`. The orange points are the planets of the solar system. The limits between the classes are a convention: 1.75 and 3.5 Earth radii follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius, and other authors use slightly different ones. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
+Radius of the known planets against their orbital period, with the names of the size classes on the right, for the same planets as in {numref}`fig:w1-earth-among-thousands`. The orange points are the planets of the solar system. Neptune size means 3.5 to 8 Earth radii, and the lowest class is below 1.25 Earth radii. The limits between the classes are a convention: 1.75 and 3.5 Earth radii follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius, and other authors use slightly different ones. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
 ```
 
 The names of the classes describe a size and nothing else.
 A super-Earth is not a better Earth, and for almost all of them we do not know whether they have land, water or air.
-The upper limit for a planet is also a matter of definition.
+The largest mass of a planet is also a matter of definition.
 
 ```{admonition} When is a body a planet?
 :class: note
@@ -576,7 +599,7 @@ Radius against mass for planets with good data (errors below 25 percent for the 
 
 {cite:t}`Mueller2024` studied 688 planets and found three groups without any model of the inside ({numref}`fig:w1-mueller-groups`).
 Below about 4.4 Earth masses the radius grows slowly with the mass, between 4.4 and about 127 Earth masses it grows quickly, and above 127 Earth masses it hardly changes, because the gravity of a gas giant compresses the added gas.
-The density also changes its behaviour at a radius of $1.64 \pm 0.05$ Earth radii: it increases with the radius for smaller planets, where gravity compresses similar material, and it decreases for larger ones.
+The density also changes its behaviour at a radius of $1.64 \pm 0.05$ Earth radii: it increases with the radius for smaller planets, where gravity compresses similar material, and it decreases for larger ones up to about 7 Earth radii.
 This suggests that larger planets contain more light material, but it does not prove the composition of a single planet: a planet between the curves of rock and water can contain much water, or rock with a little hydrogen.
 {ref}`Week 6 <week6>` returns to this problem.
 
@@ -586,7 +609,7 @@ This suggests that larger planets contain more light material, but it does not p
 :width: 75%
 :align: center
 
-Radius against mass in units of Earth for 688 planets. The dashed lines mark the masses at which the slope of the fit changes. Reproduced from {cite:t}`Mueller2024`.
+Radius against mass in units of Earth for 688 planets. The black line is the fit, and the dashed lines mark the masses at which its slope changes. Reproduced from {cite:t}`Mueller2024`.
 ```
 
 ### Small stars are a short way to small planets
@@ -605,7 +628,7 @@ Earth in front of the Sun and in front of a star with 0.12 solar radii. Left: th
 ```
 
 The best known example is **TRAPPIST-1** {cite:p}`Gillon2017`, a small star with seven planets that all pass in front of it and have radii between 0.76 and 1.13 Earth radii ({numref}`fig:w1-gillon-trappist`).
-The whole system would fit inside the orbit of Mercury, and its size is closer to that of Jupiter with its moons ({numref}`fig:w1-compact-systems`).
+The whole system would fit inside the orbit of Mercury, and in size it resembles Jupiter with its moons more than the solar system ({numref}`fig:w1-compact-systems`).
 
 <!-- Fig. 1 of Gillon et al. 2017 -->
 ```{figure} ../figures/week1/gillon_2017_trappist.avif
@@ -613,7 +636,7 @@ The whole system would fit inside the orbit of Mercury, and its size is closer t
 :width: 80%
 :align: center
 
-The seven planets of TRAPPIST-1. Panels a and b: brightness of the star during the observations. Panel c: the transits of the planets b to h. Panel d: the orbits. Reproduced from {cite:t}`Gillon2017`.
+The seven planets of TRAPPIST-1. Panels a and b: brightness of the star during the observations. The coloured diamonds mark the transits. Panel c: the transits of the planets b to h. Panel d: the orbits. The grey ring shows where the authors estimate that liquid water could exist. Reproduced from {cite:t}`Gillon2017`.
 ```
 
 ```{figure} ../figures/week1/compact_systems.avif
@@ -626,7 +649,7 @@ Distances in three systems: the large moons of Jupiter, the planets of TRAPPIST-
 
 The star that is nearest to the Sun is also an M dwarf.
 {cite:t}`AngladaEscude2016` found a planet at **Proxima Centauri** with a period of 11.2 days, which changes the velocity of the star by only 1.4 m/s ({numref}`fig:w1-anglada-proxima`).
-This gave a minimum mass of 1.3 Earth masses, and newer data give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
+This amplitude corresponds to a minimum mass of 1.3 Earth masses, and newer data give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
 No transit is known, and the radius of the planet is therefore unknown.
 
 <!-- Fig. 2 of Anglada-Escude et al. 2016 -->
@@ -639,7 +662,8 @@ Velocity of Proxima Centauri against the phase of the orbit of 11.2 days, with d
 ```
 
 Planets of small stars differ from Earth in one more way.
-A planet that is so close to its star is deformed by the gravity of the star, and for an orbit that is almost a circle theory predicts that these tides change its rotation until it rotates once per orbit.
+A planet that is so close to its star is deformed by the gravity of the star.
+These deformations are called tides, and for an orbit that is almost a circle theory predicts that they change the rotation of the planet until it rotates once per orbit.
 This is called **locked rotation** or tidal locking.
 The planet then always shows the same side to the star, as the Moon does to Earth, so one side has permanent day and the other permanent night ({numref}`fig:w1-locked-rotation`).
 For most planets on such close orbits this is expected and not measured.
@@ -677,7 +701,7 @@ The Kepler team therefore put artificial transits into the data and counted how 
 They also turned the real data upside down or changed their order, so that no real transit remained, and counted how often the software still reported a planet {cite:p}`Thompson2018`.
 The final catalogue has 4,034 candidates, and for most of them the result of these tests is good ({numref}`fig:w1-thompson-tests`).
 At periods of 200 to 500 days, where a planet like Earth would be, the results are much worse.
-For weak signals at stars like the Sun, 76.7 percent of the artificial transits pass the test, but only 50.5 percent of the candidates are real signals and not noise.
+For weak signals at stars like the Sun, 76.7 percent of the artificial transits that the search had found also pass the automatic test, but only 50.5 percent of the candidates are real signals and not noise.
 The figure shows all stars, for which these two values are 73.5 and 37 percent.
 
 <!-- Fig. 8 of Thompson et al. 2018 -->
@@ -686,7 +710,7 @@ The figure shows all stars, for which these two values are 73.5 and 37 percent.
 :width: 100%
 :align: center
 
-Tests of the last Kepler catalogue, for all stars. Each panel shows the orbital period against the strength of the signal. Left: percentage of artificial transits that pass the automatic test. Middle: percentage of the false alarms, made from inverted or scrambled data, that the test removes. Right: percentage of the candidates that are not noise. Reproduced from {cite:t}`Thompson2018`.
+Tests of the last Kepler catalogue, for all stars. Each panel shows the orbital period against the strength of the signal (MES). Left: percentage of the artificial transits found by the search that also pass the automatic test. Middle: percentage of the false alarms, made from inverted or scrambled data, that the test removes. Right: percentage of the candidates that are not noise. The lower number in each box counts the tested signals (left and middle) or the candidates (right). Reproduced from {cite:t}`Thompson2018`.
 ```
 
 ## How to read a paper in this field
@@ -706,10 +730,10 @@ Read the conclusion only after you have answered the first three.
 Four questions to ask of each paper, here for the abstract of {cite:t}`Charbonneau2000`. Course-original figure with the abstract of the paper ({script}`week1/paper_questions`).
 ```
 
-The most frequent answer to the second question is the star.
+What a paper assumes is most often a property of the star.
 A transit gives only the ratio of two radii, so an error of 5 percent in the radius of the star is an error of 5 percent in the radius of the planet.
 A velocity curve also gives a minimum mass only when the mass of the star is known.
-A second warning concerns numbers that are not detections.
+Some published numbers do not come from a detection.
 An upper limit says what the data exclude, and an extrapolated value says what a model expects where no data exist.
 {numref}`fig:w1-fernandes-eta` shows how much this matters, because the published numbers of Earth-like planets per Sun-like star range from about 0.02 to about 1.
 Almost all of these studies use data of Kepler, but they use different catalogues, different values for the stars and different definitions of "Earth-like", and they extrapolate in different ways.
@@ -721,7 +745,7 @@ One planet more or less in the sample can change the result by a factor of 2 or 
 :width: 100%
 :align: center
 
-Published numbers of Earth-like planets per star. Each row is one study, and its definition of an Earth-like planet is on the right. The axis is logarithmic. Some studies give more than one value. Reproduced from {cite:t}`Fernandes2025`.
+Published numbers of Earth-like planets per star. Each row is one study, and its definition of an Earth-like planet is on the right. The axis is logarithmic, and the horizontal bars show the errors. In the definitions, $P$ is the orbital period, $R$ the radius and $S$ the received light compared with Earth. One study gives two values. Reproduced from {cite:t}`Fernandes2025`.
 ```
 
 In the first lecture you also choose the paper of your {doc}`talk <../talks>`, and the four questions work for it as well.
@@ -754,7 +778,7 @@ In the first lecture you also choose the paper of your {doc}`talk <../talks>`, a
 
 ```{admonition} Links to the other weeks
 :class: seealso
-- {ref}`Week 2 <week2>` uses the transit, the radius of the star and the albedo to explain the signal of an atmosphere. The spots of the star return there.
+- {ref}`Week 2 <week2>` uses the transit and the radius of the star to explain the signal of an atmosphere. The spots of the star return there.
 - {ref}`Week 3 <week3>` turns the number of detected planets into the number of existing planets, and explains hot Jupiters.
 - {ref}`Week 4 <week4>` asks which hot Jupiters and sub-Neptunes lose their gas.
 - {ref}`Week 5 <week5>` explains the gap between the equilibrium temperature and the temperature of the surface.
