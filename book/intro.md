@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "MSc course Exoplanets (WMAS026-05) at the Kapteyn Astronomical Institute, University of Groningen, 2027. Lectures, slides, figures and references on one question, how unique is Earth?"
+---
+
 (intro)=
 
 # Exoplanets
@@ -12,6 +18,7 @@
 Thousands of planets around other stars are known today.
 In this course we use the current literature to find out what they tell us about planets in general, and about how unusual our own planet is.
 Each week has one topic, with a lecture, a tutorial, and a group discussion, and from week 2 also with student talks.
+You do not need earlier courses on exoplanets, because week 1 starts from the beginning.
 
 ## Weeks
 
@@ -98,6 +105,14 @@ Week 8 · 30 Mar
 **Habitability and biosignatures**
 ::::
 :::::
+
+## How to use the week pages
+
+Each page has the full text of the lecture with its figures and references, and a link to the slides.
+It starts with the learning goals.
+Near the end, a table says for the main claims what was measured, what was assumed, and how sure we are.
+After it you find common mistakes, open questions with papers to start from, and links to the other weeks.
+The {doc}`glossary <glossary>` explains the technical words of all weeks.
 
 ## Assignments
 

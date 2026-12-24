@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "How to find, read and answer a paper from the exoplanet literature, with the three first papers of the course."
+---
+
 (response_papers)=
 
 # Response papers
@@ -20,6 +26,16 @@ You choose one of three papers about the first discoveries of exoplanets, and yo
 | Charbonneau et al. (2000), [Detection of Planetary Transits Across a Sun-like Star](https://doi.org/10.1086/312457) | *The Astrophysical Journal* 529, L45 |
 
 From week 2 on, you search for your own paper.
+
+## Find a paper
+
+- **Start from the week page.** The section *Open questions* names papers for each question, and the reference list links to them.
+- **Search in [NASA ADS](https://ui.adsabs.harvard.edu/).** It covers the literature of astronomy and planetary science. You can search for words in the abstract, for authors, and for years.
+- **Follow the citations.** For each paper, ADS lists the older papers that it cites and the newer papers that cite it. The newer ones show whether a result was confirmed or disputed.
+- **Read it for free.** Most papers in astronomy have a free version on [arXiv](https://arxiv.org/), and ADS links to it. From the university network you can also open many journals.
+
+A *primary source* reports its own observations, experiments, or calculations.
+A *secondary source*, for example a review, summarises the work of others.
 
 ## What you write
 

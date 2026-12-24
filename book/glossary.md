@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "Short explanations of the technical words of the MSc course Exoplanets, with links to the weeks that introduce them."
+---
+
 # Words of the course
 
 Each entry explains a word in one or two sentences and links to the week that introduces it.

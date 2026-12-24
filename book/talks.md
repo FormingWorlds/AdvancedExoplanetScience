@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "How the student talks of the MSc course Exoplanets work, and the papers of each week."
+---
+
 (talks)=
 
 # Student talks

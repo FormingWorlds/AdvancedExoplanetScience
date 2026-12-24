@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "Dates, times and room of the lectures, tutorials, discussions and exams of the MSc course Exoplanets in 2027."
+---
+
 (schedule)=
 
 # Schedule
