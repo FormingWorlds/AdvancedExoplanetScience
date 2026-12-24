@@ -36,7 +36,7 @@ def make():
     ax.text(
         -0.2,
         1.6,
-        'Venus today:\ndry, and much\ndeuterium\n(measured)',
+        'Venus today:\ndry, with a high\nratio of deuterium\nto hydrogen\n(measured)',
         color=RED,
         va='center',
         clip_on=False,
