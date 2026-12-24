@@ -46,8 +46,8 @@ def make():
     place = {
         "Mercury": (-5, 0, "right"),
         "Moon": (-5, 0, "right"),
-        "Mars": (5, -3, "left"),
-        "Venus": (0, 0, None),
+        "Mars": (4, -5, "left"),
+        "Venus": (-1, -9.5, "right"),
         "Earth": (6, -4, "left"),
         "Titan": (5, 0, "left"),
         "Jupiter": (0, 8, "center"),
@@ -59,9 +59,6 @@ def make():
         ax.plot(
             x, y, "o", ms=4, mec=INK, mfc=INK if air else "white", mew=0.8, zorder=4
         )
-        if ha is None:
-            continue
-        n = "Venus, Earth" if n == "Earth" else n
         ax.annotate(
             n,
             (x, y),

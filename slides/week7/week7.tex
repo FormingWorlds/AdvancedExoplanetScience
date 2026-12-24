@@ -31,9 +31,10 @@
   \[ \delta_{\rm ecl} = \left(\frac{R_{\rm p}}{R_\star}\right)^{2} \frac{B_\lambda(T_{\rm day})}{B_\lambda(T_\star)} \]
 
   \vspace{10pt}
-  {\fwllight\fwlsize{44}\fwlhl{Known}: the radii from the transit, and the star.\par\vspace{8pt}
+  {\fwllight\fwlsize{44}\fwlhl{Known}: the ratio of the radii, and the star ($T_\star$).\par\vspace{8pt}
   \fwlhl{Measured}: the depth, in parts per million.\par\vspace{8pt}
-  \fwlhl{Result}: a brightness temperature.\par}
+  \fwlhl{Result}: the temperature of the day side, $T_{\rm day}$.\par\vspace{8pt}
+  $B_\lambda$ is the brightness of a black body.\par}
   \slideref{Cowan2011}
 \end{frame}
 
@@ -41,12 +42,14 @@
 \wideframe{Air carries heat to the \fwlhl{night side}}
   {three_planets}{The more air, the flatter the curve}
 
-% say: The factor f holds the heat transport: two thirds without air, because each place emits what it absorbs and the hottest region faces us, and one quarter with thick air. For LHS 3844 b this gives 1030 and 806 K with an albedo of 0, and the measurement is 1040 K (Koll et al. 2019; Kreidberg et al. 2019).
+% say: The factor f holds the heat transport: two thirds without air, because each place emits what it absorbs and the hottest region faces us, and one quarter with thick air. For LHS 3844 b this gives 1030 and 806 K with an albedo of 0, and the measurement is 1040 K. Say in words: a is the distance to the star and A the reflected part of the light (Koll et al. 2019; Kreidberg et al. 2019).
 \begin{frame}{Two \fwlhl{limits} for the day side}
   \vspace{2pt}
   \[ T_{\rm day} = T_\star\,\sqrt{\frac{R_\star}{a}}\;\left[f\,(1-A_{\rm B})\right]^{1/4} \]
 
-  \vspace{8pt}
+  \vspace{2pt}
+  {\fwllight\fwlsize{38}$a$: distance to the star. $A_{\rm B}$: albedo. $f$: heat transport.\par}
+  \vspace{4pt}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.42\textwidth}p{0.2\textwidth}p{0.28\textwidth}@{}}
     Albedo $A_{\rm B} = 0$ & & LHS 3844 b\\
@@ -60,16 +63,17 @@
 % say: Two planets lie on or near the line of a dark rock, TRAPPIST-1 c lies between the lines, and the two hottest planets lie below both lines, 55 Cancri e only by about twice its error. The points come from different wavelengths (sources in the caption of the chapter).
 \figureframe{Bare rock fits some planets, but \fwlhl{not all}}
   {Solid line: dark rock without air.\\[8pt]
-   Dashed line: heat spread evenly.\slideref{Gillon2026}\slideref{Hu2024}\slideref{Teske2025}}
+   Dashed line: heat spread evenly.\\[8pt]
+   Orange: probably no thick air. Green: unclear. Blue: evidence for air.\slideref{Kreidberg2019}\slideref{Gillon2026}\slideref{Hu2024}\slideref{Teske2025}}
   {day_side_temperature}
 
 % say: Possible answers: air that carries heat, a bright surface or clouds that reflect light, and a gas that absorbs at this wavelength (Koll et al. 2019).
 \questionframe[Talk with your neighbour for one minute.]{The day side is colder than a dark rock. What can be the \fwlhl{reason}?}
 
-% say: One eclipse depth is often not enough, because surfaces and atmospheres can look the same. Light from the night side is the better proof (Hammond et al. 2025, with simulations).
-\statementframe{A bright rock can imitate air. But solid rock cannot carry heat to the night side, so \fwlhl{light from there} is evidence for air.\slideref{Hammond2025}}
+% say: One eclipse depth is often not enough, because surfaces and atmospheres can look the same. Light from the night side is the better proof, as long as heat from the interior, for example from tides, is small (Hammond et al. 2025, with simulations).
+\statementframe{A bright rock can imitate air. But solid rock cannot carry heat to the night side, so \fwlhl{light from there} is evidence for air, unless the interior heats it.\slideref{Hammond2025}}
 
-% say: The day side is as hot as a dark rock, the night side is not detected, and the peak is not shifted. Spitzer watched this planet for 100 hours (Kreidberg et al. 2019).
+% say: The day side is as hot as a dark rock, the night side is not detected, and the peak is not shifted. The steep drops of the red line are the transit, and the colour of the night side in the map is not measured. Spitzer watched this planet for 100 hours (Kreidberg et al. 2019).
 \wideframe{LHS 3844 b looks like a \fwlhl{bare rock}}
   {kreidberg_2019_curve}{Hot day side, dark night side, and no shift of the peak\slideref{Kreidberg2019}}
 
@@ -89,11 +93,11 @@
    Planet c: 369 K, reflective rock or thin air?\slideref{Gillon2026}\slideref{Zieba2023}}
   {gillon_2026_curve}
 
-% say: Dark lava without air would have 2511 K, but JWST measured 1796 K. The spectrum lies near models with carbon dioxide or carbon monoxide; only the points above 6 micrometres show the absolute depth (Hu et al. 2024).
+% say: Dark lava without heat transport would have 2511 K, but JWST measured 1796 K, and currents in the lava are too slow to carry the heat away. The spectrum lies near models with carbon dioxide or carbon monoxide, and the 2 grey points of Spitzer at 4.5 micrometres differ strongly (Hu et al. 2024).
 \figureframe{55 Cancri e is too \fwlhl{cold} for bare lava}
-  {Red: dark lava, no heat transport, 2511 K.\\[8pt]
-   Other colours: air with carbon or nitrogen gases.\\[8pt]
-   Black: data, 1796 K. At 4 to 5 µm only the shape counts.\slideref{Hu2024}}
+  {Red: lava with rock vapour. Other colours: air with carbon or nitrogen gases.\\[8pt]
+   Dashed: black bodies.\\[8pt]
+   Black: JWST, 1796 K (4 to 5 µm: only shape). Grey: older Spitzer data.\slideref{Hu2024}}
   {hu_2024_spectrum_plot}
 
 % say: Four of the five visits lie within one week, and the depth goes from no detection to 119 parts per million. The first value depends on the analysis. Gas from the magma ocean or a ring of dust can be the cause (Patel et al. 2024).
@@ -123,7 +127,7 @@
 
 % ---------------------------------------------------------------- Phase curves, 15 min
 % say: An eclipse shows one side. A phase curve follows the planet during a whole orbit, so it scans all longitudes.
-\sectionframe{What do phase curves measure?}{One orbit scans the whole planet}
+\sectionframe{What do phase curves measure?}{One orbit scans all longitudes}
 
 % say: Read three things: the depth of the eclipse is the day side, the light near the transit is the night side, and the time of the peak is the place of the hot spot. An early peak means a hot spot in the east.
 \figureframe{Three numbers from one \fwlhl{curve}}
@@ -137,23 +141,23 @@
 
 % say: The faintest visible side has 973 K and the brightest 1212 K. The peak comes 16 degrees before the eclipse, so the hottest region lies in the east (Knutson et al. 2007).
 \wideframe{HD 189733 b is hottest in the \fwlhl{east}}
-  {knutson_2007_map}{973 K on the faintest side, 1212 K on the brightest side\slideref{Knutson2007}}
+  {knutson_2007_map}{East is to the right. Faintest side 973 K, brightest side 1212 K\slideref{Knutson2007}}
 
 % say: The answer is west of the point below the star. After the eclipse we see the day side together with the morning side, which is the western one.
 \questionframe[Talk with your neighbour for one minute.]{The peak comes \fwlhl{after} the eclipse. Where is the hot spot?}
 
-% say: Hot planets lose their heat fast, and this damps the waves that would carry heat to the night side. In models the contrast falls again above about 2300 K, because hydrogen splits and joins again, but WASP-12 b in the figure does not show this. The old limit for WASP-43 b is 0.54, and JWST now gives 0.43 (Komacek and Showman 2016; Showman et al. 2020).
+% say: Hot planets lose their heat fast, and this damps the waves that would carry heat to the night side. In models the contrast falls again above about 2300 K, because hydrogen splits and joins again, but WASP-12 b in the figure does not show this. The old 1 sigma limit for WASP-43 b is 0.54, and JWST now gives 0.43 at other wavelengths (Komacek and Showman 2016; Showman et al. 2020).
 \figureframe{Hotter planets tend to have more \fwlhl{contrast}}
   {0: the same temperature everywhere.\\[8pt]
    1: a night side without light.\\[8pt]
-   Two of nine are lower limits. In models it falls again above 2300 K.\slideref{Komacek2016}\slideref{Showman2020}}
+   Two of nine are lower limits. In models the contrast falls again above 2300 K.\slideref{Komacek2016}\slideref{Showman2020}}
   {komacek_2016_contrast}
 
 % say: The day side has 553 K and the night side 437 K. This is so little heat that the planet must reflect about half of its starlight (Kempton et al. 2023).
 \figureframe{GJ 1214 b reflects about \fwlhl{half} its light}
   {A sub-Neptune.\\[8pt]
    Day side 553 K, night side 437 K.\\[8pt]
-   Albedo 0.51 ± 0.06 (perhaps ± 0.12).\slideref{Kempton2023}}
+   Albedo 0.51 ± 0.06 (perhaps ±~0.12).\slideref{Kempton2023}}
   {kempton_2023_curve}
 
 % say: A general circulation model calculates temperature and wind on a grid in three dimensions. Clear models are too bright; reflective haze with many heavy elements comes closest, but no model fits everywhere (Kempton et al. 2023).
@@ -182,7 +186,7 @@
 
 % say: JWST measured a spectrum during a full orbit. The day side has 1524 K, the night side 863 K, and the peak lies 7 degrees east (Bell et al. 2024).
 \wideframe{WASP-43 b: 1524 K by day, \fwlhl{863 K} by night}
-  {bell_2024_curve}{\slideref{Bell2024}}
+  {bell_2024_curve}{BB: a black body chosen by eye, so 875 K and not 863 K\slideref{Bell2024}}
 
 % say: Models without clouds are too bright on the night side. Clouds help, but no model fits all data, and the spectrum does not show the clouds themselves (Bell et al. 2024).
 \figureframe{Do clouds hide the \fwlhl{warm} night side?}
@@ -210,7 +214,7 @@
   \begin{tabular}{@{}p{0.7\textwidth}p{0.2\textwidth}@{}}
     LHS 3844 b has no thick atmosphere & \fwlhl{high}\\
     TRAPPIST-1 b and c: no thick air with a strong greenhouse effect & \fwlhl{medium}\\
-    55 Cancri e has an atmosphere (type of gas: low) & \fwlhl{medium}\\
+    55 Cancri e has an atmosphere (which gas is uncertain) & \fwlhl{medium}\\
     WASP-43 b has clouds on its night side & \fwlhl{medium}\\
   \end{tabular}
 \end{frame}

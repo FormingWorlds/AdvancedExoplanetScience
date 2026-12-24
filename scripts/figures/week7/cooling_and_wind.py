@@ -24,7 +24,7 @@ def make():
         lon, t = ring(x)
         # Longitude counts from the point below the star to the east, against the clock
         angle = np.pi + np.append(lon, 2 * np.pi)
-        r = np.linspace(0, 1, 40)
+        r = np.linspace(0.62, 1, 40)  # only a ring, because it shows the equator
         a, rr = np.meshgrid(angle, r)
         c = np.tile(np.append(t, t[0]), (40, 1))
         im = ax.pcolormesh(
@@ -36,7 +36,10 @@ def make():
             vmax=1,
             shading="gouraud",
         )
-        ax.add_patch(plt.Circle((0, 0), 1, fc="none", ec=GREY, lw=0.5))
+        for edge in (0.62, 1):
+            ax.add_patch(plt.Circle((0, 0), edge, fc="none", ec=GREY, lw=0.5))
+        ax.plot(0, 0, "o", ms=2.5, color=INK)
+        ax.text(0, -0.24, "pole", ha="center", va="center")
         for y in (-0.5, 0, 0.5):
             arrow(ax, (-1.98, y), (-1.3, y), "#BC8D03")
         # Wind to the east

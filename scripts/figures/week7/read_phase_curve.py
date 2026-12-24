@@ -38,7 +38,7 @@ def make():
     night = mean + half * np.cos(2 * np.pi * (1 - peak))
     both((1, 0.01), (1, night - 0.015), INK)
     ax.text(0.98, 0.13, "night side", ha="right", va="center")
-    ax.plot([0, 0.42], [low, low], color=GREY, lw=0.6)
+    ax.plot([0, peak + 0.53], [low, low], color=GREY, lw=0.6)
     both((0.2, low + 0.01), (0.2, top - 0.01), "#4E2585")
     ax.plot([0.17, peak], [top, top], color=GREY, lw=0.6)
     ax.text(0.18, 0.79, "amplitude", color="#4E2585", ha="right", va="center")
