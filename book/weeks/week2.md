@@ -299,7 +299,7 @@ The remaining explanation is a layer of clouds or haze high in the atmosphere.
 Transmission spectrum of GJ 1214 b from Hubble (black points). The vertical axis is the transit depth relative to its mean, in parts per million. The coloured curves are cloud-free atmospheres of pure methane, water and carbon dioxide. The points follow none of them. Reproduced from {cite:t}`Kreidberg2014`.
 ```
 
-### The spots of the star imitate a planet
+### The spots of the star imitate an atmosphere
 
 The transit depth compares the light behind the planet with the light of the full star, and we usually assume that both have the same colour.
 Spots break this assumption.
