@@ -7,7 +7,7 @@ from scripts.figures.common import BLUE, GREY, ORANGE, TEAL, arrow, np, plt, sav
 PANELS = [
     ('Forms close to the star', 'small planets close\nto the giant', TEAL),
     ('Moves through the disk', 'a neighbour with a simple\nperiod ratio, such as 2 : 1', BLUE),
-    ('Arrives on a long orbit', 'giants on orbits that are\nstill a little eccentric', ORANGE),
+    ('Arrives on a long orbit', 'close giants on orbits that\nare still eccentric', ORANGE),
 ]
 
 

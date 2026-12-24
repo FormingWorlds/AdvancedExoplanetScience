@@ -1,0 +1,163 @@
+% !TeX program = lualatex
+% Week 3, 45 minutes. The parts follow the chapter book/weeks/week3.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\addbibresource{references.bib}
+
+\title{Planet formation\\and demographics}
+\author{Tim Lichtenberg}
+\date{Exoplanets, week 3\\23 February 2027}
+
+\begin{document}
+
+\titleframe
+
+\questionframe[The question of this week]{How do planets form, and how \fwlhl{common} are they?}
+
+% ---------------------------------------------------------------- Disks, 7 min
+\sectionframe{Disks around young stars}{Where planets are born}
+
+\wideframe{Planets grow while the disk \fwlhl{disappears}}
+  {time_line}{A scheme: only the dashed lines come from data\slideref{Haisch2001}}
+
+\figureframe{Disks live for a few \fwlhl{million years}}
+  {Six star clusters, sorted by age.\\[8pt]
+   The infrared light shows warm dust near the star, not the gas.\slideref{Haisch2001}}
+  {disk_lifetime}
+
+\wideframe{Outside the snow line, water is \fwlhl{ice}}
+  {snow_line}{Each ice adds solid material for planets\slideref{Oberg2011}}
+
+\figureframe{Disks have \fwlhl{rings} and \fwlhl{gaps}}
+  {Radio light from solid grains in 20 disks.\\[8pt]
+   They are large and bright, so they do not represent all disks.\slideref{Andrews2018}}
+  {andrews_2018_gallery}
+
+% ---------------------------------------------------------------- From dust to planets, 16 min
+\sectionframe{From dust to planets}{Thirteen powers of ten in size}
+
+\wideframe{Each step needs another \fwlhl{process}}
+  {growth_ladder}{Gravity does not start the growth: small grains stick by surface forces}
+
+\wideframe{A core can grow in \fwlhl{two ways}}
+  {two_ways}{Far from the star, pebbles are much faster than planetesimals\slideref{Lambrechts2012}}
+
+\figureframe{Gas giants run a \fwlhl{race}}
+  {A core of about 10 Earth masses collects its gas before the disk is gone.\slideref{Ikoma2000}}
+  {gas_race}
+
+\figureframe{This planet was \fwlhl{in time}}
+  {WISPIT 2b: about 5 Jupiter masses in a gap of a disk that is about 5 million years old.\slideref{vanCapelleveen2025}}
+  {vancapelleveen_2025_wispit}
+
+\figureframe{More metal, more \fwlhl{giant planets}}
+  {850 stars. The axis is a logarithm: 0 is the Sun, 0.3 is twice its iron.\slideref{Fischer2005}}
+  {fischer_2005_metals}
+
+\begin{frame}{\fwlhl{Two models} explain the origin of Earth}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.16\textwidth}p{0.37\textwidth}p{0.37\textwidth}@{}}
+    & \fwlhl{Collisions} & \fwlhl{Pebbles}\\
+    Growth & embryos hit each other & pebbles drift inward\\
+    Gas disk & already gone & still there\\
+    Explains & slow growth & Moon similar to Earth\\
+    Difficulty & a Mars that is too heavy & a very fast start\\
+  \end{tabular}
+  \slideref{Chambers2001}\slideref{Johansen2021}
+\end{frame}
+
+\wideframe{Did Earth grow in slow steps, or \fwlhl{fast}?}
+  {earth_growth}{The marks come from the models, the lines between them are a sketch\slideref{Chambers2001}\slideref{Johansen2021}}
+
+\wideframe{Both models make the \fwlhl{Moon} with an impact}
+  {moon_impact}{It explains the spin of Earth and Moon, and the small iron core of the Moon\slideref{Canup2001}}
+
+\wideframe{\fwlhl{Three tests} compare the two models}
+  {two_models}{The groups use different elements and meteorites, so the debate is open\slideref{Morbidelli2025}\slideref{Johansen2021}}
+
+\questionframe[Talk with your neighbour for one minute.]{Which of the three tests would you \fwlhl{improve} first?}
+
+% ---------------------------------------------------------------- Planets move, 5 min
+\sectionframe{Planets move}{Migration and hot Jupiters}
+
+\statementframe{The gas disk pulls on a planet. The place where we see it is not always its \fwlhl{birth place}.}
+
+\wideframe{Three routes lead to a \fwlhl{hot Jupiter}}
+  {hot_jupiter_routes}{No single route explains all of them\slideref{Dawson2018}}
+
+% ---------------------------------------------------------------- Which planets are common, 14 min
+\sectionframe{Which planets are common?}{From detections to planets}
+
+\questionframe[Talk with your neighbour for one minute.]{A survey finds 2 planets at 100 stars. How many \fwlhl{exist}?}
+
+\wideframe{Two found, \fwlhl{fifty} exist}
+  {correction_steps}{An invented survey: each detected planet stands for many others}
+
+\begin{frame}{How do we \fwlhl{count} the planets that we miss?}
+  \vspace{2pt}
+  \[ f = \sum_{j=1}^{n_{\rm det}} \frac{1}{p_j\, n_{\star,j}}, \qquad p_j \simeq \frac{R_\star}{a_j} \]
+  \vspace{2pt}
+
+  Chance of a transit \fwlhl{$p_j$}, stars where we could see the planet \fwlhl{$n_{\star,j}$}\\[8pt]
+  40 planets, 5.1\,\% transit, 8,000 stars: \fwlhl{0.098} per star
+  \slideref{Howard2012}
+\end{frame}
+
+\figureframe{Close to the star, \fwlhl{small} planets win}
+  {Stars like the Sun, periods below 50 days.\\[8pt]
+   The small group is ten times more common than the giants.\slideref{Howard2012}}
+  {size_groups}
+
+\figureframe{A \fwlhl{valley} separates two groups}
+  {Few planets have 1.5 to 2 Earth radii.\\[8pt]
+   Periods below 100 days.\slideref{Fulton2017}}
+  {fulton_2017_valley}
+
+\figureframe{The valley has a \fwlhl{slope}}
+  {It falls with the period. Rocky planets that form late, without gas, would make it rise.\slideref{VanEylen2018}}
+  {valley_slope}
+
+\statementframe{The valley is a \fwlhl{measurement}. The loss of gas is one \fwlhl{explanation}.}
+
+\wideframe{Neighbours have similar \fwlhl{sizes}}
+  {peas_in_a_pod}{Each row is one system of Kepler, and the last row is the inner solar system\slideref{Weiss2018}}
+
+\figureframe{Most stars have no \fwlhl{Jupiter}}
+  {About 14 giant planets per 100 stars between 2 and 8 au.\slideref{Fulton2021}}
+  {jupiter_rate}
+
+% ---------------------------------------------------------------- Open question, 3 min
+\sectionframe{An open question}{Born rocky or born with water?}
+
+\wideframe{The same size hides two \fwlhl{planets}}
+  {same_size}{Mass and radius cannot separate the two\slideref{Izidoro2022}}
+
+\figureframe{\fwlhl{Young} planets can decide}
+  {Hydrogen makes a young planet large.\\[8pt]
+   TESS found 14 young planets. The hydrogen model predicts 15, the water model 3.\slideref{Rogers2025b}}
+  {young_planets}
+
+% ---------------------------------------------------------------- End
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.68\textwidth}p{0.24\textwidth}@{}}
+    Most disks are gone after a few million years & \fwlhl{high}\\
+    Close to the star, small planets are more common & \fwlhl{high}\\
+    The radius valley is real & \fwlhl{high}\\
+    One single cause of the valley & \fwlhl{low to medium}\\
+    Earth finished with giant impacts & \fwlhl{medium}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{Giant planets must grow before the gas is gone.}
+  \point{2}{Two models for Earth, and the rocks do not decide yet.}
+  \point{3}{Count planets only after you correct for the missed ones.}
+\end{frame}
+
+\closingframe[Tutorial: Thursday 25 February, 11:00, room 5419.0257]{Next week: which planets \fwlhl{lose} their gas}
+
+\end{document}
