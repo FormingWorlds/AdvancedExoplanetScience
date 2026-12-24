@@ -1,0 +1,185 @@
+% !TeX program = lualatex
+% Week 5. The parts follow the chapter book/weeks/week5.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\addbibresource{references.bib}
+
+\title{Interior and\\atmospheric evolution}
+\author{Tim Lichtenberg}
+\date{Exoplanets, week 5\\9 March 2027}
+
+\begin{document}
+
+\titleframe
+
+\questionframe[The question of this week]{Why did \fwlhl{Venus} and Earth become so different?}
+
+% ---------------------------------------------------------------- Inside a rocky planet
+\sectionframe{Inside a rocky planet}{Rocky worlds are born hot}
+
+\wideframe{A rocky planet is \fwlhl{iron} and \fwlhl{rock}}
+  {earth_cut}{Here the core is only the iron centre. In weeks 3 and 4 it mostly meant the whole solid body\slideref{Dziewonski1981}}
+
+\figureframe{Impacts can \fwlhl{melt} a whole planet}
+  {The energy is about 13 times larger than what it takes to heat rock by 2000 K and to melt it.\\[8pt]
+   But the planet must keep the heat.}
+  {energy_budget}
+
+\figureframe{Today the \fwlhl{Sun} heats our surface}
+  {The heat from inside Earth is less than 0.1 W/m².\\[8pt]
+   Bare magma loses ten million times more.\slideref{Davies2010}}
+  {heat_then_now}
+
+% ---------------------------------------------------------------- Greenhouse and runaway
+\sectionframe{The greenhouse effect}{What limits the heat loss of a planet?}
+
+\figureframe{With more greenhouse gas, heat leaves \fwlhl{higher up}}
+  {The emission layer has the same temperature in both cases, but with more gas it lies higher.\\[8pt]
+   Therefore, the surface must be warmer.}
+  {emission_height}
+
+\figureframe{Under thick steam, the heat loss has a \fwlhl{limit}}
+  {Up to about 1600 K, a hotter surface does not send more heat to space. This is calculated for steam above solid ground.\slideref{Nakajima1992}\slideref{Goldblatt2013}}
+  {radiation_limit}
+
+\statementframe{If a planet absorbs more sunlight than the limit, its oceans evaporate completely. This is the \fwlhl{runaway greenhouse}.}
+
+\figureframe{Can clouds keep Venus below the \fwlhl{limit}?}
+  {The young Sun had 70\,\% of its brightness today.\\[8pt]
+   Bright clouds would put Venus below the limit. But clouds also lower the limit, and thick steam reflects little light in newer models.\slideref{Marcq2017}}
+  {earth_venus_limit}
+
+% ---------------------------------------------------------------- Magma ocean
+\sectionframe{A molten planet cools}{How fast does it become solid?}
+
+\wideframe{Giant impacts can leave a \fwlhl{magma ocean}}
+  {impact_to_surface}{In the simple picture the mantle becomes solid from below}
+
+\begin{frame}{Cooling time is stored heat divided by heat \fwlhl{loss}}
+  \vspace{2pt}
+  \[ t_{\rm cool} \approx \frac{M_{\rm m}\left(c_p\,\Delta T + L\right)}{4\pi R^2\,F_{\rm net}} \]
+  \vspace{4pt}
+
+  \begin{tabular}{@{}p{0.3\textwidth}p{0.58\textwidth}@{}}
+    No atmosphere & $F_{\rm net} = \sigma T_{\rm s}^4$\\[7pt]
+    \fwlhl{Under steam} & $F_{\rm net} = F_{\rm limit} - F_{\rm abs}$\\
+  \end{tabular}
+
+  \vspace{10pt}
+  {\small $M_{\rm m}$: mass of the mantle. \ $c_p\,\Delta T + L$: heat from each kilogram. \ $R$: radius.\\
+   $T_{\rm s}$: surface temperature. \ $F_{\rm limit}$: radiation limit. \ $F_{\rm abs}$: absorbed sunlight.}
+  \slideref{Hamano2013}
+\end{frame}
+
+\figureframe{Steam makes the cooling \fwlhl{slow}}
+  {If thick steam exists from the start, the same heat leaves 8,000 times more slowly.\\[8pt]
+   Full model of Earth: 4,000 years without and 1.5 million years with an atmosphere (about 2.5 times shorter after a correction).\slideref{Lebrun2013}\slideref{Marcq2017}}
+  {cooling_time}
+
+\figureframe{In a model, rocky planets fall into two \fwlhl{types}}
+  {Numbers at the lines: oceans of water at the start.\\[8pt]
+   Type I, far out: solid within several million years, and wet.\\[8pt]
+   Type II, at 0.7 au with five oceans: molten for about 100 million years, then dry.\slideref{Hamano2013}}
+  {hamano_2013_panel_a}
+
+\wideframe{When does the first \fwlhl{ocean} form?}
+  {first_ocean_times}{Uncertain: a corrected model cools faster, but with darker clouds Venus gets no ocean\slideref{Lebrun2013}\slideref{Marcq2017}}
+
+\statementframe{Relative to hydrogen, Venus has about 100 times more \fwlhl{deuterium} than Earth. This suggests that Venus lost water.\slideref{Donahue1992}}
+
+\questionframe[Talk with your neighbour for one minute.]{Does this prove that Venus had an \fwlhl{ocean}?}
+
+\wideframe{Two \fwlhl{histories} can explain the dry Venus of today}
+  {venus_histories}{Models allow both histories, but they do not calculate the ratio of deuterium to hydrogen\slideref{KrissansenTotton2021}\slideref{Way2016}}
+
+\figureframe{Close to the star, model planets stay \fwlhl{molten}}
+  {Each line is one distance in a grid of models.\\[8pt]
+   Far out, all planets become solid. At 0.74 au, only a small part does, and at three closer distances none.\slideref{Nicholls2024}}
+  {nicholls_2024_distance}
+
+% ---------------------------------------------------------------- Gas in magma
+\sectionframe{Gas in magma}{Where is the water of a molten planet?}
+
+\questionframe[Talk with your neighbour for one minute.]{A molten Earth receives one ocean of water. How much is in the \fwlhl{air}?}
+
+\wideframe{Magma dissolves gas, as \fwlhl{soda} does}
+  {soda_magma}{Gas leaves when the pressure drops, and when most of the liquid has become solid}
+
+\begin{frame}{Water dissolves as the \fwlhl{square root} of pressure}
+  \vspace{4pt}
+  \[ X_{\rm H_2O} = 524\ \text{ppm}\ \sqrt{p_{\rm H_2O}/\text{bar}} \]
+  \vspace{4pt}
+
+  At 100 bar: 0.52\,\% of water by mass.\\[8pt]
+  One ocean in a fully molten Earth: \fwlhl{99.8\,\%} is dissolved.
+  \slideref{Sossi2023}
+\end{frame}
+
+\figureframe{The law comes from the \fwlhl{laboratory}}
+  {Molten mantle rock at 2173 K.\\[8pt]
+   Measured up to 0.027 bar of water vapour. Higher pressures are an extrapolation.\slideref{Sossi2023}}
+  {sossi_2023_solubility}
+
+\wideframe{The water comes out \fwlhl{late}}
+  {ocean_partition}{Simple calculation: one ocean of water while the mantle becomes solid}
+
+\statementframe{With 300 bar of each gas, a molten mantle dissolves more than 95\,\% of the water, but only about \fwlhl{30\,\%} of the carbon dioxide.\slideref{Hirschmann2012}}
+
+\begin{frame}{Does the limit hold above \fwlhl{magma}?}
+  \vspace{14pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.42\textwidth}p{0.48\textwidth}@{}}
+    Steam above solid ground & limit holds\\
+    Mixed gas above solid ground & limit holds\\
+    \fwlhl{Steam above magma} & \fwlhl{no limit in this model}\\
+    \fwlhl{Mixed gas above magma} & \fwlhl{no limit in this model}\\
+  \end{tabular}
+  \slideref{Boer2025}
+\end{frame}
+
+\wideframe{The oxygen in the rock decides which \fwlhl{gas} comes out}
+  {oxygen_gases}{At zero, iron and iron oxide exist together. Each step means ten times more available oxygen\slideref{Sossi2020}}
+
+\wideframe{Mantle iron suggests a first atmosphere rich in \fwlhl{CO}}
+  {sossi_2020_oxygen}{Left: measured. Right: about 100 bar of CO above the magma in the calculation of Sossi et al.\slideref{Sossi2020}}
+
+\wideframe{Carbon gases dominate first, and steam comes \fwlhl{late}}
+  {bower_2022_gases}{From left to right: little, medium and much oxygen. A solid lid can keep the water inside\slideref{Bower2022}}
+
+% ---------------------------------------------------------------- Sub-Neptunes
+\sectionframe{An open question}{Do sub-Neptunes make their own water?}
+
+\wideframe{Hydrogen makes \fwlhl{water} from rock}
+  {hydrogen_makes_water}{Water in an atmosphere does not prove that the planet received ice\slideref{Kite2020}}
+
+\figureframe{The reaction works in the \fwlhl{laboratory}}
+  {A sample from an experiment at 224,000 bar and 4100 K.\\[8pt]
+   Right: hydrogen is concentrated in the melt that became solid last (yellow line in the left images).\\[8pt]
+   How much water a whole planet makes remains open.\slideref{Miozzi2025}}
+  {miozzi_2025_experiment}
+
+\wideframe{In both models, hydrogen \fwlhl{dilutes} the water}
+  {two_models}{The methods differ, and neither paper compares the two for the same planets\slideref{Werlen2025}\slideref{Kimura2026}}
+
+% ---------------------------------------------------------------- End
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.68\textwidth}p{0.24\textwidth}@{}}
+    Magma dissolves much water & \fwlhl{high}\\
+    Venus lost much of its early water & \fwlhl{medium to high}\\
+    \raggedright The distance is the main factor: solid and wet, or molten and dry & \fwlhl{medium}\\
+    \raggedright Magma makes an important part of the water in the atmospheres of sub-Neptunes & \fwlhl{low}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{\raggedright Rocky planets are born hot, and the atmosphere controls how they cool.}
+  \point{2}{\raggedright Magma hides water, and releases it late.}
+  \point{3}{\raggedright The oxygen in the rock decides which gas comes out.}
+\end{frame}
+
+\closingframe[Tutorial: Thursday 11 March, 11:00, room 5419.0257]{Next week: how the \fwlhl{inside} of a planet works}
+
+\end{document}
