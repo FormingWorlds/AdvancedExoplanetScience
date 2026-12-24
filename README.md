@@ -31,7 +31,7 @@ python -m scripts.figures.build week1 --slides              # the same figures a
 python -m scripts.figures.check week1                       # find text that overlaps or leaves the figure
 ```
 
-Figures from papers are images in `book/figures/weekN/`. The caption names the paper, and a comment above the figure gives its number there.
+Figures from papers are images in `book/figures/weekN/`. The caption names the paper, and a comment above the figure gives its number there. Each figure has a line `:alt:` that describes the picture in words for people who use a screen reader.
 
 The slides are LaTeX files, `slides/weekN/weekN.tex`, with the theme in `slides/theme/`. They need LuaLaTeX. The command `latexmk -r ../latexmkrc week1.tex` in `slides/week1/` makes the PDF file. The website offers the copy in `book/_static/slides/`, so replace it after each change.
 

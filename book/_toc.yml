@@ -23,3 +23,4 @@ parts:
   - caption: Reference
     chapters:
       - file: glossary
+      - file: equations

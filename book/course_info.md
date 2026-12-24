@@ -64,7 +64,7 @@ The deadlines and the marking schemes will be published here.
 ## Course materials
 
 The page of each week has the text of the lecture with its figures and references, the slides, the worksheet, and, from week 2, the papers for the student talks.
-The {doc}`glossary <glossary>` explains the technical words.
+The {doc}`glossary <glossary>` explains the technical words, and one page collects all {doc}`equations <equations>`.
 
 The material on this website is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse it if you name the author.
 Figures from papers and other sources keep their own licences.
