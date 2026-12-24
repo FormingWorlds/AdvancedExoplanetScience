@@ -76,7 +76,7 @@ When a news article reports an "Earth-like planet", the first question is theref
 :width: 100%
 :align: center
 
-Four meanings of "like Earth", the method that tests each one, and how far this method is today for a planet of the size of Earth: possible (green), possible for some planets (yellow) or not yet possible (red). Course-original figure ({script}`week1/four_meanings`).
+Four meanings of "like Earth", the method that tests each one, and how far this method is today for a planet of the size of Earth: possible (green), possible for some planets (yellow) or not yet possible (red). Blue is Earth, and orange is the planet that we compare with it. The yellow arrows are light of the star that passes through the air. Course-original figure ({script}`week1/four_meanings`).
 ```
 
 Each week of the course answers one part of the question, from the search for planets to the signs of life, and each week builds on the one before ({numref}`fig:w1-course-path`).
@@ -290,7 +290,7 @@ The best instruments of today reach about 0.3 m/s {cite:p}`Luhn2023`, which is e
 ```
 
 The formula predicts which planets are easy to find: heavy planets, planets with short periods, and planets of stars with a low mass.
-Earth has 318 times less mass than Jupiter, and on an axis that fits the effect of Jupiter, the effect of Earth is almost a flat line ({numref}`fig:w1-earth-jupiter-velocity`).
+The effect of Earth is about 140 times smaller than that of Jupiter, so it is almost a flat line on an axis that fits Jupiter ({numref}`fig:w1-earth-jupiter-velocity`).
 
 ```{figure} ../figures/week1/earth_jupiter_velocity.avif
 :name: fig:w1-earth-jupiter-velocity
@@ -320,12 +320,12 @@ Three orbits with different tilt that give the same velocity curve. The same min
 Some bodies, however, are so much heavier than their minimum mass that they are not planets.
 A body above about 13 Jupiter masses is usually called a brown dwarf and not a planet, and above about 80 Jupiter masses it is a star, because it fuses hydrogen {cite:p}`Hatzes2015`.
 The space telescope Gaia can find such cases: it measures the positions of stars on the sky, and the motion of a star on the sky shows how strongly the orbit is tilted.
-The first Gaia data contained only how much the positions of a star scatter more than expected.
+The first Gaia data gave no orbits for these stars, but only a number for how much their positions scatter more than expected.
 From this scatter, one study estimated the true mass of published planets that had only a minimum mass {cite:p}`Kiefer2021` ({numref}`fig:w1-kiefer-true-mass`).
 The study confirmed 27 bodies as planets, but found seven that are too heavy for a planet and two more that probably are, while about 200 others had no clear answer.
 One of the seven is 30 Ari B b, which has a minimum mass of 9.9 Jupiter masses but an estimated true mass of about 147, so it is a star.
 (A planet is named after its star with a small letter, and the first one gets the letter b. The capital B in 30 Ari B b marks the second star of a pair.)
-However, such an indirect estimate can also be wrong: for another of the seven, HIP 65891 b, the newest data of Gaia show a much smaller motion than even the minimum mass would cause {cite:p}`GaiaCollaboration2026`.
+However, such an indirect estimate can also be wrong: for another of the seven, HIP 65891 b, the newest data of Gaia show a much smaller motion than even the minimum mass would cause, so the changes of its velocity may have another cause than a companion {cite:p}`GaiaCollaboration2026`.
 
 <!-- Fig. 13 of Kiefer et al. 2021 -->
 ```{figure} ../figures/week1/kiefer_2021_true_mass.avif
@@ -349,7 +349,7 @@ The time between two transits is the orbital period, and the depth of the transi
 :width: 90%
 :align: center
 
-A planet at five positions in front of its star, and the brightness that we measure at these times. The bottom of the curve is round because the edge of a star looks darker than its centre. The time between points 2 and 4 is the duration of the transit. Course-original figure ({script}`week1/transit_steps`).
+A planet at five positions in front of its star, and the brightness that we measure at these times. The bottom of the curve is round because the edge of a star looks darker than its centre. At points 2 and 4 the centre of the planet crosses the edge of the star, and the time between them is the duration of the transit. Course-original figure ({script}`week1/transit_steps`).
 ```
 
 If we ignore that the edge of a star is darker than its centre, the depth $\delta$ is the ratio of the areas of the two disks {cite:p}`Fressin2013`:
@@ -408,7 +408,7 @@ A pair of stars that eclipse each other can also stand close to the observed sta
 
 ```{figure} ../figures/week1/impostors.avif
 :name: fig:w1-impostors
-:alt: Three drawings with brightness curves, an almost flat dip from a planet, a V shape from two stars that overlap at the edge, and a weak dip from a star pair nearby.
+:alt: Three drawings with brightness curves that dip by about one percent. A planet gives a dip with an almost flat bottom, two stars that overlap at the edge give a V shape, and a star pair near the target gives a wide dip with sloping sides.
 :width: 100%
 :align: center
 
@@ -417,8 +417,9 @@ A transit of a planet and two pairs of stars that imitate it. Top: what happens 
 
 A signal that looks like a planet is called a **candidate**.
 According to one calculation, about 9 percent of all candidates of Kepler and about 18 percent of the candidates of giant size are false {cite:p}`Fressin2013` ({numref}`fig:w1-false-positive-rates`).
-However, when velocity measurements tested giant candidates, about 35 percent were false for periods below 25 days {cite:p}`Fressin2013`, and later about 55 percent for periods up to 400 days {cite:p}`Santerne2016`.
-For candidates of giant size the calculation was thus too low, partly because it left out pairs of stars that cover each other only at the edge.
+When velocity measurements tested giant candidates with periods below 25 days, about 35 percent were false, which agrees with the 29 percent that the calculation gives for the same selection {cite:p}`Fressin2013`.
+A later survey of giant candidates with periods up to 400 days, however, found about 55 percent {cite:p}`Santerne2016`.
+Its list of candidates was different, but its authors also conclude that the calculation was too low, partly because it left out pairs of stars that cover each other only at the edge.
 A rate of false signals therefore has no meaning without its sample and its assumptions.
 
 ```{figure} ../figures/week1/false_positive_rates.avif
@@ -446,7 +447,7 @@ Better instruments alone therefore do not solve this problem.
 :width: 95%
 :align: center
 
-Simulated surveys of planets like Earth with five telescope designs (columns). Horizontal axis: signal divided by noise. Grey (only in the top row): quiet star. Blue: noise that is new at each measurement. Orange: noise that lasts, as on a real star. Numbers: percentage of masses known to 10 percent or better, right of the red line (in brackets: 20 percent). Rows: all noise, active regions (AR), moving gas (Gran), vibrations (Osc). Reproduced from {cite:t}`Luhn2023`.
+Simulated surveys of planets like Earth with five telescope designs (columns). Horizontal axis: signal divided by noise. Grey (only in the top row): quiet star. Blue: noise that is new at each measurement. Orange: noise that lasts, as on a real star. Brownish grey: the blue and the orange bars overlap. Numbers: percentage of masses known to 10 percent or better, right of the red line (in brackets: 20 percent). Rows: all noise, active regions (AR), moving gas (Gran), vibrations (Osc). Reproduced from {cite:t}`Luhn2023`.
 ```
 
 Astronomers use different words for how sure they are.
@@ -487,7 +488,7 @@ Claims, doubts and accepted discoveries in the history of exoplanets. The refere
 
 The best known false alarm is **Barnard's star**, one of the nearest stars.
 {cite:t}`vandeKamp1963` reported that a small regular motion of this star on the sky showed a planet.
-In an analysis of 1969, the motion had an amplitude of 0.028 seconds of arc.
+In van de Kamp's analysis of 1969, the motion had an amplitude of 0.028 seconds of arc.
 With two other telescopes, however, {cite:t}`Gatewood1973` found only $0.004 \pm 0.003$ seconds of arc, which is consistent with no motion at all.
 Today four small planets with orbits of a few days are known around Barnard's star {cite:p}`Christiansen2025`, but they have nothing to do with the old claim.
 
@@ -699,7 +700,7 @@ The seven planets of TRAPPIST-1. Panels a and b: brightness of the star, with co
 
 ```{figure} ../figures/week1/compact_systems.avif
 :name: fig:w1-compact-systems
-:alt: Three rows of points on a distance axis, in which the planets of TRAPPIST-1 lie close to the distances of the moons of Jupiter and far inside the orbit of Mercury.
+:alt: Three rows of points on a distance axis, in which the planets of TRAPPIST-1 lie a few times farther out than the large moons of Jupiter and far inside the orbit of Mercury.
 :width: 100%
 :align: center
 
@@ -708,7 +709,7 @@ Distances in three systems: the large moons of Jupiter, the planets of TRAPPIST-
 
 The star that is nearest to the Sun, **Proxima Centauri**, is also an M dwarf.
 It has a planet with a period of 11.2 days, which changes the velocity of the star by only 1.4 m/s {cite:p}`AngladaEscude2016` ({numref}`fig:w1-anglada-proxima`).
-This amplitude corresponds to a minimum mass of 1.3 Earth masses, and newer data give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
+The discovery paper gives a minimum mass of 1.3 Earth masses, and newer data give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
 No transit is known, and the radius of the planet is therefore unknown.
 
 <!-- Fig. 2 of Anglada-Escude et al. 2016 -->
@@ -718,7 +719,7 @@ No transit is known, and the radius of the planet is therefore unknown.
 :width: 75%
 :align: center
 
-Velocity of Proxima Centauri against the phase of the orbit of 11.2 days, with data from three sets of observations. The amplitude of the curve is 1.4 m/s. Reproduced from {cite:t}`AngladaEscude2016`.
+Velocity of Proxima Centauri against the phase of the orbit of 11.2 days, with data from three sets of observations: UVES and HARPS are instruments, and PRD is the campaign of 2016 with HARPS. The amplitude of the curve is 1.4 m/s. Reproduced from {cite:t}`AngladaEscude2016`.
 ```
 
 Many planets of small stars differ from Earth in one more way: they are so close to their star that its gravity deforms them.
@@ -806,11 +807,11 @@ One planet more or less in the sample can change the result by a factor of 2 or 
 <!-- Fig. 2 of Fernandes et al. 2025 -->
 ```{figure} ../figures/week1/fernandes_2025_eta.avif
 :name: fig:w1-fernandes-eta
-:alt: Chart of twelve studies, each with a point and an error bar, whose values spread from about 0.02 to about 1 planet per star.
+:alt: Chart of twelve studies, each with one or two points and error bars, whose values spread from about 0.02 to about 1 planet per star.
 :width: 100%
 :align: center
 
-Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Earth), on a logarithmic axis. Each row is one study, with its definition of an Earth-like planet on the right: $P$ is the orbital period, $R$ the radius and $S$ the received light. In the habitable zone, liquid water could exist on the surface. SAG13 is a study group of NASA. Reproduced from {cite:t}`Fernandes2025`.
+Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Earth), on a logarithmic axis. Each row is one study (Bryson et al. give two values, for two ways to extend the measured detection rate to planets like Earth), with its definition of an Earth-like planet on the right: $P$ is the orbital period, $R$ the radius and $S$ the received light. In the habitable zone, liquid water could exist on the surface. SAG13 is a study group of NASA. Reproduced from {cite:t}`Fernandes2025`.
 ```
 
 ## How sure are we?
