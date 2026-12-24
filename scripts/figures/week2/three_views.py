@@ -22,7 +22,7 @@ from scripts.figures.common import (
 ROWS = (
     ('1', 'In front: transit', 'Starlight through the edge\nof the atmosphere', ORANGE),
     ('2', 'Behind: eclipse', 'The light of the day side\nis missing for some hours', BLUE),
-    ('3', 'Next to the star: direct image', 'The own light of the planet,\nwithout the light of the star', GREEN),
+    ('3', 'Next to the star: direct image', 'The light of the planet itself,\nwithout the light of the star', GREEN),
 )
 
 
