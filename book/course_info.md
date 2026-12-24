@@ -44,7 +44,16 @@ At the end of the course, you are able to:
 ## Assessment
 
 The assessment consists of the {doc}`written exam <exam>`, the {doc}`response papers <response_papers>`, the {doc}`student talk <talks>`, and the questions from the group discussions.
-The weights, the deadlines, and the marking schemes will be published here.
+
+| Part | Weight |
+|---|---|
+| Written exam | 40% |
+| Response papers | 28% (seven papers, 4% each) |
+| Student talk | 26% |
+| Questions from the group discussions | 6% (group grade) |
+
+To pass the course, your weighted average must be at least 5.5.
+The deadlines and the marking schemes will be published here.
 
 ## Course materials
 

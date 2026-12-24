@@ -4,6 +4,22 @@
 
 For a response paper you search for a paper in the literature, read it, and write a short text about it.
 The paper you choose should help to answer the current *natural next question*.
+You write seven response papers, one in each of weeks 1 to 7.
+
+(first-papers)=
+
+## The first response paper
+
+In week 1 you do not search for a paper yet.
+You choose one of three papers about the first discoveries of exoplanets, and you read it with the main question of the course in mind: *How unique is Earth?*
+
+| Paper | Published in |
+|---|---|
+| Wolszczan and Frail (1992), [A planetary system around the millisecond pulsar PSR1257 + 12](https://doi.org/10.1038/355145a0) | *Nature* 355, 145 |
+| Mayor and Queloz (1995), [A Jupiter-mass companion to a solar-type star](https://doi.org/10.1038/378355a0) | *Nature* 378, 355 |
+| Charbonneau et al. (2000), [Detection of Planetary Transits Across a Sun-like Star](https://doi.org/10.1086/312457) | *The Astrophysical Journal* 529, L45 |
+
+From week 2 on, you search for your own paper.
 
 ## What you write
 
@@ -23,4 +39,5 @@ This question then guides the search for the next response paper.
 
 ## Template, deadlines, and grading
 
-Coming soon.
+Each response paper counts for 4% of the final grade.
+The template, the deadlines, and the marking scheme will be published here.
