@@ -3,12 +3,12 @@
 from scripts.figures.common import BLUE, GREY, INK, MIST, ORANGE, PALE, plt, save, sketch
 
 HEAD = [('', INK), ('Collisions of embryos', BLUE), ('Pebbles', ORANGE), ('What the rocks say', INK)]
-# Values: Morbidelli et al. 2025 (Abstract, Sect. 2.1, 4, 5) and Johansen et al. 2021
+# Values: Morbidelli et al. 2025 (Abstract, Sect. 2.1, 4, 5), Johansen et al. 2021 and Hopp et al. 2026 (iron)
 ROWS = [
     ('Growth time', 'tens of\nmillions of years', '5 million years,\nthen 1 giant impact',
      'slow growth, or fast\ngrowth and an impact\nthat mixed well'),
     ('Material from\nthe outer disk', 'little, embryos form\nin the inner disk', 'large, adjusted to\nabout 40 percent',
-     'estimates: 4 to 43 percent,\ndepending on element\nand meteorite'),
+     'estimates: 4 to 43 percent,\nnew data for iron point\nto a low value'),
     ('Giant impacts', 'several', '1', 'the Moon needs 1,\nhelium and neon\npoint to at least 2'),
 ]
 LEFT, WIDTH = [0.15, 2.25, 4.7, 7.15], [2.0, 2.35, 2.35, 2.7]

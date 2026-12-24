@@ -213,6 +213,8 @@ One young system shows that giant planets exist while the disk is still there.
 The planet WISPIT 2b orbits at about 57 au, and its brightness, compared with models of young planets, suggests about five Jupiter masses.
 A heavy planet pushes gas and dust away from its orbit, and the width of the gap allows a planet of this mass.
 However, it also allows masses from about 0.5 to 16 Jupiter masses, because the result depends on how easily the gas flows.
+{cite:t}`Benisty2026` report that a spectrum has confirmed a second giant planet in this disk, WISPIT 2c, at about 15 au.
+Their radio data show a gap in the gas at the orbit of planet b, and the region inside the orbit of planet c is almost empty of gas and dust.
 
 <!-- Fig. 1 of van Capelleveen et al. 2025 -->
 ```{figure} ../figures/week3/vancapelleveen_2025_wispit.avif
@@ -220,7 +222,7 @@ However, it also allows masses from about 0.5 to 16 Jupiter masses, because the 
 :width: 55%
 :align: center
 
-The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The bright disk is dust that reflects the light of the star. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. A mask in the centre blocks the light of the star, and the dark region around it may be a real hole in the disk. The white line is one arcsecond on the sky, or 134 au. Reproduced from {cite:t}`vanCapelleveen2025`.
+The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The bright disk is dust that reflects the light of the star. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. A mask in the centre blocks the light of the star. The dark region around it is probably a real hole in the disk, because radio data also show almost no gas there {cite:p}`Benisty2026`. The second planet, WISPIT 2c, is closer to the star and is not marked. The white line is one arcsecond on the sky, or 134 au. Reproduced from {cite:t}`vanCapelleveen2025`.
 ```
 
 Core accretion also makes a prediction that surveys can test.
@@ -297,7 +299,14 @@ Meteorites fall into two groups with small differences in their isotopes.
 One group probably formed in the inner disk and the other in the outer disk.
 The collision model predicts that Earth grew mostly from the inner disk, whereas the pebble model allows a large part from the outer disk and is adjusted to about 40 percent.
 However, the published estimates of this share range from about 4 to 43 percent {cite:p}`Morbidelli2025,Johansen2021`.
-Calcium, titanium and chromium allow the high values, zinc points to the low values, and the result also depends on which meteorites represent the inner disk.
+Calcium, titanium and chromium allow the high values, zinc and iron point to the low values, and the result also depends on which meteorites represent the inner disk.
+
+Iron was a main argument for pebbles, because the mantle of Earth has the same share of iron-54 as the CI chondrites, primitive meteorites that probably resemble the pebbles of the outer disk.
+{cite:t}`Hopp2026` also measured the rare iron-58, and there the two differ.
+They conclude that the iron in the mantle comes almost only from the inner disk, and that pebbles from the outer disk had at most a small role.
+This moves the second test toward collisions, but iron in the mantle records only about the second half of the growth of Earth.
+A part of this iron must also come from a material that no known meteorite represents.
+The study also comes from one group, which shares an author with {cite:t}`Morbidelli2025`.
 
 **Test 3: how many giant impacts were there?**
 The collision model predicts several giant impacts, and the pebble model predicts one.
@@ -309,11 +318,11 @@ The Moon is evidence for at least one.
 :width: 100%
 :align: center
 
-Two models for the growth of Earth and three tests. The two coloured columns show the values of each model, and the grey column shows what rocks and meteorites say. Values from {cite:t}`Morbidelli2025`, {cite:t}`Johansen2021` and {cite:t}`Canup2001`. Course-original figure ({script}`week3/two_models`).
+Two models for the growth of Earth and three tests. The two coloured columns show the values of each model, and the grey column shows what rocks and meteorites say. Values from {cite:t}`Morbidelli2025`, {cite:t}`Johansen2021`, {cite:t}`Canup2001` and {cite:t}`Hopp2026`. Course-original figure ({script}`week3/two_models`).
 ```
 
 The debate is open.
-Two groups of authors draw opposite conclusions from the same rocks.
+Two groups of authors draw opposite conclusions, and the new data for iron support collisions in only one of the three tests.
 {cite:t}`Johansen2021` conclude that pebbles can explain the masses and orbits of Venus, Earth and Mars, and roughly the isotopes of Earth and Mars, whereas {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
 The two models also differ in their consequences for exoplanets: a planet that grows from pebbles gains most of its mass while the gas is still there (60 percent for Earth in this model).
@@ -497,6 +506,12 @@ In this model late giant impacts are common, and only the case with a mixture of
 The impacts remove much of the hydrogen, so neither the light of the star nor the heat of the planet is required.
 {cite:t}`VanEylen2018` interpret the valley differently: because it is so clear and lies where models with rocky cores predict it, they argue that the planets did not come from outside the snow line.
 
+A new survey adds an argument for water, but for other stars.
+{cite:t}`Gillis2026` searched 8,134 small M dwarfs ({ref}`week 1 <week1>`), all below 0.4 solar masses, and found 77 planet candidates with periods below 30 days.
+There the valley disappears: the distribution has one peak, at 1.25 Earth radii, and super-Earths are about 5.5 times more common than sub-Neptunes.
+The authors see this as support for sub-Neptunes with much water, because models with such planets predict that the valley fades toward small stars.
+However, this is one survey, and only measured masses and atmospheres can confirm the water.
+
 Very young planets could decide between the two ideas.
 {cite:t}`Rogers2025b` calculated how both kinds of planets shrink with time ({numref}`fig:w3-young-planets`).
 A young planet is hot, and hot hydrogen expands much more than hot steam because its molecules are much lighter.
@@ -521,8 +536,8 @@ Calculated radius of two sub-Neptunes against their age: rock with a hydrogen en
 |---|---|---|---|
 | Most disks are gone after a few million years, so giant planets must collect their gas early {cite:p}`Haisch2001,vanCapelleveen2025`. | The percentage of stars with infrared light from warm dust, in clusters of different ages. It falls from 80 percent or more to about 12 percent at 5 million years. | The ages of the clusters are correct, and the gas disappears at about the same time as the warm dust. | **High.** The trend is large and appears in six clusters, and we see giant planets inside disks. The exact lifetime is less sure. |
 | Close to stars like the Sun, planets of 2 to 4 Earth radii are about ten times more common than giant planets {cite:p}`Howard2012`. | Transits at the stars of Kepler. After the correction, 0.130 and 0.013 planets per star with periods below 50 days. | The orbits point in random directions, the sensitivity of the survey is known, and most candidates are real planets. | **High.** The corrections are large, about a factor of 20, but the difference is much larger than its errors. Radial velocities agree for small planets, although they find more hot Jupiters. The claim holds only for short periods, and not for planets like Earth. |
-| There is a real lack of close-in planets between about 1.5 and 2 Earth radii {cite:p}`Fulton2017,VanEylen2018`. | Precise radii of 900 planets, and of 117 planets with an independent method for the stars. | The radii of the stars are correct. | **High** for the valley, because two methods agree. **Low to medium** for any single cause, because loss of gas can explain it {cite:p}`VanEylen2018`, and so can a mixture of rocky and water-rich planets {cite:p}`Izidoro2022`. |
-| Earth finished its growth with at least one giant impact after the gas disk was gone {cite:p}`Chambers2001,Morbidelli2025,Canup2001,Johansen2021`. | Ages and isotopes of meteorites and of rocks from Earth and Moon, the spin of the system of Earth and Moon, and the small iron core of the Moon. | The computer models start with the correct bodies, and meteorites are good samples of the material of Earth. | **Medium.** At least one late impact is part of both models. How much of the mass came from collisions and how much from pebbles is disputed. |
+| Around stars like the Sun, there is a real lack of close-in planets between about 1.5 and 2 Earth radii {cite:p}`Fulton2017,VanEylen2018`. | Precise radii of 900 planets, and of 117 planets with an independent method for the stars. | The radii of the stars are correct. | **High** for the valley, because two methods agree. **Low to medium** for any single cause, because loss of gas can explain it {cite:p}`VanEylen2018`, and so can a mixture of rocky and water-rich planets {cite:p}`Izidoro2022`. Around the smallest stars the valley disappears {cite:p}`Gillis2026`. |
+| Earth finished its growth with at least one giant impact after the gas disk was gone {cite:p}`Chambers2001,Morbidelli2025,Canup2001,Johansen2021`. | Ages and isotopes of meteorites and of rocks from Earth and Moon, the spin of the system of Earth and Moon, and the small iron core of the Moon. | The computer models start with the correct bodies, and meteorites are good samples of the material of Earth, although a part of it is missing among them {cite:p}`Hopp2026`. | **Medium.** At least one late impact is part of both models. How much of the mass came from collisions and how much from pebbles is disputed, and new data for iron point to collisions {cite:p}`Hopp2026`. |
 ```
 
 ## Where beginners get lost
@@ -534,8 +549,8 @@ Calculated radius of two sub-Neptunes against their age: rock with a hydrogen en
 
 ## Open questions
 
-- **Are most sub-Neptunes rock with hydrogen, or do many of them contain much water from beyond the snow line?** Start with {cite:t}`Izidoro2022`, {cite:t}`Rogers2025b` and {cite:t}`VanEylen2018`.
-- **How much of the mass of rocky planets comes from pebbles and how much from collisions, and is the answer the same in other systems?** Start with {cite:t}`Morbidelli2025`, {cite:t}`Johansen2021`, {cite:t}`Chambers2001` and, for the growth rate with pebbles, {cite:t}`Lambrechts2012`.
+- **Are most sub-Neptunes rock with hydrogen, or do many of them contain much water from beyond the snow line?** Start with {cite:t}`Izidoro2022`, {cite:t}`Rogers2025b`, {cite:t}`VanEylen2018` and, for the smallest stars, {cite:t}`Gillis2026`.
+- **How much of the mass of rocky planets comes from pebbles and how much from collisions, and is the answer the same in other systems?** Start with {cite:t}`Morbidelli2025`, {cite:t}`Johansen2021`, {cite:t}`Chambers2001`, for the new data on iron {cite:t}`Hopp2026`, and for the growth rate with pebbles {cite:t}`Lambrechts2012`.
 - **What fraction of the hot Jupiters arrived on a long orbit, and did the others move through the disk or form close to the star?** Start with {cite:t}`Dawson2018` and with {cite:t}`Oberg2011`, who explain how the composition can show where a planet collected its gas.
 
 ```{admonition} Links to the other weeks
