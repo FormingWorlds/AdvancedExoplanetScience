@@ -25,8 +25,9 @@ def make():
     ax.plot(GAS_END, BEFORE, 's', color=ORANGE, ms=6)
     ax.text(21.5, 44, 'half of the mass: 20 million years', color=BLUE, va='center')
     ax.text(52.5, 92, '90 %: 54 million years', color=BLUE, va='center', ha='right')
-    ax.text(7, 68, '60 % when the gas is gone', color=ORANGE, va='center',
-            bbox=dict(fc='white', ec='none', pad=1))
+    ax.text(
+        7, 68, '60 % when the gas is gone', color=ORANGE, va='center', bbox=dict(fc='white', ec='none', pad=1)
+    )
     ax.text(65, 66, '1 giant impact adds 40 %,\nits time is open', color=ORANGE, va='center')
     ax.text(99, 28, 'Collisions of embryos', color=BLUE, ha='right', va='center', fontweight='bold')
     ax.text(99, 16, 'Pebbles', color=ORANGE, ha='right', va='center', fontweight='bold')

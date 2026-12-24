@@ -10,7 +10,14 @@ def make():
     ax.add_patch(plt.Rectangle((2.95, 0.35), 4.1, 4.3, fc='#F6E4DA', lw=0))
     x, y = 5.0, 2.2
     for q in np.linspace(1, 0.05, 30):
-        ax.add_patch(plt.Circle((x, y), 0.85 * q, fc=(0.86 - 0.17 * (1 - q), 0.42 - 0.25 * (1 - q), 0.30 - 0.19 * (1 - q)), lw=0))
+        ax.add_patch(
+            plt.Circle(
+                (x, y),
+                0.85 * q,
+                fc=(0.86 - 0.17 * (1 - q), 0.42 - 0.25 * (1 - q), 0.30 - 0.19 * (1 - q)),
+                lw=0,
+            )
+        )
     label(ax, 'warm\nrock', (x, y), color='white', gid='on-fill', fontsize=9.5)
     arrow(ax, (x, y + 0.95), (x, y + 2.15), HOT, lw=3)
     # Viscosity: the rock around it resists
@@ -19,7 +26,13 @@ def make():
         for a in (-25, -60):
             t = np.deg2rad(a if s > 0 else 180 - a)
             p, q = 0.95, 1.42
-            arrow(ax, (x + p * np.cos(t), y + p * np.sin(t)), (x + q * np.cos(t), y + q * np.sin(t)), COLD, lw=1.2)
+            arrow(
+                ax,
+                (x + p * np.cos(t), y + p * np.sin(t)),
+                (x + q * np.cos(t), y + q * np.sin(t)),
+                COLD,
+                lw=1.2,
+            )
     # The 3 effects with their symbols
     label(ax, 'Buoyancy drives', (1.45, 4.3), color=HOT, fontsize=9.5, fontweight='bold')
     label(ax, r'density $\rho$', (1.45, 3.72), fontsize=9)

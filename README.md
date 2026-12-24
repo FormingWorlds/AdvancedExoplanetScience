@@ -22,14 +22,16 @@ make html       # writes book/_build/html/
 
 ## Figures and slides
 
-Each figure that was made for the course has a script in `scripts/figures/weekN/` with a function `make()`. The scripts need numpy, matplotlib, cmcrameri, pillow and, for the lab fonts, [fwl-visual-language](https://github.com/FormingWorlds/fwl-visual-language). The data are in `scripts/figures/data/`. Run these commands in the main folder of the repository:
+Each figure that was made for the course has a script in `scripts/figures/weekN/` with a function `make()`. The data are in `scripts/figures/data/`. The packages for the scripts include the lab fonts from [fwl-visual-language](https://github.com/FormingWorlds/fwl-visual-language). Run these commands in the main folder of the repository:
 
 ```bash
+pip install ".[figures]"                                    # once: the packages for the scripts
 python -m scripts.figures.week1.planets_per_year            # one figure for the page
 python -m scripts.figures.build week1                       # all figures of a week for the page
 python -m scripts.figures.build week1 --slides              # the same figures as PDF files for the slides
 python -m scripts.figures.check week1                       # find text that overlaps or leaves the figure
 python -m scripts.figures.scale week1                       # find how much larger the text can be on the slides
+ruff format . && ruff check .                               # keep the style of the code (needs ruff)
 ```
 
 Figures from papers are images in `book/figures/weekN/`. The caption names the paper, and a comment above the figure gives its number there. Each figure has a line `:alt:` that describes the picture in words for people who use a screen reader.

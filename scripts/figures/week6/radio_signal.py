@@ -5,7 +5,16 @@ from scripts.figures.week6._shared import label
 
 # Turner et al. (2024): positions of 2020 from Table 1; those of 2017 read from Fig. 1
 # without the round ends of the bars (error 0.005)
-Y2020 = [(0.73, 0.83), (0.93, 1.03), (0.34, 0.44), (0.64, 0.74), (0.85, 0.95), (0.15, 0.25), (0.75, 0.85), (0.05, 0.15)]
+Y2020 = [
+    (0.73, 0.83),
+    (0.93, 1.03),
+    (0.34, 0.44),
+    (0.64, 0.74),
+    (0.85, 0.95),
+    (0.15, 0.25),
+    (0.75, 0.85),
+    (0.05, 0.15),
+]
 Y2017 = [(0.125, 0.155), (0.241, 0.279), (0.335, 0.373), (0.483, 0.520), (0.919, 0.957)]
 SIGNAL = [(0.637, 0.668), (0.748, 0.784)]
 
@@ -17,8 +26,14 @@ def bars(ax, y, parts, color, hatch=None, z=2):
             if e > s:
                 ax.add_patch(
                     plt.Rectangle(
-                        (s, y - 0.17), e - s, 0.34, fc=color, ec=INK if hatch else 'none',
-                        hatch=hatch, lw=0.6 if hatch else 0, zorder=z,
+                        (s, y - 0.17),
+                        e - s,
+                        0.34,
+                        fc=color,
+                        ec=INK if hatch else 'none',
+                        hatch=hatch,
+                        lw=0.6 if hatch else 0,
+                        zorder=z,
                     )
                 )
 

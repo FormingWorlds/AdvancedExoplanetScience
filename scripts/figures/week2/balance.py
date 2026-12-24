@@ -64,7 +64,9 @@ def make():
     y = np.array([methane_and_monoxide(x) for x in t])
     ax.plot(t, y[:, 0], color=GREEN)
     ax.plot(t, y[:, 1], color=VIOLET, ls=(0, (5, 1.5)))
-    ax.set(yscale='log', xlim=(500, 2000), ylim=(1e-8, 4e-3), xlabel='Temperature (K)', ylabel='Part of the gas')
+    ax.set(
+        yscale='log', xlim=(500, 2000), ylim=(1e-8, 4e-3), xlabel='Temperature (K)', ylabel='Part of the gas'
+    )
     ax.text(1640, 1.6e-6, 'methane', color=GREEN, ha='left', va='center')
     ax.text(800, 6e-6, 'carbon\nmonoxide', color=VIOLET, ha='right', va='center')
     ax.set_title('In balance, at 1 bar')

@@ -29,8 +29,12 @@ def make():
     ball(ax, x[3] - 0.25, y, EARTH, BLUE, light=None)
     ball(ax, x[3] + 0.95, y + 0.35, MOON, GREY, light=None)
     heads = ['before', 'the impact', 'about one day later', 'later']
-    notes = ['young Earth and a body\nwith the mass of Mars', 'most of the iron\nstays in Earth',
-             'hot material\norbits Earth', 'the material\nforms the Moon']
+    notes = [
+        'young Earth and a body\nwith the mass of Mars',
+        'most of the iron\nstays in Earth',
+        'hot material\norbits Earth',
+        'the material\nforms the Moon',
+    ]
     for xi, h, n in zip(x, heads, notes, strict=True):
         ax.text(xi, 3.82, h, ha='center', va='center', fontweight='bold')
         ax.text(xi, 0.38, n, ha='center', va='center', fontsize=8)

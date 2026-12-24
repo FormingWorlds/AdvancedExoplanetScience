@@ -43,7 +43,13 @@ def make():
     ax.text(2.5, 4.6, 'Planetesimals', color=BLUE, ha='center', va='center', fontweight='bold')
     ax.text(7.5, 4.6, 'Pebbles in gas', color=ORANGE, ha='center', va='center', fontweight='bold')
     ax.text(2.5, 0.55, 'large and few:\nmost of them fly past', ha='center', va='center')
-    ax.text(7.5, 0.55, 'small and many: the gas slows them,\nand they fall onto the core', ha='center', va='center')
+    ax.text(
+        7.5,
+        0.55,
+        'small and many: the gas slows them,\nand they fall onto the core',
+        ha='center',
+        va='center',
+    )
     ax.plot([5, 5], [0.4, 4.7], color=GREY, lw=0.6)
     return fig
 

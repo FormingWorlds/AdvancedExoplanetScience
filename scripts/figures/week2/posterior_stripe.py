@@ -20,7 +20,9 @@ def make():
         ax.plot(x, y, 'o', ms=5, mfc='white', mec=INK, mew=1.1, zorder=5)
         dx, dy = {'A': (-0.12, -0.55), 'B': (-0.12, -0.55), 'C': (0.25, 0.0)}[name]
         ax.text(x + dx, y + dy, name, ha='center', va='center', fontsize=9.5, gid='on-fill')
-    ax.set(xlim=(-5, -1), ylim=(0, -5), xlabel='Water in the gas (%)', ylabel='Pressure of the cloud top (bar)')
+    ax.set(
+        xlim=(-5, -1), ylim=(0, -5), xlabel='Water in the gas (%)', ylabel='Pressure of the cloud top (bar)'
+    )
     ax.set_xticks([-5, -4, -3, -2, -1], ['0.001', '0.01', '0.1', '1', '10'])
     ax.set_yticks([0, -1, -2, -3, -4, -5], ['1', '0.1', '0.01', '0.001', '0.0001', '0.00001'])
     ax.minorticks_off()

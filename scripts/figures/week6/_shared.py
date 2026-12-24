@@ -82,8 +82,16 @@ def bend(ax, a, b, rad=0.3, color=INK, lw=1.4, scale=9, z=6, style='-|>'):
     """Draw a curved arrow from ``a`` to ``b``."""
     ax.add_patch(
         FancyArrowPatch(
-            a, b, connectionstyle=f'arc3,rad={rad}', arrowstyle=style, color=color,
-            lw=lw, mutation_scale=scale, shrinkA=0, shrinkB=0, zorder=z,
+            a,
+            b,
+            connectionstyle=f'arc3,rad={rad}',
+            arrowstyle=style,
+            color=color,
+            lw=lw,
+            mutation_scale=scale,
+            shrinkA=0,
+            shrinkB=0,
+            zorder=z,
         )
     )
 
@@ -102,4 +110,18 @@ def label(ax, text, at, to=None, color=INK, **kw):
     ax.text(*at, text, color=color, zorder=8, **kw)
 
 
-__all__ = ['COLD', 'HOT', 'IRON', 'MAGMA', 'ROCK', 'WATER', 'bend', 'density', 'label', 'layers', 'planet', 'plt', 'polar']
+__all__ = [
+    'COLD',
+    'HOT',
+    'IRON',
+    'MAGMA',
+    'ROCK',
+    'WATER',
+    'bend',
+    'density',
+    'label',
+    'layers',
+    'planet',
+    'plt',
+    'polar',
+]

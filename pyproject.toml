@@ -14,8 +14,24 @@ dependencies = [
     "sphinx-proof",
 ]
 
+[project.optional-dependencies]
+figures = [
+    "numpy",
+    "scipy",
+    "matplotlib>=3.11",
+    "pillow>=12",
+    "cmcrameri",
+    "fwl-visual-language @ git+https://github.com/FormingWorlds/fwl-visual-language",
+]
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [project.entry-points."pybtex.style.formatting"]
 chicago = "aes_styles.chicago:Style"
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.format]
+quote-style = "single"

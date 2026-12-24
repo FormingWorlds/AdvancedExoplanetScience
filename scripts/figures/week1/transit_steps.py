@@ -60,7 +60,11 @@ def make():
     )
     bx.text(0, 0.58, 'duration', color=ORANGE, ha='center', va='center')
     bx.set(
-        xlim=(-half * 2.155, half * 2.155), ylim=(-2.0, 0.85), xticks=[], xlabel='Time', ylabel='Change of\nbrightness (%)'
+        xlim=(-half * 2.155, half * 2.155),
+        ylim=(-2.0, 0.85),
+        xticks=[],
+        xlabel='Time',
+        ylabel='Change of\nbrightness (%)',
     )
     bx.set_yticks([-1, 0], ['−1', '0'])
     return fig

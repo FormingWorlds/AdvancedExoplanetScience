@@ -28,10 +28,18 @@ def make():
         ax.plot([x, x], [0, t], color=INK, lw=0.8, ls=(0, (4, 3)))
         ax.plot(x, t, 'o', color=INK, ms=4)
         sep = '\n' if name == 'CO' else ' '
-        ax.text(x * 1.08, t + (28 if name == 'CO' else 13), f'{name} freezes,{sep}{t} K', va='center', fontsize=8)
+        ax.text(
+            x * 1.08, t + (28 if name == 'CO' else 13), f'{name} freezes,{sep}{t} K', va='center', fontsize=8
+        )
     for x, name in ((1.0, 'Earth'), (5.2, 'Jupiter')):
         ax.annotate(
-            name, (x, 0), (x, 28), color=GREY, ha='center', va='center', fontsize=8,
+            name,
+            (x, 0),
+            (x, 28),
+            color=GREY,
+            ha='center',
+            va='center',
+            fontsize=8,
             arrowprops=dict(arrowstyle='-|>', color=GREY, lw=0.8, mutation_scale=7),
         )
     ax.set(xscale='log', xlim=(0.5, 100), ylim=(0, 320))

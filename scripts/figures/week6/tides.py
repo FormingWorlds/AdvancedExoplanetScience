@@ -10,7 +10,9 @@ def body(ax, x, y, sx, sy, stretch, color):
     """Draw a body that is stretched along the direction to the star at (sx, sy)."""
     a = np.degrees(np.arctan2(sy - y, sx - x))
     r = 0.24
-    ax.add_patch(Ellipse((x, y), 2 * r * (1 + stretch), 2 * r * (1 - 0.6 * stretch), angle=a, fc=color, lw=0, zorder=4))
+    ax.add_patch(
+        Ellipse((x, y), 2 * r * (1 + stretch), 2 * r * (1 - 0.6 * stretch), angle=a, fc=color, lw=0, zorder=4)
+    )
     ax.add_patch(plt.Circle((x, y), r, fc='none', ec=INK, lw=0.6, ls=(0, (2, 2)), zorder=5))
 
 

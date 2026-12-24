@@ -32,7 +32,12 @@ def make():
     # The spectrum: depth against wavelength
     fig.patches.append(
         plt.matplotlib.patches.FancyArrowPatch(
-            (0.61, 0.6), (0.675, 0.6), transform=fig.transFigure, color=GREY, arrowstyle='-|>', mutation_scale=9
+            (0.61, 0.6),
+            (0.675, 0.6),
+            transform=fig.transFigure,
+            color=GREY,
+            arrowstyle='-|>',
+            mutation_scale=9,
         )
     )
     cx = fig.add_axes([x0[2] + 0.05, 0.13, 0.24, 0.68])

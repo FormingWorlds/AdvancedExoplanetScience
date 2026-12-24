@@ -2,7 +2,19 @@
 
 import csv
 
-from scripts.figures.common import DATA, GREY, INK, MEARTH, OCHRE, archive, mass_measured, np, plt, save, solar_system
+from scripts.figures.common import (
+    DATA,
+    GREY,
+    INK,
+    MEARTH,
+    OCHRE,
+    archive,
+    mass_measured,
+    np,
+    plt,
+    save,
+    solar_system,
+)
 
 MJUP = 1.89813e27  # kg
 
@@ -28,7 +40,9 @@ def make():
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     m = a['pl_bmasse']
     ok &= (dist >= 0.008) & (dist <= 700) & (m >= 0.03) & (m <= 1.2e4)  # inside the axes
-    ax.scatter(dist[ok], m[ok], s=3.2, c=GREY, alpha=0.4, lw=0, label=f'confirmed, mass measured ({ok.sum()})')
+    ax.scatter(
+        dist[ok], m[ok], s=3.2, c=GREY, alpha=0.4, lw=0, label=f'confirmed, mass measured ({ok.sum()})'
+    )
     ax.scatter(x, y, s=2.8, c=OCHRE, alpha=0.6, lw=0, label=f'candidates of Gaia ({len(x)})')
     for n, v in solar_system().items():
         ax.plot(v['a_au'], v['m'], 'o', ms=4, color=INK)

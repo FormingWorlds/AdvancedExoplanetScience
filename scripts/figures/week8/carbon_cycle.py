@@ -38,7 +38,9 @@ def make():
     px, py = 0.15 + 3.5 * s, 1.72 - 1.05 * np.clip((s - 0.45) / 0.55, 0, 1) ** 1.6
     ax.fill_between(px, py - 0.3, py, color=PLATE, lw=0, zorder=2)
     ax.plot(px, py, color=CHALK, lw=3.4, solid_capstyle='butt', zorder=3)
-    ax.text(0.95, 1.56, 'carbonate', ha='center', va='center', color=CHALK, fontsize=8, zorder=4, gid='on-fill')
+    ax.text(
+        0.95, 1.56, 'carbonate', ha='center', va='center', color=CHALK, fontsize=8, zorder=4, gid='on-fill'
+    )
     ax.text(1.55, 0.72, 'sinking plate', ha='center', va='center', color=INK, fontsize=8, gid='on-fill')
     arrow(ax, (2.1, 1.3), (3.2, 0.62), 'white', lw=1.3)
     ax.text(4.95, 0.45, 'mantle', ha='center', va='center', color=INK, fontsize=8, gid='on-fill')

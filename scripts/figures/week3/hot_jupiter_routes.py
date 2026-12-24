@@ -32,12 +32,16 @@ def make():
     r = np.linspace(1.12, 0.45, 300)
     ax.plot(x + r * np.cos(t), y + r * np.sin(t), color=BLUE, lw=1.1, zorder=3)
     ax.add_patch(plt.Circle((x + 1.12, y), 0.15, fc='white', ec=BLUE, lw=1, zorder=4))
-    ax.add_patch(plt.Circle((x + r[-1] * np.cos(t[-1]), y + r[-1] * np.sin(t[-1])), 0.15, fc=BLUE, lw=0, zorder=5))
+    ax.add_patch(
+        plt.Circle((x + r[-1] * np.cos(t[-1]), y + r[-1] * np.sin(t[-1])), 0.15, fc=BLUE, lw=0, zorder=5)
+    )
     x += 3.28 - 0.75  # the star stands in the focus of the ellipses
     near = 0.3
     for a, ls in ((1.1, (0, (4, 3))), (0.78, (0, (4, 3))), (0.55, (0, (4, 3)))):
         e = 1 - near / a
-        ax.add_patch(Ellipse((x + a * e, y), 2 * a, 2 * a * np.sqrt(1 - e * e), fc='none', ec=ORANGE, lw=0.9, ls=ls))
+        ax.add_patch(
+            Ellipse((x + a * e, y), 2 * a, 2 * a * np.sqrt(1 - e * e), fc='none', ec=ORANGE, lw=0.9, ls=ls)
+        )
     ax.add_patch(plt.Circle((x, y), 0.42, fc='none', ec=ORANGE, lw=1.3, zorder=3))
     ax.add_patch(plt.Circle((x + 2 * 1.1 - near, y), 0.15, fc='white', ec=ORANGE, lw=1, zorder=4))
     ax.add_patch(plt.Circle((x - 0.42, y), 0.15, fc=ORANGE, lw=0, zorder=4))

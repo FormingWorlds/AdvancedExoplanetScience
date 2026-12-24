@@ -14,7 +14,11 @@ def make():
     spikes = 0.1 + 0.9 * sum(np.where(t > c, np.exp(-(t - c) / 0.055), 0) for c in (0.1, 0.4, 0.7))
     flux = [0.25 + 0.02 * np.sin(18 * t) + 0.012 * np.sin(41 * t), 0.1 + 0.008 * np.sin(25 * t), spikes]
     for i, (name, text) in enumerate(
-        [('Plates', 'plates move and sink'), ('Fixed lid', '1 thick shell, no motion'), ('Lid that breaks', 'quiet, then it sinks')]
+        [
+            ('Plates', 'plates move and sink'),
+            ('Fixed lid', '1 thick shell, no motion'),
+            ('Lid that breaks', 'quiet, then it sinks'),
+        ]
     ):
         x0 = 0.25 + 3.25 * i
         w = 3.0
@@ -26,7 +30,9 @@ def make():
         if i == 0:
             for a, b in ((0, 1.92), (2.0, w)):
                 ax.add_patch(plt.Rectangle((x0 + a, top - d), b - a, d, fc=PLATE, lw=0))
-            ax.plot([x0 + 1.84, x0 + 2.12], [top - 0.1, top - 1.1], color=PLATE, lw=5.5, solid_capstyle='butt')
+            ax.plot(
+                [x0 + 1.84, x0 + 2.12], [top - 0.1, top - 1.1], color=PLATE, lw=5.5, solid_capstyle='butt'
+            )
             bend(ax, (x0 + 0.45, 2.4), (x0 + 0.45, 3.65), -0.05, HOT, 1.8)
             bend(ax, (x0 + 2.2, 2.8), (x0 + 2.05, 2.28), -0.1, COLD, 1.8)
             bend(ax, (x0 + 0.6, 3.6), (x0 + 1.5, 3.6), 0, INK, 1.1)
@@ -38,7 +44,9 @@ def make():
             ax.add_patch(plt.Rectangle((x0, top - d), 1.15, d, fc=PLATE, lw=0))
             ax.add_patch(plt.Rectangle((x0 + 2.2, top - d), w - 2.2, d, fc=PLATE, lw=0))
             for a, b, r in ((1.3, 3.35, -35), (1.75, 2.85, 20), (2.05, 3.45, 60)):
-                ax.add_patch(plt.Rectangle((x0 + a, b), 0.55, 0.3, angle=r, fc=PLATE, lw=0, rotation_point='center'))
+                ax.add_patch(
+                    plt.Rectangle((x0 + a, b), 0.55, 0.3, angle=r, fc=PLATE, lw=0, rotation_point='center')
+                )
             bend(ax, (x0 + 0.55, 2.4), (x0 + 0.55, 3.45), -0.05, HOT, 1.8)
             bend(ax, (x0 + 1.6, 2.72), (x0 + 1.6, 2.26), 0, COLD, 1.8)
         # Heat flux with time

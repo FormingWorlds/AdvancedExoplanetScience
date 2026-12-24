@@ -20,7 +20,14 @@ def make():
     label(ax, 'Model', (0.2, 4.62), **kw | {'fontweight': 'bold'})
     label(ax, 'Main point', (2.85, 4.62), **kw | {'fontweight': 'bold'})
     for name, (x, c) in COLUMNS.items():
-        label(ax, {'less': 'less\nlikely', 'equal': 'equally\nlikely', 'more': 'more\nlikely'}[name], (x, 4.62), color=c, fontsize=8.5, fontweight='bold')
+        label(
+            ax,
+            {'less': 'less\nlikely', 'equal': 'equally\nlikely', 'more': 'more\nlikely'}[name],
+            (x, 4.62),
+            color=c,
+            fontsize=8.5,
+            fontweight='bold',
+        )
     ax.plot([0.15, 9.85], [4.18, 4.18], color=INK, lw=0.9)
     for i, (paper, text, result) in enumerate(ROWS):
         y = 3.62 - 0.92 * i

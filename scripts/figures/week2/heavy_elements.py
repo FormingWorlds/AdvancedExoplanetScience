@@ -42,7 +42,9 @@ def make():
     ax.set_xticks([1, 10, 100], ['1', '10', '100'])
     ax.spines['left'].set_visible(False)
     ax.spines['bottom'].set_bounds(0.9, 400)
-    ax.xaxis.set_minor_locator(plt.FixedLocator([k * d for d in (1, 10, 100) for k in range(2, 10) if k * d < 400]))
+    ax.xaxis.set_minor_locator(
+        plt.FixedLocator([k * d for d in (1, 10, 100) for k in range(2, 10) if k * d < 400])
+    )
     ax.xaxis.set_label_coords(0.71, -0.13)
     return fig
 

@@ -17,8 +17,17 @@ from pybtex.richtext import Symbol, Text
 from pybtex.style.formatting import BaseStyle, toplevel
 from pybtex.style.labels import BaseLabelStyle
 from pybtex.style.template import (
-    field, first_of, href, join, names, optional, optional_field, sentence,
-    tag, together, words
+    field,
+    first_of,
+    href,
+    join,
+    names,
+    optional,
+    optional_field,
+    sentence,
+    tag,
+    together,
+    words,
 )
 
 
@@ -54,7 +63,7 @@ class Style(BaseStyle):
     """
 
     default_name_style = 'lastfirst'
-    default_label_style = 'number'   # overridden in __init__
+    default_label_style = 'number'  # overridden in __init__
     default_sorting_style = 'author_year_title'
 
     def __init__(self, *args, **kwargs):
@@ -69,13 +78,13 @@ class Style(BaseStyle):
     def format_names(self, role, as_sentence=True):
         formatted_names = names(role, sep=', ', sep2=' and ', last_sep=', and ')
         if as_sentence:
-            return sentence [formatted_names]
+            return sentence[formatted_names]
         else:
             return formatted_names
 
     def format_author_or_editor(self, e):
-        return first_of [
-            optional [self.format_names('author')],
+        return first_of[
+            optional[self.format_names('author')],
             self.format_editor(e),
         ]
 
@@ -84,9 +93,9 @@ class Style(BaseStyle):
         if 'editor' not in e.persons:
             return editors
         word = 'editors' if len(e.persons['editor']) > 1 else 'editor'
-        result = join(sep=', ') [editors, word]
+        result = join(sep=', ')[editors, word]
         if as_sentence:
-            return sentence [result]
+            return sentence[result]
         else:
             return result
 
@@ -96,26 +105,22 @@ class Style(BaseStyle):
 
     def format_article_title(self, e, which_field):
         """Article or chapter title in quotation marks, with the final period inside."""
-        formatted_title = field(
-            which_field, apply_func=lambda text: text.capitalize().add_period()
-        )
-        return join ['\u201c', formatted_title, '\u201d']
+        formatted_title = field(which_field, apply_func=lambda text: text.capitalize().add_period())
+        return join['\u201c', formatted_title, '\u201d']
 
     def format_btitle(self, e, which_field, as_sentence=True):
         """Book title in italics."""
-        formatted_title = tag('em') [field(which_field)]
+        formatted_title = tag('em')[field(which_field)]
         if as_sentence:
-            return sentence [formatted_title]
+            return sentence[formatted_title]
         else:
             return formatted_title
 
     def format_title(self, e, which_field, as_sentence=True):
         """Plain title (fallback)."""
-        formatted_title = field(
-            which_field, apply_func=lambda text: text.capitalize()
-        )
+        formatted_title = field(which_field, apply_func=lambda text: text.capitalize())
         if as_sentence:
-            return sentence [formatted_title]
+            return sentence[formatted_title]
         else:
             return formatted_title
 
@@ -124,47 +129,47 @@ class Style(BaseStyle):
     # ------------------------------------------------------------------
 
     def format_year(self, e):
-        return sentence [field('year')]
+        return sentence[field('year')]
 
     # ------------------------------------------------------------------
     # Helpers
     # ------------------------------------------------------------------
 
     def format_volume_and_series(self, e, as_sentence=True):
-        volume_and_series = optional [
-            words [
-                together [
+        volume_and_series = optional[
+            words[
+                together[
                     'Volume' if as_sentence else 'volume',
                     field('volume'),
                 ],
-                optional [words ['of', field('series')]],
+                optional[words['of', field('series')]],
             ]
         ]
-        number_and_series = optional [
-            words [
-                join(sep=Symbol('nbsp')) [
+        number_and_series = optional[
+            words[
+                join(sep=Symbol('nbsp'))[
                     'Number' if as_sentence else 'number',
                     field('number'),
                 ],
-                optional [words ['in', field('series')]],
+                optional[words['in', field('series')]],
             ]
         ]
         series = optional_field('series')
-        result = first_of [volume_and_series, number_and_series, series]
+        result = first_of[volume_and_series, number_and_series, series]
         if as_sentence:
-            return sentence(capfirst=True) [result]
+            return sentence(capfirst=True)[result]
         else:
             return result
 
     def format_chapter_and_pages(self, e):
-        return join(sep=', ') [
-            optional [together ['chapter', field('chapter')]],
-            optional [together ['pages', pages]],
+        return join(sep=', ')[
+            optional[together['chapter', field('chapter')]],
+            optional[together['pages', pages]],
         ]
 
     def format_edition(self, e):
-        return optional [
-            words [
+        return optional[
+            words[
                 field('edition', apply_func=lambda x: x.lower()),
                 'edition',
             ]
@@ -175,86 +180,87 @@ class Style(BaseStyle):
     # ------------------------------------------------------------------
 
     def format_web_refs(self, e):
-        return sentence [
-            optional [self.format_doi(e)],
-            optional [self.format_eprint(e)],
-            optional [self.format_url(e)],
+        return sentence[
+            optional[self.format_doi(e)],
+            optional[self.format_eprint(e)],
+            optional[self.format_url(e)],
         ]
 
     def format_doi(self, e):
-        url = join ['https://doi.org/', field('doi', raw=True)]
-        return href(url) [join ['doi:', field('doi', raw=True)]]
+        url = join['https://doi.org/', field('doi', raw=True)]
+        return href(url)[join['doi:', field('doi', raw=True)]]
 
     def format_eprint(self, e):
-        url = join ['https://arxiv.org/abs/', field('eprint', raw=True)]
-        return href(url) [join ['arXiv:', field('eprint', raw=True)]]
+        url = join['https://arxiv.org/abs/', field('eprint', raw=True)]
+        return href(url)[join['arXiv:', field('eprint', raw=True)]]
 
     def format_url(self, e):
         url = field('url', raw=True)
-        return href(url) [url]
+        return href(url)[url]
 
     def format_isbn(self, e):
-        return join(sep=' ') ['ISBN', field('isbn')]
+        return join(sep=' ')['ISBN', field('isbn')]
 
     # ------------------------------------------------------------------
     # Entry type templates
     # ------------------------------------------------------------------
 
     def get_article_template(self, e):
-        volume_and_pages = first_of [
-            optional [
-                join [
+        volume_and_pages = first_of[
+            optional[
+                join[
                     field('volume'),
-                    optional ['(', field('number'), ')'],
-                    ':', pages,
+                    optional['(', field('number'), ')'],
+                    ':',
+                    pages,
                 ],
             ],
-            words ['pages', pages],
+            words['pages', pages],
         ]
-        template = toplevel [
+        template = toplevel[
             self.format_names('author'),
             self.format_year(e),
             self.format_article_title(e, 'title'),
-            sentence [
-                tag('em') [field('journal')],
-                optional [volume_and_pages],
+            sentence[
+                tag('em')[field('journal')],
+                optional[volume_and_pages],
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_book_template(self, e):
-        template = toplevel [
+        template = toplevel[
             self.format_author_or_editor(e),
             self.format_year(e),
             self.format_btitle(e, 'title'),
             self.format_volume_and_series(e),
-            sentence [
+            sentence[
                 field('publisher'),
                 optional_field('address'),
                 self.format_edition(e),
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_incollection_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_article_title(e, 'title'),
-            words [
+            words[
                 'In',
-                sentence [
-                    optional [self.format_editor(e, as_sentence=False)],
+                sentence[
+                    optional[self.format_editor(e, as_sentence=False)],
                     self.format_btitle(e, 'booktitle', as_sentence=False),
                     self.format_volume_and_series(e, as_sentence=False),
                     self.format_chapter_and_pages(e),
                 ],
             ],
-            sentence [
+            sentence[
                 optional_field('publisher'),
                 optional_field('address'),
                 self.format_edition(e),
@@ -264,33 +270,31 @@ class Style(BaseStyle):
         return template
 
     def get_inproceedings_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_article_title(e, 'title'),
-            words [
+            words[
                 'In',
-                sentence [
-                    optional [self.format_editor(e, as_sentence=False)],
+                sentence[
+                    optional[self.format_editor(e, as_sentence=False)],
                     self.format_btitle(e, 'booktitle', as_sentence=False),
                     self.format_volume_and_series(e, as_sentence=False),
-                    optional [pages],
+                    optional[pages],
                 ],
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_misc_template(self, e):
-        template = toplevel [
-            optional [sentence [self.format_names('author')]],
-            optional [self.format_year(e)],
-            optional [self.format_title(e, 'title')],
-            sentence [
-                optional [field('howpublished')],
-            ],
-            sentence [optional_field('note')],
+        template = toplevel[
+            optional[sentence[self.format_names('author')]],
+            optional[self.format_year(e)],
+            optional[self.format_title(e, 'title')],
+            sentence[optional[field('howpublished')],],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
@@ -311,46 +315,46 @@ class Style(BaseStyle):
         return self.get_misc_template(e)
 
     def get_phdthesis_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_btitle(e, 'title'),
-            sentence [
-                first_of [
+            sentence[
+                first_of[
                     optional_field('type'),
                     'PhD thesis',
                 ],
                 field('school'),
                 optional_field('address'),
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_mastersthesis_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_title(e, 'title'),
-            sentence [
+            sentence[
                 "Master's thesis",
                 field('school'),
                 optional_field('address'),
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_techreport_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_title(e, 'title'),
-            sentence [
-                words [
-                    first_of [
+            sentence[
+                words[
+                    first_of[
                         optional_field('type'),
                         'Technical Report',
                     ],
@@ -359,17 +363,17 @@ class Style(BaseStyle):
                 field('institution'),
                 optional_field('address'),
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_unpublished_template(self, e):
-        template = toplevel [
-            sentence [self.format_names('author')],
+        template = toplevel[
+            sentence[self.format_names('author')],
             self.format_year(e),
             self.format_title(e, 'title'),
-            sentence [field('note')],
+            sentence[field('note')],
             self.format_web_refs(e),
         ]
         return template
@@ -379,64 +383,63 @@ class Style(BaseStyle):
             main_part = [
                 self.format_editor(e),
                 self.format_year(e),
-                sentence [
+                sentence[
                     self.format_btitle(e, 'title', as_sentence=False),
                     self.format_volume_and_series(e, as_sentence=False),
                 ],
             ]
         else:
             main_part = [
-                optional [sentence [field('organization')]],
+                optional[sentence[field('organization')]],
                 self.format_year(e),
-                sentence [
+                sentence[
                     self.format_btitle(e, 'title', as_sentence=False),
                     self.format_volume_and_series(e, as_sentence=False),
                 ],
             ]
-        template = toplevel [
-            main_part + [
-                sentence [
+        template = toplevel[
+            main_part
+            + [
+                sentence[
                     optional_field('publisher'),
                     optional_field('address'),
                 ],
-                sentence [optional_field('note')],
+                sentence[optional_field('note')],
                 self.format_web_refs(e),
             ]
         ]
         return template
 
     def get_inbook_template(self, e):
-        template = toplevel [
+        template = toplevel[
             self.format_author_or_editor(e),
             self.format_year(e),
-            sentence [
+            sentence[
                 self.format_btitle(e, 'title', as_sentence=False),
                 self.format_chapter_and_pages(e),
             ],
             self.format_volume_and_series(e),
-            sentence [
+            sentence[
                 field('publisher'),
                 optional_field('address'),
-                optional [
-                    words [field('edition'), 'edition']
-                ],
+                optional[words[field('edition'), 'edition']],
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template
 
     def get_manual_template(self, e):
-        template = toplevel [
-            optional [sentence [self.format_names('author')]],
-            optional [self.format_year(e)],
+        template = toplevel[
+            optional[sentence[self.format_names('author')]],
+            optional[self.format_year(e)],
             self.format_btitle(e, 'title'),
-            sentence [
+            sentence[
                 optional_field('organization'),
                 optional_field('address'),
                 self.format_edition(e),
             ],
-            sentence [optional_field('note')],
+            sentence[optional_field('note')],
             self.format_web_refs(e),
         ]
         return template

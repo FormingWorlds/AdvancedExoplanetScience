@@ -27,7 +27,9 @@ def make():
         fontweight='bold',
         gid='on-fill',
     )
-    ax.text(6.6, 5.35, 'limit in one model with\n1 bar of gas: 0.5 to 0.6', ha='center', va='center', color=INK)
+    ax.text(
+        6.6, 5.35, 'limit in one model with\n1 bar of gas: 0.5 to 0.6', ha='center', va='center', color=INK
+    )
     ax.plot([5.5, 5.5], [y + h + 0.08, 4.72], color=INK, lw=0.7)
     ax.plot(3, y + h + 0.28, 'v', ms=6, color=INK)
     ax.text(3, 4.95, 'Earth\n0.3', ha='center', va='center', color=INK)

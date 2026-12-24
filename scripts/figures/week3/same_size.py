@@ -13,8 +13,18 @@ def make():
     fig, ax = sketch()
     y = 3.3
     for x, title, layers, names in (
-        (2.5, 'Rock with hydrogen', [(R, '#F2E3B3'), (0.66, ORANGE)], [('hydrogen', 0.83), ('rock and iron', 0.2)]),
-        (7.5, 'Rock with much water', [(R, '#7FBEDB'), (0.55, ORANGE)], [('water', 0.85), ('rock and iron', 0.2)]),
+        (
+            2.5,
+            'Rock with hydrogen',
+            [(R, '#F2E3B3'), (0.66, ORANGE)],
+            [('hydrogen', 0.83), ('rock and iron', 0.2)],
+        ),
+        (
+            7.5,
+            'Rock with much water',
+            [(R, '#7FBEDB'), (0.55, ORANGE)],
+            [('water', 0.85), ('rock and iron', 0.2)],
+        ),
     ):
         cut_planet(ax, x, y, layers)
         ax.text(x, 4.68, title, ha='center', va='center', fontweight='bold')
@@ -22,7 +32,12 @@ def make():
             px = x + (max(r * r - dy * dy, 0.01)) ** 0.5
             ax.plot([px, x + 1.25], [y + dy, y + dy], color=INK, lw=0.7, zorder=8)
             ax.text(x + 1.32, y + dy, n, va='center', fontsize=8)
-        ax.annotate('', (x - R - 0.2, y + R), (x - R - 0.2, y - R), arrowprops=dict(arrowstyle='<->', color=GREY, lw=0.8))
+        ax.annotate(
+            '',
+            (x - R - 0.2, y + R),
+            (x - R - 0.2, y - R),
+            arrowprops=dict(arrowstyle='<->', color=GREY, lw=0.8),
+        )
         ax.text(x - R - 0.32, y, 'same\nsize', ha='right', va='center', color=GREY, fontsize=8)
         # Disk from the side: star, snow line and birth place
         ax.plot([x - 1.75, x + 1.9], [1.1, 1.1], color=OCHRE, lw=5, alpha=0.35, solid_capstyle='round')

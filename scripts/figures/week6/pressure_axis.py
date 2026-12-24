@@ -6,7 +6,11 @@ from scripts.figures.week6._shared import planet
 # Pressures in GPa. Inside Earth: own calculation with a core of 32.5 percent of the mass.
 # 5 Earth masses and lasers: Millot et al. (2015). The own calculation gives 670 for 5 Earth masses
 EARTH = planet(1, 0.325, n=2000)
-PLANETS = [(EARTH['pb'], 'Earth: base of the mantle'), (EARTH['pc'], 'Earth: centre'), (500, '5 Earth masses:\nbase of the mantle')]
+PLANETS = [
+    (EARTH['pb'], 'Earth: base of the mantle'),
+    (EARTH['pc'], 'Earth: centre'),
+    (500, '5 Earth masses:\nbase of the mantle'),
+]
 LASER = [(500, 'silica melts\nat 8,300 K'), (2500, 'silica compressed,\ndensity measured')]
 
 
