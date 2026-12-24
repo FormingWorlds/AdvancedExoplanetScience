@@ -47,7 +47,7 @@ def make():
         "Mercury": (-5, 0, "right"),
         "Moon": (-5, 0, "right"),
         "Mars": (4, -5, "left"),
-        "Venus": (-1, -9.5, "right"),
+        "Venus": (-1, -35, "center"),
         "Earth": (6, -4, "left"),
         "Titan": (5, 0, "left"),
         "Jupiter": (0, 8, "center"),
@@ -67,6 +67,10 @@ def make():
             fontsize=7.5,
             ha=ha,
             va="center",
+            # The dot of Venus lies between others, so a thin line joins it to its name
+            arrowprops=dict(arrowstyle="-", color=INK, lw=0.5, shrinkA=0, shrinkB=2)
+            if n == "Venus"
+            else None,
         )
     near = {
         "LHS 3844 b": (-7, 2, "right"),
