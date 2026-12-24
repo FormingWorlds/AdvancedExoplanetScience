@@ -36,6 +36,7 @@ After this week you can
 You do not need an earlier course on exoplanets for this chapter.
 It uses only stars and their spectra, the laws of Kepler, the radiation of a black body and simple statistics.
 An **exoplanet** is a planet that orbits a star other than the Sun, and all other terms are explained where they first appear.
+The page {doc}`Words of the course <../glossary>` lists the terms of all weeks.
 
 ## The question of the course: how unique is Earth?
 
