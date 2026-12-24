@@ -475,6 +475,10 @@ Giant planets are most common between 1 and 10 au, near and outside the snow lin
 However, only about 14 giant planets exist per 100 stars between 2 and 8 au, and farther out, between 8 and 32 au, about 9 ({numref}`fig:w3-jupiter-rate`).
 Planets at the distance of Jupiter are therefore not rare, but most stars do not have one.
 
+The new catalogue of Gaia ({ref}`week 1 <week1>`) allows an independent count, and the first simple estimate does not agree with the older one.
+Between 1 and 4 au it leads to about 2 giants of 1 to 20 Jupiter masses per 100 stars, whereas radial velocities find about 5 {cite:p}`GaiaCollaboration2026`.
+The two methods do not observe the same kind of stars, false candidates are difficult to remove, and Gaia can miss planets in systems with several giants, so the authors do not yet conclude that giants are rarer than we thought.
+
 ```{figure} ../figures/week3/jupiter_rate.avif
 :name: fig:w3-jupiter-rate
 :width: 70%
