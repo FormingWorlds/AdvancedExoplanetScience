@@ -101,7 +101,7 @@ This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>`, in which the oceans evaporate completely, begins only a little closer to the star, at 0.97 au.
 
 Far from the star, a planet requires more CO₂ to stay warm.
-However, CO₂ does not only absorb infrared light, it also scatters starlight back to space when there is much of it.
+However, CO₂ has two effects: it absorbs infrared light, and in large amounts it also scatters starlight back to space.
 At a pressure of about 8 bar the second effect becomes stronger than the first, and additional CO₂ no longer warms the planet.
 This largest possible warming by CO₂ determines the **outer edge**.
 
