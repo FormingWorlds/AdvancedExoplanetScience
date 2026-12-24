@@ -159,6 +159,9 @@ giant impact
 greenhouse effect
   The warming of a surface by gases that let the light of the star pass but absorb heat from below. ({ref}`week 1 <week1>` and {ref}`week 5 <week5>`)
 
+greenhouse gas
+  A gas that lets most of the sunlight pass but absorbs infrared light, for example water vapour or carbon dioxide. ({ref}`week 5 <week5>`)
+
 habitable zone
   The range of distances from a star where a rocky planet with an atmosphere like that of Earth can have liquid water on its surface. ({ref}`week 8 <week8>`)
 
@@ -182,6 +185,12 @@ hydrodynamic escape
 
 ice
   Water and other compounds of light elements as a building material, also when they are hot and fluid. ({ref}`week 1 <week1>`)
+
+inner edge and outer edge
+  The two borders of the habitable zone. At the inner edge a planet with an ocean loses its water, and at the outer edge carbon dioxide gives the largest possible warming. ({ref}`week 8 <week8>`)
+
+ion
+  A particle with an electric charge. ({ref}`week 4 <week4>`)
 
 isotopes
   Atoms of one element with different masses. ({ref}`week 3 <week3>`)
@@ -252,6 +261,9 @@ orbital resonance
 outgassing
   The release of gas from magma or rock into the atmosphere. ({ref}`week 5 <week5>`)
 
+oxidised and reduced
+  Rich or poor in available oxygen. The words describe magma and rock, and not the air. ({ref}`week 5 <week5>`)
+
 oxygen fugacity
   A measure of the oxygen that is available in rock or magma, given as an effective pressure. The scale ΔIW compares it with the balance between iron metal and iron oxide. ({ref}`week 5 <week5>`)
 
@@ -288,6 +300,9 @@ posterior
 prior
   What we allow before we look at the data. ({ref}`week 2 <week2>`)
 
+pulsar
+  The rotating remnant of an exploded star, which sends radio pulses with the precision of a clock. ({ref}`week 1 <week1>`)
+
 radial drift
   The motion of pebbles toward the star, because they lose energy to the gas. ({ref}`week 3 <week3>`)
 
@@ -302,6 +317,9 @@ radius valley
 
 Rayleigh number
   The number that tells whether a layer convects: buoyancy divided by viscosity and loss of heat. ({ref}`week 6 <week6>`)
+
+Rayleigh scattering
+  The scattering of light by gas molecules, which is much stronger for blue than for red light. ({ref}`week 2 <week2>`)
 
 redox state
   The general word for how much oxygen is available in a material: much (oxidised) or little (reduced). ({ref}`week 5 <week5>`)
@@ -342,8 +360,14 @@ sub-Neptune
 super-Earth
   A planet with about 1.25 to 1.75 Earth radii in this course. The name describes a size and nothing else. ({ref}`week 1 <week1>`)
 
+super-Mercury
+  A dense rocky planet with a very large iron core. ({ref}`week 6 <week6>`)
+
 superrotation
   The state in which the air at the equator moves around a planet faster than the planet itself rotates. ({ref}`week 7 <week7>`)
+
+thermal diffusivity
+  The property of a material that describes how fast a change in temperature spreads through it. ({ref}`week 6 <week6>`)
 
 thermal inversion
   A region in which the temperature of an atmosphere rises with height. ({ref}`week 2 <week2>`)
