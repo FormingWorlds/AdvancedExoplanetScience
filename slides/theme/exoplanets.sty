@@ -8,6 +8,11 @@
 % No word breaks on slides
 \hyphenpenalty=10000 \exhyphenpenalty=10000
 \AtBeginDocument{\hyphenpenalty=10000 \exhyphenpenalty=10000}
+% Left-aligned text without stretched spaces in text boxes and table columns
+\makeatletter
+\let\exo@boxrestore\@arrayparboxrestore
+\def\@arrayparboxrestore{\exo@boxrestore\rightskip\z@ plus 1fil\relax}
+\makeatother
 % Short journal names in the references
 \fwljournal{The Astronomical Journal}{AJ}
 \fwljournal{The Astrophysical Journal Supplement Series}{ApJS}
