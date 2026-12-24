@@ -55,6 +55,8 @@ def make():
     for gas, (c, _) in BANDS.items():
         for x, y in place[gas]:
             ax.text(x, y, gas, color=c, ha='center', va='center', fontweight='bold')
+    # Pointer from the lower label to the steep edge of ozone in the ultraviolet
+    ax.plot([0.335, 0.375], [0.35, 0.35], color=BANDS['O$_3$'][0], lw=0.7)
     # Pointers to the two weak bands of O2
     ax.plot([0.69, 0.69], [0.70, 0.84], color=ORANGE, lw=0.7)
     ax.plot([1.27, 1.27], [spectrum(np.array([1.27]))[0] + 0.03, 0.80], color=ORANGE, lw=0.7)

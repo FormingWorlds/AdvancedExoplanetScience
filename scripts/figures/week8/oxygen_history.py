@@ -33,7 +33,7 @@ def make():
     ax.text(2.53, 0.08, 'start of the rise:\n2.46 to 2.43', color=ORANGE, ha='right', va='center')
     ax.text(3.25, 2e-7, 'less than 0.00001', color=INK, ha='center', va='center')
     ax.text(1.34, 1.2e-3, 'low again', color=INK, ha='center', va='center')
-    ax.text(0.265, 0.62, 'today', color=INK, ha='center', va='center_baseline', fontsize=7.5, gid='on-fill')
+    ax.text(0.265, 0.035, 'close to\ntoday', color=INK, ha='center', va='center')
     ax.set(yscale='log', xlim=(4.5, 0), ylim=(1e-8, 5))
     ax.set_yticks([1e-8, 1e-6, 1e-4, 1e-2, 1], ['$10^{-8}$', '$10^{-6}$', '$10^{-4}$', '$10^{-2}$', '1'])
     ax.set(xlabel='Time before today (billion years)', ylabel='O$_2$ (today = 1)')

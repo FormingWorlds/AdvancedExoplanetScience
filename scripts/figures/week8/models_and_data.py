@@ -26,9 +26,9 @@ ROWS = [
         ['yes', 'little in\none model', 'more than CO$_2$\nin one model', 'little: it goes\ninto the magma'],
     ),
     ('Gas-rich planet', ['yes', 'yes, if rich\nin water', 'more than CO$_2$, if\nrich in hydrogen', 'yes']),
-    ('JWST data', ['found', 'found', 'not found', 'not found']),
+    ('JWST data', ['found', 'found (1 study)', 'not found', 'not found']),
 ]
-MARK = {'found': ('o', GREEN), 'not found': ('^', RED)}
+MARK = {'found': ('o', GREEN), 'found (1 study)': ('o', GREEN), 'not found': ('^', RED)}
 
 
 def make():

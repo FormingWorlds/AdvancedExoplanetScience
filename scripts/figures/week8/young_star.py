@@ -23,7 +23,7 @@ def make():
     ax.plot(AGE, LIGHT, color=RED, lw=2)
     ax.text(87, 50, 'planet exists,\nbut it is too hot', ha='center', va='center', color=ORANGE)
     ax.text(2800, 3.2, 'in the\nhabitable\nzone', ha='center', va='center', color=INK)
-    ax.text(2800, 0.76, 'limit for the planet', ha='center', va='center', color=GREY, fontsize=8)
+    ax.text(2800, 0.76, 'runaway limit', ha='center', va='center', color=GREY, fontsize=8)
     ax.set(xscale='log', yscale='log', xlim=(1, 1e4), ylim=(0.6, 120))
     ax.set_xticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10,000'])
     ax.set_yticks([1, 10, 100], ['1', '10', '100'])

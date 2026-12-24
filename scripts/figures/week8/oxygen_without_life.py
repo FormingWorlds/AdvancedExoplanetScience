@@ -49,7 +49,7 @@ def make():
         ax.add_patch(plt.Rectangle((x - 1.5, 1.2), 3.0, 3.6, fc='none', ec=PALE, lw=0.9))
         ax.text(x, 4.42, title, ha='center', va='center', fontweight='bold', color=INK)
     # 1: a water molecule and its parts
-    s = np.linspace(0, 1, 80)
+    s = np.linspace(0, 0.94, 80)
     ax.plot(0.45 + 0.75 * s, 3.85 - 0.75 * s + 0.06 * np.sin(s * 30), color=OCHRE, lw=1.4)
     arrow(ax, (1.17, 3.13), (1.25, 3.05), OCHRE, lw=1.4)
     atom(ax, 1.45, 2.75, 'O', 0.27, OXY)
