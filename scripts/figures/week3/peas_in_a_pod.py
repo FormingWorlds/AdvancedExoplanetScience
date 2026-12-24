@@ -5,7 +5,7 @@ import re
 from scripts.figures.common import BLUE, GREY, ORANGE, PALE, WIDE, archive, np, plt, save, solar_system
 
 NAME = re.compile(r'(Kepler-\d+|KOI-351) [b-i]$')
-DOT = 2.6  # diameter of a dot in points for 1 Earth radius
+DOT = 3.0  # diameter of a dot in points for 1 Earth radius
 
 
 def systems():
@@ -49,9 +49,10 @@ def make():
         ax.set_xticks([0.01, 0.1, 1], ['0.01', '0.1', '1'])
         ax.spines['left'].set_visible(False)
     # The free row of the right panel holds the scale of the dots
-    for x, r in ((0.013, 1), (0.045, 2), (0.17, 4)):
+    for x, r in ((0.012, 1), (0.026, 2), (0.07, 4)):
         axes[1].scatter(x, half - 1, s=(DOT * r) ** 2, color=GREY, lw=0)
-        axes[1].text(x * (1.15 + 0.05 * r), half - 1, f'{r} Earth', va='center', fontsize=7, color=GREY)
+        label = '4 Earth radii' if r == 4 else str(r)
+        axes[1].text(x * (1.15 + 0.05 * r), half - 1, label, va='center', fontsize=7, color=GREY)
     return fig
 
 

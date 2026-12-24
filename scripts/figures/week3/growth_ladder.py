@@ -2,13 +2,13 @@
 
 from scripts.figures.common import BLUE, GREY, INK, OCHRE, ORANGE, TEAL, VIOLET, WIDE, arrow, plt, save
 
-# Name, range of diameters in metres, colour. Planetesimals have a radius of about 100 km
+# Name, range of diameters in metres, colour. Planetesimals have a radius of 100 to 200 km
 # (Johansen et al. 2009), embryos go from Moon to Mars (Morbidelli et al. 2025),
 # planets from Earth to Jupiter
 STEPS = [
     ('dust', 1e-6, 1e-6, OCHRE),
     ('pebbles', 1e-3, 1e-2, ORANGE),
-    ('planetesimals', 2e5, 2e5, VIOLET),
+    ('planetesimals', 2e5, 4e5, VIOLET),
     ('embryos', 3.47e6, 6.78e6, BLUE),
     ('planets', 1.27e7, 1.4e8, TEAL),
 ]

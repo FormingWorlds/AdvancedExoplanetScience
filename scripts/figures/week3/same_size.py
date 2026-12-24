@@ -3,7 +3,9 @@
 from scripts.figures.common import BLUE, GREY, INK, OCHRE, ORANGE, arrow, plt, save, sketch, star
 from scripts.figures.week3._shared import cut_planet
 
-R = 1.0  # stands for 2.4 Earth radii
+# R stands for 2.4 Earth radii. At the same mass, a planet with half its mass in water has
+# half the rock, so its rocky core is smaller (0.55 against 0.66)
+R = 1.0
 
 
 def make():
@@ -12,7 +14,7 @@ def make():
     y = 3.3
     for x, title, layers, names in (
         (2.5, 'Rock with hydrogen', [(R, '#F2E3B3'), (0.66, ORANGE)], [('hydrogen', 0.83), ('rock and iron', 0.2)]),
-        (7.5, 'Rock with much water', [(R, '#7FBEDB'), (0.7, ORANGE)], [('water', 0.85), ('rock and iron', 0.2)]),
+        (7.5, 'Rock with much water', [(R, '#7FBEDB'), (0.55, ORANGE)], [('water', 0.85), ('rock and iron', 0.2)]),
     ):
         cut_planet(ax, x, y, layers)
         ax.text(x, 4.68, title, ha='center', va='center', fontweight='bold')
