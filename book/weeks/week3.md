@@ -285,7 +285,7 @@ How can we test the two models?
 The collision model predicts tens of millions of years, and the pebble model predicts 5 million years followed by one impact.
 A radioactive clock can measure the difference with **isotopes**, which are atoms of one element with different masses.
 The isotope hafnium-182 stays in rock and decays with a half-life of 8.9 million years to tungsten-182, whereas tungsten prefers the iron core.
-If the iron core, the metal centre of a planet, forms early, much hafnium-182 is still left in the rocky mantle and later becomes tungsten-182 there.
+If the iron core, the metal centre of a planet, forms early, much hafnium-182 is still left in the mantle, the thick layer of rock around the core, and later becomes tungsten-182 there.
 The mantle then contains more of it than primitive meteorites, but the excess in the mantle of Earth is small.
 Slow growth can explain this small excess directly.
 Fast growth can explain it as well if the iron of Theia mixed thoroughly with the mantle and carried tungsten into the core, and the groups disagree about how well such an impact mixes {cite:p}`Morbidelli2025`.
