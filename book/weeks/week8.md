@@ -138,7 +138,7 @@ The starlight decreases from left to right, so the planets on the right are cold
 The habitable zone for different stars. Horizontal axis: starlight that the planet receives, relative to Earth, with the strongest light on the left. Vertical axis: temperature of the star. The green area is the habitable zone. The lines "recent Venus" and "early Mars" are wider limits, taken from the time when these planets may last have had liquid water. A question mark shows a planet whose existence was disputed. Reproduced from {cite:t}`Kopparapu2013`.
 ```
 
-The name of the zone promises more than it can deliver.
+The name of the zone suggests more than we know.
 Mars, at 1.52 au, is inside the limits of {numref}`fig:w8-habitable-zone`, although its surface is cold and dry.
 If we know only that an exoplanet is in the habitable zone, we know its distance from the star and nothing about its air, its water or its climate ({numref}`fig:w8-zone-checklist`).
 Those are separate questions, which have to be answered for each planet.
@@ -296,7 +296,7 @@ Water vapour is responsible for the wide bands in the infrared, whereas the band
 :width: 100%
 :align: center
 
-Simple model of the light that Earth reflects, relative to the light that it receives. Horizontal axis: wavelength. Each dip is a band of the gas that is written next to it. The model is a smooth curve with absorption bands, whose positions and depths follow the simulated spectrum in {cite:t}`Meadows2018`; the positions of the methane bands are from {cite:t}`Glidden2025`. Course-original figure ({script}`week8/earth_spectrum`).
+Simple model of the light that Earth reflects, relative to the light that it receives. Horizontal axis: wavelength. Each dip is a band of the gas that is written next to it. The model is a smooth curve with absorption bands, whose positions and depths follow the simulated spectrum in {cite:t}`Meadows2018`. The positions of the methane bands are from {cite:t}`Glidden2025`. Course-original figure ({script}`week8/earth_spectrum`).
 ```
 
 A lifeless planet can accumulate O₂ too, in a sequence of steps that we already know ({numref}`fig:w8-oxygen-without-life`): ultraviolet light splits water, the light hydrogen escapes, and the oxygen stays.
