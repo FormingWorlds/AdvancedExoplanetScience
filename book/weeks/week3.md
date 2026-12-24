@@ -24,7 +24,7 @@ How planets form in disks around young stars, and what the observed population o
 :class: tip
 After this week you can
 
-- describe a disk around a young star, and explain why its life time and its snow line matter for planets,
+- describe a disk around a young star, and explain why its lifetime and its snow line matter for planets,
 - follow the steps from dust to a planet, and compare the two models for the growth of Earth with three tests,
 - name three routes to a hot Jupiter and an observation that would support each route,
 - turn a number of detected planets into a number of planets per star,
@@ -53,7 +53,7 @@ Three stages of planet formation on one time line. The horizontal axis is logari
 
 ### The disk lives for a few million years
 
-The life time of disks follows from a comparison of star clusters with different ages, because the stars of one cluster formed at almost the same time.
+The lifetime of disks follows from a comparison of star clusters with different ages, because the stars of one cluster formed at almost the same time.
 Warm dust close to a star emits infrared light, which makes a star with a disk brighter in the infrared than a star without one.
 {cite:t}`Haisch2001` counted such stars in six young clusters ({numref}`fig:w3-disk-lifetime`).
 In the youngest clusters at least 80 percent of the stars have a disk, but about half of the stars have lost it after 3 million years or less, and almost all of them after about 6 million years.
@@ -63,11 +63,11 @@ In the youngest clusters at least 80 percent of the stars have a disk, but about
 :width: 70%
 :align: center
 
-Percentage of stars with infrared light from warm dust in six young star clusters. The horizontal axis is logarithmic. The shaded zone shows the range of 4 to 8 million years in which almost all disks are gone. The open point is not fully comparable, because only stars heavier than the Sun were observed in this cluster. Values from {cite:t}`Haisch2001`. Course-original figure ({script}`week3/disk_lifetime`).
+Percentage of stars with infrared light from warm dust in six young star clusters. The horizontal axis is logarithmic. The shaded zone shows the uncertainty, 4 to 8 million years, of the age at which almost all disks are gone. The open point is not fully comparable, because only stars heavier than the Sun were observed in this cluster. Values from {cite:t}`Haisch2001`. Course-original figure ({script}`week3/disk_lifetime`).
 ```
 
-This number has two weak points.
-The ages of young clusters are uncertain, so the 6 million years could also be 4 or 8 million years.
+However, the lifetime of 6 million years is uncertain for two reasons.
+The ages of young clusters have large errors, so the true value could also be 4 or 8 million years.
 Moreover, the method records only the warm dust near the star, and we assume that the gas disappears at about the same time.
 
 ### Hot inside, cold outside: the snow line
@@ -89,9 +89,10 @@ Temperature of a typical disk against the distance from the star, with a logarit
 
 The same calculation suggests a test for the birth place of a planet.
 Frozen water removes oxygen from the gas while the carbon monoxide stays behind, so the gas between the snow line of water and the distance where carbon monoxide freezes contains more carbon per oxygen atom than the star.
-A giant planet that collects its gas there can keep this ratio, and the spectrum of its atmosphere can reveal it, because it shows the gases that contain carbon and oxygen ({ref}`week 2 <week2>`).
+A giant planet that collects its gas there can keep this ratio.
+The spectrum of its atmosphere shows the gases that contain carbon and oxygen ({ref}`week 2 <week2>`), and therefore constrains the ratio.
 However, falling ice adds oxygen again, and the snow lines move when the star and the disk change.
-The ratio of carbon to oxygen is therefore a hint and not a proof.
+The ratio is therefore only a hint.
 
 ### Disks have rings and gaps
 
@@ -130,15 +131,16 @@ This growth stops when the bodies reach a size of millimetres to centimetres, be
 Bodies of this size in a disk are called **pebbles**.
 
 Pebbles do not stay where they form.
-The pressure of the gas carries a part of its weight, so the gas orbits the star a little more slowly than a solid body does.
+The pressure of the gas falls outward and carries a part of its weight, so the gas orbits the star a little more slowly than a solid body does.
 A pebble therefore feels a constant wind from the front, loses energy and moves toward the star, which is called **radial drift**.
 
 The next step happens with the help of this gas.
 {cite:t}`Johansen2009` followed the motion of pebbles in a disk with computer simulations ({numref}`fig:w3-johansen-clumps`).
 Pebbles that drift as a group feel less wind than single ones, so other pebbles catch up with them and the group becomes denser.
 When the amount of pebbles in the simulation rises from 1 to 2 percent of the gas, dense clumps appear.
-The clumps then collapse under their own gravity to **planetesimals**, solid bodies with a radius of about 100 km.
+The clumps then collapse under their own gravity, and each contains enough mass for a **planetesimal**, a solid body with a radius of about 100 to 200 km.
 This step is known only from simulations.
+Their pebbles had a size of a few centimetres.
 
 <!-- Figs. 1 and 3 of Johansen et al. 2009 -->
 ```{figure} ../figures/week3/johansen_2009_clumps.avif
@@ -146,7 +148,7 @@ This step is known only from simulations.
 :width: 100%
 :align: center
 
-Simulation of pebbles in a small piece of a disk. Bright colours show many pebbles. The three columns on the left have 1, 2 and 3 percent of pebbles compared with the gas; the upper row shows the height above the middle of the disk, and the lower row shows how the pebbles collect in bands with time. The two panels on the right are seen from above after gravity between the pebbles is switched on: dense clumps form within five orbits. Reproduced from {cite:t}`Johansen2009`.
+Simulation of pebbles in a small piece of a disk. Bright colours show many pebbles. The three columns on the left have 1, 2 and 3 percent of pebbles compared with the gas. The upper row shows the height above the middle of the disk, and the lower row shows how the pebbles collect in bands with time. The two panels on the right are seen from above, two and five orbits after gravity between the pebbles is switched on. The white frames enlarge a small part with the dense clumps. Reproduced from {cite:t}`Johansen2009`.
 ```
 
 Above this size, gravity controls the growth.
@@ -156,7 +158,7 @@ In the first way it collides with planetesimals, which are few and fast, so most
 In the second way it captures pebbles, because the gas slows a pebble that passes near the core until it falls onto the core.
 The core then collects material from a much wider area, and this process is called **pebble accretion**.
 {cite:t}`Lambrechts2012` calculated that a core at 5 au grows about 1000 times faster with pebbles than with planetesimals of kilometre size, and still about 30 times faster than with small fragments of planetesimals in a thin layer.
-However, this requires a seed of about 0.003 Earth masses, which is more than the mass of Pluto.
+However, this requires a seed of about 0.003 Earth masses, which is more than the mass of Pluto, and a thin layer with about as much mass in pebbles as in gas.
 
 ```{figure} ../figures/week3/two_ways.avif
 :name: fig:w3-two-ways
@@ -170,9 +172,10 @@ Two ways to grow a core, seen from the core. Left: large planetesimals pass, and
 
 Jupiter consists mostly of hydrogen and helium, and this gas must come from the disk.
 The main idea for its origin is **core accretion**, in which a solid core grows first and then attracts gas.
-At the beginning the gas envelope is thin and hot, and it can only grow while it loses heat.
+At the beginning the gas envelope is thin and hot, and it can only grow while it loses heat, because it then shrinks and makes room for more gas.
 When the envelope becomes about as heavy as the core, the planet takes up gas faster and faster {cite:p}`Lambrechts2012`.
-The speed of this growth depends strongly on the mass of the core, which {cite:t}`Ikoma2000` describe with a simple fit to their models:
+Solid bodies that still fall in heat the envelope and delay its growth.
+For a core that no longer receives them, the speed of the growth depends strongly on the mass of the core, which {cite:t}`Ikoma2000` describe with a simple fit to their models:
 
 ```{math}
 :label: eq:w3-gas-time
@@ -187,21 +190,21 @@ The symbol $\kappa_{\rm gr}$ is the **opacity** of the dust grains in the envelo
 :class: note
 With an opacity of 1 cm²/g, the growth time $\tau_{\rm g}$ is 0.3 million years for a core of 10 Earth masses, 1.8 million years for 5 Earth masses, and 100 million years for 1 Earth mass.
 The full times are therefore about 1, 5 and 300 million years.
-When dust grains grow and sink, the opacity can fall to 0.01 cm²/g, and all times become 100 times shorter.
+If the envelope contains little dust and the opacity is only 0.01 cm²/g, all times become 100 times shorter.
 ```
 
-A comparison with the life time of disks shows the race ({numref}`fig:w3-gas-race`).
+A comparison with the lifetime of disks shows the race ({numref}`fig:w3-gas-race`).
 When the envelope contains much dust, a core of about 10 Earth masses can become a giant planet in time, whereas a core with the mass of Earth is far too slow.
 A core of 5 Earth masses is at the limit or too slow: the formula predicts about 5 million years, and the detailed model of the same paper about 8 million years.
 The core itself must also grow in time, and collisions with planetesimals alone probably take more than 10 million years beyond 5 au {cite:p}`Lambrechts2012`.
-This problem is one reason to study pebbles.
+This is one reason to study pebbles.
 
 ```{figure} ../figures/week3/gas_race.avif
 :name: fig:w3-gas-race
 :width: 70%
 :align: center
 
-Time in which a core collects a massive gas envelope, against the mass of the core. The lines show three times the growth time of Eq. {eq}`eq:w3-gas-time` for a grain opacity of 1 cm²/g (solid) and 0.01 cm²/g (dashed). The points show the same for single models with 1 cm²/g. Lines and points use values from {cite:t}`Ikoma2000`. The grey band shows the life time of disks, 3 to 6 million years, from {cite:t}`Haisch2001`. Course-original figure ({script}`week3/gas_race`).
+Time in which a core collects a massive gas envelope, against the mass of the core. The lines show three times the growth time of Eq. {eq}`eq:w3-gas-time` for a grain opacity of 1 cm²/g (solid) and 0.01 cm²/g (dashed). The points show the same for single models with 1 cm²/g, which differ from the simple fit by up to a factor of two. All values hold for a core that has stopped growing, from {cite:t}`Ikoma2000`. The grey band shows the lifetime of disks, 3 to 6 million years, from {cite:t}`Haisch2001`. Course-original figure ({script}`week3/gas_race`).
 ```
 
 One young system shows that giant planets exist while the disk is still there.
@@ -216,7 +219,7 @@ However, it also allows masses from about 0.5 to 16 Jupiter masses, because the 
 :width: 55%
 :align: center
 
-The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The disk is seen in light of the star that dust reflects. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. The white line is 134 au long. Reproduced from {cite:t}`vanCapelleveen2025`.
+The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The bright disk is dust that reflects the light of the star. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. The white line is 134 au long. Reproduced from {cite:t}`vanCapelleveen2025`.
 ```
 
 Core accretion also makes a prediction that surveys can test.
@@ -231,7 +234,7 @@ Fewer than 3 percent of the stars with fewer metals than the Sun have a detected
 :width: 65%
 :align: center
 
-Percentage of stars with a known giant planet against the metal content of the star. The horizontal axis is the logarithm of the iron content compared with the Sun: 0 is the Sun, and 0.3 means two times the iron of the Sun. The line is a fit. Only planets with periods below four years and a velocity amplitude above 30 m/s count. Reproduced from {cite:t}`Fischer2005`.
+Percentage of stars with a known giant planet against the metal content of the star. The horizontal axis is the logarithm of the iron content compared with the Sun: 0 is the Sun, and 0.3 means two times the iron of the Sun. The vertical lines show the errors, and the curve is a fit. Only planets with periods below four years and a velocity amplitude above 30 m/s count. Reproduced from {cite:t}`Fischer2005`.
 ```
 
 ### Earth and the Moon: two models, three tests
@@ -240,16 +243,16 @@ Earth is the planet that we can study best, but its origin is disputed.
 Two models are discussed at the moment, and both start with dust and include a late impact that formed the Moon.
 They differ in what happens between these two points ({numref}`fig:w3-earth-growth`).
 
-In the **collision model**, planetesimals grow to some tens of embryos while the gas disk exists.
+In the **collision model**, planetesimals grow to many embryos while the gas disk exists.
 After the gas is gone, the orbits of the embryos cross and the embryos hit each other in **giant impacts**, which are collisions between bodies as large as embryos or planets.
-{cite:t}`Chambers2001` followed this last stage in 16 computer simulations, most of which ended with three or four rocky planets.
+{cite:t}`Chambers2001` followed this last stage in 16 computer simulations, which started with about 150 embryos and mostly ended with three or four rocky planets.
 The model planet that resembles Earth reached half of its mass after 20 million years and 90 percent after 54 million years, where both numbers are medians of the 16 simulations.
-The model explains a slow growth of Earth, but its planets at the place of Mars are usually too heavy.
+The model explains the first of the tests below without extra assumptions, but its planets at the place of Mars are usually too heavy.
 
 In the **pebble model**, Earth grows mostly from pebbles that drift inward while the gas is still there.
 {cite:t}`Johansen2021` calculated this growth for Venus, Earth and Mars.
 In their model Earth has 60 percent of its mass when the gas disk ends after 5 million years, and later a planet called Theia, with 40 percent of the mass of Earth, collides with it.
-The model explains why the rocks of Earth and Moon are so similar, because Earth and Theia grew from the same stream of pebbles, but its fast start is difficult to combine with the first of the tests below.
+The model explains why the rocks of Earth and Moon are so similar, because Earth and Theia grew from the same stream of pebbles, but its fast start is difficult to combine with the first test.
 
 ```{figure} ../figures/week3/earth_growth.avif
 :name: fig:w3-earth-growth
@@ -264,6 +267,7 @@ The late impact is part of both models because it explains the Moon ({numref}`fi
 About one day later hot material orbits Earth, from which the Moon can form.
 The simulation reproduces two measured facts, the spin of the system of Earth and Moon and the small amount of iron in the Moon.
 In the successful simulations, 60 to 74 percent of the orbiting material comes from the body that hit Earth.
+This is a problem if that body formed in another part of the disk, because the rocks of Earth and Moon are almost the same {cite:p}`Johansen2021`.
 The impact in the pebble model is a different one, because its Theia has about four times the mass of Mars, and {cite:t}`Johansen2021` refer to other models with such a heavy body.
 
 ```{figure} ../figures/week3/moon_impact.avif
@@ -281,20 +285,21 @@ How can we test the two models?
 The collision model predicts tens of millions of years, and the pebble model predicts 5 million years followed by one impact.
 A radioactive clock can measure the difference with **isotopes**, which are atoms of one element with different masses.
 The isotope hafnium-182 stays in rock and decays with a half-life of 8.9 million years to tungsten-182, whereas tungsten prefers the iron core.
-A planet that forms its core early therefore keeps much tungsten-182 in its mantle, but the mantle of Earth contains only a small excess compared with primitive meteorites.
+If the iron core, the metal centre of a planet, forms early, much hafnium-182 is still left in the rocky mantle and later becomes tungsten-182 there.
+The mantle then contains more of it than primitive meteorites, but the excess in the mantle of Earth is small.
 Slow growth can explain this small excess directly.
-Fast growth can explain it as well if the late impact mixed the iron of Theia thoroughly with the mantle, and the groups disagree about how well such an impact mixes {cite:p}`Morbidelli2025`.
+Fast growth can explain it as well if the iron of Theia mixed thoroughly with the mantle and carried tungsten into the core, and the groups disagree about how well such an impact mixes {cite:p}`Morbidelli2025`.
 
 **Test 2: where did the material come from?**
 Meteorites fall into two groups with small differences in their isotopes.
 One group probably formed in the inner disk and the other in the outer disk.
 The collision model predicts that Earth grew mostly from the inner disk, whereas the pebble model allows a large part from the outer disk and is adjusted to about 40 percent.
-However, the published measurements range from about 4 to 43 percent {cite:p}`Morbidelli2025,Johansen2021`.
+However, the published estimates range from about 4 to 43 percent {cite:p}`Morbidelli2025,Johansen2021`.
 Calcium, titanium and chromium allow the high values, zinc points to the low values, and the result also depends on which meteorites represent the inner disk.
 
 **Test 3: how many giant impacts were there?**
 The collision model predicts several giant impacts, and the pebble model predicts one.
-The Moon is evidence for one of them.
+The Moon is evidence for one.
 {cite:t}`Morbidelli2025` argue that helium and neon in rocks from the mantle of Earth record at least two, but this argument is indirect.
 
 ```{figure} ../figures/week3/two_models.avif
@@ -306,8 +311,8 @@ Two models for the growth of Earth and three tests. The two coloured columns sho
 ```
 
 The debate is open.
-The two groups draw opposite conclusions from the same rocks.
-{cite:t}`Johansen2021` conclude that pebbles can explain the masses, the orbits and the composition of the rocky planets, and {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
+Two groups of authors draw opposite conclusions from the same rocks.
+{cite:t}`Johansen2021` conclude that pebbles can explain the masses and orbits of Venus, Earth and Mars, and roughly the isotopes of Earth and Mars, whereas {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
 The two models also differ in their consequences for exoplanets: a planet that grows from pebbles is nearly complete while the gas is still there, whereas a planet that grows by collisions is completed without gas.
 
@@ -327,7 +332,7 @@ The second route is migration through the disk, in which several planets can mov
 They often end in an **orbital resonance**, which means that their periods have a simple ratio such as 2 : 1.
 The third route starts far from the star, where another planet or a star disturbs the giant until its orbit is very long and narrow.
 Each time the giant passes close to the star, the gravity of the star deforms it, and these **tides** take energy from the orbit, which shrinks and becomes round.
-For example, a hot Jupiter at 0.04 au today could once have had an orbit with a mean distance of 2 au and an eccentricity of 0.99.
+For example, a hot Jupiter at 0.04 au today could once have had an orbit with a mean distance of 2 au and an eccentricity of 0.99, where 0 is a circle and values close to 1 are very narrow orbits.
 Some hot Jupiters still have an eccentricity of 0.2 to 0.6, which supports this route.
 
 ```{figure} ../figures/week3/hot_jupiter_routes.avif
@@ -355,7 +360,7 @@ The result is the **occurrence rate**, the mean number of planets per star.
 :width: 100%
 :align: center
 
-An invented survey of 100 stars. Left: the survey finds two planets (circles). Middle: only 1 of 20 orbits is tilted so that we see a transit, so 40 planets are needed (new ones as triangles). Right: a transit is visible at only 4 of 5 stars, so 50 planets are needed (new ones as squares). Each point is a star. Course-original figure ({script}`week3/correction_steps`).
+An invented survey of 100 stars. Left: the survey finds two planets (circles). Middle: only 1 of 20 orbits is tilted so that we see a transit, so 40 planets are needed (new ones as triangles). Right: the signal is strong enough at only 4 of 5 stars, so 50 planets are needed (new ones as squares). Each position is a star, and for simplicity no star has more than one planet. Course-original figure ({script}`week3/correction_steps`).
 ```
 
 {cite:t}`Howard2012` used this method for the first data of Kepler:
@@ -404,14 +409,15 @@ This lack of planets is called the **radius valley**, and it separates the super
 :width: 75%
 :align: center
 
-Number of planets per star with periods below 100 days against the radius of the planet in Earth radii, corrected for missed planets. The horizontal axis is logarithmic. The radius valley is the minimum near 1.8 Earth radii. The light grey part on the left is uncertain, because Kepler misses many of the smallest planets. Reproduced from {cite:t}`Fulton2017`.
+Number of planets per star with periods below 100 days against the radius of the planet in Earth radii, corrected for missed planets. The horizontal axis is logarithmic. The vertical lines show the errors, and the short bar at the top shows the typical error of a radius. The radius valley is the minimum near 1.8 Earth radii. The light grey part on the left is uncertain, because Kepler misses many of the smallest planets. Reproduced from {cite:t}`Fulton2017`.
 ```
 
 {cite:t}`VanEylen2018` tested the valley with 117 Kepler planets at bright stars.
 The planets are not a new sample, but the method is independent, because the radii of the stars come from stellar vibrations.
 The same valley appears, and its position depends on the period: the radius of the valley falls with the period to the power of about −0.09 ({numref}`fig:w3-valley-slope`).
-This change is small, but its sign is a test.
+Although the change is small, its direction distinguishes between explanations.
 Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, whereas a falling valley is consistent with planets that lost their hydrogen because of the light of the star.
+The heat of the planet leads to almost the same slope, as {ref}`week 4 <week4>` shows.
 
 ```{figure} ../figures/week3/valley_slope.avif
 :name: fig:w3-valley-slope
@@ -421,9 +427,9 @@ Rocky planets that form late, after the gas is gone, would produce a valley that
 Radius against period for the planets of {cite:t}`VanEylen2018` (106 of 117, because eleven planets above 6.5 Earth radii lie outside the frame). Both axes are logarithmic. The solid line is the measured valley. Circles lie above this line and triangles below it, so the symbols are not independent evidence for the valley. The dashed line shows the slope that is predicted for rocky planets that form late without gas. Only its slope is a prediction, and its height is chosen so that the lines cross at 10 days. Course-original figure ({script}`week3/valley_slope`).
 ```
 
-The valley is a measurement.
-Its cause is an interpretation.
-Two processes of gas loss are discussed at the moment, one driven by the light of the star and one by the heat of the planet, and {ref}`week 4 <week4>` explains both.
+The valley itself is measured.
+Its cause is inferred from models.
+Two processes of gas loss are discussed at the moment, one driven by the light of the star and one by the heat of the planet.
 The last section of this chapter shows an explanation that does not depend on either of them.
 
 ### Peas in a pod
@@ -431,8 +437,9 @@ The last section of this chapter shows an explanation that does not depend on ei
 Many stars have several planets, and these planets are not a random mixture.
 {cite:t}`Weiss2018` studied 355 systems with 909 planets and found that neighbours have similar sizes, like peas in a pod.
 In 65 percent of the pairs the outer planet is the larger one.
-In 104 systems with three or more planets, the distances between the planets are also regular.
-{numref}`fig:w3-peas` shows that this rule has exceptions, because Kepler-90 has small planets inside and giant planets outside, like the solar system.
+In compact systems with three or more planets, of which they tested 104, the steps between neighbouring orbits also tend to be similar.
+{numref}`fig:w3-peas` shows 19 systems, in which the radii of two neighbours typically differ by a factor of about 1.3.
+Kepler-90 is an exception, because it has small planets inside and giant planets outside, like the solar system.
 
 ```{figure} ../figures/week3/peas_in_a_pod.avif
 :name: fig:w3-peas
@@ -442,7 +449,8 @@ In 104 systems with three or more planets, the distances between the planets are
 The 19 Kepler systems with at least five transiting planets of known radius and distance, sorted by the mean radius of their planets. Each row is one system, and the diameter of a dot is proportional to the radius of the planet. The horizontal axis is logarithmic. The last row shows Mercury, Venus, Earth and Mars. Idea from {cite:t}`Weiss2018`, values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week3/peas_in_a_pod`).
 ```
 
-Compare these systems with our inner solar system, where the largest planet has 2.6 times the radius of the smallest one, and where even Mercury is farther from its star than about nine of ten planets in the figure.
+Compare that with our inner solar system.
+Its largest planet has 2.6 times the radius of the smallest one, which is a typical spread for the figure, but even Mercury is farther from its star than about nine of ten planets in the figure.
 However, Kepler would have missed most planets that are as small and as far from their star as ours, so we do not know yet how unusual our system is.
 
 ### How common is a Jupiter?
@@ -450,7 +458,7 @@ However, Kepler would have missed most planets that are as small and as far from
 The transit method says little about planets far from their star, but radial velocities can find them if the observations last for decades.
 {cite:t}`Fulton2021` used measurements of 719 stars over three decades and counted planets with a minimum mass above 30 Earth masses, or about 0.1 Jupiter masses, as giants.
 Giant planets are most common between 1 and 10 au, near and outside the snow line.
-Even there, only about 14 giant planets exist per 100 stars between 2 and 8 au, and about 9 between 8 and 32 au ({numref}`fig:w3-jupiter-rate`).
+However, only about 14 giant planets exist per 100 stars between 2 and 8 au, and farther out, between 8 and 32 au, about 9 ({numref}`fig:w3-jupiter-rate`).
 Planets at the distance of Jupiter are therefore not rare, but most stars do not have one.
 
 ```{figure} ../figures/week3/jupiter_rate.avif
@@ -458,7 +466,7 @@ Planets at the distance of Jupiter are therefore not rare, but most stars do not
 :width: 70%
 :align: center
 
-Giant planets per 100 stars in two ranges of distance. The horizontal axis is logarithmic. The vertical lines show the errors. The data suggest a decrease toward the outside, but its significance is only 1.5 to 2 standard deviations. The orange marks show the distances of Jupiter and Saturn. Values from {cite:t}`Fulton2021`. Course-original figure ({script}`week3/jupiter_rate`).
+Giant planets per 100 stars in two ranges of distance. The horizontal axis is logarithmic. The vertical lines show the errors. The data suggest a decrease toward the outside, but for these two ranges its significance is only 1.5 standard deviations. The orange marks show the distances of Jupiter and Saturn. Values from {cite:t}`Fulton2021`. Course-original figure ({script}`week3/jupiter_rate`).
 ```
 
 ## Born rocky or born with water?
@@ -476,12 +484,12 @@ Two sub-Neptunes of about 2.4 Earth radii with a different inside. Left: rock an
 ```
 
 The two kinds of planets have a different history.
-In the first idea small planets are born rocky and with hydrogen, close to the star, and those that lose the hydrogen become super-Earths.
+In the first idea small planets are born close to the star with a rocky core and an envelope of hydrogen, and those that lose the hydrogen become super-Earths.
 In the second idea many sub-Neptunes form outside the snow line, where about half of the solid material can be ice, and then migrate inward.
 {cite:t}`Izidoro2022` tested the second idea with a model of a whole population, which simulates many systems from the disk to the final orbits and compares their statistics with the observed planets.
-Only their case with a mixture of rocky and water-rich planets has a radius valley, whereas a population of only one kind has a single peak.
-Giant impacts remove the hydrogen in this model, so neither the light of the star nor the heat of the planet is required.
-{cite:t}`VanEylen2018` interpret the valley differently and argue that its position and its slope point to rocky planets that did not come from outside the snow line.
+In this model late giant impacts are common, and only the case with a mixture of rocky and water-rich planets has a radius valley, whereas a population of only one kind has a single peak.
+The impacts remove much of the hydrogen, so neither the light of the star nor the heat of the planet is required.
+{cite:t}`VanEylen2018` interpret the valley differently: because it is so clear and lies where models with rocky cores predict it, they argue that the planets did not come from outside the snow line.
 
 Very young planets could decide between the two ideas.
 {cite:t}`Rogers2025b` calculated how both kinds of planets shrink with time ({numref}`fig:w3-young-planets`).
@@ -495,7 +503,7 @@ This result is a first hint for hydrogen, although the author warns that the num
 :width: 70%
 :align: center
 
-Calculated radius of two sub-Neptunes against their age: rock with a hydrogen envelope (solid line) and a water-rich planet with a steam atmosphere (dashed line), both with a core of 6 Earth masses. The horizontal axis is logarithmic. The shaded zone shows ages below 40 million years, where the difference is large. Curves read from the simple models in Fig. 2 of {cite:t}`Rogers2025b`. Course-original figure ({script}`week3/young_planets`).
+Calculated radius of two sub-Neptunes against their age: rock with a hydrogen envelope (solid line) and a water-rich planet with a steam atmosphere (dashed line), both with a core of 6 Earth masses and a period of 10 days. The first starts with 5 percent of hydrogen and loses gas, and the second has 1 percent of steam. The horizontal axis is logarithmic. The shaded zone shows ages below 40 million years, where the difference is large. Curves read from the simple models in Fig. 2 of {cite:t}`Rogers2025b`. Course-original figure ({script}`week3/young_planets`).
 ```
 
 ## How sure are we?
@@ -505,31 +513,31 @@ Calculated radius of two sub-Neptunes against their age: rock with a hydrogen en
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| Most disks are gone after a few million years, so giant planets must collect their gas early {cite:p}`Haisch2001,vanCapelleveen2025`. | The percentage of stars with infrared light from warm dust, in clusters of different ages. It falls from 80 percent or more to about 3 percent. | The ages of the clusters are correct, and the gas disappears at about the same time as the warm dust. | **High.** The trend is large and appears in six clusters, and we see giant planets inside disks. The exact life time is less sure. |
-| Close to stars like the Sun, planets of 2 to 4 Earth radii are about ten times more common than giant planets {cite:p}`Howard2012`. | Transits at the stars of Kepler. After the correction, 0.130 and 0.013 planets per star with periods below 50 days. | The orbits point in random directions, the sensitivity of the survey is known, and most candidates are real planets. | **High.** The difference is much larger than the corrections, and radial velocities agree for small planets. It holds only for short periods, and not for planets like Earth. |
-| There is a real lack of close-in planets between about 1.5 and 2 Earth radii {cite:p}`Fulton2017,VanEylen2018`. | Precise radii of 900 planets, and of 117 planets with an independent method for the stars. | The radii of the stars are correct. | **High** for the valley, because two methods agree. **Low to medium** for any single cause, because loss of gas and a mixture of rocky and water-rich planets both reproduce it {cite:p}`Izidoro2022`. |
-| Earth finished its growth with giant impacts after the gas disk was gone {cite:p}`Chambers2001,Morbidelli2025,Canup2001,Johansen2021`. | Ages and isotopes of meteorites and of rocks from Earth and Moon, the spin of the system of Earth and Moon, and the small iron core of the Moon. | The computer models start with the correct bodies, and meteorites are good samples of the material of Earth. | **Medium.** At least one late impact is part of both models. How much of the mass came from collisions and how much from pebbles is disputed. |
+| Most disks are gone after a few million years, so giant planets must collect their gas early {cite:p}`Haisch2001,vanCapelleveen2025`. | The percentage of stars with infrared light from warm dust, in clusters of different ages. It falls from 80 percent or more to about 12 percent at 5 million years. | The ages of the clusters are correct, and the gas disappears at about the same time as the warm dust. | **High.** The trend is large and appears in six clusters, and we see giant planets inside disks. The exact lifetime is less sure. |
+| Close to stars like the Sun, planets of 2 to 4 Earth radii are about ten times more common than giant planets {cite:p}`Howard2012`. | Transits at the stars of Kepler. After the correction, 0.130 and 0.013 planets per star with periods below 50 days. | The orbits point in random directions, the sensitivity of the survey is known, and most candidates are real planets. | **High.** The corrections are large, about a factor of 20, but the difference is much larger than its errors. Radial velocities agree for small planets, although they find more hot Jupiters. It holds only for short periods, and not for planets like Earth. |
+| There is a real lack of close-in planets between about 1.5 and 2 Earth radii {cite:p}`Fulton2017,VanEylen2018`. | Precise radii of 900 planets, and of 117 planets with an independent method for the stars. | The radii of the stars are correct. | **High** for the valley, because two methods agree. **Low to medium** for any single cause, because loss of gas can explain it {cite:p}`VanEylen2018`, and so can a mixture of rocky and water-rich planets {cite:p}`Izidoro2022`. |
+| Earth finished its growth with at least one giant impact after the gas disk was gone {cite:p}`Chambers2001,Morbidelli2025,Canup2001,Johansen2021`. | Ages and isotopes of meteorites and of rocks from Earth and Moon, the spin of the system of Earth and Moon, and the small iron core of the Moon. | The computer models start with the correct bodies, and meteorites are good samples of the material of Earth. | **Medium.** At least one late impact is part of both models. How much of the mass came from collisions and how much from pebbles is disputed. |
 ```
 
 ## Where beginners get lost
 
 - **Gravity does not pull dust together from the start.** Small grains stick by forces between their surfaces. Gravity becomes important only for dense clumps of pebbles and for bodies of kilometres and larger.
 - **An occurrence rate of 0.13 does not mean that 13 percent of the stars have such a planet.** It is the mean number of planets per star. One star can have several planets, so the percentage of stars with a planet can be lower. The correction also says nothing about planets that the survey could not detect at all.
-- **The radius valley does not prove that planets lost their atmospheres.** The valley is a measured lack of planets of a certain size. Gas loss by the light of the star, gas loss by the heat of the planet, and a mixture of rocky and water-rich planets can all produce a valley in models.
-- **The life time of disks and the snow line are not fixed numbers.** The life time comes from warm dust near the star, and single disks differ much. The snow line moves when the star and the disk change, so the place of a planet today does not tell directly if it formed with ice.
+- **The radius valley does not prove that planets lost their atmospheres.** The valley is a measured lack of planets of a certain size. Gas loss by the light of the star, gas loss by the heat of the planet, and a mixture of rocky and water-rich planets with giant impacts can all produce a valley in models.
+- **The lifetime of disks and the snow line are not fixed numbers.** The lifetime comes from warm dust near the star, and single disks differ much. The snow line moves when the star and the disk change, so the place of a planet today does not tell directly if it formed with ice.
 
 ## Open questions
 
 - **Are most sub-Neptunes rock with hydrogen, or do many of them contain much water from beyond the snow line?** Start with {cite:t}`Izidoro2022`, {cite:t}`Rogers2025b` and {cite:t}`VanEylen2018`.
 - **How much of the mass of rocky planets comes from pebbles and how much from collisions, and is the answer the same in other systems?** Start with {cite:t}`Morbidelli2025`, {cite:t}`Johansen2021`, {cite:t}`Chambers2001` and {cite:t}`Lambrechts2012`.
-- **Which part of the hot Jupiters moved through the disk, and which part arrived later on a long orbit?** Start with {cite:t}`Dawson2018` and with {cite:t}`Oberg2011`, who explain how the composition of a planet can help.
+- **What fraction of the hot Jupiters arrived on a long orbit, and did the others move through the disk or form close to the star?** Start with {cite:t}`Dawson2018` and with {cite:t}`Oberg2011`, who explain how the composition can show where a planet collected its gas.
 
 ```{admonition} Links to the other weeks
 :class: seealso
 - {ref}`Week 1 <week1>` introduced the detection bias that the occurrence rate corrects, and the names hot Jupiter, super-Earth and sub-Neptune.
 - {ref}`Week 2 <week2>` explains how a spectrum shows the gases in an atmosphere. Their ratio of carbon to oxygen is a possible sign of the birth place.
 - {ref}`Week 4 <week4>` explains how planets lose gas, and returns to the radius valley.
-- {ref}`Week 5 <week5>` starts with molten planets. Giant impacts are one reason for the melting. The water in sub-Neptunes returns there too.
+- {ref}`Week 5 <week5>` starts with planets that are molten, partly because of giant impacts, and returns to the water in sub-Neptunes.
 - {ref}`Week 6 <week6>` treats rock, iron and water as building material, and planets with the same mass and radius but a different inside.
 - {ref}`Week 8 <week8>` uses the occurrence rate to ask how many planets like Earth exist.
 ```

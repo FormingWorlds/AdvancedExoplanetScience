@@ -16,7 +16,7 @@ def make():
     steps = [
         ('Found', FOUND, 'what the survey sees'),
         ('+ tilted orbits', TILTED, '1 of 20 orbits transits'),
-        ('+ weak signals', ALL, 'visible at 4 of 5 stars'),
+        ('+ weak signals', ALL, 'detectable at 4 of 5 stars'),
     ]
     groups = [(0, FOUND, 'o', BLUE), (FOUND, TILTED, '^', ORANGE), (TILTED, ALL, 's', VIOLET)]
     for k, (ax, (title, n, why)) in enumerate(zip(axes, steps, strict=True)):

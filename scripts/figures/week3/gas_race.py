@@ -17,7 +17,7 @@ def make():
     fig, ax = plt.subplots(figsize=SIDE)
     m = np.linspace(1, 20, 200)
     ax.axhspan(3e6, 6e6, color=GREY, alpha=0.25, lw=0)
-    ax.text(19.8, 4.2e6, 'life time of disks', ha='right', va='center', color=INK, fontsize=8, gid='on-fill')
+    ax.text(19.8, 4.2e6, 'lifetime of disks', ha='right', va='center', color=INK, fontsize=8, gid='on-fill')
     ax.plot(m, FULL * gas_time(m, 1), color=ORANGE)
     ax.plot(m, FULL * gas_time(m, 0.01), color=BLUE, ls=(0, (6, 2)))
     ax.plot([c for c, _ in MODELS], [FULL * t for _, t in MODELS], 'o', color=ORANGE)

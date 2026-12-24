@@ -22,7 +22,7 @@ def make():
     ax.scatter(x[1] - 0.1 + d * np.cos(a), y - 0.2 + d * np.sin(a), s=rng.uniform(1, 7, 60), color=RED, lw=0)
     for w, s in zip(np.linspace(2.35, 1.55, 14), np.linspace(0.15, 0.7, 14), strict=True):
         ax.add_patch(Ellipse((x[2], y), w, w * 0.3, fc='none', ec=ORANGE, lw=1.6, alpha=s, zorder=2))
-    ax.add_patch(plt.Circle((x[2], y), EARTH * 0.93, fc=RED, lw=0, zorder=3))
+    ax.add_patch(plt.Circle((x[2], y), EARTH, fc=RED, lw=0, zorder=3))
     for w, s in zip(np.linspace(2.35, 1.55, 14), np.linspace(0.15, 0.7, 14), strict=True):
         t = np.linspace(np.pi, 2 * np.pi, 60)
         ax.plot(x[2] + w / 2 * np.cos(t), y + w * 0.15 * np.sin(t), color=ORANGE, lw=1.6, alpha=s, zorder=4)

@@ -8,7 +8,7 @@ ROWS = [
     ('Growth time', 'tens of\nmillions of years', '5 million years,\nthen 1 giant impact',
      'slow growth, or fast\ngrowth and an impact\nthat mixed well'),
     ('Material from\nthe outer disk', 'little, embryos form\nin the inner disk', 'large, adjusted to\nabout 40 percent',
-     'from 4 to 43 percent:\nit depends on elements\nand meteorites'),
+     'estimates from 4 to 43\npercent, by element\nand meteorite'),
     ('Giant impacts', 'several', '1', 'the Moon needs 1,\nhelium and neon\npoint to at least 2'),
 ]
 LEFT, WIDTH = [0.15, 2.25, 4.7, 7.15], [2.0, 2.35, 2.35, 2.7]
