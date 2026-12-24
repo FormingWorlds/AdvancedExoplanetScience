@@ -238,7 +238,8 @@ This method works mainly for young giant planets on wide orbits, because a young
 Models of how planets cool turn the brightness and the age into a mass, which is about 7 to 10 Jupiter masses for these three planets if the star is about 60 million years old {cite:p}`Marois2008`.
 The NASA Exoplanet Archive lists about 6 to 9 Jupiter masses for them, and it also lists a fourth planet closer to the star {cite:p}`Christiansen2025`.
 Because little light of the star is in the way, the spectra can be very good.
-One example is VHS 1256 b, a companion of less than 20 Jupiter masses that orbits a pair of small stars, and whose spectrum from the James Webb Space Telescope (JWST) contains water, methane, carbon monoxide and carbon dioxide, and also the trace of clouds of silicate, the material of rock {cite:p}`Miles2023`.
+One example is VHS 1256 b, a companion of less than 20 Jupiter masses that orbits a pair of small stars.
+Its spectrum from the James Webb Space Telescope (JWST) contains water, methane, carbon monoxide and carbon dioxide, and also the trace of clouds of silicate, the material of rock {cite:p}`Miles2023`.
 
 The three views complement each other, because transits favour planets close to their star, whereas images favour planets far from it.
 One planet is rarely seen in all three ways.

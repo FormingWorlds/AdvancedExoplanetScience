@@ -131,7 +131,7 @@ X_{\rm H_2O} = S\,\sqrt{p_{\rm H_2O}}, \qquad S = 524\ \text{ppm bar}^{-1/2}
 **Heat flux of a convecting mantle** {eq}`eq:w6-flux`
 
 ```{math}
-q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3}, \qquad \mathrm{Ra}_{c} \approx 1000
+q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3}, \quad \mathrm{Ra}_{c} \approx 1000
 ```
 
 - **Holds when** the cold top of the mantle takes part in the flow, as moving plates do, and when the Rayleigh number is above its critical value.
@@ -174,7 +174,7 @@ d = 1\,\mathrm{au}\,\sqrt{\frac{L/L_\odot}{S_\mathrm{eff}}}
 \begin{aligned}
 P(\mathrm{life}\,|\,D) &= \frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D)}\\[4pt]
 P(D) &= P(D\,|\,\mathrm{life})\,P(\mathrm{life})\\
-&\quad + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
+&\;\; + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
 \end{aligned}
 ```
 

@@ -25,10 +25,11 @@ div.citation span.label, div.citation span.backrefs { display: none; }
 div.citation { display: block; padding-left: 2em; text-indent: -2em; margin-bottom: .5em; }
 div.citation p { display: inline; margin: 0; }
 
-/* Phones: full width for figures, smaller tables, and captions that stay in view when a wide table scrolls */
+/* Phones: full width for figures, smaller tables and equations, and captions that stay in view when a wide table scrolls */
 @media (max-width: 576px) {
   .bd-article figure img { width: 100% !important; }
   .bd-article table.table { font-size: .8rem; }
+  .bd-article div.math mjx-container { font-size: 100% !important; }
   .bd-article table.table :is(td, th) { padding: .35rem .3rem; }
   .bd-article table.table caption { position: sticky; left: 0; width: calc(100vw - 2rem); text-align: left; }
 }

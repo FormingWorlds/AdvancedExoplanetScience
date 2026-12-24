@@ -325,7 +325,8 @@ From this scatter, one study estimated the true mass of published planets that h
 The study confirmed 27 bodies as planets, but found seven that are too heavy for a planet and two more that probably are, while about 200 others had no clear answer.
 One of the seven is 30 Ari B b, which has a minimum mass of 9.9 Jupiter masses but an estimated true mass of about 147, so it is a star.
 (A planet is named after its star with a small letter, and the first one gets the letter b. The capital B in 30 Ari B b marks the second star of a pair.)
-However, such an indirect estimate can also be wrong: for another of the seven, HIP 65891 b, the newest data of Gaia show a much smaller motion than even the minimum mass would cause, so the changes of its velocity may have another cause than a companion {cite:p}`GaiaCollaboration2026`.
+However, such an indirect estimate can also be wrong: for another of the seven, HIP 65891 b, the newest data of Gaia show a much smaller motion than even the minimum mass would cause.
+The changes of its velocity may have another cause than a companion {cite:p}`GaiaCollaboration2026`.
 
 <!-- Fig. 13 of Kiefer et al. 2021 -->
 ```{figure} ../figures/week1/kiefer_2021_true_mass.avif
@@ -654,9 +655,12 @@ Radius against mass for planets with good data (errors below 25 percent for the 
 ```
 
 Mass and radius alone, without any model of the inside, divide 688 planets with good data into three groups {cite:p}`Mueller2024` ({numref}`fig:w1-mueller-groups`).
-Below about 4.4 Earth masses the radius grows slowly with the mass, between 4.4 and about 127 Earth masses it grows quickly, and above 127 Earth masses it hardly changes, because the gravity of a gas giant compresses the added gas.
-The density also changes its behaviour at a radius of $1.64 \pm 0.05$ Earth radii: it increases with the radius for smaller planets, where gravity compresses similar material, and it decreases for larger ones up to about 7 Earth radii.
-This suggests that larger planets contain more light material, but it does not prove the composition of a single planet: a planet between the curves of rock and water can contain much water, or rock with a little hydrogen.
+Below about 4.4 Earth masses the radius grows slowly with the mass, and between 4.4 and about 127 Earth masses it grows quickly.
+Above 127 Earth masses it hardly changes, because the gravity of a gas giant compresses the added gas.
+The density also changes its behaviour at a radius of $1.64 \pm 0.05$ Earth radii.
+It increases with the radius for smaller planets, where gravity compresses similar material, and it decreases for larger ones up to about 7 Earth radii.
+This suggests that larger planets contain more light material, but it does not prove the composition of a single planet.
+A planet between the curves of rock and water can contain much water, or rock with a little hydrogen.
 {ref}`Week 6 <week6>` returns to this problem.
 
 <!-- Fig. 1 of Mueller et al. 2024 -->
@@ -745,7 +749,8 @@ Why does Earth stand alone in {numref}`fig:w1-earth-among-thousands`?
 Transits find planets close to the star, radial velocities find heavy planets out to several au, microlensing finds planets at a few au, and direct images find giant planets far outside.
 Earth lies outside the main part of all these regions.
 Only three planets in this diagram are within a factor of about two of Earth in mass and distance, and all three were found by microlensing.
-None of them orbits a star like the Sun: two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star {cite:p}`Zhang2024`.
+None of them orbits a star like the Sun.
+Two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star {cite:p}`Zhang2024`.
 If every star had a copy of the solar system, most of its planets would escape the surveys of today.
 
 ```{figure} ../figures/week1/survey_limits.avif

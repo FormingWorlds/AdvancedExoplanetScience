@@ -433,7 +433,8 @@ The new spectrum, which shows CO₂ but no CO, makes this problem larger.
 Magma removes enough ammonia only if its available oxygen ({ref}`week 5 <week5>`) is very low, and the gas above it then contains less than about 0.001 percent of CO₂, which is much less than observed {cite:p}`Hu2025`.
 
 For the gas-rich planet, the problem is that it should show more water vapour, ammonia and CO than the data allow.
-If the planet reflects enough starlight, the water vapour could condense into clouds below the layers that we observe, which leaves the air above them dry, and nitrogen that is stored in the interior could explain the lack of ammonia.
+If the planet reflects enough starlight, the water vapour could condense into clouds below the layers that we observe, which leaves the air above them dry.
+Nitrogen that is stored in the interior could explain the lack of ammonia.
 However, models that contain these gases fit the spectrum less well but still acceptably, so new data must first confirm that the gases are missing {cite:p}`Hu2025`.
 
 ```{figure} ../figures/week8/models_and_data.avif
@@ -512,7 +513,7 @@ How probable is life then?
 \begin{aligned}
 P(\mathrm{life}\,|\,D) &= \frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D)}\\[4pt]
 P(D) &= P(D\,|\,\mathrm{life})\,P(\mathrm{life})\\
-&\quad + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
+&\;\; + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
 \end{aligned}
 ```
 
