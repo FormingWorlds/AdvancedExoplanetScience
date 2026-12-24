@@ -7,7 +7,7 @@ PAGE = (92, 134, 520, 345)
 MARKS = [
     (BLUE, [(111, 225, 514, 237), (150, 252, 319, 264)]),
     (OCHRE, [(436, 278, 512, 290), (96, 291, 256, 303)]),
-    (ORANGE, [(96, 304, 406, 317)]),
+    (ORANGE, [(96, 304, 418, 317)]),
 ]
 QUESTIONS = [
     (BLUE, 'What is measured?', 'The brightness of the star,\nand 2 dips at the expected times.'),

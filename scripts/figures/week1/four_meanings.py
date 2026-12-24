@@ -19,7 +19,7 @@ from scripts.figures.common import (
 PANELS = [
     ('Same size', 'Transit', 'possible today', GREEN),
     ('Same mass', 'Motion of the star', 'only for some planets', OCHRE),
-    ('Same temperature', 'Heat of the day side', 'only for hot planets', OCHRE),
+    ('Same temperature', 'Heat of the day side', 'only for hotter planets', OCHRE),
     ('Same air', 'Spectrum', 'not yet', RED),
 ]
 

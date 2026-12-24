@@ -18,7 +18,7 @@ from scripts.figures.common import (
 def make():
     """Return the figure."""
     fig, axes = plt.subplots(2, 3, figsize=(WIDE[0], 3.1), height_ratios=[1.15, 1])
-    titles = ['Planet', 'Two stars that only touch', 'Star pair near the target']
+    titles = ['Planet', 'Two stars, small overlap', 'Star pair near the target']
     for ax, title, c in zip(axes[0], titles, (BLUE, ORANGE, RED), strict=True):
         ax.set(xlim=(-1.9, 1.9), ylim=(-1.2, 1.45), aspect='equal')
         ax.axis('off')

@@ -16,7 +16,7 @@ from scripts.figures.common import (
 def make():
     """Return the figure."""
     a = archive()
-    ok = np.isfinite(a['pl_orbper'] + a['pl_rade'] + a['pl_radeerr1'])
+    ok = np.isfinite(a['pl_orbper'] + a['pl_rade'] + a['pl_radeerr1']) & (a['discoverymethod'] != 'Imaging')
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     ax.scatter(a['pl_orbper'][ok], a['pl_rade'][ok], s=2.2, c=BLUE, alpha=0.35, lw=0)
     for y in (1.25, 1.75, 3.5, 8):

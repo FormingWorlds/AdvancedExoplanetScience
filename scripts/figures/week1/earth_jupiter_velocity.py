@@ -33,7 +33,7 @@ def make():
     bx.plot(t, ve, color=BLUE)
     bx.text(1.5, 0.125, f'Earth: {ke:.2f} m/s', color=BLUE, va='center', ha='center')
     bx.set(xlim=(0, 3), ylim=(-0.14, 0.14), xlabel='Time (years)')
-    bx.set_title('The same axis, 100 times larger', color=GREY, fontweight='normal', fontsize=8.5)
+    bx.set_title('Velocity axis enlarged 100 times', color=GREY, fontweight='normal', fontsize=8.5)
     bx.set_xticks([0, 1, 2, 3])
     return fig
 

@@ -19,7 +19,7 @@ from scripts.figures.common import (
 CASES = [
     (90, 1, 0.10, 'seen from the side\ntilt 90°', 'planet with\n1 Jupiter mass', BLUE),
     (30, 2, 0.13, 'seen at an angle\ntilt 30°', 'planet with\n2 Jupiter masses', BLUE),
-    (0.6, 95, 0.26, 'seen from above\ntilt 0.6°', 'star with about\n95 Jupiter masses', STAR),
+    (0.6, 100, 0.26, 'seen from above\ntilt 0.6°', 'star with about\n100 Jupiter masses', STAR),
 ]
 
 
