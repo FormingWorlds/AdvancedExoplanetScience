@@ -469,7 +469,7 @@ Planets at the distance of Jupiter are therefore not rare, but most stars do not
 Giant planets per 100 stars in two ranges of distance. The horizontal axis is logarithmic. The vertical lines show the errors. The data suggest a decrease toward the outside, but for these two ranges its significance is only 1.5 standard deviations. The orange marks show the distances of Jupiter and Saturn. Values from {cite:t}`Fulton2021`. Course-original figure ({script}`week3/jupiter_rate`).
 ```
 
-## Born rocky or born with water?
+## Born with hydrogen or born with water?
 
 Super-Earths and sub-Neptunes are the most common planets that we know close to their stars, but the inside of the sub-Neptunes is unknown.
 A sub-Neptune can be a body of rock and iron with a light envelope of hydrogen, or a mixture of rock and much water.
