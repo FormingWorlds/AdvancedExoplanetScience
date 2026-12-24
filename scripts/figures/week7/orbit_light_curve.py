@@ -60,7 +60,7 @@ def make():
             ha="center",
             va="center",
         )
-    # The face that we see: bright right half, full disk, bright left half
+    # The face that we see: bright left half, full disk, bright right half
     for x, light_angle in ((0.25, 180), (0.42, None), (0.75, 0)):
         inset = bx.inset_axes([(x + 0.06) / 1.12 - 0.06, 1.0, 0.12, 0.17])
         inset.set(xlim=(-1.1, 1.1), ylim=(-1.1, 1.1), aspect="equal")

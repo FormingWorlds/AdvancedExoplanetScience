@@ -23,20 +23,25 @@ def make():
         aspect="auto",
     )
     ax.text(0, 77, "heated side", ha="center", va="center")
-    # Long axis from northwest to southeast in the north, and the mirror image in the south
-    for x in (-118, 0, 118):
+    # 1 crest and 1 trough around the planet; the trough continues at the left edge.
+    # Long axis from northwest to southeast in the north, and the mirror image in the south.
+    for x, name in ((-25, "crest"), (155, "trough"), (-205, "")):
         for s in (1, -1):
             e = matplotlib.patches.Ellipse(
-                (x, s * 42), 84, 34, angle=-s * 24, fc="white", ec=VIOLET, lw=1.4
+                (x, s * 41),
+                128,
+                36,
+                angle=-s * 15,
+                fc="white" if name == "crest" else "#E9E3F2",
+                ec=VIOLET,
+                lw=1.4,
             )
             ax.add_patch(e)
-    for x in (-72, 46):
+            ax.text(min(x, 140), s * 41, name, color=VIOLET, ha="center", va="center")
+    for x in (-122, 48):
         for s in (1, -1):
-            arrow(ax, (x, s * 58), (x + 30, s * 13), BLUE, lw=1.4, ls="--")
-    for x in (-118, 0, 118):
-        for s in (1, -1):
-            ax.text(x, s * 42, "wave", color=VIOLET, ha="center", va="center")
-    ax.text(62, 77, "momentum", color=BLUE, ha="center", va="center")
+            arrow(ax, (x, s * 60), (x + 30, s * 13), BLUE, lw=1.4, ls="--")
+    ax.text(88, 77, "eastward momentum", color=BLUE, ha="center", va="center")
     ax.annotate(
         "",
         (172, 0),
