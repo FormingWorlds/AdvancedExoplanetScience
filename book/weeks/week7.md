@@ -187,7 +187,7 @@ Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen m
 
 ### TRAPPIST-1 b and c: one clear case and one open case
 
-The seven planets of TRAPPIST-1 ({ref}`week 1 <week1>`) are the best known rocky planets with moderate temperatures.
+The small star TRAPPIST-1 has seven rocky planets ({ref}`week 1 <week1>`).
 {cite:t}`Greene2023` observed five eclipses of the innermost planet with JWST at 15 micrometres, a wavelength at which carbon dioxide absorbs.
 The eclipse appears in each of the five observations, and together they give a depth of 861 ± 99 ppm ({numref}`fig:w7-greene-eclipse`).
 This corresponds to 503 K, and a black rock without heat transport would have 508 K.
@@ -212,7 +212,7 @@ The next step was to look for the night side.
 Planet b has a day side of 490 ± 17 K, no clear light from its night side and no shift of the peak.
 It is therefore unlikely to have a substantial atmosphere.
 Planet c has a day side of 369 ± 23 K, and the light of its night side is 62 ppm with an error of about 50 ppm.
-A rock that is brighter than that of planet b fits, and so does thin air of oxygen with little greenhouse gas.
+A surface that reflects more light than that of planet b fits, and so does thin air of oxygen with little greenhouse gas.
 For both planets, atmospheres of 1 bar or more with a strong greenhouse effect are very unlikely.
 
 <!-- Fig. 1b of Gillon et al. 2026 -->
@@ -438,11 +438,11 @@ This changes the wind pattern completely.
 ### One hot side makes a jet
 
 One might expect that the air simply flows from the hot side to the cold side in all directions.
-At high altitude this is a part of the answer.
 But the heating pattern also creates waves in the atmosphere that are as large as the planet itself.
 {cite:t}`Showman2011` showed what these waves do ({numref}`fig:w7-waves-make-jet`).
-The rotation of the planet tilts them, in opposite directions north and south of the equator.
-Tilted in this way, they carry momentum from high latitudes to the equator.
+The waves near the equator are shifted to the east, and those at higher latitudes are shifted to the west.
+Together they form a tilted pattern, with the opposite tilt north and south of the equator.
+Tilted in this way, the waves carry momentum from high latitudes to the equator.
 The air at the equator is pushed to the east until a strong wind blows all the way around the planet: a **jet**.
 
 ```{figure} ../figures/week7/waves_make_jet.avif
@@ -568,7 +568,7 @@ Strength of the signal of water (left), carbon monoxide (centre) and both togeth
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
 | LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019,Koll2019`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. | The rotation is locked, and the air is oxygen or nitrogen with carbon dioxide. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, because three results agree. Thin air of some gases is not excluded by the data alone. |
-| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Hammond2025`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the drift of the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where a brighter rock and thin oxygen both fit. |
+| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Hammond2025`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the drift of the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where a more reflective rock and thin oxygen both fit. |
 | 55 Cancri e has an atmosphere with carbon dioxide or carbon monoxide {cite:p}`Hu2024,Patel2024`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium.** The low temperature is hard to explain without air. The type of gas is much less certain. |
 | WASP-43 b has clouds on its night side {cite:p}`Bell2024,Komacek2016`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
 ```
