@@ -36,7 +36,7 @@ def make():
             fontsize=7.5,
             gid='on-fill',
         )
-    t = np.linspace(-half / 2, half / 2, 400)
+    t = np.linspace(-0.75 * half, 0.75 * half, 400)
     y = (transit_curve(t, k) - 1) * 100
     bx.plot(2 * t, y, color=BLUE)
     for i, x in enumerate(pos):
@@ -60,7 +60,7 @@ def make():
     )
     bx.text(0, 0.58, 'duration', color=ORANGE, ha='center', va='center')
     bx.set(
-        xlim=(-half * 1.6, half * 1.6), ylim=(-2.0, 0.85), xticks=[], xlabel='Time', ylabel='Brightness (%)'
+        xlim=(-half * 2.155, half * 2.155), ylim=(-2.0, 0.85), xticks=[], xlabel='Time', ylabel='Change of\nbrightness (%)'
     )
     bx.set_yticks([-1, 0], ['−1', '0'])
     return fig

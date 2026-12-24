@@ -3,7 +3,7 @@
 from scripts.figures.common import INK, SIDE, np, save, sketch
 from scripts.figures.week6._shared import IRON, ROCK, WATER, label, planet
 
-M, DM, R, DR = 1.039, 0.031, 1.045, 0.013  # Agol et al. (2021), Table 6
+M, R = 1.039, 1.045  # Agol et al. (2021), Table 6
 H = np.sqrt(3) / 2
 
 
@@ -18,8 +18,9 @@ def make():
             pts.append((fe + 0.5 * w, H * w))
             rad.append(planet(M, fe, w, 400)['r'])
     pts, rad = np.array(pts), np.array(rad)
-    # Error of the radius at a fixed mass; the mass error counts with the slope of the curve
-    err = np.hypot(DR, 0.27 * R * DM / M)
+    # Error of the radius at a fixed mass. The density is known to 0.027 (Table 6), so the
+    # errors of mass and radius are correlated, and 0.0100 remains instead of 0.0155
+    err = 0.0100
     d = (rad - R) / err
     band = ax.tricontourf(*pts.T, d, levels=[-2, -1, 1, 2], colors=['#D9CDE8', '#A98BCB', '#D9CDE8'])
     ax.tricontour(*pts.T, d, levels=[0], colors=[INK], linewidths=1.4)

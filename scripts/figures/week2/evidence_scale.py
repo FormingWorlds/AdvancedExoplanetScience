@@ -31,7 +31,7 @@ def make():
     chance = [(1 / p - 1, f'{p:g}') for p in (0.1, 0.01, 0.001)]
     rows = (
         (1.62, 'The usual conversion', ORANGE, f'about {usual_sigma(ODDS):.1f} sigma', sigma),
-        # The paper prints 0.0044, probably from odds that are not rounded
+        # The paper prints 0.0044, which corresponds to odds of about 226 to 1
         (0.55, 'Probability of the model without the gas', GREEN, f'about {1 / (1 + ODDS):.4f}', chance),
     )
     for y, name, color, note, ticks in rows:

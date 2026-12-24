@@ -27,7 +27,7 @@ def make():
     ax.plot(EARTH[:, 1], height, color=BLUE)
     ax.set(xlim=(170, 330), ylim=(0, 88), xlabel='Temperature (K)', ylabel='Height (km)', title='Earth')
     ax.text(327, 35, 'ozone absorbs\nultraviolet light', color=BLUE, ha='right', va='center')
-    ax.text(327, 11, 'warm ground', color=GREY, ha='right', va='center')
+    ax.text(327, 4, 'warm ground', color=GREY, ha='right', va='center')
 
     z = np.linspace(0, 1, 200)
     fall = 0.35 + 0.55 * np.exp(-z / 0.28)

@@ -46,14 +46,14 @@ It has no sharp upper edge, because the gas becomes thinner with height until it
 The pressure at each level carries the weight of all the gas above it, and therefore falls with height.
 The **scale height** is the height over which it falls by a factor of about 2.7.
 This height is about 8 km on Earth and about 24 km on Jupiter, while it reaches about 900 km on WASP-39 b ({numref}`fig:w2-pressure-height`).
-WASP-39 b is a hot giant planet with 0.28 Jupiter masses and 1.27 Jupiter radii, and it is the main example of this chapter.
+WASP-39 b is a hot giant planet with 0.28 Jupiter masses and 1.27 Jupiter radii {cite:p}`Wakeford2018`, and it is the main example of this chapter.
 
 ```{figure} ../figures/week2/pressure_height.avif
 :name: fig:w2-pressure-height
 :width: 100%
 :align: center
 
-Height against pressure for Earth, Jupiter and WASP-39 b, starting at 1 bar. The pressure axis is logarithmic. The two panels show the same three planets with a different height axis. The thick bars mark one scale height. Calculated with Eq. {eq}`eq:w2-scale-height` for a constant temperature of 288 K, 165 K and 1100 K. Course-original figure ({script}`week2/pressure_height`).
+Height against pressure for Earth, Jupiter and WASP-39 b, starting at 1 bar. The pressure axis is logarithmic. The two panels show the same three planets with a different height axis. The thick bars mark one scale height. Calculated with Eq. {eq}`eq:w2-scale-height` for a constant temperature of 288 K, 165 K and 1100 K and a mean particle mass of 29, 2.2 and 2.3. Course-original figure ({script}`week2/pressure_height`).
 ```
 
 If the temperature is the same at all heights, the pressure $P$ at the height $z$ is
@@ -112,7 +112,7 @@ Methane is strong at 3.3 µm and carbon monoxide at 4.7 µm.
 :width: 100%
 :align: center
 
-Absorption strength of one molecule of four gases against wavelength, at 900 K and 0.01 bar. Each curve is the mean over narrow intervals of wavelength, so single lines are not visible. Both axes are logarithmic. The dashed line marks the strong band of carbon dioxide at 4.3 µm. Data of the software petitRADTRANS {cite:p}`Molliere2019`. Course-original figure ({script}`week2/gas_fingerprints`).
+Absorption strength of one molecule of four gases against wavelength, at 900 K and 0.01 bar. Each curve is the mean over narrow intervals of wavelength, so single lines are not visible. Both axes are logarithmic. Values below 10⁻²⁶ cm² are drawn at the lower edge. The dashed line marks the strong band of carbon dioxide at 4.3 µm. Data of the software petitRADTRANS {cite:p}`Molliere2019`. Course-original figure ({script}`week2/gas_fingerprints`).
 ```
 
 ### Why a planet looks larger in one colour
@@ -271,7 +271,7 @@ Small haze particles block blue light more strongly than red light, so they prod
 :width: 100%
 :align: center
 
-Transmission spectra of the same planet with a clear atmosphere, with a high cloud layer and with haze. Up means that the planet blocks more light. The sketches show which rays of starlight pass the edge of the planet. Simplified calculation for a planet like WASP-39 b with water and carbon dioxide. Course-original figure ({script}`week2/clear_cloudy_hazy`).
+Transmission spectra of the same planet with a clear atmosphere, with a high cloud layer and with haze. Up means that the planet blocks more light. The sketches show which rays of starlight pass the edge of the planet at a short wavelength outside the bands. Simplified calculation for a planet like WASP-39 b with water and carbon dioxide. Course-original figure ({script}`week2/clear_cloudy_hazy`).
 ```
 
 A well-known case is GJ 1214 b, a sub-Neptune as in {ref}`week 1 <week1>`, whose spectrum from 12 transits with Hubble is flat ({numref}`fig:w2-kreidberg-flat`) {cite:p}`Kreidberg2014`.
@@ -303,7 +303,7 @@ Hence, the spectrum is not flat, even if the planet has no air at all.
 :width: 100%
 :align: center
 
-Left: a planet crosses a clean part of a star that has cool spots. Right: the transit depth that we would measure for a planet without an atmosphere. The spots cover 11 percent of the star and are at 2700 K, and the rest of the star is at 3343 K, as in the model of {cite:t}`Moran2023` for the rocky planet GJ 486 b, which follows below. The pale strip is the path of the planet. Star and spots are treated as black bodies. A real spot also adds bands of water vapour. Course-original figure ({script}`week2/star_spots`).
+Left: a planet crosses a clean part of a star that has cool spots. Right: the transit depth that we would measure for a planet without an atmosphere. The spots cover 11 percent of the star and are at 2700 K, and the rest of the star is at 3343 K, as in the model of {cite:t}`Moran2023` for the rocky planet GJ 486 b, which follows below. The pale strip is the path of the planet. The sketch is not to scale: the planet is too large, and the drawn spots cover less than 11 percent. Star and spots are treated as black bodies. A real spot also adds bands of water vapour. Course-original figure ({script}`week2/star_spots`).
 ```
 
 In calculations for M dwarfs, the small and cool stars from week 1, many small spots can change the transit depth more than ten times as much as the expected atmosphere of a rocky planet {cite:p}`Rackham2018`.

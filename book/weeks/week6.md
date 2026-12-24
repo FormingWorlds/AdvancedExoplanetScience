@@ -201,7 +201,7 @@ A layer starts to convect when its Rayleigh number exceeds a critical value of a
 
 ```{admonition} Example in numbers
 :class: note
-The mantle of Earth: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K, $\Delta T = 2500$ K, $D = 2{,}900$ km, $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
+The mantle of Earth, with rounded values: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K {cite:p}`Tachinami2011`, $\Delta T = 2500$ K {cite:p}`ONeill2016`, $D = 2{,}900$ km, $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
 This gives $\mathrm{Ra} = 7.3$ million, about 7,300 times the critical value.
 With a viscosity of $10^{21}$ Pa s, which is also a reasonable value, the result is ten times larger.
 ```
@@ -285,7 +285,7 @@ Water at the surface of Earth is one possible reason for this weakness.
 :width: 100%
 :align: center
 
-Three ways to lose heat: moving plates, one fixed lid, and a lid that breaks from time to time. Upper row: a cut through the mantle, with the lithosphere, which is the cold shell of the planet, in dark blue and the top of the core in grey. Red arrows: hot rock rises. Blue arrows: cold rock sinks. Black arrow: a plate moves. Lower row: heat flux against time. A sketch after the three states in {cite:t}`Moresi1998`. Course-original figure ({script}`week6/tectonic_modes`).
+Three ways to lose heat: moving plates, one fixed lid, and a lid that breaks from time to time. Upper row: a cut through the mantle, with the lithosphere, which is the cold shell of the planet, in dark blue and the top of the core in grey. Red arrows: hot rock rises. Blue arrows: cold rock sinks. Black arrow: a plate moves. Lower row: heat flux against time. Averaged over a long time, a lid that breaks loses about as much heat as moving plates. A sketch after the three states in {cite:t}`Moresi1998`. Course-original figure ({script}`week6/tectonic_modes`).
 ```
 
 Today, Earth is the only known planet with plate tectonics, and Mars has a fixed lid.
@@ -491,7 +491,7 @@ The rotation of the planet helps to order the flow and to produce a large, regul
 :width: 100%
 :align: center
 
-How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red), loses heat at the top and sinks again (blue). Red arrows in the mantle: heat that leaves the core. Blue lines outside Earth: the magnetic field. A sketch; the radii of the inner core and the outer core are to scale. Course-original figure ({script}`week6/dynamo`).
+How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red), loses heat at the top and sinks again (blue). Red arrows in the mantle: heat that leaves the core. Blue lines outside Earth: the magnetic field. A sketch; the radii of the inner core and the outer core are to scale {cite:p}`Dziewonski1981`. Course-original figure ({script}`week6/dynamo`).
 ```
 
 The liquid moves partly because the mantle removes heat from the core, so that the iron at the top cools and sinks.
@@ -527,7 +527,7 @@ A missing signal does not exclude a field, because the highest frequency of thes
 :width: 100%
 :align: center
 
-Parts of the orbit of tau Bootis b that LOFAR observed in 2017 and in 2020 (blue). The position 0 is the point closest to the star. The two hatched bars had possible signals in 2017, and the same positions had no signal in 2020. Values from {cite:t}`Turner2024`. Course-original figure ({script}`week6/radio_signal`).
+Parts of the orbit of tau Bootis b that LOFAR observed in 2017 and in 2020 (blue). The position 0 is the point closest to the star. The two hatched bars had possible signals in 2017, and the same positions had no signal in 2020. Radio interference spoiled the first five hours of the observation between 0.15 and 0.25. Values from {cite:t}`Turner2024`. Course-original figure ({script}`week6/radio_signal`).
 ```
 
 The search may have succeeded for beta Pictoris b, a young giant planet, for which {cite:t}`OrtizCeballos2026` report radio bursts in a preprint of 2026.

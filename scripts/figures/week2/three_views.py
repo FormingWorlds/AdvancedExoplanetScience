@@ -61,7 +61,7 @@ def make():
                 ax.add_patch(Arc((x, y), 2.7 * q, 2.7 * q, theta1=a - 35, theta2=a + 35, color=color, lw=2.6))
         else:
             ax.add_patch(Arc((x, y), 2.7 * q, 2.7 * q, theta1=190, theta2=350, color=color, lw=2.6))
-        lx, ly = (x - 0.72, y) if n != '3' else (x, y + 0.62)
+        lx, ly = (x - 0.72, y) if n != '3' else (x + 0.6, y)
         ax.text(lx, ly, n, color=color, ha='center', va='center', fontsize=11, fontweight='medium')
     arrow(ax, (cx, 0.95), (cx, 0.42), color=GREY)
     ax.text(cx, 0.2, 'to us', color=GREY, ha='center', va='center')

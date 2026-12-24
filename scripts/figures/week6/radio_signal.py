@@ -3,10 +3,11 @@
 from scripts.figures.common import BLUE, INK, ORANGE, PALE, WIDE, plt, save
 from scripts.figures.week6._shared import label
 
-# Turner et al. (2024): positions of 2020 from Table 1; those of 2017 read from Fig. 1 (error 0.005)
+# Turner et al. (2024): positions of 2020 from Table 1; those of 2017 read from Fig. 1
+# without the round ends of the bars (error 0.005)
 Y2020 = [(0.73, 0.83), (0.93, 1.03), (0.34, 0.44), (0.64, 0.74), (0.85, 0.95), (0.15, 0.25), (0.75, 0.85), (0.05, 0.15)]
-Y2017 = [(0.118, 0.162), (0.233, 0.286), (0.328, 0.381), (0.476, 0.527), (0.912, 0.963)]
-SIGNAL = [(0.630, 0.677), (0.739, 0.792)]
+Y2017 = [(0.125, 0.155), (0.241, 0.279), (0.335, 0.373), (0.483, 0.520), (0.919, 0.957)]
+SIGNAL = [(0.637, 0.668), (0.748, 0.784)]
 
 
 def bars(ax, y, parts, color, hatch=None, z=2):

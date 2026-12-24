@@ -41,7 +41,7 @@ def make():
         ax.plot(t, y, color=c)
         ax.set(ylim=(-2.5, 0.35), xticks=[], xlabel='Time')
         ax.set_yticks([-1, 0], ['−1', '0'])
-    axes[1][0].set_ylabel('Brightness (%)')
+    axes[1][0].set_ylabel('Change of\nbrightness (%)')
     notes = ['almost flat bottom', 'V shape', 'deep eclipse, made\nweak by the target']
     for ax, n in zip(axes[1], notes, strict=True):
         ax.text(0, -1.9, n, color=GREY, ha='center', va='center', fontsize=8)

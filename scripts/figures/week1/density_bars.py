@@ -11,7 +11,7 @@ from scripts.figures.common import (
     solar_system,
 )
 
-MATERIALS = [('water', 1.0), ('rock', 3.3), ('iron', 7.87)]
+MATERIALS = [('water', 1.0), ('rock', 3.22), ('iron', 7.86)]  # Seager et al. 2007, Table 1
 
 
 def make():

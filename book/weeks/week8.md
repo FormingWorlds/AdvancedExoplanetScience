@@ -281,10 +281,10 @@ For a large part of its history, Earth was therefore a living planet without a c
 :width: 100%
 :align: center
 
-O₂ in the air of Earth against time, relative to today. The vertical axis is logarithmic, and the blue area is the range that the data and models allow. The orange line marks the start of the rise {cite:p}`Gumsley2017`. The bars at the top show how long life and photosynthesis have existed. The area does not show the repeated crossings at the start of the rise. Ranges after {cite:t}`Meadows2018`. Course-original figure ({script}`week8/oxygen_history`).
+O₂ in the air of Earth against time, relative to today. The vertical axis is logarithmic, and the blue area is the range that the data and models allow. The orange line marks the start of the rise {cite:p}`Gumsley2017`. The bars at the top show how long life and photosynthesis have existed. The sloping parts only connect the ranges, and the high range around 2.1 billion years ago is the least certain. The area does not show the repeated crossings at the start of the rise. Ranges after {cite:t}`Meadows2018`. Course-original figure ({script}`week8/oxygen_history`).
 ```
 
-{numref}`fig:w8-earth-spectrum` shows a simple model of the sunlight that Earth sends back to space.
+{numref}`fig:w8-earth-spectrum` shows in a simple model which part of the sunlight Earth sends back to space at each wavelength.
 O₂ produces a narrow and deep band at 0.76 micrometres, and ozone (O₃), which forms from O₂, blocks the ultraviolet light and weakens the orange light.
 
 ```{figure} ../figures/week8/earth_spectrum.avif
@@ -328,7 +328,7 @@ Reactions of water with rock and the impacts of asteroids and comets can also pr
 Sources of methane without life: volcanoes, reactions of water with rock, and impacts. "Fe" marks sources of iron, which takes up oxygen ("reducing power") and so allows methane to form. Hydrothermal systems are hot springs. Precambrian shields are very old parts of the continents, and ophiolites are pieces of ocean floor that now lie on land. Metamorphic reactions change rock by heat and pressure without melting it. Reproduced from {cite:t}`Thompson2022`, © 2022 Elena Hartley, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
-However, volcanoes on other planets may release much more methane than those on Earth.
+However, in rare cases volcanoes on other planets may release much more methane than those on Earth.
 The gas CO helps to separate such volcanoes from life.
 Volcanoes that release much methane probably also release much CO, whereas many microbes use CO as food and remove it ({numref}`fig:w8-methane-table`).
 Therefore, much methane together with CO₂ and little CO is a possible sign of life on a rocky planet in the habitable zone of an old star.
@@ -399,7 +399,7 @@ This water can be part of a thick envelope of gas, in which more than about 10 p
 {numref}`fig:w8-models-and-data` compares the three pictures with the data, and each has a problem.
 For the ocean of water, the first problem is the temperature.
 Hydrogen molecules absorb infrared light when they collide ({ref}`week 5 <week5>`), so a layer of hydrogen under pressure is a strong greenhouse.
-In one climate model, the planet is too hot for an ocean unless it reflects more than 50 to 60 percent of the starlight ({numref}`fig:w8-ocean-albedo`) {cite:p}`Leconte2024`.
+In one climate model, the planet is too hot for an ocean below about 1 bar of gas unless it reflects more than 50 to 60 percent of the starlight ({numref}`fig:w8-ocean-albedo`) {cite:p}`Leconte2024`.
 Haze, the fine particles of {ref}`week 2 <week2>`, could reflect this much, but in this model it makes the methane bands weaker than observed.
 Another model has its limit at 30 percent, the value of Earth, according to {cite:t}`Hu2025`.
 
@@ -435,7 +435,7 @@ What three pictures of K2-18 b expect for four gases, and what the JWST data sho
 :width: 70%
 :align: center
 
-How much starlight K2-18 b must reflect to have an ocean of water. Below about 0.5 to 0.6 the water is too hot in the model of {cite:t}`Leconte2024`. The triangle marks the albedo of Earth. Course-original figure ({script}`week8/ocean_albedo`).
+How much starlight K2-18 b must reflect to have an ocean of water below about 1 bar of gas. Below about 0.5 to 0.6 the water is too hot in the model of {cite:t}`Leconte2024`, and with less gas the limit is lower. The triangle marks the albedo of Earth. Course-original figure ({script}`week8/ocean_albedo`).
 ```
 
 The teams draw different conclusions from these comparisons.
@@ -536,7 +536,7 @@ The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Keple
 :width: 80%
 :align: center
 
-Orbital period and radius of the confirmed Kepler planets up to 5 Earth radii. Both axes are logarithmic. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, and the arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
+Orbital period and radius of the confirmed Kepler planets with 0.42 to 5 Earth radii and periods above 0.4 days. Both axes are logarithmic. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, and the arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
 ```
 
 ### Telescopes that could look for life

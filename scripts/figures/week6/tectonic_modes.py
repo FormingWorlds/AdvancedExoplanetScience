@@ -10,8 +10,9 @@ def make():
     """Return the figure."""
     fig, ax = sketch(WIDE)
     t = np.linspace(0, 1, 400)
-    spikes = 0.14 + sum(0.72 * np.exp(-(((t - c) / 0.022) ** 2)) for c in (0.2, 0.52, 0.84))
-    flux = [0.62 + 0.05 * np.sin(18 * t) + 0.03 * np.sin(41 * t), 0.14 + 0.015 * np.sin(25 * t), spikes]
+    # Averages and peaks after Moresi & Solomatov (1998), Fig. 3: about 10, 4 and 10, peaks near 40
+    spikes = 0.1 + 0.9 * sum(np.where(t > c, np.exp(-(t - c) / 0.055), 0) for c in (0.1, 0.4, 0.7))
+    flux = [0.25 + 0.02 * np.sin(18 * t) + 0.012 * np.sin(41 * t), 0.1 + 0.008 * np.sin(25 * t), spikes]
     for i, (name, text) in enumerate(
         [('Plates', 'plates move and sink'), ('Fixed lid', '1 thick shell, no motion'), ('Lid that breaks', 'quiet, then it sinks')]
     ):

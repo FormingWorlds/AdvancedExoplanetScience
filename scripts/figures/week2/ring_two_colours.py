@@ -15,7 +15,7 @@ def make():
         ax.set(xlim=(-1.55, 1.55), ylim=(-1.15, 1.15), aspect='equal')
         ax.axis('off')
         star(ax, 0, 0, 1)
-        ring = plt.Circle((0, 0), r * 1.3, fc=color, alpha=0.95 if i else 0.28, lw=0, zorder=4)
+        ring = plt.Circle((0, 0), r * 1.22, fc=color, alpha=0.95 if i else 0.28, lw=0, zorder=4)
         ax.add_patch(ring)
         ax.add_patch(plt.Circle((0, 0), r, fc=INK, lw=0, zorder=5))
         word = 'opaque' if i else 'transparent'

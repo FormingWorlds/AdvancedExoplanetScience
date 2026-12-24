@@ -160,7 +160,7 @@ Under these conditions, a core at 5 au grows in calculations about 1000 times fa
 :width: 100%
 :align: center
 
-Two ways to grow a core, seen from the core. Left: large planetesimals pass, and gravity alone brings only one of the five to the core. Right: gas slows small pebbles, and the core captures them from a wide area. Coloured paths end on the core, and grey paths pass. The paths are calculated with simple numbers, and the real difference is much larger than drawn. Course-original figure ({script}`week3/two_ways`).
+Two ways to grow a core, seen from the core. Left: large planetesimals pass, and gravity alone brings only one of the five to the core. Right: gas slows small pebbles, and the core captures them from a wide area. Coloured paths end on the core, and grey paths pass. The paths are calculated with simple numbers, and the real difference is much larger than drawn. The sizes are not to scale. Course-original figure ({script}`week3/two_ways`).
 ```
 
 ### Giant planets: a race against the end of the disk

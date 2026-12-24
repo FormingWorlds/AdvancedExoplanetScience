@@ -20,7 +20,7 @@ BANDS = {
             (0.82, 0.015, 0.15),
             (0.95, 0.025, 0.80),
             (1.14, 0.030, 0.95),
-            (1.4, 0.055, 2.3),
+            (1.42, 0.045, 2.3),
             (1.87, 0.065, 2.6),
         ],
     ),
@@ -31,9 +31,9 @@ SMOOTH += [(1.25, 0.118), (1.60, 0.083), (2.2, 0.050)]
 
 
 def spectrum(w):
-    """Return the brightness at the wavelengths ``w`` in micrometres, with the highest value 1."""
+    """Return the reflected part of the sunlight at the wavelengths ``w`` in micrometres, with the highest value 1."""
     x, y = np.array(SMOOTH).T
-    f = np.interp(w, x, y) / 0.17
+    f = np.interp(w, x, y) / 0.1666
     tau = 6 / (1 + np.exp((w - 0.318) / 0.006))  # O3 blocks the ultraviolet light
     for _, bands in BANDS.values():
         for c, s, t in bands:
@@ -62,7 +62,7 @@ def make():
     ax.text(0.575, 1.17, 'visible light', ha='center', va='center', color=INK)
     ax.text(1.4, 1.17, 'near infrared', ha='center', va='center', color=INK)
     ax.set(xlim=(0.28, 2.02), ylim=(0, 1.25), yticks=[0, 0.5, 1])
-    ax.set(xlabel='Wavelength (micrometres)', ylabel='Brightness (highest = 1)')
+    ax.set(xlabel='Wavelength (micrometres)', ylabel='Reflected part of\nthe sunlight (highest = 1)')
     return fig
 
 

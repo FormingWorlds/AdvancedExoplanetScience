@@ -16,7 +16,7 @@ FOUND = [
     (2003, '2003: gamma Cephei b accepted', 2.8, 'left'),
     (2009, '2009: Kepler', 2.1, 'left'),
     (2018, '2018: TESS', 1.4, 'left'),
-    (2026, '2026: candidates of Gaia', 0.7, 'left'),
+    (2026, '2026: new data of Gaia', 0.7, 'left'),
 ]
 
 
@@ -27,7 +27,7 @@ def make():
     for sign, items, c in ((1, CLAIMS, ORANGE), (-1, FOUND, BLUE)):
         for year, text, h, side in items:
             ax.plot([year, year], [0, sign * h], color=c, lw=0.8)
-            ax.plot(year, 0, 'o', ms=4.5, color=c)
+            ax.plot(year, 0, 'o', ms=8 if (sign, year) == (1, 1992) else 4.5, color=c)
             ax.text(year + (0.6 if side == 'left' else -0.6), sign * h, text, color=c, ha=side, va='center')
     ax.text(1960, 4.0, 'Claims and doubts', color=ORANGE, fontweight='bold', va='center')
     ax.text(1960, -2.0, 'Accepted discoveries\nand missions', color=BLUE, fontweight='bold', va='center')

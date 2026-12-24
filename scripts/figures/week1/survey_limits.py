@@ -41,8 +41,9 @@ def make():
     measured = np.isin(a['pl_bmassprov'], ['Mass', 'Msini'])
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     for key, label, c in METHODS:
+        shape = dict(marker='^', s=9) if key == 'Microlensing' else dict(s=3.2)
         sel = measured & (a['discoverymethod'] == key)
-        ax.scatter(dist[sel], a['pl_bmasse'][sel], s=3.2, c=c, alpha=0.5, lw=0, label=label)
+        ax.scatter(dist[sel], a['pl_bmasse'][sel], c=c, alpha=0.5, lw=0, label=label, **shape)
     x = np.array([0.01, 400])
     for k in (1.0, 0.1):
         ax.plot(x, mass_for_signal(x, k), color=GREY, lw=0.8, ls=(0, (4, 3)), zorder=0)

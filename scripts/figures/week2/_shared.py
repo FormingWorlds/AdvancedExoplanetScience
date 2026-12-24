@@ -14,7 +14,7 @@ K_B, M_H = 1.380649e-23, 1.6735e-27  # J/K, kg
 MJUP, RJUP = 1.898e27, 7.1492e7  # kg, m (equatorial radius)
 
 # WASP-39 b: 0.28 Jupiter masses, 1.27 Jupiter radii, star of 0.90 solar radii
-# (Rustamkulov et al. 2023); 1100 K and a mean particle mass of 2.3 are rounded values
+# (0.895 in Faedi et al. 2011, abstract); 1100 K and a mean particle mass of 2.3 are rounded values
 W39 = dict(radius=1.27 * RJUP, rstar=0.90 * RSUN, temp=1100.0)
 W39_G = G * 0.28 * MJUP / W39['radius'] ** 2
 
@@ -39,7 +39,7 @@ def table(name: str) -> dict[str, np.ndarray]:
 
 
 def h2_scattering(wl):
-    """Return the Rayleigh scattering cross section of H2 in cm2 (5.31e-27 cm2 at 0.35 micrometres)."""
+    """Return the Rayleigh scattering cross section of H2 in cm2 (MacDonald & Madhusudhan 2017, Eq. 6)."""
     return 5.31e-27 * (np.asarray(wl) / 0.35) ** -4
 
 

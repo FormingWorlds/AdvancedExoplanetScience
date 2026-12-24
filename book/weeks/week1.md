@@ -137,7 +137,7 @@ The four inner planets are small and dense with 3.9 to 5.5 g/cm³, whereas the f
 :width: 70%
 :align: center
 
-Bulk density of the eight planets. The dashed lines show water, a typical rock from the inside of Earth, and iron, all at low pressure. Course-original figure ({script}`week1/density_bars`).
+Bulk density of the eight planets. The dashed lines show liquid water, a common mineral of rock (MgSiO₃) and iron, all at low pressure. The values of the mineral and of iron are from {cite:t}`Seager2007`. Course-original figure ({script}`week1/density_bars`).
 ```
 
 Three building materials are enough for a first sketch of every planet ({numref}`fig:w1-building-materials`).
@@ -353,7 +353,7 @@ Telescopes on the ground cannot see it for a star like the Sun, because the air 
 :width: 100%
 :align: center
 
-Transits of Jupiter, Neptune and Earth in front of the Sun. The first three panels have the same axis, and the last panel shows Earth with an axis in parts per million. The number $k$ is the radius of the planet divided by the radius of the star, so $k^2$ is the depth from Eq. {eq}`eq:w1-depth`. In the middle the curves are about a fifth deeper than $k^2$, because the centre of the Sun is brighter than its edge. Course-original figure ({script}`week1/transit_depths`).
+Transits of Jupiter, Neptune and Earth in front of the Sun. The first three panels have the same axis, and the last panel shows Earth with an axis in parts per million. The number $k$ is the radius of the planet divided by the radius of the star, so $k^2$ is the depth from Eq. {eq}`eq:w1-depth`. In the middle the curves are about a fifth deeper than $k^2$, because the centre of the Sun is brighter than its edge. The darker edge follows a simple law with rounded values that we chose for a star like the Sun. Course-original figure ({script}`week1/transit_depths`).
 ```
 
 The transit method also needs luck, because we see a transit only when our direction lies in a narrow zone around the plane of the orbit ({numref}`fig:w1-transit-geometry`).
@@ -384,7 +384,7 @@ A pair of stars that eclipse each other can also stand close to the target star 
 :width: 100%
 :align: center
 
-A transit of a planet and two pairs of stars that imitate it. Top: what happens on the sky. Bottom: the brightness that we measure. In the calculation of {cite:t}`Fressin2013` for Kepler, a third case is the most frequent one: a larger planet that passes in front of an unseen second star, which belongs to the target star. Course-original figure ({script}`week1/impostors`).
+A transit of a planet and two pairs of stars that imitate it. Top: what happens on the sky. Bottom: the brightness that we measure. The most frequent case in the calculation of {cite:t}`Fressin2013` for Kepler is not drawn: a larger planet that passes in front of an unseen second star, which belongs to the target star. Course-original figure ({script}`week1/impostors`).
 ```
 
 A signal that looks like a planet is called a **candidate**.
@@ -397,7 +397,7 @@ Both numbers can be true, because they describe different samples, and a rate ha
 :width: 70%
 :align: center
 
-Calculated fraction of false signals among the planet candidates of Kepler, for five classes of size. The limits between the classes are those of the study and differ a little from the limits in {numref}`fig:w1-period-radius`. Values from Table 1 of {cite:t}`Fressin2013`. The calculation does not include signals that come from noise. Course-original figure ({script}`week1/false_positive_rates`).
+Calculated fraction of false signals among the planet candidates of Kepler, for five classes of size. The limits between the classes are those of the study and differ a little from the limits in {numref}`fig:w1-period-radius`. Values from Table 1 of {cite:t}`Fressin2013`. The uncertainties are 1 to 4 percentage points, so the difference between planets of Earth size and super-Earths is not certain. The calculation does not include signals that come from noise. Course-original figure ({script}`week1/false_positive_rates`).
 ```
 
 The star itself is the other source of false signals.
@@ -556,7 +556,7 @@ However, they are candidates: a pair of two similar stars can imitate the small 
 :width: 85%
 :align: center
 
-Mass and distance from the star of the confirmed planets (grey) and of the candidates of Gaia that are planets with a probability above 50 percent (gold). For the candidates, the figure shows the lower limit of the mass and leaves out all bodies with a limit above 13 Jupiter masses, which causes the sharp upper edge. Black points: planets of the solar system. Data: {cite:t}`GaiaCollaboration2026` and {cite:t}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/gaia_candidates`).
+Mass and distance from the star of the confirmed planets with a measured mass or minimum mass (grey), about half of all known planets, and of the candidates of Gaia that are planets with a probability above 50 percent (gold). For the candidates, the figure shows the lower limit of the mass and leaves out all bodies with a limit above 13 Jupiter masses, which causes the sharp upper edge. Black points: planets of the solar system. Data: {cite:t}`GaiaCollaboration2026` and {cite:t}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/gaia_candidates`).
 ```
 
 Two more space telescopes will extend the search.
@@ -705,7 +705,7 @@ If every star had a copy of the solar system, most of its planets would escape t
 :width: 85%
 :align: center
 
-Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s, and the best instruments of today are between the two. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
+Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. The few planets found by other methods are not shown. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s, and the best instruments of today are between the two. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
 ```
 
 This effect is called **detection bias**.

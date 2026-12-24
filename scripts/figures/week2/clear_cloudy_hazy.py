@@ -60,7 +60,7 @@ def make():
     for i, (kind, name, y, color, ls) in enumerate(
         (
             ('clear', 'clear', clear, BLUE, '-'),
-            ('cloud', 'high cloud', cloudy, GREY, '-'),
+            ('cloud', 'high cloud', cloudy, GREY, (0, (1, 1.2))),
             ('haze', 'haze', hazy, ORANGE, (0, (5, 1.5))),
         )
     ):
