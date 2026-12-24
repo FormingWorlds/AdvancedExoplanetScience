@@ -35,14 +35,15 @@ def make():
         note(ax, x + w / 2, 4.3, heads[i], color=INK)
         note(ax, x + w / 2, 0.72, notes[i], color=GREY)
     ax.plot([xs[0], xs[0] + w], [3.95, 3.95], color=INK, lw=2.6, solid_capstyle='butt', zorder=6)
-    # 17 or 18 particles in each container. One ocean of water: 99.8 percent is dissolved in a
+    # Soda: more gas above the closed bottle, because its pressure is higher. Most of the
+    # gas has left the open bottle. Magma: 17 particles in each container. One ocean of water: 99.8 percent is dissolved in a
     # molten mantle, 99 percent in a half molten one, and 22 percent at 1 percent of melt
     c = '#0A4D6B'
     dots(ax, xs[0] + 0.15, xs[0] + w - 0.15, low + 0.12, 2.88, 15, 1, c)
-    dots(ax, xs[0] + 0.15, xs[0] + w - 0.15, 3.15, 3.8, 3, 2, c)
+    dots(ax, xs[0] + 0.15, xs[0] + w - 0.15, 3.12, 3.82, 12, 2, c)
     up = [[x + w * f for f in (0.3, 0.7)] for x in xs]
-    dots(ax, xs[1] + 0.15, xs[1] + w - 0.15, low + 0.12, 2.6, 6, 3, c)
-    dots(ax, xs[1] + 0.15, xs[1] + w - 0.15, 3.15, 3.95, 12, 4, c, free=up[1])
+    dots(ax, xs[1] + 0.15, xs[1] + w - 0.15, low + 0.12, 2.6, 5, 3, c)
+    dots(ax, xs[1] + 0.15, xs[1] + w - 0.15, 3.15, 3.95, 3, 4, c, free=up[1])
     dots(ax, xs[2] + 0.15, xs[2] + w - 0.15, low + 0.12, 2.88, 16, 5, 'white')
     dots(ax, xs[2] + 0.15, xs[2] + w - 0.15, 3.15, 3.8, 1, 6, c)
     ax.add_patch(plt.Rectangle((xs[3], low), w, 1.5, fc=ROCK, lw=0, zorder=2))

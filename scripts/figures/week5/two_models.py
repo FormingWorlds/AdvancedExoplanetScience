@@ -22,7 +22,7 @@ MODELS = [
         [
             'step by step, while the gas\nstill arrives from the disk',
             'a fixed store in the magma, used up\nearly above about 3 Earth masses',
-            'at the end of the disk: about 15 % of\nthe lower layer at 5 Earth masses',
+            'about 15 % of the part mixed with gas\nfrom the magma (5 Earth masses)',
         ],
     ),
 ]

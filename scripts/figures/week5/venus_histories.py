@@ -16,9 +16,9 @@ def make():
     # Bottom: ocean that still exists at 1 to 0.7 in the longest cases
     # (Krissansen-Totton et al. 2021; Way et al. 2016)
     fade(ax, 4.5, 4.4, 0.5, 1.2, [MAGMA, WATER], vertical=False)
-    ax.add_patch(plt.Rectangle((1.0, 0.5), 3.4, 0.7, fc=WATER, lw=0))
-    fade(ax, 1.0, 0.7, 0.5, 1.2, [WATER, DRY], vertical=False)
-    ax.add_patch(plt.Rectangle((0, 0.5), 0.7, 0.7, fc=DRY, lw=0))
+    ax.add_patch(plt.Rectangle((0.72, 0.5), 3.68, 0.7, fc=WATER, lw=0))
+    fade(ax, 0.72, 0.42, 0.5, 1.2, [WATER, DRY], vertical=False)
+    ax.add_patch(plt.Rectangle((0, 0.5), 0.42, 0.7, fc=DRY, lw=0))
     ax.text(4.5, 2.83, 'History 1: never an ocean', fontweight='bold', va='bottom')
     ax.text(4.5, 1.33, 'History 2: first an ocean, then dry', fontweight='bold', va='bottom')
     ax.text(2.1, 2.35, 'dry surface under a thick atmosphere', ha='center', va='center', gid='on-fill')
