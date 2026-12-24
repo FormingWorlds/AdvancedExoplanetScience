@@ -56,7 +56,7 @@ def make():
         ax.text(1.02, y, name, transform=ax.get_yaxis_transform(), color=INK, va='center')
     ax.set(xscale='log', yscale='log', xlim=(0.1, 3e5), ylim=(0.28, 32))
     ax.set(xlabel='Orbital period (days)', ylabel='Planet radius (Earth radii)')
-    ax.set_xticks([1, 10, 100, 1000, 1e4, 1e5], ['1', '10', '100', '1000', '10 000', '100 000'])
+    ax.set_xticks([1, 10, 100, 1000, 1e4, 1e5], ['1', '10', '100', '1000', '10,000', '100,000'])
     ax.set_yticks([0.5, 1, 2, 4, 8, 16], ['0.5', '1', '2', '4', '8', '16'])
     ax.minorticks_off()
     return fig

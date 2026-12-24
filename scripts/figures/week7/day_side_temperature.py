@@ -43,7 +43,7 @@ def make():
             va="center",
         )
     ax.set(xscale="log", xlim=(0.25, 60000), ylim=(0, 3100))
-    ax.set_xticks([1, 10, 100, 1000, 10000], ["1", "10", "100", "1000", "10 000"])
+    ax.set_xticks([1, 10, 100, 1000, 10000], ["1", "10", "100", "1000", "10,000"])
     ax.set(xlabel="Received energy (Earth = 1)", ylabel="Day side temperature (K)")
     return fig
 

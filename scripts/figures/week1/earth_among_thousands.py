@@ -20,7 +20,7 @@ def make():
     )
     ax.set(xscale='log', yscale='log', xlim=(0.1, 2e4), ylim=(0.3, 30))
     ax.set(xlabel='Orbital period (days)', ylabel='Planet radius (Earth radii)')
-    ax.set_xticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10 000'])
+    ax.set_xticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10,000'])
     ax.set_yticks([0.5, 1, 2, 5, 10, 20], ['0.5', '1', '2', '5', '10', '20'])
     ax.minorticks_off()
     return fig

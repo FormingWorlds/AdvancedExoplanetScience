@@ -47,7 +47,7 @@ def make():
         ax.axvline(x, color=GREY, lw=0.6, ls=(0, (4, 3)), zorder=0)
         ax.text(x - 0.3, 13000, name, color=GREY, ha='right', va='center')
     ax.set(yscale='log', xlim=(1992, 2027.2), ylim=(0.8, 2e4), xlabel='Year', ylabel='Known planets')
-    ax.set_yticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10 000'])
+    ax.set_yticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10,000'])
     ax.set_xticks(range(1995, 2026, 5))
     return fig
 

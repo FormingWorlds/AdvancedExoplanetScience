@@ -105,7 +105,7 @@ def make():
     ax.legend(loc="upper left", bbox_to_anchor=(1.0, 1.0), handletextpad=0.3)
     ax.set(xscale="log", yscale="log", xlim=(1, 100), ylim=(3e-3, 2e4))
     ax.set_xticks([1, 3, 10, 30, 100], ["1", "3", "10", "30", "100"])
-    ax.set_yticks([0.01, 1, 100, 10000], ["0.01", "1", "100", "10 000"])
+    ax.set_yticks([0.01, 1, 100, 10000], ["0.01", "1", "100", "10,000"])
     ax.minorticks_off()
     ax.set(xlabel="Escape velocity (km/s)", ylabel="Received energy (Earth = 1)")
     return fig

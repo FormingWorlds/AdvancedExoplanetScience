@@ -56,7 +56,7 @@ def make():
     ax.set(xscale='log', yscale='log', xlim=(0.008, 700), ylim=(0.03, 1.2e4))
     ax.set(xlabel='Distance from the star (au)', ylabel='Mass (Earth masses)')
     ax.set_xticks([0.01, 0.1, 1, 10, 100], ['0.01', '0.1', '1', '10', '100'])
-    ax.set_yticks([0.1, 1, 10, 100, 1000, 10000], ['0.1', '1', '10', '100', '1000', '10 000'])
+    ax.set_yticks([0.1, 1, 10, 100, 1000, 10000], ['0.1', '1', '10', '100', '1000', '10,000'])
     ax.minorticks_off()
     return fig
 
