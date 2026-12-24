@@ -136,7 +136,7 @@ Earth has 5.5 g/cm³, Neptune 1.6, Jupiter 1.3 and Saturn only 0.7, so the four 
 :width: 70%
 :align: center
 
-Bulk density of the eight planets. The dashed lines show water, a typical rock of the mantle of Earth and iron, all at low pressure. Course-original figure ({script}`week1/density_bars`).
+Bulk density of the eight planets. The dashed lines show water, a typical rock from the inside of Earth, and iron, all at low pressure. Course-original figure ({script}`week1/density_bars`).
 ```
 
 Three building materials are enough for a first sketch of every planet ({numref}`fig:w1-building-materials`).
@@ -164,7 +164,7 @@ Hence, a fair comparison uses the curve at the mass of the planet.
 :width: 75%
 :align: center
 
-Calculated radius of cold planets of different materials against their mass. From top to bottom: hydrogen, hydrogen with helium, water ice, silicate rock and iron, with layered planets of two or three materials in between. The triangles are planets of the solar system, and the squares are exoplanets known in 2007. Many of these squares lie above all curves, because hot giant planets are larger than cold ones. Reproduced from {cite:t}`Seager2007`.
+Calculated radius of cold planets of different materials against their mass. From top to bottom: hydrogen, hydrogen with helium, water ice, rock (silicate) and iron, with layered planets of two or three materials in between. The triangles are planets of the solar system, and the squares are exoplanets known in 2007. Many of these squares lie above all curves, because hot giant planets are larger than cold ones. Reproduced from {cite:t}`Seager2007`.
 ```
 
 ### Temperature: a balance with an unknown
@@ -555,7 +555,7 @@ The upper limit for a planet is also a matter of definition.
 ```{admonition} When is a body a planet?
 :class: note
 There is no single answer.
-A common limit is about 13 Jupiter masses, above which a body can fuse deuterium.
+A common limit is about 13 Jupiter masses, above which a body becomes hot enough inside to fuse deuterium, a heavy form of hydrogen.
 {cite:t}`Hatzes2015` found no change at this mass in the relation between mass and density, and proposed to call everything between 0.3 and 60 Jupiter masses a giant planet.
 The NASA Exoplanet Archive accepts bodies up to 30 Jupiter masses {cite:p}`Christiansen2025`.
 The number of known planets therefore depends on the list.
@@ -639,7 +639,7 @@ Velocity of Proxima Centauri against the phase of the orbit of 11.2 days, with d
 ```
 
 Planets of small stars differ from Earth in one more way.
-A planet that is so close to its star feels strong tides, and for an orbit that is almost a circle theory predicts that they change its rotation until it rotates once per orbit.
+A planet that is so close to its star is deformed by the gravity of the star, and for an orbit that is almost a circle theory predicts that these tides change its rotation until it rotates once per orbit.
 This is called **locked rotation** or tidal locking.
 The planet then always shows the same side to the star, as the Moon does to Earth, so one side has permanent day and the other permanent night ({numref}`fig:w1-locked-rotation`).
 For most planets on such close orbits this is expected and not measured.
