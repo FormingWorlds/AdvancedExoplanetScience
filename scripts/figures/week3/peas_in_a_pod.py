@@ -5,6 +5,7 @@ import re
 from scripts.figures.common import BLUE, GREY, ORANGE, PALE, WIDE, archive, np, plt, save, solar_system
 
 NAME = re.compile(r'(Kepler-\d+|KOI-351) [b-i]$')
+DOT = 2.6  # diameter of a dot in points for 1 Earth radius
 
 
 def systems():
@@ -16,6 +17,13 @@ def systems():
         if m := NAME.match(name):
             out.setdefault(m[1].replace('KOI-351', 'Kepler-90'), []).append((d, r))
     return {k: np.array(sorted(v)).T for k, v in out.items() if len(v) >= 5}
+
+
+def dots(ax, d, r, y, color):
+    """Draw planets with a diameter proportional to their radius, small ones on top."""
+    for x, q in sorted(zip(d, r, strict=True), key=lambda v: -v[1]):
+        # A white edge separates large dots; it would hide the small ones
+        ax.scatter(x, y, s=(DOT * q) ** 2, color=color, ec='white' if q > 1.5 else 'none', lw=0.4)
 
 
 def make():
@@ -31,19 +39,19 @@ def make():
         for i, n in enumerate(part):
             d, r = s[n]
             ax.plot([0.01, 1.7], [i, i], color=PALE, lw=0.5, zorder=0)
-            ax.scatter(d, np.full(d.size, i), s=20 * r, color=BLUE, ec='white', lw=0.4)
+            dots(ax, d, r, i, BLUE)
             ax.text(0.0088, i, n, ha='right', va='center', fontsize=7)
         ax.plot([0.01, 1.7], [half, half], color=PALE, lw=0.5, zorder=0)
-        ax.scatter(earth[0], np.full(4, half), s=20 * earth[1], color=ORANGE, ec='white', lw=0.4)
+        dots(ax, *earth, half, ORANGE)
         ax.text(0.0088, half, 'Sun', ha='right', va='center', fontsize=7.5, color=ORANGE, fontweight='bold')
         ax.set(xscale='log', xlim=(0.01, 1.8), ylim=(half + 0.7, -0.8), yticks=[])
         ax.set_xlabel('Distance from the star (au)', color=GREY)
         ax.set_xticks([0.01, 0.1, 1], ['0.01', '0.1', '1'])
         ax.spines['left'].set_visible(False)
     # The free row of the right panel holds the scale of the dots
-    for x, r in ((0.02, 1), (0.1, 2), (0.5, 4)):
-        axes[1].scatter(x, half - 1, s=20 * r, color=GREY, lw=0)
-        axes[1].text(x * 1.25, half - 1, f'{r} Earth', va='center', fontsize=7, color=GREY)
+    for x, r in ((0.013, 1), (0.045, 2), (0.17, 4)):
+        axes[1].scatter(x, half - 1, s=(DOT * r) ** 2, color=GREY, lw=0)
+        axes[1].text(x * (1.15 + 0.05 * r), half - 1, f'{r} Earth', va='center', fontsize=7, color=GREY)
     return fig
 
 

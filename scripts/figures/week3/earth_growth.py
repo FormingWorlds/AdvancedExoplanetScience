@@ -15,7 +15,7 @@ def make():
     """Return the figure."""
     fig, ax = plt.subplots(figsize=WIDE)
     ax.axvspan(0, GAS_END, color=GREY, alpha=0.22, lw=0)
-    ax.text(6, 110, 'gas disk until 5 million years', color=GREY, va='center', fontsize=8)
+    ax.text(6, 110, 'gas disk of the pebble model', color=GREY, va='center', fontsize=8)
     ax.step(*zip(*STEPS, strict=True), where='post', color=BLUE, lw=1.6)
     ax.plot(*zip(*MEDIANS, strict=True), 'o', color=BLUE, ms=6)
     t = np.linspace(0, GAS_END, 60)

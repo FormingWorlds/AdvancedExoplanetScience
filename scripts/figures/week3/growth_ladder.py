@@ -2,15 +2,15 @@
 
 from scripts.figures.common import BLUE, GREY, INK, OCHRE, ORANGE, TEAL, VIOLET, WIDE, arrow, plt, save
 
-# Name, size range in metres, colour. The size is the diameter for dust and pebbles, the radius
-# of about 100 km for planetesimals (Johansen et al. 2009), Moon to Mars for embryos
-# (Morbidelli et al. 2025), Earth to Jupiter for planets
+# Name, range of diameters in metres, colour. Planetesimals have a radius of about 100 km
+# (Johansen et al. 2009), embryos go from Moon to Mars (Morbidelli et al. 2025),
+# planets from Earth to Jupiter
 STEPS = [
     ('dust', 1e-6, 1e-6, OCHRE),
     ('pebbles', 1e-3, 1e-2, ORANGE),
-    ('planetesimals', 1e5, 1e5, VIOLET),
-    ('embryos', 1.74e6, 3.39e6, BLUE),
-    ('planets', 6.37e6, 7.0e7, TEAL),
+    ('planetesimals', 2e5, 2e5, VIOLET),
+    ('embryos', 3.47e6, 6.78e6, BLUE),
+    ('planets', 1.27e7, 1.4e8, TEAL),
 ]
 WORK = ['surfaces\nstick', 'clumps\ncollapse', 'collisions\nand pebbles', 'giant impacts\nand gas']
 
@@ -28,7 +28,7 @@ def make():
     spots = [(0.12, 1e-3), (1.05, 3e1), (2.3, 2e8), (3.4, 4e9)]
     for (x, y), w in zip(spots, WORK, strict=True):
         ax.text(x, y, w, ha='center', va='center', color=GREY, fontsize=8)
-    ax.set(yscale='log', ylim=(1e-8, 1e11), xlim=(-0.5, 4.5), xticks=[], ylabel='Size')
+    ax.set(yscale='log', ylim=(1e-8, 1e11), xlim=(-0.5, 4.5), xticks=[], ylabel='Diameter')
     ax.set_yticks([1e-6, 1e-3, 1, 1e3, 1e6], ['1 µm', '1 mm', '1 m', '1 km', '1000 km'])
     ax.minorticks_off()
     ax.spines['bottom'].set_visible(False)

@@ -7,9 +7,9 @@ HEAD = [('', INK), ('Collisions of embryos', BLUE), ('Pebbles', ORANGE), ('What 
 ROWS = [
     ('Growth time', 'tens of\nmillions of years', '5 million years,\nthen 1 giant impact',
      'slow growth, or fast\ngrowth and an impact\nthat mixed well'),
-    ('Material from\nthe outer disk', 'little, embryos form\nin the inner disk', 'about 40 percent,\npebbles drift inward',
+    ('Material from\nthe outer disk', 'little, embryos form\nin the inner disk', 'large, adjusted to\nabout 40 percent',
      'from 4 to 43 percent:\nit depends on elements\nand meteorites'),
-    ('Giant impacts', 'at least 2', '1', 'the Moon needs 1,\nhelium and neon\npoint to at least 2'),
+    ('Giant impacts', 'several', '1', 'the Moon needs 1,\nhelium and neon\npoint to at least 2'),
 ]
 LEFT, WIDTH = [0.15, 2.25, 4.7, 7.15], [2.0, 2.35, 2.35, 2.7]
 
