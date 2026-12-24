@@ -25,81 +25,87 @@
   \[ \delta_{\rm ecl} = \left(\frac{R_{\rm p}}{R_\star}\right)^{2} \frac{B_\lambda(T_{\rm day})}{B_\lambda(T_\star)} \]
 
   \vspace{10pt}
-  {\fwllight\fwlsize{44}\fwlhl{Known}: the ratio of the radii, and the star ($T_\star$).\par\vspace{8pt}
-  \fwlhl{Measured}: the depth, in parts per million.\par\vspace{8pt}
-  \fwlhl{Result}: the brightness temperature of the day side, $T_{\rm day}$.\par\vspace{8pt}
-  Valid for black bodies. $B_\lambda$: their brightness.\par}
+  {\fwllight\fwlsize{44}\fwlhl{Known}: the ratio of the radii and $T_\star$.\par\vspace{8pt}
+  \fwlhl{Measured}: the depth.\par\vspace{8pt}
+  \fwlhl{Result}: the brightness temperature $T_{\rm day}$.\par\vspace{8pt}
+  $B_\lambda$: brightness, if both are black bodies.\par}
   \slideref{Cowan2011}
 \end{frame}
 
 \wideframe{Air carries heat to the \fwlhl{night side}}
   {three_planets}{The more air, the flatter the curve}
 
-\begin{frame}{LHS 3844 b is about as hot as a dark \fwlhl{bare rock}}
-  \vspace{2pt}
+\begin{frame}{Heat transport makes the day side \fwlhl{colder}}
+  \vspace{4pt}
   \[ T_{\rm day} = T_\star\,\sqrt{\frac{R_\star}{a}}\;\left[f\,(1-A_{\rm B})\right]^{1/4} \]
 
-  \vspace{2pt}
-  {\fwllight\fwlsize{38}$a$: distance to the star. $A_{\rm B}$: albedo. $f$: heat transport.\par}
-  \vspace{4pt}
-  \renewcommand{\arraystretch}{1.5}
-  \begin{tabular}{@{}p{0.42\textwidth}p{0.2\textwidth}p{0.28\textwidth}@{}}
-    Albedo $A_{\rm B} = 0$ & & LHS 3844 b\\
-    \fwlhl{Bare rock} & $f = 2/3$ & 1030 K\\
-    \fwlhl{Thick air} & $f = 1/4$ & 806 K\\
-    \fwlhl{Measured}, Spitzer & & 1040 ± 40 K\\
-    \fwlhl{Measured}, JWST & & 985 K (+16, −17 K)\\
+  \vspace{10pt}
+  {\fwllight\fwlsize{44}$a$: distance to the star. $A_{\rm B}$: albedo.\par\vspace{8pt}
+  $f$: \fwlhl{heat transport} to the night side.\par\vspace{8pt}
+  $f = 2/3$: no transport, as on bare rock.\par\vspace{8pt}
+  $f = 1/4$: full transport, as in thick air.\par}
+  \slideref{Koll2019}
+\end{frame}
+
+\begin{frame}{LHS 3844 b is about as hot as a dark \fwlhl{bare rock}}
+  \vspace{20pt}
+  \renewcommand{\arraystretch}{1.7}
+  \begin{tabular}{@{}p{0.5\textwidth}p{0.4\textwidth}@{}}
+    \fwlhl{Dark bare rock} & 1030 K\\
+    \fwlhl{Dark planet, thick air} & 806 K\\
+    \fwlhl{Measured}, Spitzer & 1040 ± 40 K\\
+    \fwlhl{Measured}, JWST & 985 K (+16, −17 K)\\
   \end{tabular}
-  \slideref{Koll2019}\slideref{Kreidberg2019}\slideref{Zieba2026}
+  \slideref{Kreidberg2019}\slideref{Zieba2026}
 \end{frame}
 
 \figureframe{Bare rock fits some planets, but \fwlhl{not all}}
   {Orange: probably no thick air. Green: unclear. Blue: evidence for air.\\[8pt]
-   TOI-561 b: middle of three analyses, not a measurement. Other bars: errors.\slideref{Kreidberg2019}\slideref{Gillon2026}\slideref{Hu2024}\slideref{Teske2025}}
+   TOI-561 b: middle of three analyses.\slideref{Kreidberg2019}\slideref{Gillon2026}\slideref{Hu2024}\slideref{Teske2025}}
   {day_side_temperature}
 
 \questionframe[Talk with your neighbour for one minute.]{The day side is colder than a dark rock. What can be the \fwlhl{reason}?}
 
-\statementframe{A bright rock can imitate air. But solid rock cannot carry heat to the night side, so \fwlhl{light from there} is evidence for air, unless heat from inside the planet warms it.\slideref{Hammond2025}}
+\statementframe{A bright rock can imitate air. On a locked planet, \fwlhl{light from the night side} is stronger evidence, if little heat comes from inside the planet.\slideref{Hammond2025}}
 
 \wideframe{LHS 3844 b looks like a \fwlhl{bare rock}}
-  {kreidberg_2019_curve}{Hot day side and no shift of the peak. The night colour in the map is not measured (0 to 710 K)\slideref{Kreidberg2019}}
+  {kreidberg_2019_curve}{No shift of the peak. The night side in the map is not measured (0 to 710 K)\slideref{Kreidberg2019}}
 
 \figureframe{Thick air is excluded, but \fwlhl{some thin air} fits}
-  {Grey band: measurement.\\[8pt]
-   Excluded: more than 10 bar. With JWST also 1 bar or more of CO$_2$ or O$_2$ with SO$_2$.\\[8pt]
+  {Grey: measurement.\\[8pt]
+   Excluded: over 10 bar. With JWST: over about 1 bar of CO$_2$ or O$_2$ with SO$_2$.\\[8pt]
    Not tested: pure O$_2$ or N$_2$.\\[8pt]
-   Pink: in a model, the wind of the star removes thin air.\slideref{Kreidberg2019}\slideref{Zieba2026}}
+   Pink: from a model.\slideref{Kreidberg2019}\slideref{Zieba2026}}
   {kreidberg_2019_pressure}
 
 \wideframe{TRAPPIST-1 b is about as hot as a \fwlhl{black rock}}
-  {greene_2023_eclipse}{503 ± 27 K measured, 508 K for a black rock, 400 K for full heat transport. Red: one of two fits (their mean: 861 ppm)\slideref{Greene2023}}
+  {greene_2023_eclipse}{Measured: 503 ± 27 K. Black rock: 508 K. Full heat transport: about 400 K\slideref{Greene2023}}
 
 \figureframe{TRAPPIST-1 b probably has no thick air, c is \fwlhl{unclear}}
-  {Day sides: b 490 K, c 369 K (reflective rock, thin air, or 1 bar of O$_2$?).\\[8pt]
-   Disfavoured for both: 1 bar or more with a strong greenhouse effect.\\[8pt]
-   Black: data, red: model, i: possible further planet, not confirmed.\slideref{Gillon2026}\slideref{Zieba2023}}
+  {Day sides: b 490 K, c 369 K.\\[8pt]
+   Planet c: reflective rock, some thin air, or 1 bar of O$_2$?\\[8pt]
+   i: possible planet, not confirmed.\slideref{Gillon2026}\slideref{Zieba2023}}
   {gillon_2026_curve}
 
 \figureframe{55 Cancri e is too \fwlhl{cold} for bare lava}
-  {Black crosses: JWST, 1796 K. Dark lava would have 2511 K.\\[8pt]
+  {Black: JWST, 1796 K. Dark lava, no heat transport: 2511 K.\\[8pt]
    Red: rock vapour. Other colours: carbon or nitrogen gases.\\[8pt]
-   Dashed: black bodies, grey: Spitzer. 4 to 5 µm: shape only.\slideref{Hu2024}}
+   4 to 5 µm: shape only.\slideref{Hu2024}}
   {hu_2024_spectrum_plot}
 
 \figureframe{The eclipse depth of 55 Cancri e \fwlhl{changes}}
   {A stable atmosphere does not change within days.\\[8pt]
    Bursts of gas, clouds, or dust?\\[8pt]
-   Depending on the analysis: 3 to 52 ppm on 18 November, 38 to 134 ppm on 24 November.\slideref{Patel2024}\slideref{Zhan2026}}
+   The lowest and the highest value depend on the analysis.\slideref{Patel2024}\slideref{Zhan2026}}
   {cancri_eclipses}
 
 \begin{frame}{Two studies disagree about the \fwlhl{gas}}
   \vspace{20pt}
   \renewcommand{\arraystretch}{1.7}
   \begin{tabular}{@{}p{0.2\textwidth}p{0.37\textwidth}p{0.37\textwidth}@{}}
-    55 Cancri e & \fwlhl{Snellen et al.} (preprint) & \fwlhl{Zhan \& Koll}\\
-    Data & CO lines, strong in 1 of 5 visits & spectrum of 24 Nov and 24 Mar\\
-    Best model & much hydrogen, with CO & at least 10 bar: CO$_2$ with CO or N$_2$\\
+    & \fwlhl{Snellen et al.} (preprint) & \fwlhl{Zhan \& Koll}\\
+    Data & CO lines, strong in 1 of 5 visits & spectrum of 2 visits\\
+    Air & much hydrogen, with CO & at least 10 bar\\
     CO$_2$ & over 1000 times less than CO & at least 1 percent\\
   \end{tabular}
   \slideref{Snellen2026}\slideref{Zhan2026}
@@ -118,9 +124,9 @@
 \end{frame}
 
 \figureframe{Two hot planets may break the \fwlhl{shoreline} trend}
-  {55 Cancri e and TOI-561 b lie above the line, but show signs of air.\\[8pt]
-   TRAPPIST-1 b has no thick air in the blue area. A newer model puts the line lower for faint stars (week 4).\\[8pt]
-   Blue area: air can be kept (simple picture).\slideref{Zahnle2017}\slideref{BertaThompson2026}\slideref{Christiansen2025}}
+  {55 Cancri e, TOI-561 b: above the line, but signs of air.\\[8pt]
+   TRAPPIST-1 b: below it, but no thick air.\\[8pt]
+   Newer model: lower line for faint stars.\slideref{Zahnle2017}\slideref{BertaThompson2026}\slideref{Christiansen2025}}
   {shoreline_today}
 
 % ---------------------------------------------------------------- Phase curves
@@ -128,28 +134,27 @@
 
 \figureframe{One curve shows day, night and \fwlhl{hot spot}}
   {Day side, night side, and the shift of the peak.\\[8pt]
-   An early peak means a hot spot in the east.}
+   Disks: the side that we see. The peak comes when the \fwlhl{hot spot} faces us. An early peak means a hot spot in the east.}
   {read_phase_curve}
 
 \wideframe{A faster \fwlhl{wind} moves the hot spot to the east}
-  {cooling_and_wind}{A faster wind also makes the contrast smaller. Wind time: to cross one planetary radius\slideref{Showman2011}}
+  {cooling_and_wind}{A faster wind also makes the contrast between day and night smaller\slideref{Showman2011}}
 
 \wideframe{HD 189733 b is hottest in the \fwlhl{east}}
-  {knutson_2007_map}{East is to the right, in slices of 30 degrees. Faintest side 973 K, brightest side 1212 K\slideref{Knutson2007}}
+  {knutson_2007_map}{East is to the right. Faintest visible side: 973 K, brightest side: 1212 K\slideref{Knutson2007}}
 
 \questionframe[Talk with your neighbour for one minute.]{The peak comes \fwlhl{after} the eclipse. Where is the hot spot?}
 
 \figureframe{Hotter planets tend to have more \fwlhl{contrast}}
   {Contrast: (day $-$ night) / day temperature.\\[8pt]
-   Bare lines: old lower limits. JWST now finds 0.43 for WASP-43 b.\\[8pt]
-   In models the contrast falls again above 2300 K.\slideref{Komacek2016}\slideref{Bell2024}\slideref{Showman2020}}
+   Bare lines: old lower limits. JWST now: 0.43 for WASP-43 b.\\[8pt]
+   In models, less contrast above 2300 K.\slideref{Komacek2016}\slideref{Bell2024}\slideref{Showman2020}}
   {komacek_2016_contrast}
 
 \figureframe{GJ 1214 b reflects about \fwlhl{half} the starlight}
   {A sub-Neptune.\\[8pt]
    Day side 553 K, night side 437 K.\\[8pt]
-   Albedo 0.51 ± 0.06 (perhaps ±~0.12).\\[8pt]
-   Dots: data, red: averages, line: model.\slideref{Kempton2023}}
+   Albedo 0.51 ± 0.06 (perhaps ±~0.12).\slideref{Kempton2023}}
   {kempton_2023_curve}
 
 \figureframe{Clear air is \fwlhl{too bright} for GJ 1214 b}
@@ -164,16 +169,14 @@
 \wideframe{Waves push the air to the \fwlhl{east}}
   {waves_make_jet}{The tilt of the waves carries eastward momentum to the equator\slideref{Showman2011}}
 
-\statementframe{\fwlhl{Superrotation}: the air at the equator moves around the planet faster than the planet itself rotates.\slideref{Showman2020}}
-
 \figureframe{In a model, the hottest air lies in the \fwlhl{east}}
-  {HD 189733 b at 30 millibar.\\[8pt]
+  {\fwlhl{Superrotation}: the air at the equator moves faster than the planet rotates.\\[8pt]
    Colour: temperature in K. Arrows: wind.\\[8pt]
-   The point below the star is at longitude 0.\slideref{Showman2011}}
+   Model of HD 189733 b.\slideref{Showman2011}}
   {showman_2011_jet}
 
 \wideframe{WASP-43 b is much \fwlhl{colder} on its night side}
-  {bell_2024_curve}{Day side 1524 K, night side 863 K. BB: black bodies chosen by eye. Hatched: not reliable\slideref{Bell2024}}
+  {bell_2024_curve}{Day side: 1524 K, night side: 863 K. Dotted: black bodies. Hatched: not reliable\slideref{Bell2024}}
 
 \figureframe{Do clouds hide \fwlhl{warm layers} on the night side?}
   {Red: no clouds, too bright.\\[8pt]
@@ -195,10 +198,10 @@
   \vspace{12pt}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.7\textwidth}p{0.2\textwidth}@{}}
-    LHS 3844 b has no thick atmosphere & \fwlhl{high}\\
+    LHS 3844 b: no thick air & \fwlhl{high}\\
     TRAPPIST-1 b and c: no thick air with a strong greenhouse effect & \fwlhl{medium}\\
-    55 Cancri e has an atmosphere (which gas is uncertain) & \fwlhl{medium}\\
-    WASP-43 b has clouds on its night side & \fwlhl{medium}\\
+    55 Cancri e: air, but which gas? & \fwlhl{medium}\\
+    WASP-43 b: clouds on the night side & \fwlhl{medium}\\
   \end{tabular}
 \end{frame}
 
