@@ -220,7 +220,7 @@ However, it also allows masses from about 0.5 to 16 Jupiter masses, because the 
 :width: 55%
 :align: center
 
-The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The bright disk is dust that reflects the light of the star. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. The dark spot in the centre is the mask that blocks the light of the star. The white line is one arcsecond on the sky, or 134 au. Reproduced from {cite:t}`vanCapelleveen2025`.
+The disk around the young star WISPIT 2 in the near infrared, observed with the Very Large Telescope. The bright disk is dust that reflects the light of the star. The planet WISPIT 2b is the faint point in the dark gap, and its image shows its own heat. A mask in the centre blocks the light of the star, and the dark region around it may be a real hole in the disk. The white line is one arcsecond on the sky, or 134 au. Reproduced from {cite:t}`vanCapelleveen2025`.
 ```
 
 Core accretion also makes a prediction that surveys can test.
