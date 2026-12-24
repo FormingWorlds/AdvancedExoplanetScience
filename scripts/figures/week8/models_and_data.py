@@ -5,7 +5,7 @@ and Table 4. Ocean of magma: Shorttle et al. (2024), abstract and Fig. 5. "One m
 that of Rigby et al. (2024), Fig. 7. Gas-rich planet: Schmidt et al. (2025), Fig. 9 and Table 4.
 CO2 against CO of an ocean and of a gas-rich planet: Hu et al. (2025), arXiv 2507.12622,
 Sect. 1 and 5.2.2.
-Data: Hu et al. (2025), Tables 4 and 5.
+Data: Hu et al. (2025), Tables 4 and 5; Schmidt et al. (2025) do not detect CO2.
 """
 
 from scripts.figures.common import GREEN, INK, MIST, PALE, RED, plt, save, sketch
@@ -26,9 +26,9 @@ ROWS = [
         ['yes', 'little in\none model', 'more than CO$_2$\nin one model', 'little: it goes\ninto the magma'],
     ),
     ('Gas-rich planet', ['yes', 'yes, if rich\nin water', 'more than CO$_2$, if\nrich in hydrogen', 'yes']),
-    ('JWST data', ['found', 'found (1 study)', 'not found', 'not found']),
+    ('JWST data', ['found', 'found (debated)', 'not found', 'not found']),
 ]
-MARK = {'found': ('o', GREEN), 'found (1 study)': ('o', GREEN), 'not found': ('^', RED)}
+MARK = {'found': ('o', GREEN), 'found (debated)': ('o', GREEN), 'not found': ('^', RED)}
 
 
 def make():

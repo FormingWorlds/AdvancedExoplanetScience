@@ -27,7 +27,7 @@ def make():
     ax.set(xscale='log', yscale='log', xlim=(1, 1e4), ylim=(0.6, 120))
     ax.set_xticks([1, 10, 100, 1000, 10000], ['1', '10', '100', '1000', '10,000'])
     ax.set_yticks([1, 10, 100], ['1', '10', '100'])
-    ax.set(xlabel='Age of the star (million years)', ylabel='Light of the star (later = 1)')
+    ax.set(xlabel='Age of the star (million years)', ylabel='Light at the planet (limit = 1)')
     return fig
 
 
