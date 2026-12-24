@@ -64,7 +64,7 @@ The first question is thus how warm a planet is.
 ### The energy balance, once more
 
 The equilibrium temperature, which we know from {ref}`week 1 <week1>`, is the temperature at which a planet emits as much heat as it absorbs from its star.
-For Earth, which reflects about 30 percent of the sunlight, this temperature is about 255 K, or -18 °C.
+For Earth, which reflects about 30 percent of the sunlight (its albedo is 0.3), this temperature is about 255 K, or -18 °C.
 However, the mean temperature of the real surface is about 288 K, or 15 °C ({numref}`fig:w8-earth-balance`).
 The difference of about 33 K is the greenhouse effect of {ref}`week 5 <week5>`: water vapour, CO₂ and a few other gases absorb infrared light and keep the surface warm.
 Hence, Earth has oceans because of its distance from the Sun and because of its air.
@@ -126,7 +126,7 @@ However, a star of 3200 K emits mostly infrared light, which warms a planet more
 The edges are then at 0.059 and 0.114 au.
 ```
 
-{numref}`fig:w8-kopparapu-zones` shows the result for stars from red dwarfs to stars hotter than the Sun.
+{numref}`fig:w8-kopparapu-zones` shows the result for stars from small red stars to stars hotter than the Sun.
 The starlight decreases from left to right, so the planets on the right are colder, and those in the green area are in the habitable zone of their star.
 
 <!-- Fig. 8 of Kopparapu et al. 2013 -->
@@ -240,7 +240,8 @@ Light of a star with 0.1 solar masses against its age. Both axes are logarithmic
 
 The best test case at present is TRAPPIST-1 e, a planet with 0.92 Earth radii in the habitable zone of a very small star, which receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
 We know from {ref}`week 7 <week7>` that its inner neighbours b and c have no thick atmosphere with a strong greenhouse effect.
-{cite:t}`Glidden2025` analysed four transits of planet e with JWST ({numref}`fig:w8-glidden-trappist`), after they had removed the changes from one transit to the next that spots on the star cause.
+A transmission spectrum, which we know from {ref}`week 2 <week2>`, shows how much larger a planet appears in transit at the wavelengths that its gases absorb.
+{cite:t}`Glidden2025` measured it for planet e in four transits with JWST ({numref}`fig:w8-glidden-trappist`), after they had removed the changes from one transit to the next that spots on the star cause.
 What remains is consistent with a bare rock, but also with an atmosphere of N₂ and a little methane.
 The authors conclude that they have no strong evidence for or against an atmosphere, and more transits are being observed.
 
@@ -355,6 +356,7 @@ Two sources of an atmosphere with much methane on a rocky planet. The size of th
 The planet K2-18 b orbits an M dwarf at a distance of 124 light years, once every 33 days {cite:p}`Christiansen2025`.
 With 2.6 Earth radii and 8.6 Earth masses it is larger than any rocky planet of the solar system and smaller than Neptune, and it receives about as much starlight as Earth ({numref}`fig:w8-k2-18b-size`).
 Its density of about 2.7 g/cm³ lies between that of Earth and that of Neptune, and we know from {ref}`week 6 <week6>` that such a density does not determine a unique composition.
+The density itself is uncertain too, because the archive lists 2.37 Earth radii and 8.9 Earth masses, which corresponds to about 3.7 g/cm³.
 Three pictures of the planet are therefore discussed at the moment ({numref}`fig:w8-three-models`).
 
 ```{figure} ../figures/week8/k2_18b_size.avif
@@ -366,7 +368,7 @@ Earth, K2-18 b and Neptune at the same scale, with their radii in units of Earth
 ```
 
 The first picture is an ocean of water below a thin layer of hydrogen, which is called a **hycean** planet, from "hydrogen" and "ocean".
-The second picture is an ocean of magma below a thicker layer of hydrogen, which keeps the rock hot enough to stay molten.
+The second picture is an ocean of magma, as in {ref}`week 5 <week5>`, below a thicker layer of hydrogen, which keeps the rock hot enough to stay molten.
 The third picture is a gas-rich planet, a small relative of Neptune, whose deep atmosphere becomes hotter and denser toward the inside without any surface of water.
 Only the first picture contains an ocean in which life as we know it could exist.
 
@@ -382,6 +384,7 @@ Three pictures of K2-18 b with the same mass and radius, cut open on their right
 
 We cannot see the surface of the planet, but the surface changes the gases above it.
 In the first JWST spectrum, which covers 0.9 to 5.2 micrometres, {cite:t}`Madhusudhan2023` found methane at 5 sigma and CO₂ at 3 sigma, and they found no ammonia.
+More sigma means stronger evidence that a model requires the gas.
 Ammonia (NH₃) is expected in a deep and cool atmosphere of hydrogen, whereas an ocean of water would dissolve it.
 The authors therefore interpreted the spectrum as consistent with an ocean.
 
@@ -390,7 +393,7 @@ However, magma can have the same effect.
 Their models agree with the spectrum within about 3 sigma, and they consider the magma ocean as credible as the ocean of water.
 A test between the two is the ratio of CO₂ to CO, which their models predict to be lower above magma.
 
-{cite:t}`Schmidt2025` analysed the same data again with 60 different treatments, in order to see which results depend on the choices of the authors.
+{cite:t}`Schmidt2025` analysed the same data again with 60 different treatments and more than 250 retrievals, which are the fits of model atmospheres from week 2, in order to see which results depend on the choices of the authors.
 They confirmed methane at about 4 sigma, but not CO₂.
 A gas-rich planet with little oxygen can explain their result without an ocean and without life.
 
@@ -446,7 +449,7 @@ The spectrum behind the claim of 2025. Horizontal axis: wavelength in micrometre
 {cite:t}`Luque2025` combined the JWST data of the planet from 0.6 to 12 micrometres and compared several data reductions and models ({numref}`fig:w8-luque-test`).
 They found insufficient evidence for either molecule.
 Ethane, a simple gas that forms without life, fits the data equally well, and the small preference for DMS appears only when the model contains few other molecules.
-The authors estimate that about 25 more transits are required to separate the claimed signal from a flat line at 3 sigma.
+The authors estimate that about 25 more transits in the mid-infrared are required to separate the claimed signal from a flat line at 3 sigma.
 
 <!-- Fig. 3, upper two panels, of Luque et al. 2025 -->
 ```{figure} ../figures/week8/luque_2025_test.avif
@@ -454,7 +457,7 @@ The authors estimate that about 25 more transits are required to separate the cl
 :width: 100%
 :align: center
 
-All JWST data of K2-18 b together. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. The two panels use different reductions of the same observations. The curves are models without DMS and DMDS, with them, and with much ethane (dashed), and they are almost the same. Reproduced from {cite:t}`Luque2025`.
+Spectrum of K2-18 b from three JWST instruments together. Horizontal axis: wavelength in micrometres, logarithmic. Vertical axis: transit depth in parts per million. The two panels use different reductions of the same observations. The curves are models without DMS and DMDS, with them, and with much ethane (dashed), and they are almost the same. Reproduced from {cite:t}`Luque2025`.
 ```
 
 ### From a detection to a probability
@@ -569,7 +572,7 @@ How unique is Earth? One property per week of this course, the answer today, and
 | A rocky planet with the right atmosphere can have liquid water between about 0.99 and 1.70 au from a star like the Sun {cite:p}`Kopparapu2013,Yang2013,Graham2024`. | The starlight and the climate of Earth, and laboratory data on how H₂O and CO₂ absorb light. | An atmosphere of N₂, CO₂ and H₂O, a model in one dimension without clouds, and a carbon cycle that adjusts the CO₂. | **Medium.** The physics of the edges is well known, but clouds and rotation move the inner edge, and the CO₂ thermostat is not tested on any exoplanet. |
 | O₂ can be a sign of life on a rocky exoplanet, but only together with information about the planet and its star {cite:p}`Gumsley2017,Meadows2018,Luger2015`. | The rise of O₂ in the rocks of Earth about 2.4 billion years ago. | Other life also makes O₂, and models of lifeless planets include all important sources and sinks of O₂. | **Medium.** The case of Earth is strong. The lifeless ways to O₂ come from models, and no O₂ has been found on a rocky exoplanet in the habitable zone. |
 | The atmosphere of K2-18 b contains methane {cite:p}`Schmidt2025,Madhusudhan2023`. | The size of the planet in transit at near infrared wavelengths with JWST. | Star spots, clouds and the noise of the instrument are described well enough in the models. | **High.** Different teams with different data reductions find it, and 60 data treatments give about 4 sigma. The amount of methane is much less certain. |
-| The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Schmidt2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of all data finds no significant evidence, and the result depends on the data reduction and on the molecules in the model. Even a sure detection would not prove life. |
+| The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Schmidt2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of the data from three JWST instruments finds no significant evidence, and the result depends on the data reduction and on the molecules in the model. Even a sure detection would not prove life. |
 ```
 
 ## Where beginners get lost
