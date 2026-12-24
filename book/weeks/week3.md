@@ -90,7 +90,7 @@ Temperature of a typical disk against the distance from the star, with a logarit
 
 The same calculation suggests a test for the birth place of a planet.
 Frozen water removes oxygen from the gas while the carbon monoxide stays behind, so the gas between these two snow lines contains more carbon per oxygen atom than the star.
-A giant planet that collects its gas there can keep this ratio, which a spectrum of its atmosphere can measure, as {ref}`week 2 <week2>` explained.
+A giant planet that collects its gas there can keep this ratio, and the spectrum of its atmosphere can reveal it, because it shows the gases that contain carbon and oxygen ({ref}`week 2 <week2>`).
 However, falling ice adds oxygen again, and the snow lines move when the star and the disk change.
 The ratio of carbon to oxygen is therefore a hint and not a proof.
 
@@ -522,11 +522,11 @@ Calculated radius of two sub-Neptunes against their age: rock with a hydrogen en
 ```{admonition} Links to the other weeks
 :class: seealso
 - {ref}`Week 1 <week1>` introduced the detection bias that the occurrence rate corrects, and the names hot Jupiter, super-Earth and sub-Neptune.
-- {ref}`Week 2 <week2>` explains the spectra that can measure the ratio of carbon to oxygen, a possible sign of the birth place.
+- {ref}`Week 2 <week2>` explains how a spectrum shows the gases in an atmosphere. Their ratio of carbon to oxygen is a possible sign of the birth place.
 - {ref}`Week 4 <week4>` explains how planets lose gas, and returns to the radius valley.
 - {ref}`Week 5 <week5>` starts with molten planets. Giant impacts are one reason for the melting. The water in sub-Neptunes returns there too.
 - {ref}`Week 6 <week6>` treats rock, iron and water as building material, and planets with the same mass and radius but a different inside.
-- {ref}`Week 8 <week8>` uses the occurrence rate to ask how many planets like Earth exist, and the snow line to ask where water comes from.
+- {ref}`Week 8 <week8>` uses the occurrence rate to ask how many planets like Earth exist.
 ```
 
 ## References
