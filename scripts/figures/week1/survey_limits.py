@@ -12,6 +12,7 @@ from scripts.figures.common import (
     YEAR,
     G,
     archive,
+    mass_measured,
     np,
     plt,
     save,
@@ -38,7 +39,7 @@ def make():
     dist = np.where(
         np.isfinite(a['pl_orbsmax']), a['pl_orbsmax'], np.cbrt(a['st_mass'] * (a['pl_orbper'] / 365.25) ** 2)
     )
-    measured = np.isin(a['pl_bmassprov'], ['Mass', 'Msini'])
+    measured = mass_measured(a)
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     for key, label, c in METHODS:
         shape = dict(marker='^', s=9) if key == 'Microlensing' else dict(s=3.2)

@@ -22,7 +22,7 @@ def make():
     # errors of mass and radius are correlated, and 0.0100 remains instead of 0.0155
     err = 0.0100
     d = (rad - R) / err
-    band = ax.tricontourf(*pts.T, d, levels=[-2, -1, 1, 2], colors=['#D9CDE8', '#A98BCB', '#D9CDE8'])
+    ax.tricontourf(*pts.T, d, levels=[-2, -1, 1, 2], colors=['#D9CDE8', '#A98BCB', '#D9CDE8'])
     ax.tricontour(*pts.T, d, levels=[0], colors=[INK], linewidths=1.4)
     ax.plot([0, 1, 0.5, 0], [0, 0, H, 0], color=INK, lw=1, solid_joinstyle='round')
     # Marks at 25, 50 and 75 % on each side, drawn outwards

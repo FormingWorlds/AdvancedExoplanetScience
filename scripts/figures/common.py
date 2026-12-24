@@ -89,6 +89,11 @@ def archive() -> dict[str, np.ndarray]:
     return {k: np.array([r[k] if k in text else float(r[k] or 'nan') for r in rows]) for k in rows[0]}
 
 
+def mass_measured(a) -> np.ndarray:
+    """Return which planets of the archive have a measured mass or minimum mass, not only a limit."""
+    return np.isin(a['pl_bmassprov'], ['Mass', 'Msini']) & (a['pl_bmasselim'] == 0)
+
+
 def sketch(size=WIDE, xlim=(0, 10), ylim=(0, 5)):
     """Return a figure and an empty axis with equal scales, for a sketch."""
     fig = plt.figure(figsize=size, layout='none')

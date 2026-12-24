@@ -2,7 +2,7 @@
 
 import csv
 
-from scripts.figures.common import DATA, GREY, INK, MEARTH, OCHRE, archive, np, plt, save, solar_system
+from scripts.figures.common import DATA, GREY, INK, MEARTH, OCHRE, archive, mass_measured, np, plt, save, solar_system
 
 MJUP = 1.89813e27  # kg
 
@@ -23,7 +23,7 @@ def make():
     dist = np.where(
         np.isfinite(a['pl_orbsmax']), a['pl_orbsmax'], np.cbrt(a['st_mass'] * (a['pl_orbper'] / 365.25) ** 2)
     )
-    ok = np.isin(a['pl_bmassprov'], ['Mass', 'Msini'])
+    ok = mass_measured(a)
     x, y = gaia()
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     m = a['pl_bmasse']

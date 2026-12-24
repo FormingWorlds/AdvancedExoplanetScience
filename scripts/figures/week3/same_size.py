@@ -1,6 +1,6 @@
 """Two planets with the same radius and a different inside and birth place."""
 
-from scripts.figures.common import BLUE, GREY, INK, OCHRE, ORANGE, arrow, plt, save, sketch, star
+from scripts.figures.common import BLUE, GREY, INK, OCHRE, ORANGE, arrow, save, sketch, star
 from scripts.figures.week3._shared import cut_planet
 
 # R stands for 2.4 Earth radii. At the same mass, a planet with half its mass in water has

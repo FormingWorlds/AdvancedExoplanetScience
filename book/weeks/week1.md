@@ -705,7 +705,7 @@ If every star had a copy of the solar system, most of its planets would escape t
 :width: 85%
 :align: center
 
-Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. The few planets found by other methods are not shown. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s, and the best instruments of today are between the two. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
+Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. The few planets found by other methods and those with only a limit for the mass are not shown. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s, and the best instruments of today are between the two. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
 ```
 
 This effect is called **detection bias**.
