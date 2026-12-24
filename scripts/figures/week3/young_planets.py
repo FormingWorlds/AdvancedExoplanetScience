@@ -13,7 +13,7 @@ def make():
         t, r = np.array([(float(q['age_myr']), float(q['radius'])) for q in rows if q['model'] == model]).T
         ax.plot(t, r, color=c, ls=ls, lw=1.8)
     ax.text(58, 4.0, 'rock with hydrogen', color=ORANGE, va='center')
-    ax.text(58, 1.7, 'water with steam', color=BLUE, va='center')
+    ax.text(58, 1.7, 'rock and water, with steam', color=BLUE, va='center')
     ax.text(14, 9.4, 'best ages\nfor the test', color=GREY, ha='center', va='center', fontsize=8)
     ax.set(xscale='log', xlim=(5, 5000), ylim=(0, 10.5))
     ax.set(xlabel='Age (million years)', ylabel='Radius (Earth radii)')
