@@ -313,7 +313,7 @@ radiation limit
   The largest heat flux that a planet with a thick atmosphere of steam can send to space. ({ref}`week 5 <week5>`)
 
 radius valley
-  The lack of planets with about 1.8 Earth radii, between super-Earths and sub-Neptunes. ({ref}`week 3 <week3>`)
+  The lack of planets with about 1.8 Earth radii, between super-Earths and sub-Neptunes, around stars like the Sun. ({ref}`week 3 <week3>`)
 
 Rayleigh number
   The number that tells whether a layer convects: buoyancy divided by viscosity and loss of heat. ({ref}`week 6 <week6>`)
