@@ -78,7 +78,7 @@ H = \frac{k_{\mathrm{B}}\,T}{\mu\, m_{\mathrm{H}}\, g}
 \tau_{\rm g} \sim 10^{8} \left(\frac{M_{\rm core}}{M_\oplus}\right)^{-2.5} \left(\frac{\kappa_{\rm gr}}{1\ {\rm cm^2\,g^{-1}}}\right)\ {\rm yr}
 ```
 
-- **Holds when** the core no longer receives solid pieces. It is a fit to calculated models, and the full time is two to three times longer.
+- **Holds when** the core no longer receives solid pieces. It is a fit to calculated models, and the time until the envelope is as heavy as the core is two to three times longer.
 - **Example:** 0.3 million years for a core of 10 Earth masses and an opacity of 1 cm²/g.
 
 **Number of planets per star** {eq}`eq:w3-occurrence`
@@ -103,7 +103,7 @@ t_{\rm cool} \approx \frac{M_{\rm m}\left(c_p\,\Delta T + L\right)}{4\pi R^2\,F_
 F_{\rm net} = \begin{cases} \sigma T_{\rm s}^4 & \text{no atmosphere}\\ F_{\rm limit} - F_{\rm abs} & \text{steam atmosphere} \end{cases}
 ```
 
-- **Holds when** the heat loss stays the same during the whole time. The result is an order of magnitude.
+- **Holds when** the heat loss stays the same during the whole time, and when the planet absorbs less sunlight than the radiation limit. The result is an order of magnitude.
 - **Example:** Earth needs about 440 years without an atmosphere and about 3.5 million years under thick steam.
 
 **Water in magma** {eq}`eq:w5-solubility`
@@ -132,7 +132,7 @@ X_{\rm H_2O} = S\,\sqrt{p_{\rm H_2O}}, \qquad S = 524\ \text{ppm bar}^{-1/2}
 q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3}, \qquad \mathrm{Ra}_{c} \approx 1000
 ```
 
-- **Holds when** the cold top of the mantle takes part in the flow, as moving plates do.
+- **Holds when** the cold top of the mantle takes part in the flow, as moving plates do, and when the Rayleigh number is above its critical value.
 - **Example:** about 0.07 W/m² for the values above, or 34 TW for the whole Earth. The measured value is 47 TW.
 
 ## Week 7: Exoplanet atmospheres with JWST
@@ -163,7 +163,7 @@ T_{\rm day} = T_\star\,\sqrt{\frac{R_\star}{a}}\;\left[f\,(1-A_{\rm B})\right]^{
 d = 1\,\mathrm{au}\,\sqrt{\frac{L/L_\odot}{S_\mathrm{eff}}}
 ```
 
-- **Holds when** the climate model behind $S_\mathrm{eff}$ fits the planet: a rocky planet with nitrogen, carbon dioxide and water.
+- **Holds when** the climate model behind $S_\mathrm{eff}$ fits the planet: a rocky planet with nitrogen, carbon dioxide and water, in a model without clouds.
 - **Example:** $S_\mathrm{eff} = 1.015$ puts the inner edge of the Sun at 0.99 au.
 
 **Bayes' theorem for a detection** {eq}`eq:w8-bayes`
@@ -173,7 +173,7 @@ P(\mathrm{life}\,|\,D)=\frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D\,|\,\
 ```
 
 - **Holds** always, but for a real planet we know neither the prior nor the rate of false positives.
-- **Example:** with a prior of 1 percent, 80 percent true and 10 percent false signals, the probability of life is 7.5 percent.
+- **Example:** life exists on 1 percent of the planets (the prior), and the gas appears on 80 percent of the planets with life and on 10 percent of those without life. After a detection, the probability of life is 7.5 percent.
 
 ## One letter, several meanings
 
@@ -183,6 +183,8 @@ The papers of the field use the same letter for different quantities, and so do 
 |---|---|
 | $P$ | orbital period (week 1), pressure (week 2), probability (week 8) |
 | $f$ | planets per star (week 3), heat transport (week 7) |
+| $p$ | chance of a transit (week 3), pressure of water vapour (week 5) |
+| $n$ | number of scale heights (week 2), number of planets or stars (week 3) |
 | $\kappa$ | opacity (week 3), thermal diffusivity (week 6) |
 | $S$ | solubility constant (week 5), starlight as $S_\mathrm{eff}$ (week 8) |
 | $e$ | eccentricity of an orbit (week 1), the number 2.718 (week 2) |
@@ -201,7 +203,7 @@ The papers of the field use the same letter for different quantities, and so do 
 | Mass of the hydrogen atom | $m_{\rm H}$ | 1.674 × 10⁻²⁷ kg |
 | Astronomical unit | au | 1.496 × 10¹¹ m |
 | Mass and radius of the Sun | $M_\odot$, $R_\odot$ | 1.988 × 10³⁰ kg, 6.957 × 10⁸ m |
-| Mass and radius of Jupiter | $M_{\rm J}$, $R_{\rm J}$ | 1.898 × 10²⁷ kg, 6.991 × 10⁷ m |
+| Mass and radius of Jupiter | $M_{\rm J}$, $R_{\rm J}$ | 1.898 × 10²⁷ kg, 7.149 × 10⁷ m (at the equator) |
 | Mass and radius of Earth | $M_\oplus$, $R_\oplus$ | 5.972 × 10²⁴ kg, 6.371 × 10⁶ m |
 | Pressure | 1 bar | 10⁵ Pa |
 | Year | 1 yr | 3.156 × 10⁷ s |

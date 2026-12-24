@@ -174,6 +174,9 @@ habitable zone
 haze
   Fine particles that form when starlight breaks molecules and the fragments combine. ({ref}`week 2 <week2>`)
 
+heat transport
+  The movement of heat from the day side to the night side of a planet, mostly by winds. ({ref}`week 7 <week7>`)
+
 heavy elements
   All elements heavier than helium. Astronomers also call them metals. ({ref}`week 2 <week2>`)
 
@@ -191,6 +194,9 @@ hydrodynamic escape
 
 ice
   Water and other compounds of light elements as a building material, also when they are hot and fluid. In {ref}`week 3 <week3>`, ice is frozen material. ({ref}`week 1 <week1>`)
+
+inner core and outer core
+  The solid centre of the iron core of Earth, and the liquid layer of iron around it that makes the magnetic field. ({ref}`week 6 <week6>`)
 
 inner edge and outer edge
   The two borders of the habitable zone. At the inner edge a planet with an ocean loses its water, and at the outer edge carbon dioxide gives the largest possible warming. ({ref}`week 8 <week8>`)
@@ -345,6 +351,9 @@ scale height
 sigma
   The unit for the strength of a signal compared with its error. ({ref}`week 2 <week2>`)
 
+silica
+  A simple compound of silicon and oxygen, and a part of many rocks. ({ref}`week 6 <week6>`)
+
 silicate
   Rock made of silicon, oxygen and metals such as magnesium and iron. ({ref}`week 5 <week5>`)
 
@@ -363,6 +372,9 @@ spectrum
 sub-Neptune
   A planet with about 1.75 to 3.5 Earth radii. ({ref}`week 1 <week1>`)
 
+subduction
+  The sinking of one plate below another one into the mantle. ({ref}`week 6 <week6>`)
+
 super-Earth
   A planet with about 1.25 to 1.75 Earth radii in this course. The name describes a size and nothing else. ({ref}`week 1 <week1>`)
 
@@ -372,8 +384,14 @@ super-Mercury
 superrotation
   The state in which the air at the equator moves around a planet faster than the planet itself rotates. ({ref}`week 7 <week7>`)
 
+thermal conductivity
+  A number that describes how easily heat passes through a material. ({ref}`week 6 <week6>`)
+
 thermal diffusivity
   The property of a material that describes how fast a change in temperature spreads through it. ({ref}`week 6 <week6>`)
+
+thermal expansion
+  The relative increase of the volume of a material for each kelvin of warming. ({ref}`week 6 <week6>`)
 
 thermal inversion
   A region in which the temperature of an atmosphere rises with height. ({ref}`week 2 <week2>`)

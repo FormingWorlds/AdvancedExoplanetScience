@@ -18,6 +18,7 @@ myst:
 Thousands of planets around other stars are known today.
 In this course we use the current literature to find out what they tell us about planets in general, and about how unusual our own planet is.
 Each week has one topic, with a lecture, a tutorial, and a group discussion, and from week 2 also with student talks.
+In week 8 a review session for the exam replaces the group discussion.
 You do not need earlier courses on exoplanets, because week 1 starts from the beginning.
 
 ## Weeks

@@ -50,7 +50,7 @@ You start each response paper in the tutorial, where you can ask questions about
 ## Natural next questions
 
 In the group discussion you explain your paper to a small group.
-Each group then writes down one natural next question: the question that takes us one step closer to knowing how unique Earth is.
+In weeks 1 to 6, each group then writes down one natural next question: the question that takes us one step closer to knowing how unique Earth is.
 This question then guides the search for the next response paper.
 
 ## Template, deadlines, and grading
