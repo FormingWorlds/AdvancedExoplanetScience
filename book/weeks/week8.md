@@ -288,7 +288,7 @@ They take in substances, change them in chemical reactions, and release what the
 All these reactions together are the **metabolism**.
 The waste is often a gas, and if enough living things release it, the air of the whole planet changes.
 A **biosignature** is a substance or a pattern that life can produce and that we can observe.
-The word "can" is important here: a biosignature is a hint, and not a proof.
+It is a hint and not a proof, because something else may produce it too.
 Two errors are possible.
 A **false positive** is a signal that looks like life but has another cause.
 A **false negative** is a planet with life that shows no signal.
@@ -350,7 +350,7 @@ Rock, magma and volcanic gas can take up the oxygen again, and the models differ
 Three steps that can give a planet much O₂ without life. Schematic, not to scale. Idea: {cite:t}`Luger2015`. Course-original figure ({script}`week8/oxygen_without_life`).
 ```
 
-{cite:t}`Meadows2018` reviewed all known ways to a false positive and a false negative of O₂.
+{cite:t}`Meadows2018` reviewed the known ways to a false positive and a false negative of O₂.
 Their conclusion is that O₂ remains a very good biosignature if we also know its context: the star, the other gases and the surface of the planet.
 
 ### Methane, and gases that do not belong together
@@ -380,7 +380,7 @@ Other planets may have stronger volcanoes with other gases.
 Here a third gas helps.
 Volcanoes that release much methane probably also release much CO, and microbes can use CO as food ({numref}`fig:w8-methane-table`).
 Methane with CO₂ and with little CO is therefore a possible sign of life on a rocky planet.
-The rule holds only for rocky planets, and this will matter in the next section.
+The rule holds only for rocky planets, so it does not apply to K2-18 b, the planet of the next section.
 
 ```{figure} ../figures/week8/methane_table.avif
 :name: fig:w8-methane-table
@@ -447,7 +447,7 @@ None of them passes all tests without help.
 
 - **The ocean of water needs a bright planet.** {cite:t}`Leconte2024` calculated that the hydrogen would make the planet too hot for an ocean unless it reflects more than 50 to 60 percent of the starlight ({numref}`fig:w8-ocean-albedo`). Earth reflects 30 percent. Haze could do it, but so much haze would also weaken the methane bands, and the observed bands are strong. The methane of a planet with a thin atmosphere would also need a source.
 - **The ocean of magma may not fit the gases.** {cite:t}`Rigby2024` built a second model of this case. It gives much less CO₂ than the first analysis had found, and the authors conclude that the magma ocean does not fit. The comparison uses the CO₂ that is now disputed.
-- **The gas-rich planet should show ammonia.** It should also show more water vapour than the data allow. Its supporters need a process that removes nitrogen, and magma at the bottom of the gas is one candidate. The second and the third picture can therefore overlap.
+- **The gas-rich planet should show ammonia.** It should also show more water vapour than the data allow. This picture needs a process that removes nitrogen, and magma at the bottom of the gas is one candidate. The second and the third picture can therefore overlap.
 
 ```{figure} ../figures/week8/models_and_data.avif
 :name: fig:w8-models-and-data
@@ -534,4 +534,122 @@ For this reason the question "which planet is it?" comes before the question "is
 :align: center
 
 Probability of life after a detection against the probability before it, from Eq. {eq}`eq:w8-bayes`. In both cases 80 percent of the planets with life show the signal. Solid line: 1 in 1000 lifeless planets shows it too. Dashed line: 1 in 10 does. The two points are the example in the text. Course-original figure ({script}`week8/prior_posterior`).
+```
+
+## The next 20 years, and our answer
+
+### How many second Earths are there?
+
+How many stars like the Sun have a rocky planet in the habitable zone?
+{ref}`Week 3 <week3>` explained how a survey corrects for the planets that it misses.
+For planets like Earth this correction becomes a guess.
+{cite:t}`Bryson2025` explain why the published values differ by more than a factor of 10.
+Such planets lie just below the detection limit of Kepler, the best survey for this question.
+In the region of period and radius around Earth that is marked in {numref}`fig:w8-kepler-box`, there is one confirmed Kepler planet, and its star is cooler than the Sun.
+All values therefore extrapolate from hotter and larger planets, and each team does this in its own way.
+
+```{figure} ../figures/week8/kepler_box.avif
+:name: fig:w8-kepler-box
+:width: 80%
+:align: center
+
+Orbital period and radius of the confirmed Kepler planets. Both axes are logarithmic. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
+```
+
+### Telescopes that could look for life
+
+The next step is to observe small planets directly, without a transit.
+A telescope must then separate the planet from its star, which is far brighter.
+The Habitable Worlds Observatory (HWO), a large space telescope that is planned, would look for signs of life on planets of the size of Earth.
+The mission concept LIFE would combine the infrared light of several telescopes in space and measure the heat of the planets.
+{cite:t}`Quanz2022` simulated what LIFE could find with four telescopes of 2 m ({numref}`fig:w8-quanz-yield`).
+They expect about 25 to 45 rocky planets in the habitable zone, most of them at M dwarfs.
+
+<!-- Fig. 4 of Quanz et al. 2022 -->
+```{figure} ../figures/week8/quanz_2022_yield.avif
+:name: fig:w8-quanz-yield
+:width: 100%
+:align: center
+
+Number of planets that the mission concept LIFE could detect, for two ways to plan the search. The groups are sizes of planets, and the colours and patterns show how much starlight they receive. The first bar ("Rocky eHZ") counts the rocky planets in the habitable zone with its wide limits. Reproduced from {cite:t}`Quanz2022`.
+```
+
+What if such a mission finds nothing?
+This would be a result too.
+If a fraction $f$ of the planets has life and the test never misses it, the chance to find nothing on 25 planets is $(1-f)^{25}$.
+For $f = 0.11$ this chance is only 5 percent.
+So 25 planets without a sign of life would tell us, at 95 percent confidence, that fewer than about 11 percent of such planets have life ({numref}`fig:w8-nothing-found`).
+A real test can miss life, as the history of O₂ on Earth shows, and then the limit is weaker.
+
+```{figure} ../figures/week8/nothing_found.avif
+:name: fig:w8-nothing-found
+:width: 70%
+:align: center
+
+What we learn if we find nothing. Horizontal axis: number of tested planets without a sign of life. Vertical axis: upper limit, at 95 percent confidence, for the percentage of planets with life. The test is assumed never to miss life. Course-original figure ({script}`week8/nothing_found`).
+```
+
+### How unique is Earth?
+
+This was the question of {ref}`week 1 <week1>`.
+{numref}`fig:w8-unique-answer` collects one property of Earth per week and what we know about it today.
+Rocky planets are common: the archive lists more than 400 planets between 0.8 and 1.25 Earth radii {cite:p}`Christiansen2025`.
+Plate tectonics is perhaps rare, because in the solar system only Earth has it today.
+For most other properties we do not know the answer yet.
+We do not know whether a planet with an ocean, a stable climate and life is common, or whether Earth is the only one.
+
+Compare this with the first week.
+There, "we do not know" had a simple reason: we could not find small planets.
+Today we can find them, and for some of them we can ask whether they have air.
+The question has become one that measurements can answer, and this is the progress of the last 30 years.
+
+```{figure} ../figures/week8/unique_answer.avif
+:name: fig:w8-unique-answer
+:width: 100%
+:align: center
+
+How unique is Earth? One property per week of this course, the answer today, and the reason for it. Circles: common. Squares: not known. Triangle: perhaps rare. Course-original figure ({script}`week8/unique_answer`).
+```
+
+## How sure are we?
+
+```{table} Four claims of this week with their evidence.
+:name: tab:w8-evidence
+
+| Claim | What was measured | What was assumed | How sure |
+|---|---|---|---|
+| A rocky planet with the right atmosphere can have liquid water between about 0.99 and 1.70 au from a star like the Sun {cite:p}`Kopparapu2013,Yang2013,Graham2024`. | The starlight and the climate of Earth, and laboratory data on how H₂O and CO₂ absorb light. | An atmosphere of N₂, CO₂ and H₂O, a model in one dimension without clouds, and a carbon cycle that adjusts the CO₂. | **Medium.** The physics of the edges is well known, but clouds and rotation move the inner edge, and the CO₂ thermostat is not tested on any exoplanet. |
+| O₂ can be a sign of life on a rocky exoplanet, but only together with information about the planet and its star {cite:p}`Gumsley2017,Meadows2018,Luger2015`. | The rise of O₂ in the rocks of Earth about 2.4 billion years ago. | Other life also makes O₂, and models of lifeless planets include all important sources and sinks of O₂. | **Medium.** The case of Earth is strong. The lifeless ways to O₂ come from models, and no O₂ has been found on a rocky exoplanet in the habitable zone. |
+| The atmosphere of K2-18 b contains methane {cite:p}`Schmidt2025,Madhusudhan2023`. | The size of the planet in transit at near infrared wavelengths with JWST. | Star spots, clouds and the noise of the instrument are described well enough in the models. | **High.** Different teams with different data reductions find it, and 60 data treatments give about 4 sigma. The amount of methane is much less certain. |
+| The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Schmidt2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of all data finds no significant evidence, and the result depends on the data reduction and on the molecules in the model. Even a sure detection would not prove life. |
+```
+
+## Where beginners get lost
+
+- **A planet in the habitable zone is not necessarily habitable.** The zone says only that liquid water is possible if the planet has the right atmosphere. It does not say that the planet has air, water or life.
+- **A detection at 3 sigma does not mean life with a probability of 99.7 percent.** The value describes how much better a model with the molecule fits than a model without it. It does not include errors in the data reduction, molecules that are missing in the model, or lifeless sources of the gas.
+- **O₂ does not prove life, and a planet without O₂ can be alive.** Lifeless planets can collect O₂ in some models, and Earth had life for a long time with very little O₂.
+- **K2-18 b is not known to be an ocean planet, and it is not like Earth.** It has 2.6 Earth radii and an atmosphere with much hydrogen. An ocean is one possible picture, and it is disputed. Models without a liquid surface also explain the data.
+
+## Open questions
+
+- **Can a rocky planet of a small star keep its atmosphere and its water for billions of years?** Start with {cite:t}`Luger2015`, {cite:t}`Glidden2025` and {cite:t}`Yang2013`.
+- **Does the carbon cycle keep the climate stable on planets other than Earth?** Start with {cite:t}`Walker1981`, {cite:t}`Kasting1993` and {cite:t}`Graham2024`.
+- **Which planet is K2-18 b: does it have an ocean of water, an ocean of magma or no surface at all?** Start with {cite:t}`Shorttle2024`, {cite:t}`Rigby2024`, {cite:t}`Leconte2024` and {cite:t}`Schmidt2025`.
+
+```{admonition} Links to the other weeks
+:class: seealso
+- {ref}`Week 1 <week1>` gave the albedo, the equilibrium temperature, M dwarfs, locked rotation and the detection bias. The energy balance here is the same.
+- {ref}`Week 2 <week2>` explained transmission spectra, star spots, retrievals, the prior and the posterior. Bayes' theorem uses the last two again.
+- {ref}`Week 3 <week3>` explained the occurrence rate, which this week uses for planets like Earth.
+- {ref}`Week 4 <week4>` explained the escape of hydrogen, which can leave O₂ behind without life.
+- {ref}`Week 5 <week5>` explained the greenhouse effect, the runaway greenhouse and the magma ocean. The first two set the inner edge of the habitable zone, and the third is one picture of K2-18 b.
+- {ref}`Week 6 <week6>` explained the plates and volcanoes that bring CO₂ back to the air.
+- {ref}`Week 7 <week7>` asked whether the planets of TRAPPIST-1 have air. TRAPPIST-1 e is the next step after planets b and c.
+```
+
+## References
+
+```{bibliography}
+:filter: docname in docnames
 ```
