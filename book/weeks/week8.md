@@ -509,14 +509,18 @@ How probable is life then?
 
 ```{math}
 :label: eq:w8-bayes
-P(\mathrm{life}\,|\,D)=\frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D\,|\,\mathrm{life})\,P(\mathrm{life})+P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]}
+\begin{aligned}
+P(\mathrm{life}\,|\,D) &= \frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D)}\\[4pt]
+P(D) &= P(D\,|\,\mathrm{life})\,P(\mathrm{life})\\
+&\quad + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
+\end{aligned}
 ```
 
 Here $P$ is a probability, the vertical bar means "if", and $D$ is the detection.
 The prior $P(\mathrm{life})$ is the probability of life before the detection, and the posterior $P(\mathrm{life}\,|\,D)$ is the probability of life after it.
 $P(D\,|\,\mathrm{life})$ is the probability that a planet with life shows the signal.
 $P(D\,|\,\mathrm{no\ life})$ is the probability that a planet without life shows it, which is the rate of false positives.
-The numerator is thus the chance of a detection from life, and the denominator is the chance of a detection from any cause.
+The numerator is thus the chance of a detection from life, and the denominator $P(D)$ is the chance of a detection from any cause.
 
 ```{admonition} Example in numbers
 :class: note

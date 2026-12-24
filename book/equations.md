@@ -171,7 +171,11 @@ d = 1\,\mathrm{au}\,\sqrt{\frac{L/L_\odot}{S_\mathrm{eff}}}
 **Bayes' theorem for a detection** {eq}`eq:w8-bayes`
 
 ```{math}
-P(\mathrm{life}\,|\,D)=\frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D\,|\,\mathrm{life})\,P(\mathrm{life})+P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]}
+\begin{aligned}
+P(\mathrm{life}\,|\,D) &= \frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D)}\\[4pt]
+P(D) &= P(D\,|\,\mathrm{life})\,P(\mathrm{life})\\
+&\quad + P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]
+\end{aligned}
 ```
 
 - **Holds** always, but for a real planet we know neither the prior nor the rate of false positives.
