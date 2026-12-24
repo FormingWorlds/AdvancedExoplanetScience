@@ -23,7 +23,7 @@ def make():
     for p, t in ((100, '100'), (1000, '1,000')):
         ax.text(5.18, p, t, va='center', color=GREY, fontsize=8)
     ax.text(5, 7600, 'Pressure (GPa)', ha='center', va='center', bbox=dict(fc='white', ec='none', pad=1.5))
-    for (p, t), dy in zip(PLANETS, (1, 0.87, 1.33), strict=True):
+    for (p, t), dy in zip(PLANETS, (1, 0.93, 1.16), strict=True):
         ax.plot([4.2, 5], [p, p], color=ORANGE, lw=1.6)
         ax.text(4.0, p * dy, t, ha='right', va='center', color=INK, fontsize=8)
     for p, t in LASER:

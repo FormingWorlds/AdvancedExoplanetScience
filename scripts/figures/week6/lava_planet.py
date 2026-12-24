@@ -34,7 +34,7 @@ def make():
     label(ax, 'solid, cold surface', (8.75, 3.35))
     ax.plot([7.0, 7.72], [3.2, 3.35], color=INK, lw=0.6, zorder=7)
     label(ax, 'some melt\nbelow it', (8.55, 1.75))
-    ax.plot([6.93, 7.98], [2.05, 1.8], color=INK, lw=0.6, zorder=7)
+    ax.plot([6.98, 7.98], [2.04, 1.8], color=INK, lw=0.6, zorder=7)
     label(ax, 'model result,\nnot observed', (8.55, 0.55), color=GREY)
     return fig
 

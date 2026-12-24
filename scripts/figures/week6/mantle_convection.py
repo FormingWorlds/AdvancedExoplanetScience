@@ -24,7 +24,7 @@ def make():
     mid[-1] += 1.25 * (np.cos(dip) * along + np.sin(dip) * down)
     side = 0.15 * (np.cos(phi) * down - np.sin(phi) * along)
     ax.add_patch(plt.Polygon(np.vstack([mid + side, (mid - side)[::-1]]), fc=PLATE, lw=0, zorder=5))
-    ax.plot(*(mid - side)[8:].T, color='#EFC9B4', lw=1.6, zorder=5)
+    ax.plot(*(mid - side)[6:].T, color='#EFC9B4', lw=3.2, zorder=4.5, solid_capstyle='butt')
     tip = mid[-1]
     bend(ax, tip + 0.12 * down, tip + 1.0 * down + 0.05 * along, -0.12, COLD, 2)
     bend(ax, polar(x, y, 0.58 * r, 72), polar(x, y, 0.93 * r, 74), 0.03, HOT, 2)
