@@ -130,7 +130,7 @@ Small grains meet slowly and stick because of forces between their surfaces, whi
 This growth stops when the bodies reach a size of millimetres to centimetres, because larger bodies bounce off each other or break.
 Bodies of this size in a disk are called **pebbles**.
 
-The motion of pebbles matters for the whole week.
+Pebbles do not stay where they form.
 The pressure of the gas carries a part of its weight, so the gas orbits the star a little more slowly than a solid body does.
 A pebble therefore feels a constant wind from the front, loses energy and moves toward the star, which is called **radial drift**.
 
@@ -150,7 +150,7 @@ This step is known only from simulations.
 Simulation of pebbles in a small piece of a disk. Bright colours show many pebbles. The three columns on the left have 1, 2 and 3 percent of pebbles compared with the gas; the upper row shows the height above the middle of the disk, and the lower row shows how the pebbles collect in bands with time. The two panels on the right are seen from above after gravity between the pebbles is switched on: dense clumps form within five orbits. Reproduced from {cite:t}`Johansen2009`.
 ```
 
-From here on, gravity does the work.
+Above this size, gravity controls the growth.
 Planetesimals collide and grow to **embryos**, which are bodies with a mass between that of the Moon and that of Mars.
 A large solid body that can later hold much gas is also called a **core**, and it can grow in two ways ({numref}`fig:w3-two-ways`).
 In the first way it collides with planetesimals, which are few and fast, so most of them fly past.
@@ -304,7 +304,7 @@ The debate is open.
 The two groups draw opposite conclusions from the same rocks.
 {cite:t}`Johansen2021` conclude that pebbles can explain the masses, the orbits and the composition of the rocky planets, and {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
-The answer matters for exoplanets, because a planet that grows from pebbles is nearly complete while the gas is still there, whereas a planet that grows by collisions is completed without gas.
+The two models also differ in their consequences for exoplanets: a planet that grows from pebbles is nearly complete while the gas is still there, whereas a planet that grows by collisions is completed without gas.
 
 ## Planets move
 
