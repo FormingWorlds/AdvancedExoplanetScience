@@ -61,3 +61,4 @@ The page of each week lists the slides, the worksheet, and, from week 2, the pap
 
 The material on this website is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse it if you name the author.
 Figures from papers and other sources keep their own licences.
+The caption names the source, and the reference list links to it.

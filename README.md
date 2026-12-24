@@ -43,4 +43,4 @@ A page cites a paper by its key in `book/references.bib`, for example `` {cite:t
 
 ## License
 
-The course material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures from other sources keep their own licences; the captions name them.
+The course material is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures from papers and other sources keep their own licences. The caption names the source, and the reference list links to it.
