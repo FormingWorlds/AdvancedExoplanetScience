@@ -28,6 +28,7 @@ sphinx:
       path_to_docs: book
       use_repository_button: true
       use_issues_button: true
+      use_edit_page_button: true
       home_page_in_toc: true
       logo:
         image_light: _static/exoplanets-logo-ink.svg
