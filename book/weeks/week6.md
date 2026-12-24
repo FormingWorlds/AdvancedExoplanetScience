@@ -71,7 +71,8 @@ All seven planets lie slightly above the curve of an Earth-like mixture, which m
 Even if the planets have no thick atmosphere of light gas, at least three explanations remain ({numref}`fig:w6-interiors`).
 First, the planets could contain less iron than Earth, about 21 instead of 32 percent of their mass.
 Second, they could contain as much iron as Earth and a layer of water on top, which would be about 5 percent of the mass for the outer four planets.
-On the inner three planets, which are too warm for liquid water, steam with less than 0.01 percent of the mass would be enough to explain the size, although newer data speak against thick air on planets b and c ({ref}`week 7 <week7>`).
+On the inner three planets, which are too warm for liquid water, steam with less than 0.01 percent of the mass would be enough to explain the size.
+Newer data, however, speak against thick air on planets b and c ({ref}`week 7 <week7>`).
 Third, the iron may never have formed a core.
 Iron that has reacted with oxygen, as in rust, is called **oxidised iron**, and it stays in the rock of the mantle instead of sinking to the centre.
 With the added oxygen and without a dense core, a planet with the same amount of iron is a few percent larger.
@@ -82,11 +83,11 @@ With the added oxygen and without a dense core, a planet with the same amount of
 :width: 100%
 :align: center
 
-Three interiors that fit TRAPPIST-1 f, with 1.04 Earth masses and 1.045 Earth radii, within the errors. The amounts of iron and water come from {cite:t}`Agol2021`, who use other material laws than we do. With our laws, the exact radius requires about 16 percent iron or 5.6 percent water. The first two planets are to scale. Course-original figure ({script}`week6/three_interiors`).
+Three interiors that fit TRAPPIST-1 f, with 1.04 Earth masses and 1.045 Earth radii, within the errors. The amounts of iron and water come from {cite:t}`Agol2021`, who use other material laws than we do and find 20 percent iron or 4.5 percent water for this planet. With our laws, the exact radius requires about 16 percent iron or 5.6 percent water. The first two planets are to scale. Course-original figure ({script}`week6/three_interiors`).
 ```
 
 A situation in which different answers fit the same data is called a **degeneracy**.
-A triangle shows this problem, because each of its points is one mixture of iron, rock and water ({numref}`fig:w6-triangle`) {cite:p}`Rogers2010`.
+A triangle, in which each point is one mixture of iron, rock and water, makes this problem visible ({numref}`fig:w6-triangle`) {cite:p}`Rogers2010`.
 Even an exact mass and radius determine only a line in the triangle.
 The errors of the measurement widen this line into a band, and better data can only make the band thinner.
 
@@ -107,7 +108,7 @@ Rock and iron become denser under pressure, and the law that describes the densi
 Inside Earth, we can test this law with earthquakes, because the travel times of their waves depend on the density and the stiffness of the material along the way.
 The pressure is about 140 gigapascal (GPa) at the base of the mantle and about 360 GPa at the centre {cite:p}`Dziewonski1981`.
 One GPa is about ten thousand times the air pressure at sea level.
-For rocky planets with other masses, the law that fits Earth is extrapolated, so that the curves agree with Earth by construction {cite:p}`Zeng2016`.
+This law is fitted to Earth, so that the curves agree with Earth by construction, and for rocky planets with other masses it is extrapolated {cite:p}`Zeng2016`.
 
 The pressure in larger planets is higher than anywhere in Earth, and there we depend on experiments ({numref}`fig:w6-pressure`).
 A small sample can be compressed between two diamonds, or a strong laser can send a shock wave through it.
@@ -143,7 +144,7 @@ Because the errors are large, the present data cannot decide how closely rocky p
 :width: 90%
 :align: center
 
-Core mass fraction (CMF) of rocky planets against the value expected from their stars. Dotted line: planets that copy their star. Purple and green: the common method (OLS) and the second method (ODR). Darker points: smaller planets. Orange diamonds, from top to bottom: Mercury, Earth, Venus, Mars and the Moon. Below zero (grey area), a planet is less dense than pure rock. Reproduced from {cite:t}`Brinkman2024`.
+Core mass fraction (CMF) of rocky planets against the value expected from their stars. Dotted line: planets that copy their star. Purple and green: the common method (OLS) and the second method (ODR). The band around each line shows its 1 sigma range. Darker points: smaller planets. Orange diamonds, from top to bottom: Mercury, Earth, Venus, Mars and the Moon. Below zero (grey area), a planet is less dense than pure rock. Reproduced from {cite:t}`Brinkman2024`.
 ```
 
 ## Rock flows: convection in the mantle
@@ -166,7 +167,7 @@ This circulation is called **convection** ({numref}`fig:w6-convection`), as in a
 :width: 100%
 :align: center
 
-Convection in the mantle of Earth. Red: hot rock rises. Blue: the end of a cold plate bends and sinks below its neighbour. Dark shell: the cold and stiff outer layer, which is broken into plates (see the next section). Black arrows: the flow that closes the loop. The loop is simplified, and the thickness of the plates is not to scale. Course-original figure ({script}`week6/mantle_convection`).
+Convection in the mantle of Earth. Red: hot rock rises. Blue: the end of a cold plate bends and sinks below its neighbour. Dark shell: the cold and stiff outer layer, which is broken into plates (see the next section). Black arrows: the flow that closes the loop. The loop is simplified: at most real gaps between plates, shallow rock rises because the plates move apart, and not rock from the core. The thickness of the plates is not to scale. Course-original figure ({script}`week6/mantle_convection`).
 ```
 
 A small part of the rising rock melts, because the pressure falls on the way up and rock melts at a lower temperature when the pressure is lower.
@@ -174,7 +175,7 @@ This **partial melt** is lighter than the solid rock around it, so it can rise t
 
 Heat can also travel through rock that does not move, by **conduction**, in which fast atoms push their slower neighbours.
 In rock, conduction is extremely slow.
-The time that it requires is about the depth squared divided by the **thermal diffusivity**, which describes how fast a change in temperature spreads.
+The time in which heat crosses a layer by conduction is about the depth squared divided by the **thermal diffusivity**, which describes how fast a change in temperature spreads.
 For the mantle of Earth this time is about 270 billion years, so that without flow the deep interior would have lost almost none of its heat.
 
 ### The Rayleigh number: does the mantle flow?
@@ -223,7 +224,7 @@ The heat flux through a convecting mantle can be estimated from the Rayleigh num
 
 ```{math}
 :label: eq:w6-flux
-q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3}, \qquad \mathrm{Ra}_{c} \approx 1000
+q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3}, \quad \mathrm{Ra}_{c} \approx 1000
 ```
 
 Here $q$ is the heat flux through the surface in watts per square metre, and $k$ is the **thermal conductivity**, which describes how easily heat passes through the rock.
@@ -297,7 +298,7 @@ Today, Earth is the only known planet with plate tectonics, and Mars has a fixed
 Venus is almost as large as Earth, but it has no moving plates of the kind that Earth has, and how its surface moves is disputed.
 Radar images from the spacecraft Magellan of February and October 1991 show a volcanic vent, the opening of a volcano, that grew from 2.2 to 4.0 square kilometres and changed shape ({numref}`fig:w6-venus`).
 The two images look at the vent from opposite sides, but simulated images show that the viewing direction alone does not explain the difference.
-The vent may have collapsed without an eruption, but such a collapse can also show that magma moved below it {cite:p}`Herrick2023`.
+The vent may have collapsed without an eruption, but even such a collapse can be a sign that magma moved below it {cite:p}`Herrick2023`.
 Venus is thus probably volcanically active.
 
 <!-- Fig. 2A and 2B of Herrick and Hensley 2023 -->
@@ -314,7 +315,7 @@ Radar images of a volcanic vent on Venus from February 1991 (left, looking east)
 
 No observation can show yet whether super-Earths ({ref}`week 1 <week1>`) have plates.
 All answers come from models, and these models disagree ({numref}`fig:w6-models`).
-An early argument was that a planet with a larger mass has plates more easily, even without water, because the stress of its convection is higher {cite:p}`Korenaga2010`.
+An early argument was that a planet with a larger mass has plates more easily, because the stress of its convection is higher {cite:p}`Korenaga2010`.
 {cite:t}`ONeill2007` scaled Earth up in a computer model and found instead that plates become less likely, because the higher pressure in a larger planet strengthens the faults, which are the fractures along which rock slides.
 {cite:t}`Korenaga2010` tested the early argument again and concluded that the size plays a minor role: the stress is higher, but not high enough to break the lithosphere of a dry planet.
 In this study, surface water, which can weaken faults, mainly controls whether plates move.
@@ -330,10 +331,10 @@ In one model, a planet of ten Earth masses is less likely than Earth to have pla
 Published models of plate tectonics on planets that are larger than Earth, with their main point and their result compared with Earth. After {cite:t}`ONeill2007`, {cite:t}`Korenaga2010` and {cite:t}`Noack2014`. Course-original figure ({script}`week6/super_earth_models`).
 ```
 
-A larger planet has a deeper mantle and a higher gravity.
+The Rayleigh number shows why the size could matter, because a larger planet has a deeper mantle and a higher gravity.
 If the viscosity stays the same, the Rayleigh number at five Earth masses is about 12 times that of Earth, so that convection pulls harder on the lithosphere {cite:p}`Korenaga2010`.
 However, the higher pressure can make the deep rock so stiff that it hardly moves.
-If this happens in the lower half of the mantle, the effective Rayleigh number falls to one eighth, because it grows with the third power of the depth ({numref}`fig:w6-mass`) {cite:p}`Noack2014`.
+If this happens in the lower half of the mantle, the effective Rayleigh number falls to one eighth of its value for the whole mantle, because it grows with the third power of the depth ({numref}`fig:w6-mass`) {cite:p}`Noack2014`.
 Most of this gain can then disappear.
 
 ```{figure} ../figures/week6/rayleigh_mass.avif
@@ -342,7 +343,7 @@ Most of this gain can then disappear.
 :width: 70%
 :align: center
 
-Rayleigh number against planet mass, relative to Earth (grey dashed line). Solid line: constant viscosity, with the scaling of {cite:t}`Korenaga2010`. Orange dashed line: a mantle that becomes stiffer under pressure. Its reduction to one eighth is from {cite:t}`Noack2014`, and we place it at eight Earth masses. Shaded: what we do not know. A sketch and not a prediction. Course-original figure ({script}`week6/rayleigh_mass`).
+Rayleigh number against planet mass, relative to Earth (grey dashed line). Solid line: constant viscosity, with the scaling of {cite:t}`Korenaga2010`. Orange dashed line: a mantle that becomes stiffer under pressure. Its reduction to one eighth is from {cite:t}`Noack2014`, and we place it at eight Earth masses and let it grow slowly from one Earth mass. Shaded: what we do not know. A sketch and not a prediction. Course-original figure ({script}`week6/rayleigh_mass`).
 ```
 
 The state of a planet can also change with time.
@@ -373,10 +374,11 @@ Jupiter pulls more strongly on the near side of Io than on its far side, which s
 On a circular orbit with locked rotation ({ref}`week 1 <week1>`) this shape would never change, and no heat would be produced.
 However, the orbit of Io is slightly elongated, so that Io is stretched more when it is close to Jupiter and less when it is far away ({numref}`fig:w6-tides`).
 The rock is therefore deformed again and again, and friction inside the rock turns this motion into heat, which we call **tidal heating**.
+The orbit of the Moon is elongated, too, but Earth has about 300 times less mass than Jupiter and stretches the Moon much less at a similar distance.
 
 ```{figure} ../figures/week6/tides.avif
 :name: fig:w6-tides
-:alt: Two orbits side by side, an elongated one on which the body is long near the centre and almost round far away, and a circular one on which its shape never changes.
+:alt: Two orbits side by side, an elongated one on which the body is long near the planet that it orbits and almost round far away, and a circular one on which its shape never changes.
 :width: 100%
 :align: center
 
@@ -395,7 +397,7 @@ Heating in a soft layer near the top and heating deep in the mantle predict diff
 {cite:t}`Pettine2024` tested these patterns with infrared images from the spacecraft Juno, which also observed the poles ({numref}`fig:w6-io`).
 No model matches their map of the volcanoes well.
 The map is anti-correlated with the patterns of both shallow and deep heating, and a uniform distribution fits better than any one of the models.
-The authors therefore see no sign of shallow heating, whereas {cite:t}`Davies2024` find the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
+The authors reject the conclusion that the volcanoes show shallow heating, whereas {cite:t}`Davies2024` find the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
 Measurements of the gravity by Juno exclude one of these answers: the tides change the shape of Io too little for a global magma ocean near the surface {cite:p}`Park2025`.
 
 <!-- Fig. 1 of Pettine et al. 2024, rows 2 to 4 -->
@@ -405,7 +407,7 @@ Measurements of the gravity by Juno exclude one of these answers: the tides chan
 :width: 100%
 :align: center
 
-Volcanoes of Io and two of the three models in the paper. Left: infrared light at 4.8 micrometres, measured by Juno. Middle and right: heat flow if tides heat the deep mantle or a shallow layer (asthenosphere). Upper row: the side that faces Jupiter, from the north. Lower row: the opposite side, from the south. The half dots mark poles and sides. Rearranged from {cite:t}`Pettine2024`.
+Volcanoes of Io and two of the three models in the paper. Left: infrared light at 4.8 micrometres, measured by Juno. Middle and right: heat flow if tides heat the deep mantle or a shallow layer (asthenosphere). Upper row: the side that faces Jupiter, from the north. Lower row: the opposite side, from the south. The half dots are not volcanoes: they mark the north pole (red), the south pole (white), the point that faces Jupiter (yellow) and the point opposite to it (black). Left colour bar: brightness in the infrared. Right colour bar: heat flow in the models. Rearranged from {cite:t}`Pettine2024`.
 ```
 
 ### A claim to judge: volcanoes on L 98-59 b
@@ -431,7 +433,7 @@ Neither a volcano nor the tidal heat has been observed directly.
 <!-- Fig. 2 of Bello-Arufe et al. 2025 -->
 ```{figure} ../figures/week6/belloarufe_2025_spectrum.avif
 :name: fig:w6-l9859b
-:alt: Infrared spectrum in which the model curves with sulfur dioxide rise by about 20 parts per million near 4 micrometres, about as much as the error bars, above a flat line.
+:alt: Infrared spectrum in which the model curves with sulfur dioxide reach about 10 to 17 parts per million above a flat line near 4 micrometres, which is less than the error bar of one point.
 :width: 90%
 :align: center
 
@@ -450,12 +452,13 @@ Look at {numref}`fig:w6-l9859b` before you read on.
 The tidal heat itself is uncertain, because tides can limit themselves.
 Friction is strongest in rock that is neither very stiff nor very soft {cite:p}`Nicholls2025`, because stiff rock hardly deforms and soft rock hardly resists.
 When tides heat the mantle strongly, it melts partly and becomes softer, so that the friction decreases and the heating becomes weaker ({numref}`fig:w6-brake`).
-A model of three planets around L 98-59 includes this loop and an atmosphere that slows the loss of heat {cite:p}`Nicholls2025`.
-Over the 200 million years that it covers, the mantle stays hot and soft, and the tidal heat is up to 100 times lower than earlier estimates.
+A model of three planets of the star L 98-59 includes this loop and an atmosphere that slows the loss of heat {cite:p}`Nicholls2025`.
+Over the 200 million years that it covers, the mantles stay hot and soft if the planets have thick atmospheres and orbits that are elongated enough.
+The tidal heat is then up to 100 times lower than earlier estimates.
 
 ```{figure} ../figures/week6/tidal_brake.avif
 :name: fig:w6-brake
-:alt: Loop of three boxes in which tidal heat makes the mantle hotter and softer, soft rock has less friction, and less friction lowers the tidal heat.
+:alt: Loop of three boxes in which tidal heat makes the mantle hotter and softer, soft rock has less friction, and less friction lowers the tidal heat. A box beside the loop says that an atmosphere slows the loss of heat.
 :width: 90%
 :align: center
 
@@ -479,7 +482,7 @@ The night side then has a cold solid surface with some melt below it, so that vo
 
 ```{figure} ../figures/week6/lava_planet.avif
 :name: fig:w6-lava
-:alt: Cut through a planet with starlight from the left, a thin magma ocean on the day side, a dark solid shell on the night side, and cold rock that sinks between the two.
+:alt: Cut through a planet with starlight from the left, a thin magma ocean on the day side, a dark solid shell on the night side, hot rock that rises below both sides, and cold rock that sinks between the two.
 :width: 100%
 :align: center
 
@@ -507,7 +510,7 @@ How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red)
 The liquid moves partly because the mantle removes heat from the core, so that the iron at the top cools and sinks.
 In addition, iron freezes onto the inner core while the core cools, and the light elements that do not fit into the solid stay in the liquid and rise.
 In the model of {cite:t}`Tachinami2011`, the dynamo stops when the mantle removes less heat than the iron can transport by conduction alone.
-The light elements, which this model leaves out, can keep a dynamo running with less cooling.
+This rule leaves out the stirring by the light elements, which can keep a dynamo running with less cooling.
 Hence, the convection of the mantle controls the magnetic field.
 
 How long the field lasts depends on the model, and the viscosity of deep rock is again a main unknown.
@@ -545,7 +548,7 @@ Parts of the orbit of tau Bootis b that LOFAR observed in 2017 and in 2020 (blue
 
 For beta Pictoris b, a young giant planet, a preprint of 2026 reports radio bursts that require a field of at least 0.63 or 1.25 kilogauss, depending on how the waves form {cite:p}`OrtizCeballos2026`.
 For comparison, the field at the magnetic poles of Earth is about 0.6 gauss, calculated from the magnetic moment in {cite:t}`Gunell2018`.
-If other groups confirm the bursts, this is the first direct limit on the field strength of an exoplanet.
+If other groups confirm the bursts, this will be the first direct limit on the field strength of an exoplanet.
 
 ### How can we see the interior of an exoplanet?
 
@@ -560,13 +563,14 @@ The interior of an exoplanet cannot be observed directly, but there are three in
 Three windows into the interior of a rocky exoplanet, with what each one can tell and how it can mislead us. Course-original figure ({script}`week6/three_windows`).
 ```
 
-The first test is gas from volcanoes, as proposed for L 98-59 b, which would show that rock melts inside the planet.
+The first test is gas from volcanoes, as proposed for L 98-59 b.
+Such gas would show that rock melts inside the planet.
 The same gas can also have another source, however.
 
 The second test is the infrared light of a planet without air, because each mineral absorbs and emits at its own wavelengths.
 Laboratory measurements allow us to calculate this light for a planet like LHS 3844 b, a hot rocky planet without thick air ({ref}`week 7 <week7>`) {cite:p}`Paragas2025`.
 The total reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder, and the infrared light changes, too ({numref}`fig:w6-rocks`).
-The wavelengths at which the minerals absorb are therefore a better guide to the type of rock than the total reflectivity.
+The wavelengths at which the minerals absorb are nevertheless a better guide to the type of rock than the total reflectivity.
 
 <!-- Fig. 8 (middle and lower panel) of Paragas et al. 2025 -->
 ```{figure} ../figures/week6/paragas_2025_rocks.avif
