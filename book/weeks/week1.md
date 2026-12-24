@@ -143,6 +143,7 @@ Bulk density of the eight planets. The dashed lines show water, a typical rock f
 Three building materials are enough for a first sketch of every planet ({numref}`fig:w1-building-materials`).
 The first is rock and metal, which make up almost all of Earth.
 The second is water with other compounds of light elements, which planetary scientists call **ice**, although the word describes a material and not a state: the ice inside Neptune is hot, and much of it is a fluid.
+In {ref}`week 3 <week3>`, which is about the birth of planets, ice means frozen material.
 The third is hydrogen and helium, which make up most of Jupiter and Saturn.
 
 ```{figure} ../figures/week1/building_materials.avif
@@ -266,6 +267,7 @@ A star with the mass of the Sun, and an orbit seen from the side.
 Jupiter with a period of 11.86 years gives $K = 12.5$ m/s.
 Earth with a period of 1 year gives $K = 0.089$ m/s, or 9 cm/s.
 A person walks about 15 times faster.
+The best instruments of today reach about 0.3 m/s {cite:p}`Luhn2023`, which is enough for Jupiter but more than three times the effect of Earth.
 ```
 
 The formula predicts which planets are easy to find: heavy planets, planets with short periods, and planets of stars with a low mass.
@@ -282,7 +284,9 @@ Velocity of the Sun caused by Jupiter alone and by Earth alone. Left: both effec
 The method has one basic limit.
 It measures the product $m_{\rm p}\sin i$ and not the mass itself, because the tilt of the orbit is unknown, and this product is called the **minimum mass**.
 A planet seen from the side and a heavier body on a tilted orbit produce exactly the same curve ({numref}`fig:w1-minimum-mass`).
-In most cases the difference is small: for random tilts, only about 13 percent of all orbits hide a body with more than twice the minimum mass.
+In most cases the difference is small.
+The true mass is more than twice the minimum mass only when the tilt is below 30°, because $\sin 30° = 0.5$.
+For random directions, we see only about 13 percent of all orbits so nearly from above.
 Some cases, however, are extreme.
 
 ```{figure} ../figures/week1/minimum_mass.avif
@@ -295,11 +299,11 @@ Three orbits with different tilt that give the same velocity curve. The same min
 
 The space telescope Gaia measures the positions of stars on the sky, and the motion of a star on the sky shows how strongly the orbit is tilted.
 With this motion, one study estimated the true mass of published planets that had only a minimum mass {cite:p}`Kiefer2021` ({numref}`fig:w1-kiefer-true-mass`).
-It confirmed 27 of them as planets, but seven of the bodies are too heavy for a planet and two more probably are.
+A body above about 13 Jupiter masses is usually not called a planet, and above about 80 Jupiter masses it is a star, because it fuses hydrogen {cite:p}`Hatzes2015`.
+The study confirmed 27 bodies as planets, but seven are too heavy for a planet and two more probably are.
 For about 200 others the data did not give a clear answer.
-A planet is named after its star with a small letter, and the first one gets the letter b.
-One body that is too heavy is 30 Ari B b, which has a minimum mass of 9.9 Jupiter masses but an estimated true mass of about 147.
-It is a star.
+One body that is too heavy is 30 Ari B b, which has a minimum mass of 9.9 Jupiter masses but an estimated true mass of about 147, so it is a star.
+(A planet is named after its star with a small letter, and the first one gets the letter b.)
 
 <!-- Fig. 13 of Kiefer et al. 2021 -->
 ```{figure} ../figures/week1/kiefer_2021_true_mass.avif
@@ -380,7 +384,7 @@ A pair of stars that eclipse each other can also stand close to the target star 
 :width: 100%
 :align: center
 
-A transit of a planet and two pairs of stars that imitate it. Top: what happens on the sky. Bottom: the brightness that we measure. In the calculation of {cite:t}`Fressin2013` for Kepler, a third case is the most frequent one: a larger planet that passes in front of an unseen companion of the target star. Course-original figure ({script}`week1/impostors`).
+A transit of a planet and two pairs of stars that imitate it. Top: what happens on the sky. Bottom: the brightness that we measure. In the calculation of {cite:t}`Fressin2013` for Kepler, a third case is the most frequent one: a larger planet that passes in front of an unseen second star, which belongs to the target star. Course-original figure ({script}`week1/impostors`).
 ```
 
 A signal that looks like a planet is called a **candidate**.
@@ -421,7 +425,8 @@ A **confirmed** planet has a second, independent proof, which is usually its mas
 
 Three other methods have found fewer confirmed planets, but they reach planets that the first two cannot reach ({numref}`fig:w1-all-methods`).
 **Astrometry** measures the motion of the star on the sky, and it gives the true mass.
-In **microlensing**, the gravity of a star and its planet bends the light of a more distant star, which becomes brighter for some weeks.
+In **microlensing**, the gravity of a star bends the light of a more distant star, which becomes brighter for some weeks.
+A planet of the nearer star can add a short extra peak.
 This finds cold planets far away in the Galaxy, but each event happens only once, and it usually gives only the mass compared with the star.
 A **direct image** shows the planet itself, which today works mostly for young, hot giant planets on wide orbits.
 {ref}`Week 2 <week2>` explains what the light of a planet tells us.
@@ -454,10 +459,12 @@ The claimed motion had an amplitude of 0.028 seconds of arc in the analysis of 1
 They could only speculate about the cause, for example small changes of the first telescope over the years.
 Today four small planets with orbits of a few days are known around Barnard's star, the first since 2024 and the others since 2025 {cite:p}`Christiansen2025`, but they have nothing to do with the old claim.
 
-{cite:t}`Campbell1988` followed 16 stars for six years with a precision of 13 m/s, which was good enough to find companions of several Jupiter masses.
-One of their stars, **gamma Cephei**, showed a small signal with a period of about 2.7 years ({numref}`fig:w1-campbell-gamma-cephei`).
-They listed it as a probable companion with at least 1.7 Jupiter masses and continued to observe it.
-Four years later, however, {cite:t}`Walker1992` concluded that the signal most likely came from the rotation of the star.
+{cite:t}`Campbell1988` followed 16 stars for six years with a precision of 13 m/s, which was good enough to find planets of several Jupiter masses.
+One of their stars, **gamma Cephei**, which is a pair of two stars, showed a small extra signal with a period of about 2.7 years ({numref}`fig:w1-campbell-gamma-cephei`).
+They listed it as a probable third body with at least 1.7 Jupiter masses and continued to observe it.
+Four years later, however, {cite:t}`Walker1992` found that the activity of the star seemed to change with the same period.
+Active regions turn with the star and can change the measured velocity once per rotation.
+The authors therefore preferred the rotation as the cause, although a planet was still possible.
 
 <!-- Fig. 5 of Campbell et al. 1988 -->
 ```{figure} ../figures/week1/campbell_1988_gamma_cephei.avif
@@ -498,7 +505,9 @@ The first accepted planets. Period of the pulses of the pulsar PSR 1257+12 again
 ```
 
 In 1995 {cite:t}`Mayor1995` found the first planet around a star like the Sun, **51 Pegasi b** ({numref}`fig:w1-mayor-51-pegasi`).
-Its mass is at least about half that of Jupiter, and its orbit takes only 4.2 days, whereas the giant planets of the solar system are far from the Sun and need years for one orbit.
+Its mass is at least about half that of Jupiter, and its orbit takes only 4.2 days.
+By the third law of Kepler a short period means a small distance: the planet is at 0.05 au, far inside the orbit of Mercury.
+The giant planets of the solar system, however, are far from the Sun and need years for one orbit.
 The authors wrote that this orbit was "certainly not predicted by current models of giant planet formation".
 Such planets are now called **hot Jupiters**, and {ref}`week 3 <week3>` asks how they came so close to their stars.
 
@@ -511,11 +520,12 @@ Such planets are now called **hot Jupiters**, and {ref}`week 3 <week3>` asks how
 Velocity of the star 51 Pegasi against the phase of the orbit: all measurements are folded onto one period of 4.23 days. The amplitude is 59 m/s. Reproduced from {cite:t}`Mayor1995`.
 ```
 
-Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`.
-The proof came in September 1999.
+Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`, because a star that pulsates can change its velocity in a similar way.
+However, a pulsation would also change the shape of the spectral lines {cite:p}`Mayor1995`, and by 1998 studies of these shapes supported the planet {cite:p}`Hatzes2003`.
+The direct proof came in September 1999.
 Radial velocities had revealed a planet around the star HD 209458 and predicted when it could pass in front of the star, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
 {cite:t}`Henry2000` independently observed a part of a transit of the same planet.
-The planet had 0.63 Jupiter masses and 1.27 Jupiter radii in this study, and thus a density of only about 0.4 g/cm³.
+With the two full transits, the planet had 0.63 Jupiter masses and 1.27 Jupiter radii, and thus a density of only about 0.4 g/cm³ {cite:p}`Charbonneau2000`.
 No rock and no ice is so light, so the planet has to be a gas giant.
 Today the archive lists 0.73 Jupiter masses and 1.39 Jupiter radii {cite:p}`Christiansen2025`, because better data and better values for the star changed both numbers, but not the conclusion.
 
@@ -535,9 +545,10 @@ Since 2018 the space telescope TESS has searched almost the whole sky for transi
 Other telescopes can therefore study its planets in detail.
 
 Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
-On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates {cite:p}`GaiaCollaboration2026`.
+On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates, about 100 of which were known planets {cite:p}`GaiaCollaboration2026`.
 {numref}`fig:w1-gaia-candidates` shows 2,110 of them that are probably planets.
-Almost all of these are giant planets at 1 to 4 au from their star, a region where only about 400 such planets were known before.
+Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
+Only about 400 confirmed planets with 1 to 13 Jupiter masses are known in this region.
 However, they are candidates: a pair of two similar stars can imitate the small motion, and each planet requires a second proof.
 
 ```{figure} ../figures/week1/gaia_candidates.avif
@@ -558,7 +569,8 @@ Two more space telescopes will extend the search.
 
 {numref}`fig:w1-period-radius` is the most used diagram of the field, and we need it in almost every week.
 Four groups are important in this course: hot Jupiters, cold giants, sub-Neptunes and super-Earths.
-Hot Jupiters are in the upper left corner, and cold giants are in the upper right.
+Hot Jupiters are in the upper left corner.
+**Cold giants**, which need years for one orbit like Jupiter and Saturn, are in the upper right.
 Only few cold giants appear here, because a planet on a wide orbit rarely transits and its radius then stays unknown, but other methods have found hundreds of them ({numref}`fig:w1-survey-limits`).
 The lower part belongs to the small planets.
 **Sub-Neptunes** have radii between about 1.75 and 3.5 Earth radii {cite:p}`Fulton2017`, and in this course **super-Earths** have radii between about 1.25 and 1.75 Earth radii.
@@ -693,7 +705,7 @@ If every star had a copy of the solar system, most of its planets would escape t
 :width: 85%
 :align: center
 
-Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
+Known planets with a measured mass or minimum mass against the distance from their star, coloured by the method that found them. These are about half of all known planets, because most transiting planets have no measured mass. For radial velocity the mass is usually the minimum mass. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s, and the best instruments of today are between the two. The black points are the planets of the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
 ```
 
 This effect is called **detection bias**.

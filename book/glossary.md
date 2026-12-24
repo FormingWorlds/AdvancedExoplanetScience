@@ -54,6 +54,9 @@ chemical equilibrium
 cloud
   Drops or crystals that condense from a gas. ({ref}`week 2 <week2>`)
 
+cold giant
+  A giant planet that needs years for one orbit, like Jupiter and Saturn. ({ref}`week 1 <week1>`)
+
 conduction
   The transport of heat through a material that does not move. ({ref}`week 6 <week6>`)
 
@@ -184,7 +187,7 @@ hydrodynamic escape
   The loss of gas as a flow, in which the light gas can carry heavier particles with it. ({ref}`week 4 <week4>`)
 
 ice
-  Water and other compounds of light elements as a building material, also when they are hot and fluid. ({ref}`week 1 <week1>`)
+  Water and other compounds of light elements as a building material, also when they are hot and fluid. In {ref}`week 3 <week3>`, ice is frozen material. ({ref}`week 1 <week1>`)
 
 inner edge and outer edge
   The two borders of the habitable zone. At the inner edge a planet with an ocean loses its water, and at the outer edge carbon dioxide gives the largest possible warming. ({ref}`week 8 <week8>`)
