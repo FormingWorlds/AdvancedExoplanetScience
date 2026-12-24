@@ -119,7 +119,7 @@ def misfit(log_water, log_cloud):
     return float((((simulated_data() - water_band(log_water, log_cloud)) / ERROR) ** 2).sum())
 
 
-def posterior(n=71):
+def posterior(n=281):
     """Return the 2 axes and the probability on a grid, with an equal prior for each cell."""
     lw, lc = np.linspace(-5, -1, n), np.linspace(-5, 0, n)
     chi = np.array([[misfit(a, b) for a in lw] for b in lc])

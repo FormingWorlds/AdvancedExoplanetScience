@@ -29,6 +29,7 @@ python -m scripts.figures.week1.planets_per_year            # one figure for the
 python -m scripts.figures.build week1                       # all figures of a week for the page
 python -m scripts.figures.build week1 --slides              # the same figures as PDF files for the slides
 python -m scripts.figures.check week1                       # find text that overlaps or leaves the figure
+python -m scripts.figures.scale week1                       # find how much larger the text can be on the slides
 ```
 
 Figures from papers are images in `book/figures/weekN/`. The caption names the paper, and a comment above the figure gives its number there. Each figure has a line `:alt:` that describes the picture in words for people who use a screen reader.
