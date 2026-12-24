@@ -34,7 +34,8 @@ def make():
             q = (layers[j][0] + (layers[j + 1][0] if j + 1 < len(layers) else 0)) / 2
             if name.startswith('Thick') and j == 1:
                 q = 0.22
-            px = x - 0.75 + 1.5 * j / max(n - 1, 1) if n < 3 else x - 1.15 + 1.1 * j
+            i = n - 1 - j  # the inner layer is on the left, so that the lines do not cross
+            px = x - 0.75 + 1.5 * i / max(n - 1, 1) if n < 3 else x - 1.05 + 1.1 * i
             ax.plot([x + 0.72 * r * q, px], [y - 0.6 * r * q, 0.78], color=INK, lw=0.6, zorder=5)
             ax.text(px, 0.72, lab, ha='center', va='top', color=INK, fontsize=8)
     return fig

@@ -29,12 +29,13 @@ def make():
     x = np.logspace(-1.15, 1.34, 100)
     for n in CURVES:
         ax.plot(x, curve(x, n), color=CURVES[n][5], lw=1.4)
-    ax.text(0.07, 1.05, 'water', color=CURVES['water'][5], va='center')
+    ax.text(0.05, 0.95, 'water', color=CURVES['water'][5], va='center')
     ax.text(26, 2.35, 'rock', color=CURVES['rock'][5], va='center')
     ax.text(26, 1.75, 'iron', color=CURVES['iron'][5], va='center')
     for n, v in solar_system().items():
         ax.plot(v['m'], v['r'], 'o', ms=4, color=INK)
     lab = {
+        'Mercury': (0.12, 0.315, 'left'),
         'Earth': (1.15, 0.72, 'left'),
         'Venus': (0.45, 1.75, 'right'),
         'Mars': (0.33, 0.41, 'left'),
@@ -56,7 +57,7 @@ def make():
             color=INK,
             arrowprops=dict(arrowstyle='-', lw=0.5, color=GREY, shrinkB=2, shrinkA=1),
         )
-    ax.set(xscale='log', yscale='log', xlim=(0.06, 6000), ylim=(0.33, 28))
+    ax.set(xscale='log', yscale='log', xlim=(0.04, 1e4), ylim=(0.27, 28))
     ax.set(xlabel='Mass (Earth masses)', ylabel='Radius (Earth radii)')
     ax.set_xticks([0.1, 1, 10, 100, 1000], ['0.1', '1', '10', '100', '1000'])
     ax.set_yticks([0.5, 1, 2, 5, 10, 20], ['0.5', '1', '2', '5', '10', '20'])

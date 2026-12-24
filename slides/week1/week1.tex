@@ -1,5 +1,5 @@
 % !TeX program = lualatex
-% Week 1, 90 minutes. The parts follow the chapter book/weeks/week1.md.
+% Week 1. The parts follow the chapter book/weeks/week1.md.
 \documentclass[aspectratio=169]{beamer}
 \usepackage{exoplanets}
 \addbibresource{references.bib}
@@ -12,7 +12,7 @@
 
 \titleframe
 
-% ---------------------------------------------------------------- The question, 10 min
+% ---------------------------------------------------------------- The question
 \questionframe[The question of this course]{How unique is \fwlhl{Earth}?}
 
 \figureframe{Thousands of planets, and Earth is almost \fwlhl{alone}}
@@ -42,7 +42,7 @@
 \wideframe{The field is young, and it grows \fwlhl{fast}}
   {planets_per_year}{Kepler changed the number from hundreds to thousands\slideref{Christiansen2025}}
 
-% ---------------------------------------------------------------- Planets in numbers, 15 min
+% ---------------------------------------------------------------- Planets in numbers
 \sectionframe{Planets in numbers}{The solar system as the ruler}
 
 \wideframe{Earth is \fwlhl{tiny} next to the Sun}
@@ -67,7 +67,7 @@
 \wideframe{\fwlhl{Three materials} are enough for a first sketch}
   {building_materials}{Rock and metal, “ice”, hydrogen and helium}
 
-\statementframe{“Ice” is the name of a material. Inside Neptune it is a \fwlhl{hot fluid}.}
+\statementframe{“Ice” is the name of a material. Inside Neptune much of it is a \fwlhl{hot fluid}.}
 
 \figureframe{Pressure makes planets \fwlhl{denser}}
   {Compare a planet with a curve at the same mass, and not with a stone.\slideref{Seager2007}}
@@ -77,14 +77,14 @@
   {energy_balance}{The balance gives the equilibrium temperature}
 
 \figureframe{The surface of Venus is far \fwlhl{too hot}}
-  {Venus reflects 77\,\% of the light, so its calculated temperature is lower than that of Earth.\\[8pt] The \fwlhl{greenhouse effect} adds about 33 K on Earth and 500 K on Venus.}
+  {Venus reflects 77\,\% of the light, so its calculated temperature is lower than that of Earth.\\[8pt] The \fwlhl{greenhouse effect} adds about 33~K on Earth and 500~K on Venus.}
   {temperatures}
 
 \statementframe{An equilibrium temperature is a \fwlhl{calculated number}, and not the temperature of a surface.}
 
 \questionframe[Talk with your neighbour for one minute.]{You can measure only \fwlhl{one} number of a planet. Which one?}
 
-% ---------------------------------------------------------------- How to find a planet, 27 min
+% ---------------------------------------------------------------- How to find a planet
 \sectionframe{How to find a planet}{The planet is hidden, so we watch the star}
 
 \statementframe{The Sun is about ten billion times \fwlhl{brighter} than Earth in visible light.}
@@ -100,7 +100,8 @@
   \[ K = \left(\frac{2\pi G}{P}\right)^{1/3} \frac{m_{\rm p}\sin i}{\left(M_\star+m_{\rm p}\right)^{2/3}} \frac{1}{\sqrt{1-e^{2}}} \]
   \vspace{2pt}
 
-  Large for a \fwlhl{heavy} planet, a \fwlhl{short} period and a \fwlhl{light} star.\\[8pt]
+  Large for a \fwlhl{heavy} planet ($m_{\rm p}$), a \fwlhl{short} period ($P$) and a \fwlhl{light} star ($M_\star$).\\[4pt]
+  $i$: tilt of the orbit, 90° when we see it from the side. $e$: how far the orbit is from a circle.\\[8pt]
   The Sun, seen from the side: Jupiter 12.5 m/s, Earth 0.089 m/s.
   \slideref{Lovis2010}
 \end{frame}
@@ -125,6 +126,7 @@
   \[ \delta \simeq \left(\frac{R_{\rm p}}{R_\star}\right)^{2} \]
   \vspace{6pt}
 
+  $\delta$: missing part of the light. $R_{\rm p}$, $R_\star$: radii of planet and star.\\[10pt]
   In front of the Sun:\\[6pt]
   \begin{tabular}{@{}p{0.2\textwidth}p{0.4\textwidth}@{}}
     Jupiter & 1.0\,\%\\
@@ -162,7 +164,7 @@
   {false_positive_rates}
 
 \wideframe{The star is \fwlhl{louder} than an Earth}
-  {luhn_2023_noise_top}{Signal divided by noise: 5.5 times smaller with active regions (orange) than for a quiet star (grey)\slideref{Luhn2023}}
+  {luhn_2023_noise_top}{Signal divided by noise for Earth-like planets. Grey: quiet star. Orange: realistic star, about 7 times smaller. Each panel is one set of telescopes\slideref{Luhn2023}}
 
 \begin{frame}{How sure are we that it is a \fwlhl{planet}?}
   \vspace{16pt}
@@ -172,9 +174,9 @@
 \end{frame}
 
 \wideframe{Five methods, five \fwlhl{quantities}}
-  {all_methods}{Transit and radial velocity found more than nine of ten known planets}
+  {all_methods}{Transit and radial velocity found more than nine of ten confirmed planets}
 
-% ---------------------------------------------------------------- History, 10 min
+% ---------------------------------------------------------------- History
 \sectionframe{A brief history}{From false alarms to thousands of planets}
 
 \wideframe{The history begins with \fwlhl{errors}}
@@ -196,10 +198,10 @@
 
 \statementframe{“\ldots{} certainly \fwlhl{not predicted} by current models of giant planet formation.”\slideref{Mayor1995}}
 
-\wideframe{The proof: the planet passes \fwlhl{on time}}
+\wideframe{The proof: the planet passes in front \fwlhl{on time}}
   {charbonneau_2000_transit}{HD 209458 b, September 1999: two transits at the times that the velocities had predicted\slideref{Charbonneau2000}}
 
-\statementframe{0.63 Jupiter masses in 1.27 Jupiter radii give 0.4 g/cm³: too light for rock or ice, so it is a \fwlhl{gas giant}.\slideref{Charbonneau2000}}
+\statementframe{0.63 Jupiter masses in 1.27 Jupiter radii give 0.4 g/cm³: too light for rock or ice, so it is a \fwlhl{gas giant}. Today: 0.73 and 1.39.\slideref{Charbonneau2000}\slideref{Christiansen2025}}
 
 \begin{frame}{From hundreds of planets to \fwlhl{thousands}}
   \vspace{16pt}
@@ -211,14 +213,18 @@
   \slideref{Borucki2010}\slideref{Ricker2015}
 \end{frame}
 
-% ---------------------------------------------------------------- The planets that we know, 18 min
+\figureframe{December 2026: thousands of \fwlhl{candidates}}
+  {Gaia measures the motion of stars on the sky.\\[8pt] Gold: 2,110 likely giant planets, most at 1 to 4 au. They are not confirmed yet.\slideref{GaiaCollaboration2026}}
+  {gaia_candidates}
+
+% ---------------------------------------------------------------- The planets that we know
 \sectionframe{The planets that we know}{Maps, names and what they hide}
 
 \figureframe{The \fwlhl{map} of the known planets}
-  {First read the axes: period and radius.\\[8pt] Then find the four groups.\slideref{Christiansen2025}}
+  {First read the axes: period and radius.\\[8pt] Then find hot Jupiters, cold giants, sub-Neptunes and super-Earths.\slideref{Christiansen2025}}
   {period_radius}
 
-\statementframe{Two of three planets with a measured radius lie between Earth and Neptune. The solar system has \fwlhl{none}.}
+\statementframe{Two of three planets with a measured radius are between Earth and Neptune in size. The solar system has \fwlhl{none}.}
 
 \begin{frame}{The names describe a \fwlhl{size}}
   \vspace{16pt}
@@ -228,10 +234,10 @@
 \end{frame}
 
 \figureframe{Many small planets follow the \fwlhl{rock} curve}
-  {Most planets above about 1.6 Earth radii need something lighter.\slideref{Seager2007}\slideref{Christiansen2025}}
+  {Most planets above about 1.6 Earth radii need something lighter than rock.\slideref{Seager2007}\slideref{Christiansen2025}}
   {mass_radius}
 
-\figureframe{Three groups, \fwlhl{without} a model}
+\figureframe{Three groups, \fwlhl{without} a model of the inside}
   {688 planets.\\[8pt] The slope changes at 4.4 and at 127 Earth masses.\slideref{Mueller2024}}
   {muller_2024_groups}
 
@@ -240,11 +246,10 @@
 \wideframe{A small star makes Earth \fwlhl{visible}}
   {small_star}{The same planet in front of a star with 0.12 solar radii: the transit is 70 times deeper}
 
-\figureframe{\fwlhl{Seven} planets at one small star}
-  {TRAPPIST-1: 0.76 to 1.13 Earth radii.\\[8pt] All seven transit.\slideref{Gillon2017}}
-  {gillon_2017_trappist}
+\wideframe{\fwlhl{Seven} planets at one small star}
+  {gillon_2017_transits}{TRAPPIST-1: 0.76 to 1.13 Earth radii, and all seven transit. Grey ring: liquid water could exist (estimate)\slideref{Gillon2017}}
 
-\wideframe{TRAPPIST-1 is \fwlhl{tiny}}
+\wideframe{The TRAPPIST-1 system is \fwlhl{tiny}}
   {compact_systems}{All seven planets would fit inside the orbit of Mercury}
 
 \figureframe{The \fwlhl{nearest} star has a planet}
@@ -265,13 +270,13 @@
 \wideframe{Kepler tested \fwlhl{itself}}
   {thompson_2018_tests}{The figure shows all stars. For stars like the Sun, only 50.5\,\% of the weak candidates with 200 to 500 days are real signals\slideref{Thompson2018}}
 
-% ---------------------------------------------------------------- How to read a paper, 10 min
+% ---------------------------------------------------------------- How to read a paper
 \sectionframe{Your work in this course}{How to read a paper}
 
 \wideframe{\fwlhl{Four questions} for each paper}
   {paper_questions}{Read the conclusion last\slideref{Charbonneau2000}}
 
-\statementframe{Most papers assume the values of the star. An error in the star is an error in the \fwlhl{planet}.}
+\statementframe{Most papers assume the values of the star. An error in the radius of the star is an error in the radius of the \fwlhl{planet}.}
 
 \wideframe{One question, \fwlhl{many answers}}
   {fernandes_2025_eta}{How many planets like Earth does a star like the Sun have? From about 0.02 to about 1\slideref{Fernandes2025}}
@@ -283,7 +288,7 @@
     HD 209458 b is a gas giant that transits & \fwlhl{high}\\
     Most Kepler candidates are planets & \fwlhl{medium}\\
     Planets below 1.6 Earth radii are mostly rock & \fwlhl{medium}\\
-    Planets like Earth are common at stars like the Sun & \fwlhl{low}\\
+    Planets with the size and orbit of Earth are common at stars like the Sun & \fwlhl{low}\\
   \end{tabular}
 \end{frame}
 

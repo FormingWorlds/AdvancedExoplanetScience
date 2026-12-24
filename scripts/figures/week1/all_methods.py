@@ -64,6 +64,8 @@ def make():
     ax.add_patch(plt.Rectangle((xs[4] - 0.72, 2.35), 1.44, 2.1, fc='#0B1C26', lw=0))
     ax.add_patch(plt.Circle((xs[4], 3.4), 0.27, fc=GREY, lw=0))
     ball(ax, xs[4] + 0.45, 3.95, 0.08, '#8FE0C0', light=None)
+    ax.text(xs[4] + 0.36, 4.2, 'planet', color='#8FE0C0', ha='center', va='center', fontsize=7)
+    ax.text(xs[4], 2.68, 'star, covered', color='#CBD2D7', ha='center', va='center', fontsize=7)
     return fig
 
 
