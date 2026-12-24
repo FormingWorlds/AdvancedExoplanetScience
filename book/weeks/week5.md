@@ -460,7 +460,7 @@ In experiments, mantle rock was melted under gases with a known oxygen fugacity,
 If the magma ocean contained as much Fe³⁺ as the mantle of today, its surface had ΔIW = +0.5 with an uncertainty of 0.7.
 From this value, and from an assumed 0.01 percent each of hydrogen and carbon in the rock, the same study calculated the first atmosphere.
 It contains about 100 bar of CO, about 7 bar each of H₂ and H₂O, and 16 to 21 bar of CO₂ (text and figure of the paper differ).
-When this gas cools, CO reacts with hydrogen to CO₂, water and solid carbon, and the water condenses.
+When this gas cools, CO reacts with hydrogen, which forms CO₂, water and solid carbon, and the water condenses.
 An atmosphere of mostly CO₂ with some nitrogen remains, similar to that of Venus today.
 
 <!-- Fig. 2 and Fig. 3A of Sossi et al. 2020 -->

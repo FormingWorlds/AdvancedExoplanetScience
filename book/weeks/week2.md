@@ -53,7 +53,7 @@ WASP-39 b is a hot giant planet with 0.28 Jupiter masses and 1.27 Jupiter radii 
 :width: 100%
 :align: center
 
-Height against pressure for Earth, Jupiter and WASP-39 b, starting at 1 bar. The pressure axis is logarithmic. The two panels show the same three planets with a different height axis. The thick bars mark one scale height. Calculated with Eq. {eq}`eq:w2-scale-height` for a constant temperature of 288 K, 165 K and 1100 K and a mean particle mass of 29, 2.2 and 2.3. Course-original figure ({script}`week2/pressure_height`).
+Height against pressure for Earth, Jupiter and WASP-39 b, starting at 1 bar. The pressure axis is logarithmic. The two panels show the same three planets with a different height axis. The thick bars mark one scale height. Calculated with Eq. {eq}`eq:w2-scale-height` for a constant temperature of 288 K, 165 K and 1100 K and a mean mass of a gas particle of 29, 2.2 and 2.3 hydrogen atoms. Course-original figure ({script}`week2/pressure_height`).
 ```
 
 If the temperature is the same at all heights, the pressure $P$ at the height $z$ is
@@ -86,9 +86,10 @@ If the gas of WASP-39 b were pure water vapour, with $\mu = 18$, its scale heigh
 The ground of Earth is warm, and the air above it becomes colder with height.
 Between about 20 and 50 km the temperature rises again ({numref}`fig:w2-temperature-height`), because ozone absorbs the ultraviolet light of the Sun there and heats the air.
 Above this layer the temperature falls once more up to about 90 km.
-Higher still it rises to about 1000 K, because the very thin gas there absorbs the most energetic ultraviolet light.
+Higher still it rises to about 1000 K ([U.S. Standard Atmosphere 1976](https://ntrs.nasa.gov/citations/19770009539)), because the very thin gas there absorbs the most energetic ultraviolet light.
 A region in which the temperature rises with height is called a **thermal inversion**.
-A giant planet close to its star can have an inversion too, if a gas or a haze high in its atmosphere absorbs much starlight, while without such an absorber the temperature usually falls.
+A giant planet close to its star can have an inversion too, if a gas or fine particles high in its atmosphere absorb much starlight.
+Without such an absorber the temperature usually falls.
 
 ```{figure} ../figures/week2/temperature_height.avif
 :name: fig:w2-temperature-height
@@ -146,13 +147,14 @@ A band that is 10,000 times stronger than its surroundings therefore corresponds
 
 ```{admonition} Example in numbers
 :class: note
-WASP-39 b orbits a star of 0.90 solar radii, and its transit depth is 2.1 percent.
+WASP-39 b orbits a star of about 0.9 solar radii {cite:p}`Christiansen2025`, and its transit depth is 2.1 percent.
 One scale height ($n = 1$) changes this depth by about 425 parts per million, or 0.0425 percent.
 Earth in front of the Sun gives 0.2 parts per million for one scale height.
 Earth in front of a small star with 0.12 solar radii gives 15 parts per million.
 ```
 
-Therefore, hot giant planets were studied first: they are large, and their gas is hot and light.
+Hot giant planets were therefore studied first.
+They are large, and their gas is hot and light.
 Rocky planets can be studied in this way only around small stars, and even there the signal is close to the limit of our instruments.
 
 ## Three views of a planet
@@ -171,7 +173,8 @@ Three positions of a planet on its orbit, seen from above, and what we measure a
 
 During a transit the night side of the planet faces us, and it is dark.
 The signal comes from the starlight that passes through the edge of the atmosphere, which is the border between day and night.
-The transmission spectrum constrains the temperature only through the scale height, together with the mass of the gas particles, but it tells us which gases are present at this border.
+The transmission spectrum shows which gases are present at this border.
+It tells us less about the temperature, which changes the signal mainly through the scale height, together with the gravity and the mass of the gas particles.
 
 ### Behind the star: the light of the day side
 
@@ -203,11 +206,11 @@ If it is colder there, the planet is fainter at this wavelength and the gas prod
 :width: 100%
 :align: center
 
-The band of water at 1.4 µm in the light of a hot giant planet. Top: the temperature falls with height, and water makes a dip. Bottom: the temperature rises with height, and water makes a peak. The dashed lines show a planet with the same temperature at all heights. Hubble measured the upper case for HD 209458 b {cite:p}`Line2016`. The brightness is calculated for two simple profiles. Course-original figure ({script}`week2/dip_or_peak`).
+The band of water at 1.4 µm in the light of a hot giant planet. Top: the temperature falls with height, and water makes a dip. Bottom: the temperature rises with height, and water makes a peak. The dashed lines show a planet with the same temperature at all heights. Each panel has its own dashed line. Hubble found a dip, as in the top panel, for HD 209458 b {cite:p}`Line2016`. The brightness is calculated for two simple profiles. Course-original figure ({script}`week2/dip_or_peak`).
 ```
 
-HD 209458 b was the first exoplanet that was suggested to have an inversion, but this claim relied on the brightness in a few broad colour bands.
-Better data in the same bands then removed the need for an inversion.
+HD 209458 b was the first exoplanet that was suggested to have an inversion, but this claim relied on the brightness through a few broad colour filters.
+Better data through the same filters then removed the need for an inversion.
 This result was confirmed by a spectrum of the day side from the Hubble Space Telescope, in which water appears as a dip {cite:p}`Line2016`.
 Together with data from Spitzer, this spectrum shows that the temperature falls with height between 1 and 0.001 bar.
 
@@ -230,10 +233,12 @@ Three planets (b, c and d) around the star HR 8799 in the infrared. The light of
 This method works mainly for young giant planets on wide orbits, because a young planet is still hot from its formation and therefore bright in the infrared.
 Models of how planets cool turn the brightness and the age into a mass.
 The planets of HR 8799 have about 7 to 10 Jupiter masses, if the star is about 60 million years old.
-The NASA Exoplanet Archive lists about 6 to 9 for the same three {cite:p}`Christiansen2025`.
+The NASA Exoplanet Archive lists about 6 to 9 for these three planets, and also a fourth planet that was found later and closer to the star {cite:p}`Christiansen2025`.
 With little light of the star in the way, the spectra can be very good.
 One example is VHS 1256 b, a body of less than 20 Jupiter masses that orbits two stars at about 150 au.
 Its spectrum from the James Webb Space Telescope (JWST), measured from 1 to 20 µm, contains water, methane, carbon monoxide, carbon dioxide, sodium and potassium, and also the trace of clouds of silicate, the material of rock {cite:p}`Miles2023`.
+
+The three views complement each other, because transits favour planets close to their star, whereas images favour planets far from it.
 
 ### A planet that never transits
 
@@ -241,7 +246,8 @@ Most planets do not pass in front of their star as seen from Earth, but their ga
 The planet moves quickly on its orbit, so its lines shift back and forth by the Doppler effect, while the lines of the star hardly move.
 A search for such moving lines in the light of HD 179949 b, observed with the Very Large Telescope, added up the signal for every possible speed of the planet ({numref}`fig:w2-brogi-velocity`) {cite:p}`Brogi2014`.
 The signal is strongest for carbon monoxide and water that move with a radial velocity of up to about 143 km/s.
-Together with the known mass and motion of the star, this speed determines the true mass of the planet, 0.98 Jupiter masses.
+Star and planet move around their common centre, so the ratio of their speeds gives the ratio of their masses.
+With the known mass and motion of the star, the planet has a true mass of 0.98 Jupiter masses.
 
 <!-- Fig. 4 of Brogi et al. 2014 -->
 ```{figure} ../figures/week2/brogi_2014_velocity.avif
@@ -249,10 +255,8 @@ Together with the known mass and motion of the star, this speed determines the t
 :width: 65%
 :align: center
 
-Search for the moving lines of carbon monoxide and water in HD 179949 b. The colour is the signal relative to the noise (S/N). "Cross-correlation" in the title means that a model spectrum is shifted to each speed and compared with the data. The vertical axis is the largest radial velocity of the planet on its orbit, and the horizontal axis is the speed that remains in the frame of the planet. The dashed line marks an orbit without radial velocity. A real planet must appear at a remaining speed near zero. The bright spot at the top is the planet. Reproduced from {cite:t}`Brogi2014`.
+Search for the moving lines of carbon monoxide and water in HD 179949 b. The colour is the signal relative to the noise (S/N). "Cross-correlation" in the title means that a model spectrum is shifted to each speed and compared with the data. The vertical axis ($K_\mathrm{P}$) is the assumed largest radial velocity of the planet on its orbit, and the horizontal axis ($V_\mathrm{rest}$) is the shift that is left after this motion is removed. A real planet must appear near zero on the horizontal axis. The dashed line marks an orbit without radial velocity, and the negative half below it shows only what noise looks like. The bright spot at the top is the planet. Reproduced from {cite:t}`Brogi2014`.
 ```
-
-The three views complement each other, because transits favour planets close to their star, whereas images favour planets far from it.
 
 ## What can mislead us
 
@@ -313,13 +317,15 @@ The spots can also imitate molecules, because a spot on a small star is cool eno
 
 Two transits of the rocky planet GJ 486 b, observed with JWST, show a spectrum that rises toward short wavelengths {cite:p}`Moran2023`.
 Two very different models fit it equally well: an atmosphere rich in water, and a planet without air in front of a star with spots ({numref}`fig:w2-moran-water-or-star`).
-This signal is weak.
-In a simple test a flat line fits only somewhat worse, although the data are 16 to 255 times more probable with spots than with a flat line, depending on how the raw data are processed.
+The signal itself is not certain.
+Judged by the typical distance between points and model, a flat line fits almost as well as the atmosphere rich in water.
+However, a comparison of probabilities, which we explain at the end of this chapter, favours spots over a flat line by 16 to 1 up to 255 to 1, depending on how the raw data are processed.
 Two eclipses in 2023 then offered another view {cite:p}`WeinerMansfield2024`.
 The day side is at 865 K.
 This is almost the highest temperature that a bare rock can reach at this distance from the star, whereas a thick atmosphere would carry heat to the night side and make the day side cooler.
 Thinner or very dry atmospheres remain possible, whereas the data exclude pure water vapour of more than about 0.1 bar and pure carbon dioxide of more than about 0.0001 bar.
-The eclipses therefore suggest that the spots of the star shaped the signal of the transits.
+Because this star can also strip thin air over billions of years, the authors conclude that the planet is most likely a rock without air.
+The spots of the star then shaped the signal of the transits.
 
 <!-- Fig. 4 (left panel) of Moran et al. 2023 -->
 ```{figure} ../figures/week2/moran_2023_water_or_star.avif
@@ -327,13 +333,13 @@ The eclipses therefore suggest that the spots of the star shaped the signal of t
 :width: 65%
 :align: center
 
-Transmission spectrum of the rocky planet GJ 486 b with JWST (black points). The blue model is an atmosphere rich in water. The orange model is a planet without air and a star with spots. Both agree with the data equally well. The dark and light shading show where each model lies with a probability of 68 and 95 percent (1 and 2 sigma). The two models begin to separate below about 2.5 µm, and they differ strongly only below 0.8 µm. Reproduced from {cite:t}`Moran2023`.
+Transmission spectrum of the rocky planet GJ 486 b with JWST (black points). The blue model is an atmosphere rich in water. The orange model is a planet without air and a star with spots. Both agree with the data equally well. The dark and light shading show where each model lies with a probability of 68 and 95 percent. The two models begin to separate below about 2.5 µm, and they differ more and more toward shorter wavelengths. The unit ppm means parts per million. Reproduced from {cite:t}`Moran2023`.
 ```
 
 ### Noise looks like a signal if we measure only once
 
-The rocky planet GJ 1132 b was observed in two transits, only eight days apart ({numref}`fig:w2-may-two-visits`) {cite:p}`May2023`.
-The way from the raw images to a spectrum is called the **reduction** of the data, and the team did it in three independent ways.
+The rocky planet GJ 1132 b was observed in two transits, only eight days apart ({numref}`fig:w2-may-two-visits`).
+The way from the raw images to a spectrum is called the **reduction** of the data, and {cite:t}`May2023` did it in three independent ways.
 The second transit agrees with a flat line, while the first one shows structure in two of the three reductions.
 At 4.5 µm the two transits differ by about 100 parts per million, although the expected signal of an atmosphere is only about 20 parts per million.
 The authors tested changes of the planet, the star and the instrument, and they consider random noise the most plausible reason.
@@ -345,7 +351,7 @@ Therefore, a small signal must be seen more than once before we interpret it.
 :width: 100%
 :align: center
 
-Transmission spectra of GJ 1132 b from two transits, observed with the same instrument and reduced in the same way. The points come from one of the three reductions (Eureka!). The yellow zones mark the wavelengths where the two differ most. The grey zone is a gap between two detectors. Reproduced from {cite:t}`May2023`.
+Transmission spectra of GJ 1132 b from two transits, observed with the same instrument and reduced in the same way. The points come from one of the three reductions (Eureka!). The yellow zones mark the wavelengths where the two differ most. The grey zone is a gap between the two detectors (NRS1 and NRS2). The unit ppm means parts per million. Reproduced from {cite:t}`May2023`.
 ```
 
 ## Retrieval from zero: from a spectrum to an atmosphere
@@ -386,7 +392,7 @@ With a known radius at 1 bar, the overall depth would show the height of the clo
 :width: 75%
 :align: center
 
-Posterior of the example in {numref}`fig:w2-three-models`. The horizontal axis is the amount of water in the gas, and the vertical axis is the pressure at the top of the cloud, with high clouds at the top. Dark blue means probable. The height of the shapes at the sides shows the probability of each unknown alone. The circles are the three models. The stripe appears because the pressure at the measured radius is unknown. Course-original figure ({script}`week2/posterior_stripe`).
+Posterior of the example in {numref}`fig:w2-three-models`. The horizontal axis is the amount of water in the gas, and the vertical axis is the pressure at the top of the cloud, with high clouds at the top. Dark blue means probable. The further a shape at the side reaches from its base, the more probable is this value of the unknown alone. The circles are the three models. The stripe appears because the pressure at the measured radius is unknown. Course-original figure ({script}`week2/posterior_stripe`).
 ```
 
 The shapes at the sides of the plot show each unknown alone, and there the amount of water stays open over a factor of more than a thousand.
@@ -395,13 +401,14 @@ Where a posterior ends at the same place as its prior, we see our own choice and
 Taken together, however, water and cloud are tied to each other closely.
 
 What can shorten such a stripe?
-Better data can reject a single model: with error bars four times smaller, the data would be about 1,000 times more probable with B than with A, because much water makes the gas slightly heavier.
+Better data can reject a single model: with error bars four times smaller, the data would be about 1,000 times more probable with B than with A, because much water makes the gas slightly heavier and the band of A a little smaller.
 However, as much water as in A with a slightly lower cloud would fit again, and the data would still give no lower limit on the water.
 Information of another kind is therefore required.
 Gas molecules also scatter light, and blue light most of all.
 This effect is called **Rayleigh scattering**.
-Haze adds its own slope at short wavelengths and can hide this signal.
-In calculations without haze, the slope and strength of this signal can determine the amounts of all gases, if the data also contain at least one band of each absorbing gas {cite:p}`Benneke2012`.
+In a hot giant planet most of the scattering comes from hydrogen, so its strength shows the pressure at the measured radius, which was the missing number.
+In calculations without haze, the slope and strength of this signal can determine the amounts of the absorbing gases and of up to two gases without bands, if the data also contain at least one band of each absorbing gas {cite:p}`Benneke2012`.
+Haze, however, adds its own slope at short wavelengths and can hide the signal.
 
 ### The real case: WASP-39 b
 
@@ -412,7 +419,7 @@ In 2022 JWST observed the same planet, and the first result was a strong band of
 A second study then covered the range from 0.5 to 5.5 µm in one piece ({numref}`fig:w2-rustamkulov-spectrum`) {cite:p}`Rustamkulov2023`.
 Find sodium at the left edge, the repeated bands of water between 1 and 3 µm, and the tall peak of carbon dioxide, where carbon monoxide adds absorption on the right side.
 The small bump near 4 µm, just before the peak, returns below.
-The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but the data show no evidence for these three.
+The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but the data do not detect these three.
 
 <!-- Fig. 4 of Rustamkulov et al. 2023 -->
 ```{figure} ../figures/week2/rustamkulov_2023_spectrum.avif
@@ -420,7 +427,7 @@ The coloured areas belong to one model, which also contains methane, hydrogen su
 :width: 100%
 :align: center
 
-Transmission spectrum of WASP-39 b with JWST (black points) and the best model (grey line). The vertical axis is the transit depth in percent, so an absorbing gas makes a peak. The coloured areas show which gas causes which part of this model, and not which gases are detected. The grey zone at the bottom is hidden by clouds. Reproduced from {cite:t}`Rustamkulov2023`.
+Transmission spectrum of WASP-39 b with JWST (black points) and the best model (grey line). The vertical axis is the transit depth in percent, so an absorbing gas makes a peak. The coloured areas show which gas causes which part of this model, and not which gases are detected. The clouds of the model hide the grey zone at the bottom. A few points lie inside it, where this model does not fit. Reproduced from {cite:t}`Rustamkulov2023`.
 ```
 
 The bands also constrain how much of each gas is present.
@@ -437,11 +444,11 @@ The published values range from less than the value of the Sun to 300 times this
 :width: 100%
 :align: center
 
-Amounts of heavy elements in WASP-39 b relative to the Sun from four studies, on a logarithmic axis. The point with an error bar is a retrieval (151, with a 68 percent interval from 105 to 199), open circles are best models without an error bar (the one at 100 fits worse), and the two bars are ranges of best values, with photochemistry (filled) and without it (open). Course-original figure ({script}`week2/heavy_elements`).
+Amounts of heavy elements in WASP-39 b relative to the Sun from four studies, on a logarithmic axis. The point with an error bar is a retrieval (151, with a 68 percent interval from 105 to 199), open circles are best models without an error bar (the one at 100 fits worse), and the two bars are ranges of best values, with photochemistry (filled) and without it (open). ERS (Early Release Science) is the name of the first programme of JWST for all astronomers, and VLT is the Very Large Telescope. Course-original figure ({script}`week2/heavy_elements`).
 ```
 
 An independent test comes from the low density of the planet.
-Even without a core, it allows at most about 55 times the value of the Sun (95 percent limit) {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
+It allows at most about 55 times the value of the Sun (95 percent limit), and even less if a part of the heavy elements is hidden in a solid core at its centre {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
 The value of 151 is hard to reconcile with this limit.
 The values probably differ because the data improved and because the models were different.
 An error bar contains the noise of the data, but it does not include the choice of the model.
@@ -462,11 +469,15 @@ Carbon is the best example, because in an atmosphere of hydrogen a cool gas hold
 At 1 bar the change happens near 1150 K ({numref}`fig:w2-balance`).
 A planet with much methane should therefore be cool, whereas a hot planet should have very little.
 The spectrum of WASP-39 b, however, probes the edge of the planet at only about 0.0001 to 0.002 bar.
-There, models predict about 600 to 900 K instead of the 1100 K used above {cite:p}`Wakeford2018`, and at such low pressures the change happens at only about 650 to 750 K.
-Models with about the elements of the Sun therefore predicted methane, but JWST found no clear sign of it and a strong band of carbon dioxide {cite:p}`Rustamkulov2023`.
-However, spectra of this edge suggest 889 K on the morning side and 1068 K on the evening side, with errors of about 50 to 60 K {cite:p}`Espinoza2024`.
-A hotter edge contains less methane, and mixing and starlight can change its amount too.
-If the chemistry is in balance and the edge is as cool as in the models, the missing methane points to more heavy elements, because they make carbon monoxide and carbon dioxide more common compared with methane.
+At such low pressures the change happens at only about 650 to 750 K.
+Models in three dimensions predict about 600 to 900 K there, instead of the 1100 K used above {cite:p}`Wakeford2018`.
+In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen, but JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
+More heavy elements can explain this, because they make carbon monoxide and carbon dioxide more common compared with methane.
+A hotter edge can explain it too.
+Later spectra suggest 889 K on the morning side and 1068 K on the evening side, with errors of about 50 to 60 K {cite:p}`Espinoza2024`.
+In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
+The missing methane alone therefore does not prove that the planet has more heavy elements.
+The strong band of carbon dioxide is the better sign of them {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
 
 ```{figure} ../figures/week2/balance.avif
 :name: fig:w2-balance
@@ -494,15 +505,17 @@ A gas that is out of balance therefore tells us about mixing and starlight.
 
 The bump in the spectrum of WASP-39 b lies near 4.05 µm, and none of the gases that were first expected in balance explains it.
 {cite:t}`Rustamkulov2023` tested several candidates and named **sulfur dioxide** as the most promising one.
-This gas should be very rare in balance, but starlight can produce much more of it from water and hydrogen sulfide {cite:p}`Powell2024`.
+In balance this gas should be rare.
+However, starlight can produce much more of it from water and hydrogen sulfide {cite:p}`Powell2024`.
 A second instrument of JWST then showed two other bands that agree with this gas, at 7.7 and 8.5 µm {cite:p}`Powell2024`.
 Sulfur dioxide is the usual interpretation today.
 It would be a direct trace of photochemistry on an exoplanet.
 
 {cite:t}`Ma2026` propose a rival explanation, silicon monoxide.
-In their model this gas causes most of the bump, clouds of silicate replace the two other bands, and all gases agree with chemistry in balance.
-In this model, no photochemistry is required.
-However, the authors do not exclude sulfur dioxide or claim that their solution is unique.
+In their model this gas causes most of the bump, and clouds of silicate explain the absorption at 7.7 and 8.5 µm, so no photochemistry is required.
+The authors describe the gases as consistent with chemistry in balance.
+However, they adjusted the amounts to fit the data, and in their own calculation most of the silicon monoxide disappears when clouds of silicate form.
+They do not exclude sulfur dioxide or claim that their solution is unique.
 In {numref}`fig:w2-one-bump` the bump consists of only a few points, but data with higher resolution also show it {cite:p}`Rustamkulov2023`, so noise is an unlikely cause.
 
 ```{figure} ../figures/week2/one_bump.avif
@@ -510,7 +523,7 @@ In {numref}`fig:w2-one-bump` the bump consists of only a few points, but data wi
 :width: 75%
 :align: center
 
-The bump near 4.05 µm in the spectrum of WASP-39 b. The points are the JWST data of {cite:t}`Rustamkulov2023`. The curves without an extra gas and with sulfur dioxide are the models of {cite:t}`Thorngren2026`, and the curve with silicon monoxide is the model of {cite:t}`Ma2026`. That model was fitted to the data of several instruments with small shifts between them, so the figure cannot show which gas fits better. All values are read from the figures of the last two papers. The points lie about 0.024 percent lower than in {numref}`fig:w2-rustamkulov-spectrum`, as in the figure of {cite:t}`Thorngren2026`, which does not state the reason. Course-original figure ({script}`week2/one_bump`).
+The bump near 4.05 µm in the spectrum of WASP-39 b. The points are the JWST data of {cite:t}`Rustamkulov2023`. The curves without an extra gas and with sulfur dioxide are the models of {cite:t}`Thorngren2026`, and the curve with silicon monoxide is the model of {cite:t}`Ma2026`. That model was fitted to the data of several instruments with small shifts between them, so the figure cannot show which gas fits better. All values are read from the figures of the last two papers. The points lie about 0.024 percent lower than in {numref}`fig:w2-rustamkulov-spectrum`, as in the figure of {cite:t}`Thorngren2026`. Course-original figure ({script}`week2/one_bump`).
 ```
 
 ### When is a molecule detected?
@@ -524,11 +537,11 @@ A value of 10 means odds of 10 to 1: the data are ten times more probable with o
 Many papers translate this number into **sigma**, which says how rarely noise alone would produce such a signal, counted in standard deviations (3 sigma means 0.27 percent).
 However, {cite:t}`Thorngren2026` showed that the usual translation is wrong and makes results look too strong, with the sulfur dioxide of WASP-39 b as their example ({numref}`fig:w2-evidence-scale`).
 The translation reverses a formula that only limits how large the Bayes factor for a given sigma can be.
-The first analysis of these data reported 2.7 sigma, which is also a converted value and corresponds to odds of only about 9 to 1 {cite:p}`Rustamkulov2023`.
+The study that first named the gas reported 2.7 sigma, which is also a converted value and corresponds to odds of only about 9 to 1 {cite:p}`Rustamkulov2023`.
 With their own model, {cite:t}`Thorngren2026` prefer the model with sulfur dioxide by odds of 221 to 1, which the usual conversion turns into about 3.7 sigma, above the common limit of 3 sigma.
 The two analyses use different parts of the spectrum and different methods.
 We cannot separate these causes here, but the difference shows how strongly the odds depend on the analysis.
-Odds of 221 to 1 leave a probability of about 0.0045 for the model without the gas (the paper gives 0.0044), but such a probability has no exact equivalent in sigma.
+Odds of 221 to 1 leave a probability of about 0.0045 for the model without the gas, but such a probability has no exact equivalent in sigma.
 Another prior for the amount of sulfur dioxide could also change the odds substantially.
 Moreover, the probability of 0.0045 holds only if exactly these two models are possible and both had the same chance at the start.
 Silicon monoxide was not one of them.
@@ -540,7 +553,7 @@ Still, they strongly favour sulfur dioxide, and later observations support it mo
 :width: 100%
 :align: center
 
-One result, expressed in two ways. The horizontal axis gives the odds between the model with and the model without sulfur dioxide for WASP-39 b, on a logarithmic scale. The diamond marks 221 to 1. Top: the usual conversion puts it above 3 sigma. Bottom: the probability of the model without sulfur dioxide, if one of the two models is right. Numbers from {cite:t}`Thorngren2026`. Course-original figure ({script}`week2/evidence_scale`).
+One result, expressed in two ways. The horizontal axis gives the odds between the model with and the model without sulfur dioxide for WASP-39 b, on a logarithmic scale. The diamond marks 221 to 1. Top: the usual conversion, which overstates the evidence, puts it above 3 sigma. Bottom: the probability of the model without sulfur dioxide, if one of the two models is right. Numbers from {cite:t}`Thorngren2026`. Course-original figure ({script}`week2/evidence_scale`).
 ```
 
 There is no agreed rule for when a molecule counts as detected.
@@ -560,7 +573,7 @@ Has the signal been seen more than once, and with more than one instrument?
 |---|---|---|---|
 | The atmosphere of WASP-39 b contains water and carbon dioxide {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Rustamkulov2023,Ma2026`. | The transit depth against wavelength, with Hubble (water at 0.95, 1.2 and 1.4 µm) and with JWST (a strong band at 4.3 µm). | The absorption data of the gases are correct, and the star does not make these bands. | **High.** The bands are strong, two telescopes see water, and studies that disagree about other gases still find both. |
 | WASP-39 b has more heavy elements relative to hydrogen than the Sun {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Ma2026`. | The size and the shape of the bands of water and, with JWST, of carbon dioxide. | One mean profile describes the full edge of the planet, clouds are simple, and in many models the gases are in balance. | **Medium.** Many studies find more than the Sun, but the published values range from less than the value of the Sun to 300 times this value. The error bar of one study does not include the choice of the model. |
-| The bump near 4.05 µm in WASP-39 b is sulfur dioxide that starlight makes {cite:p}`Rustamkulov2023,Powell2024,Thorngren2026,Ma2026`. | A small extra absorption near 4.05 µm, and features between 7 and 9 µm with a second instrument. | The list of possible gases is complete, and the model without sulfur dioxide is a fair comparison. | **Medium to high.** Two instruments support it. One study explains the same data with silicon monoxide and silicate clouds, and another shows that sigma values converted from Bayes factors overstate the evidence. The first analysis of these data found odds of only about 9 to 1 (2.7 sigma after conversion), but later data support the gas more firmly. |
+| The bump near 4.05 µm in WASP-39 b is sulfur dioxide that starlight makes {cite:p}`Rustamkulov2023,Powell2024,Thorngren2026,Ma2026`. | A small extra absorption near 4.05 µm, and features between 7 and 9 µm with a second instrument. | The list of possible gases is complete, and the model without sulfur dioxide is a fair comparison. | **Medium to high.** Two instruments support it. One study explains the same data with silicon monoxide and silicate clouds, and another shows that sigma values converted from Bayes factors overstate the evidence. The study that first named the gas found odds of only about 9 to 1 (2.7 sigma after conversion), but later data support the gas more firmly. |
 | The rocky planet GJ 486 b has an atmosphere rich in water {cite:p}`Moran2023,Rackham2018,WeinerMansfield2024`. | A spectrum from two transits that differs from a flat line by 2.2 to 3.3 sigma (converted Bayes factors, so probably too high). | The light behind the planet is the same as the mean light of the star. | **Low.** A star with spots explains the transits equally well, and the hot day side excludes pure water vapour of more than about 0.1 bar. |
 ```
 
@@ -584,7 +597,7 @@ Has the signal been seen more than once, and with more than one instrument?
 - {ref}`Week 4 <week4>` needs the scale height for the upper end of an atmosphere, and transits in lines of hydrogen and helium show gas that escapes.
 - {ref}`Week 5 <week5>` builds the greenhouse effect on the temperature profile and on the absorption of infrared light. It also explains which gases come out of magma.
 - {ref}`Week 6 <week6>` applies transmission spectra, star spots and the comparison of models to L 98-59 b, a rocky planet that may have volcanoes.
-- {ref}`Week 7 <week7>` uses eclipses and emission spectra for rocky planets, and clouds and haze for gaseous ones. GJ 1214 b returns there with new data, and WASP-39 b with the reason for its two different edges.
+- {ref}`Week 7 <week7>` uses eclipses and emission spectra for rocky planets, and clouds and haze for gaseous ones. GJ 1214 b returns there with new data. WASP-39 b returns too, with an explanation of why its morning and evening edges differ.
 - {ref}`Week 8 <week8>` returns to the prior, the posterior and the question of when a molecule is detected, with the planet K2-18 b.
 ```
 
