@@ -16,7 +16,7 @@ def make():
     s = 0.64  # supply by volcanoes
     p1, p2 = 0.5 - 0.5 * np.sqrt(1 - s), 0.5 + 0.5 * np.sqrt(1 - s)
     # The climate returns to the round point from every place on the left of p2
-    a, b = np.linspace(0.02, p2, 90), np.linspace(p2, 0.98, 40)
+    a, b = np.linspace(0.02, p2, 90), np.linspace(p2, 0.95, 40)
     ax.axvspan(p2, 1.1, color=ORANGE, alpha=0.12, lw=0)
     ax.plot(a, f(a), color=GREEN, lw=2.2)
     ax.plot(b, f(b), color=ORANGE, lw=2.2, ls=(0, (3, 1.5)))
