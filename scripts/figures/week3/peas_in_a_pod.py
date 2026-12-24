@@ -1,0 +1,51 @@
+"""Kepler systems with at least 5 transiting planets, and the inner solar system."""
+
+import re
+
+from scripts.figures.common import BLUE, GREY, ORANGE, PALE, WIDE, archive, np, plt, save, solar_system
+
+NAME = re.compile(r'(Kepler-\d+|KOI-351) [b-i]$')
+
+
+def systems():
+    """Return {name: (distance, radius)} for all systems with 5 or more transiting planets."""
+    a = archive()
+    use = (a['discoverymethod'] == 'Transit') & (a['pl_orbsmax'] > 0) & (a['pl_rade'] > 0)
+    out = {}
+    for name, d, r in zip(a['pl_name'][use], a['pl_orbsmax'][use], a['pl_rade'][use], strict=True):
+        if m := NAME.match(name):
+            out.setdefault(m[1].replace('KOI-351', 'Kepler-90'), []).append((d, r))
+    return {k: np.array(sorted(v)).T for k, v in out.items() if len(v) >= 5}
+
+
+def make():
+    """Return the figure."""
+    s = systems()
+    # From the smallest to the largest mean radius
+    names = sorted(s, key=lambda k: s[k][1].mean())
+    half = (len(names) + 1) // 2
+    sun = solar_system()
+    earth = np.array([(sun[n]['a_au'], sun[n]['r']) for n in ('Mercury', 'Venus', 'Earth', 'Mars')]).T
+    fig, axes = plt.subplots(1, 2, figsize=(WIDE[0], 3.2), sharex=True, sharey=True)
+    for ax, part in zip(axes, (names[:half], names[half:]), strict=True):
+        for i, n in enumerate(part):
+            d, r = s[n]
+            ax.plot([0.01, 1.7], [i, i], color=PALE, lw=0.5, zorder=0)
+            ax.scatter(d, np.full(d.size, i), s=20 * r, color=BLUE, ec='white', lw=0.4)
+            ax.text(0.0088, i, n, ha='right', va='center', fontsize=7)
+        ax.plot([0.01, 1.7], [half, half], color=PALE, lw=0.5, zorder=0)
+        ax.scatter(earth[0], np.full(4, half), s=20 * earth[1], color=ORANGE, ec='white', lw=0.4)
+        ax.text(0.0088, half, 'Sun', ha='right', va='center', fontsize=7.5, color=ORANGE, fontweight='bold')
+        ax.set(xscale='log', xlim=(0.01, 1.8), ylim=(half + 0.7, -0.8), yticks=[])
+        ax.set_xlabel('Distance from the star (au)', color=GREY)
+        ax.set_xticks([0.01, 0.1, 1], ['0.01', '0.1', '1'])
+        ax.spines['left'].set_visible(False)
+    # The free row of the right panel holds the scale of the dots
+    for x, r in ((0.02, 1), (0.1, 2), (0.5, 4)):
+        axes[1].scatter(x, half - 1, s=20 * r, color=GREY, lw=0)
+        axes[1].text(x * 1.25, half - 1, f'{r} Earth', va='center', fontsize=7, color=GREY)
+    return fig
+
+
+if __name__ == '__main__':
+    save(make)
