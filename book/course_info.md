@@ -1,0 +1,51 @@
+(course_info)=
+
+# Course information
+
+The official course entry is in [Ocasys](https://ocasys.rug.nl/2026-2027/catalog/course/WMAS026-05).
+
+| Course | Exoplanets |
+|---|---|
+| **Course code** | WMAS026-05 |
+| **Level** | MSc |
+| **Credits** | 5 ECTS |
+| **Period** | February to April 2027 |
+| **Language** | English |
+| **Institute** | [Kapteyn Astronomical Institute](https://www.astro.rug.nl/), Faculty of Science and Engineering |
+| **Coordinator and lecturer** | dr. [Tim Lichtenberg](https://timlichtenberg.net/) |
+| **Teaching assistants** | [Ioannis Panagiotou](https://formingworlds.space/team/), [Emeline Decocq](https://formingworlds.space/team/), [Saphira Brandenberger](https://saphirabrandenberger.github.io/) |
+| **Timetable** | [rooster.rug.nl](https://rooster.rug.nl/2026-2027?courseOffering=WMAS026-05.2026-2027.1) |
+| **Contact** | [tim.lichtenberg@rug.nl](mailto:tim.lichtenberg@rug.nl) |
+
+## About the course
+
+The question behind the course is: *How unique is Earth?*
+No single lecture answers it.
+We approach it in weekly steps: read a paper, ask the natural next question that follows from it, search the literature for an answer, and repeat.
+
+## A typical week
+
+- **Tuesday, lecture and student talks:** a lecture of 45 minutes on the topic of the week, followed by two or three student talks. The first lecture, on 9 February, takes 90 minutes and has no student talks.
+- **Thursday, tutorial:** a short recap of the lecture, a worksheet, and time to work on your response paper.
+- **Friday, group discussion:** small groups discuss their response papers and agree on the next question.
+
+The {doc}`schedule <schedule>` lists all dates, including the exceptions in weeks 7 and 8.
+
+## Learning outcomes
+
+At the end of the course, you are able to:
+
+1. debate major open research questions in exoplanet astronomy and their interdisciplinary connection to the question of how unique Earth is;
+2. classify the main research techniques and inquiry methods used to obtain knowledge on extrasolar planets;
+3. evaluate sources for relevance and limitations, including biases, and distinguish primary from secondary sources;
+4. discuss and contrast major observational and theoretical techniques to study the nature of extrasolar planets;
+5. communicate effectively in written reports, critiques, and distillations.
+
+## Assessment
+
+The assessment consists of the {doc}`written exam <exam>`, the {doc}`response papers <response_papers>`, the {doc}`student talk <talks>`, and the questions from the group discussions.
+The weights, the deadlines, and the marking schemes will be published here.
+
+## Course materials
+
+The page of each week lists the slides, the worksheet, and, from week 2, the papers for the student talks.

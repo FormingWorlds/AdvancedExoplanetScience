@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "advanced-exoplanet-science"
+version = "2027.0"
+description = "Course website of Exoplanets (WMAS026-05), Kapteyn Astronomical Institute"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter-book==1.0.4.post1",
+    "sphinx-book-theme==1.2.0",
+    "pydata-sphinx-theme==0.16.1",
+    "sphinx-proof",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.entry-points."pybtex.style.formatting"]
+chicago = "aes_styles.chicago:Style"

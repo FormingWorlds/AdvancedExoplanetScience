@@ -1,0 +1,22 @@
+format: jb-book
+root: intro
+parts:
+  - caption: Course
+    chapters:
+      - file: course_info
+      - file: schedule
+  - caption: Assignments
+    chapters:
+      - file: response_papers
+      - file: talks
+      - file: exam
+  - caption: Weeks
+    chapters:
+      - file: weeks/week1
+      - file: weeks/week2
+      - file: weeks/week3
+      - file: weeks/week4
+      - file: weeks/week5
+      - file: weeks/week6
+      - file: weeks/week7
+      - file: weeks/week8

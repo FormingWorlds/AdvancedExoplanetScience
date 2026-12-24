@@ -1,0 +1,12 @@
+# Website build
+book/_build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+.venv/
+
+# System files
+.DS_Store

@@ -1,0 +1,54 @@
+# Jupyter Book 1 configuration, https://jupyterbook.org/v1/customize/config.html
+
+title: Exoplanets
+author: Tim Lichtenberg
+copyright: "2027"
+logo: _static/exoplanets-logo-ink.svg
+
+execute:
+  execute_notebooks: "off"
+
+bibtex_bibfiles:
+  - references.bib
+
+sphinx:
+  extra_extensions:
+    - sphinx_proof
+  config:
+    bibtex_reference_style: author_year
+    bibtex_default_style: chicago
+    numfig: true
+    templates_path: ["_templates"]
+    # This block replaces every theme option that Jupyter Book derives from
+    # its own html and repository settings, so all of them are listed here.
+    html_theme_options:
+      search_bar_text: Search
+      repository_url: https://github.com/FormingWorlds/AdvancedExoplanetScience
+      repository_branch: main
+      path_to_docs: book
+      use_repository_button: true
+      use_issues_button: true
+      home_page_in_toc: true
+      logo:
+        image_light: _static/exoplanets-logo-ink.svg
+        image_dark: _static/exoplanets-logo-white.svg
+        alt_text: Exoplanets
+      primary_sidebar_end: ["team-login.html"]
+    mathjax3_config:
+      tex:
+        macros:
+          dv: ["\\frac{\\mathrm{d} #1}{\\mathrm{d} #2}", 2]
+          dd: ["\\mathrm{d}"]
+          pdv: ["\\frac{\\partial #1}{\\partial #2}", 2]
+          Msun: ["M_{\\odot}"]
+          Rsun: ["R_{\\odot}"]
+          Lsun: ["L_{\\odot}"]
+          Mearth: ["M_{\\oplus}"]
+          Rearth: ["R_{\\oplus}"]
+          Mjup: ["M_{\\mathrm{J}}"]
+          Rjup: ["R_{\\mathrm{J}}"]
+          kB: ["k_{\\mathrm{B}}"]
+
+html:
+  baseurl: https://aes.formingworlds.space/
+  favicon: _static/favicon.svg

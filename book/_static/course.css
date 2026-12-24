@@ -1,0 +1,26 @@
+/* Course additions on top of the lab theme (fwl-jupyterbook.css) */
+
+.bd-sidebar-primary .navbar-brand img { height: 4.5rem; max-height: none; }
+
+/* Schedule: keep a date and its time on one line */
+@media (min-width: 992px) { #schedule table td:nth-child(n+3) { white-space: nowrap; } }
+
+/* Start page */
+.course-hero { border-top: 3px solid var(--pst-color-primary); padding: 1.6rem 0 .6rem; }
+.course-hero .lead { font-size: 1.75rem; font-weight: 400; line-height: 1.25; color: var(--pst-color-heading); margin: 0 0 .6rem; }
+.course-hero .meta { font-family: var(--pst-font-family-monospace); font-size: .82rem; color: var(--pst-color-text-muted); margin: 0; }
+.sd-card { border-radius: 2px; }
+.sd-card .sd-card-title { font-weight: 500; color: var(--pst-color-heading); }
+.sd-card .sd-card-header { font-family: var(--pst-font-family-monospace); font-size: .74rem; white-space: nowrap; color: var(--pst-color-primary); background: none; border-bottom: 1px solid var(--pst-color-border); }
+
+/* Login button for the teaching team, at the end of the sidebar */
+.team-login { display: inline-block; padding: .4rem .8rem; border: 1px solid var(--pst-color-border); border-radius: 2px; font-size: .85rem; color: var(--pst-color-text-muted); text-decoration: none; }
+.team-login:hover { border-color: var(--pst-color-primary); color: var(--pst-color-primary); }
+
+/* Boxes with learning goals: the {highlights} directive */
+blockquote.highlights { border-left: 4px solid var(--pst-color-primary); background: var(--pst-color-primary-bg); padding: .8em 1em; margin: 1.5em 0; }
+
+/* Author-year bibliography: hanging indent, no labels */
+div.citation span.label, div.citation span.backrefs { display: none; }
+div.citation { display: block; padding-left: 2em; text-indent: -2em; margin-bottom: .5em; }
+div.citation p { display: inline; margin: 0; }
