@@ -99,8 +99,10 @@ The equations follow with the chapter.
 **Time to become solid** {eq}`eq:w5-cooling`
 
 ```{math}
-t_{\rm cool} \approx \frac{M_{\rm m}\left(c_p\,\Delta T + L\right)}{4\pi R^2\,F_{\rm net}}, \qquad
-F_{\rm net} = \begin{cases} \sigma T_{\rm s}^4 & \text{no atmosphere}\\ F_{\rm limit} - F_{\rm abs} & \text{steam atmosphere} \end{cases}
+\begin{aligned}
+t_{\rm cool} &\approx \frac{M_{\rm m}\left(c_p\,\Delta T + L\right)}{4\pi R^2\,F_{\rm net}}\\[4pt]
+F_{\rm net} &= \begin{cases} \sigma T_{\rm s}^4 & \text{no atmosphere}\\ F_{\rm limit} - F_{\rm abs} & \text{steam} \end{cases}
+\end{aligned}
 ```
 
 - **Holds when** the heat loss stays the same during the whole time, and when the planet absorbs less sunlight than the radiation limit. The result is an order of magnitude.
