@@ -20,11 +20,11 @@
 \wideframe{Life as we know it needs \fwlhl{three things}}
   {life_needs}{We know life from one planet only}
 
-\wideframe{Without its air, Earth would be \fwlhl{frozen}}
-  {earth_balance}{The greenhouse effect warms the surface by about 33 K}
+\wideframe{Without its greenhouse effect, Earth would be \fwlhl{frozen}}
+  {earth_balance}{It warms the surface by about 33 K, if the planet reflects 30\,\% in both cases}
 
 \wideframe{Earth is close to the \fwlhl{inner edge}}
-  {habitable_zone}{Inner edge: loss of water. Outer edge: largest warming by CO₂. A model without clouds\slideref{Kopparapu2013}}
+  {habitable_zone}{Where a rocky planet with N₂, CO₂ and H₂O in its air can have liquid water. Inner edge: loss of water. Outer edge: largest warming by CO₂. A model without clouds\slideref{Kopparapu2013}}
 
 \figureframe{Each star has its \fwlhl{own} zone}
   {Look at the green area.\\[8pt]
@@ -32,18 +32,18 @@
   {kopparapu_2013_zones}
 
 \figureframe{The zone tells us only a \fwlhl{distance}}
-  {Mars is inside these limits, and its surface is cold and dry.\slideref{Kopparapu2013}}
+  {Mars is inside the limits 0.99 and 1.67 au, but it has very little air, and its surface is cold and dry.\slideref{Kopparapu2013}}
   {zone_checklist}
 
 % ---------------------------------------------------------------- A stable climate, 7 min
 \sectionframe{A stable climate}{Rock, rain and carbon dioxide}
 
 \wideframe{Rock and rain act as a \fwlhl{thermostat}}
-  {carbon_cycle}{A warm climate removes CO₂ faster, and a cold climate removes it more slowly\slideref{Walker1981}}
+  {carbon_cycle}{A warm climate removes CO₂ faster, a cold climate more slowly. Not tested on any exoplanet\slideref{Walker1981}}
 
 \figureframe{The thermostat can \fwlhl{fail}}
-  {In a climate model, rain near the outer edge decreases when CO₂ increases.\\[8pt]
-   This happens with one of two formulas.\slideref{Graham2024}}
+  {In a climate model, more CO₂ reflects more sunlight near the outer edge, and it rains less.\\[8pt]
+   With one of two formulas for the reaction with rock, the thermostat then fails.\slideref{Graham2024}}
   {thermostat_curve}
 
 \figureframe{Small stars begin much \fwlhl{brighter}}
@@ -76,17 +76,18 @@
   {earth_spectrum}{Look at the narrow band at 0.76 micrometres. A simple model of the reflected sunlight\slideref{Meadows2018}}
 
 \wideframe{A planet can make O₂ \fwlhl{without life}}
-  {oxygen_without_life}{A false positive: light splits water, hydrogen escapes, and oxygen stays\slideref{Luger2015}}
+  {oxygen_without_life}{In models: light splits water, hydrogen escapes, and oxygen stays unless rock takes it up\slideref{Luger2015}}
 
 \figureframe{Methane also forms \fwlhl{without life}}
   {Volcanoes, water with rock, and impacts.\\[8pt]
-   On Earth today, life produces far more.\slideref{Thompson2022}}
+   On Earth today, life produces far more.\\[8pt]
+   © 2022 Elena Hartley\slideref{Thompson2022}}
   {thompson_2022_methane}
 
 \wideframe{A third gas \fwlhl{separates} the two cases}
-  {methane_table}{On a rocky planet, methane with CO₂ and little CO is a possible sign of life\slideref{Thompson2022}}
+  {methane_table}{Rocky planet in the habitable zone: much methane with CO₂ and little CO is a possible sign of life\slideref{Thompson2022}}
 
-\statementframe{A gas is stronger evidence when we also know the \fwlhl{star}, the \fwlhl{other gases} and the \fwlhl{surface}.\slideref{Meadows2018}}
+\statementframe{O₂ is a very good sign of life if we also know the \fwlhl{star}, the \fwlhl{other gases} and the \fwlhl{surface}.\slideref{Meadows2018}}
 
 % ---------------------------------------------------------------- K2-18 b, 10 min
 \sectionframe{Case study}{Which planet is K2-18 b?}
@@ -109,9 +110,9 @@
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.24\textwidth}p{0.34\textwidth}p{0.32\textwidth}@{}}
     & \fwlhl{One team concludes} & \fwlhl{Another team objects}\\
-    Ocean of water & it explains the gases best & too hot without haze\\
+    Ocean of water & it explains the gases best & too hot, and enough haze\newline would hide the methane\\
     Ocean of magma & it is as credible as water & it gives too little CO₂\\
-    Gas-rich planet & it is the most likely & its ammonia is missing\\
+    Gas-rich planet & it is the most likely & the expected ammonia\newline is not found\\
   \end{tabular}
   \slideref{Madhusudhan2025}\slideref{Leconte2024}\slideref{Shorttle2024}\slideref{Rigby2024}\slideref{Schmidt2025}
 \end{frame}
@@ -124,7 +125,7 @@
   {\small\[ P(\mathrm{life}\,|\,D)=\frac{P(D\,|\,\mathrm{life})\,P(\mathrm{life})}{P(D\,|\,\mathrm{life})\,P(\mathrm{life})+P(D\,|\,\mathrm{no\ life})\,\left[1-P(\mathrm{life})\right]} \]}
   \vspace{2pt}
 
-  Invented numbers: 1\,\% before (prior), and 80\,\% of planets with life show the gas.\\[8pt]
+  Invented numbers: the probability of life before the detection $D$ is 1\,\% (prior), and 80\,\% of planets with life show the gas.\\[8pt]
   \begin{tabular}{@{}p{0.55\textwidth}p{0.35\textwidth}@{}}
     10\,\% of lifeless planets show it too & \fwlhl{7.5\,\%} after (posterior)\\
     0.1\,\% of lifeless planets show it too & \fwlhl{89\,\%} after (posterior)\\
@@ -132,22 +133,28 @@
   \slideref{Catling2018}
 \end{frame}
 
-\figureframe{The \fwlhl{lifeless} planets decide}
-  {For K2-18 b we do not know this rate, because we do not know what kind of planet it is.\slideref{Catling2018}}
+\figureframe{Prior and false positives decide \fwlhl{together}}
+  {For K2-18 b we know neither the prior nor the rate of false positives.\\[8pt]
+   We do not even know what kind of planet it is.\slideref{Catling2018}}
   {prior_posterior}
 
 % ---------------------------------------------------------------- Next 20 years, 5 min
 \sectionframe{The next 20 years}{And our answer}
 
 \figureframe{A second Earth was just out of \fwlhl{reach}}
-  {One Kepler planet in the box, at a star cooler than the Sun.\\[8pt]
-   The published numbers differ by more than a factor of 10.\slideref{Bryson2025}}
+  {One confirmed Kepler planet is in the box, at a star cooler than the Sun.\\[8pt]
+   Published numbers of rocky planets in the habitable zone of stars like the Sun differ by more than a factor of 10.\slideref{Bryson2025}}
   {kepler_box}
 
 \wideframe{LIFE could find \fwlhl{25 to 45} rocky planets}
-  {quanz_2022_yield}{In the habitable zone, simulated for a mission concept, most of them at red dwarfs\slideref{Quanz2022}}
+  {quanz_2022_yield}{0.5 to 1.5 Earth radii, in a wider habitable zone, most at M~dwarfs. Simulated for a concept with four telescopes of 2~m\slideref{Quanz2022}}
 
 \questionframe[Talk with your neighbour for one minute.]{We test 25 planets and find \fwlhl{nothing}. What do we learn?}
+
+\figureframe{Finding nothing is also a \fwlhl{result}}
+  {If the test never misses life, fewer than about 11\,\% of such planets have life, at 95\,\% confidence.\\[8pt]
+   A real test can miss life, and then the limit is weaker.}
+  {nothing_found}
 
 \wideframe{How \fwlhl{unique} is Earth?}
   {unique_answer}{One property of Earth per week, and what we know today}
@@ -156,8 +163,8 @@
   \vspace{12pt}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.74\textwidth}p{0.16\textwidth}@{}}
-    Liquid water is possible from about 0.99 to 1.67 au & \fwlhl{medium}\\
-    O₂ is a sign of life if we know its context & \fwlhl{medium}\\
+    Rocky planet with N₂, CO₂ and H₂O, star like the Sun: liquid water is possible from about 0.99 to 1.67 au & \fwlhl{medium}\\
+    On a rocky exoplanet, O₂ can be a sign of life, but only with its context & \fwlhl{medium}\\
     K2-18 b has methane & \fwlhl{high}\\
     K2-18 b has DMS or DMDS & \fwlhl{low}\\
   \end{tabular}

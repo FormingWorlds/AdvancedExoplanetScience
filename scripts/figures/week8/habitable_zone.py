@@ -21,9 +21,9 @@ EDGES = (0.99, 1.67)  # au, Table 1 of the erratum, ApJ 770, 82, to Kopparapu et
 def make():
     """Return the figure."""
     fig, ax = sketch()
-    x0, k, y = 0.35, 4.55, 2.7  # 1 au is 4.55 units long
+    x0, k, y = 0.7, 4.35, 2.7  # 1 au is 4.35 units long
     inner, outer = EDGES
-    star(ax, x0 - 0.25, y, 0.6)
+    star(ax, x0, y, 0.6)
     ax.add_patch(
         plt.Rectangle((x0 + k * inner, 1.35), k * (outer - inner), 2.75, fc=GREEN, alpha=0.22, lw=0, zorder=0)
     )

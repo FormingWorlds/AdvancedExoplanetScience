@@ -22,19 +22,20 @@ def make():
         c, s = np.cos(a), np.sin(a)
         arrow(ax, (x + 1.05 * r * c, y + 1.05 * r * s), (x + 1.7 * r * c, y + 1.7 * r * s), RED, lw=1.1)
     ax.text(x, 4.45, 'emitted heat', color=RED, ha='center', va='center')
-    # Bars from 200 K, scale 0.033 units per K
-    k, y0 = 0.033, 0.75
+    # Bars from 0 K, scale 0.0108 units per K
+    k, y0 = 0.0108, 0.75
     t = temperature()
     ax.plot([5.75, 9.7], [y0, y0], color=INK, lw=0.8)
     for xb, temp, c, name in (
         (6.65, t, BLUE, 'without a\ngreenhouse effect'),
         (8.75, 288.0, ORANGE, 'real mean\nsurface'),
     ):
-        h = (temp - 200) * k
+        h = temp * k
         ax.add_patch(plt.Rectangle((xb - 0.55, y0), 1.1, h, fc=c, lw=0))
         ax.text(xb, y0 + h + 0.25, f'{temp:.0f} K', ha='center', va='center', color=c, fontweight='bold')
         ax.text(xb, y0 - 0.38, name, ha='center', va='center', color=INK, fontsize=8, linespacing=1.1)
-    ax.text(5.65, y0 + 0.02, '200 K', ha='right', va='center', color=INK, fontsize=8)
+    ax.plot([6.1, 9.7], [y0 + t * k] * 2, color=INK, lw=0.9, ls=(0, (4, 3)), zorder=4)
+    ax.text(5.65, y0 + 0.02, '0 K', ha='right', va='center', color=INK, fontsize=8)
     ax.text(7.7, 4.45, '33 K warmer: greenhouse effect', ha='center', va='center', color=INK)
     return fig
 

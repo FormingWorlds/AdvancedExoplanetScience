@@ -12,7 +12,7 @@ COLS = ['methane', 'CO$_2$', 'CO', 'ammonia']
 ROWS = [
     (
         'Ocean of water',
-        ['yes, but it\nneeds a source', 'yes', 'models\ndisagree', 'little: it goes\ninto the water'],
+        ['yes, with a\nsource (debated)', 'yes', 'models\ndisagree', 'little: it goes\ninto the water'],
     ),
     ('Ocean of magma', ['yes', 'less than CO', 'more than CO$_2$', 'little: it goes\ninto the magma']),
     ('Gas-rich planet', ['yes', 'a little', 'a little', 'yes']),
