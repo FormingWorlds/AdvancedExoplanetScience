@@ -425,8 +425,7 @@ An independent method, which measures the radii of the stars with stellar vibrat
 The same valley appears.
 Its position depends on the period: the radius of the valley falls with the period to the power of about −0.09 ({numref}`fig:w3-valley-slope`).
 Although the change is small, its direction distinguishes between explanations.
-Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, whereas a falling valley is consistent with planets that lost their hydrogen because of the light of the star.
-Models in which the heat inside the planet drives the loss predict almost the same slope, as {ref}`week 4 <week4>` shows.
+Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, whereas a falling valley is consistent with planets that lost their hydrogen because of the light of the star ({ref}`week 4 <week4>`).
 
 ```{figure} ../figures/week3/valley_slope.avif
 :name: fig:w3-valley-slope
@@ -437,8 +436,8 @@ Radius against period for the planets of {cite:t}`VanEylen2018` (106 of 117, bec
 ```
 
 The valley itself is measured, whereas its cause is inferred from models.
-Two processes of gas loss are discussed, one driven by the light of the star and one by the heat of the planet.
-The section {ref}`Born with hydrogen or born with water? <week3-water>` shows an explanation that does not depend on either of them.
+Gas loss that is driven by the light of the star is one explanation.
+The section {ref}`Born with hydrogen or born with water? <week3-water>` shows another one that does not depend on this light.
 
 ### Peas in a pod
 
@@ -507,7 +506,7 @@ In the second idea many sub-Neptunes form outside the snow line, where about hal
 A model of a whole population tests this second idea {cite:p}`Izidoro2022`.
 It simulates many systems from the disk to the final orbits and compares their statistics with the observed planets.
 In this model late giant impacts are common, and only the case with a mixture of rocky and water-rich planets has a radius valley, whereas a population of only one kind has a single peak.
-The impacts remove much of the hydrogen, so neither the light of the star nor the heat of the planet is required.
+The impacts remove much of the hydrogen, so the light of the star is not required for this.
 {cite:t}`VanEylen2018` interpret the valley differently: because it is so clear and lies where models with rocky cores predict it, they argue that the planets did not come from outside the snow line.
 
 A new survey of stars smaller than the Sun adds an argument for water.
@@ -549,7 +548,7 @@ Calculated radius of two sub-Neptunes against their age: rock with a hydrogen en
 
 - **Gravity does not pull dust together from the start.** Small grains stick by forces between their surfaces. Gravity becomes important only for dense clumps of pebbles and for bodies of kilometres and larger.
 - **An occurrence rate of 0.13 does not mean that 13 percent of the stars have such a planet.** It is the mean number of planets per star. One star can have several planets, so the percentage of stars with a planet can be lower. The correction also says nothing about planets that the survey could not detect at all.
-- **The radius valley does not prove that light or heat removed the atmospheres.** The valley is a measured lack of planets of a certain size. Gas loss by the light of the star, gas loss by the heat of the planet, and a mixture of rocky and water-rich planets with giant impacts can all produce a valley in models.
+- **The radius valley does not prove that starlight removed the atmospheres.** The valley is a measured lack of planets of a certain size. Gas loss by the light of the star can produce a valley in models, and so can a mixture of rocky and water-rich planets with giant impacts.
 - **The lifetime of disks and the snow line are not fixed numbers.** The lifetime comes from warm dust near the star, and individual disks differ greatly. The snow line moves when the star and the disk change, so the place of a planet today does not tell directly if it formed with ice.
 
 ## Open questions

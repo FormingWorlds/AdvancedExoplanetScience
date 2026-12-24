@@ -72,9 +72,6 @@ core
 core accretion
   The formation of a giant planet from a solid core that grows first and then attracts gas. ({ref}`week 3 <week3>`)
 
-core-powered mass loss
-  The loss of gas that is driven by the heat from the inside of the planet and the normal light of the star. ({ref}`week 4 <week4>`)
-
 cosmic shoreline
   The line in a diagram of starlight against escape velocity that separates the bodies with air from the bodies without air in the solar system. ({ref}`week 4 <week4>`)
 
