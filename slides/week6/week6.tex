@@ -31,12 +31,14 @@
   {mixture_triangle}
 
 \figureframe{How do we know the density of rock at \fwlhl{500 GPa}?}
-  {1 GPa: about 10,000 times the air pressure at sea level.\\[8pt] Earthquake waves test our laws inside Earth, and lasers reach the pressures of larger planets.\\[8pt]
-   For other materials we often calculate.\slideref{Millot2015}}
+  {Inside Earth, earthquake waves test our laws.\\[8pt]
+   For larger planets, we use laser experiments, here with silica.\\[8pt]
+   1 GPa: about 10,000 times the air pressure at sea level.\slideref{Millot2015}}
   {pressure_axis}
 
 \figureframe{Does the iron follow the \fwlhl{star}?}
-  {20 rocky planets and their stars. CMF: core mass fraction.\\[8pt] Two ways to fit a line: slope 1.3 ± 1.0 or 5.6 ± 1.6. With a slope of 1, planets copy their stars.\slideref{Brinkman2024}}
+  {CMF: core mass fraction. With a slope of 1, planets copy their stars.\\[8pt]
+   Two ways to fit a line: slope 1.3 ± 1.0 or 5.6 ± 1.6.\slideref{Brinkman2024}}
   {brinkman_2024_iron}
 
 % ---------------------------------------------------------------- Convection
@@ -44,8 +46,6 @@
 
 \wideframe{Solid rock \fwlhl{flows}}
   {mantle_convection}{Hot rock rises, cold plates sink, some centimetres per year}
-
-\statementframe{Conduction alone would need about \fwlhl{270 billion years} to transport heat through the mantle.}
 
 \wideframe{Buoyancy works against \fwlhl{viscosity}}
   {rayleigh_forces}{Warm rock only rises far if it moves faster than it cools}
@@ -64,20 +64,21 @@
 \questionframe[Talk with your neighbour for one minute.]{A mantle is \fwlhl{twice} as deep. What happens to its Rayleigh number, and what did you assume?}
 
 \figureframe{Convection moves \fwlhl{more} heat than conduction}
-  {Our example for Earth, with $10^{22}$ Pa s: 19 times as much heat as conduction alone.\slideref{Tachinami2011}}
+  {Conduction alone would need about 270 billion years.\\[8pt]
+   Convection carries 19 times as much heat in our example for Earth, with $10^{22}$ Pa s.\slideref{Tachinami2011}}
   {heat_flux_rayleigh}
 
 \begin{frame}{The estimate gives the \fwlhl{order of magnitude}}
   \vspace{4pt}
   \[ q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right)^{1/3} \]
-  {\small $q$: heat flux, $k$: thermal conductivity, $\mathrm{Ra}_{c} \approx 1{,}000$: convection starts}\\[4pt]
+  {\small $q$: heat flux, $k$: thermal conductivity, $\mathrm{Ra}_{c} \approx 1{,}000$}\\[4pt]
 
   \renewcommand{\arraystretch}{1.4}
   \begin{tabular}{@{}p{0.52\textwidth}p{0.3\textwidth}@{}}
     Conduction alone & 1.8 TW\\
     Convection, $\eta = 10^{22}$ Pa s & \fwlhl{34 TW}\\
     Convection, $\eta = 10^{21}$ Pa s & \fwlhl{74 TW}\\
-    Measured, with the heat from the crust & 47 TW\\
+    Measured, crust included & 47 TW\\
   \end{tabular}
   \slideref{Tachinami2011,Davies2010}
 \end{frame}
@@ -96,10 +97,12 @@
   {herrick_2023_vent}{February and October 1991: the lower vent grew from 2.2 to 4.0 km²\slideref{Herrick2023}}
 
 \wideframe{Do larger planets have \fwlhl{plates}?}
-  {super_earth_models}{Three papers, three answers: the assumed rock properties and start temperature differ\slideref{ONeill2007,Korenaga2010,Noack2014}}
+  {super_earth_models}{Three papers, three answers: the assumed rock properties and start temperature differ\slideref{ONeill2007,Korenaga2010}\slideref{Noack2014}[right]}
 
 \figureframe{A larger mass may \fwlhl{not be enough} for plates}
-  {More mass drives the flow, but in one model the gain is too small for a dry planet.\\[8pt] More pressure can stiffen deep rock and remove the gain.\\[8pt] A sketch. Shaded: what we do not know.\slideref{Korenaga2010,Noack2014}}
+  {In one model, the gain with mass is too small for a dry planet.\\[8pt]
+   Pressure can stiffen deep rock and remove most of the gain.\\[8pt]
+   A sketch. Shaded: unknown.\slideref{Korenaga2010,Noack2014}}
   {rayleigh_mass}
 
 \wideframe{Plates can be a \fwlhl{phase}}
@@ -109,9 +112,7 @@
 \sectionframe{Tides and starlight}{Heat inside, heat outside}
 
 \wideframe{Tides turn motion into \fwlhl{heat}}
-  {tides}{This requires an elongated orbit and friction inside the rock}
-
-\statementframe{Io is about as large as our Moon, but it is full of active volcanoes. Days before Voyager flew past, a paper \fwlhl{predicted} that tides have probably melted a large part of Io.\slideref{Peale1979}}
+  {tides}{Io: days before Voyager flew past, a paper predicted that a large part is probably molten\slideref{Peale1979}}
 
 \wideframe{\fwlhl{Where} is Io heated?}
   {pettine_2024_io}{Neither heating model fits, and gravity excludes a global magma ocean near the surface\slideref{Pettine2024,Park2025}}
@@ -125,15 +126,15 @@
   \vspace{10pt}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.17\textwidth}p{0.76\textwidth}@{}}
-    \fwlhl{Measured} & Four transits. Sulfur dioxide preferred by 3.6 sigma over a flat line. In a second code by 2.2 over other atmospheres, but only weakly over a flat line\\
-    \fwlhl{Assumed} & Signal of the planet, volcanoes as the source, tides as the heat\\
-    \fwlhl{How sure} & Low. A planet without air and spots on the star are not excluded\\
+    \fwlhl{Measured} & Sulfur dioxide preferred over a flat line by 3.6 sigma, but only weakly in a second code\\
+    \fwlhl{Assumed} & Signal of the planet, volcanoes as source, tides as heat\\
+    \fwlhl{How sure} & Low: neither an airless planet nor star spots can be excluded\\
   \end{tabular}
   \slideref{BelloArufe2025}
 \end{frame}
 
 \wideframe{Starlight melts a \fwlhl{shallow} layer}
-  {lava_planet}{K2-141 b, modelled at 3,000 K: the magma ocean is only 2 to 3\,\% of the radius deep (drawn too thick)\slideref{Meier2026}}
+  {lava_planet}{K2-141 b, model at 3,000 K: a magma ocean of 2 to 3\,\% of the radius, drawn too thick\slideref{Meier2026}}
 
 % ---------------------------------------------------------------- Magnetic fields
 \sectionframe{Magnetic fields}{A signal from the core}
@@ -147,26 +148,23 @@
   {tachinami_2011_lifetime}
 
 \wideframe{The radio signal of tau Bootis b did \fwlhl{not} come back}
-  {radio_signal}{A magnetic field can cause radio waves. Was it an error of the instrument, or a source that changes?\slideref{Turner2024}}
-
-\statementframe{Radio bursts from the giant planet beta Pictoris b require a field of at least \fwlhl{0.63 or 1.25 kilogauss}, depending on how the waves form. A preprint of 2026, not yet confirmed.\slideref{OrtizCeballos2026}}
+  {radio_signal}{Radio waves can reveal a field. An instrument error in 2017, or a source that changes?\slideref{Turner2024}}
 
 \wideframe{Each test of the interior can \fwlhl{mislead} us}
   {three_windows}{A convincing case requires more than one test}
 
 \figureframe{LHS 3844 b has a \fwlhl{dark} surface}
-  {A hot rocky planet without thick air.\\[8pt]
-   Red points: the first three eclipses. The granite with the most silica (green) does not fit.\\[8pt]
-   With all eleven eclipses, the type of rock is still open.\slideref{Zieba2026,Paragas2026}}
+  {Red points: the first three eclipses. The granite with the most silica (green) does not fit.\\[8pt]
+   After all eleven eclipses, the type of rock is still open.\slideref{Zieba2026,Paragas2026}}
   {zieba_2026_spectrum}
 
 \begin{frame}{How \fwlhl{sure} are we?}
   \vspace{12pt}
   \renewcommand{\arraystretch}{1.5}
   \begin{tabular}{@{}p{0.7\textwidth}p{0.22\textwidth}@{}}
-    TRAPPIST-1 planets are less dense than Earth-like & \fwlhl{high}\\
-    We know the reason & \fwlhl{low}\\
-    The iron of a planet follows its star & \fwlhl{low to medium}\\
+    TRAPPIST-1 planets: less dense than Earth-like & \fwlhl{high}\\
+    The reason is known & \fwlhl{low}\\
+    The iron follows the star & \fwlhl{low to medium}\\
     Larger rocky planets have plates & \fwlhl{low}\\
     L 98-59 b has volcanoes & \fwlhl{low}\\
     LHS 3844 b has a dark surface & \fwlhl{high}\\
