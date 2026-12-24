@@ -1,0 +1,10 @@
+# NASA Planetary Fact Sheets, https://nssdc.gsfc.nasa.gov/planetary/factsheet/, retrieved 2026-12-24. temp: mean surface temperature, or the temperature at 1 bar for the giant planets.
+name,mass_kg,radius_km,density,albedo,teq,a_au,period_d,ecc,temp
+Mercury,3.3010e23,2439.7,5429,0.068,439.6,0.387,87.969,0.2056,440
+Venus,4.8673e24,6051.8,5243,0.77,226.6,0.723,224.701,0.0068,737
+Earth,5.9722e24,6371.0,5513,0.294,254.0,1.000,365.256,0.0167,288
+Mars,6.4169e23,3389.5,3934,0.250,209.8,1.524,686.980,0.0935,214
+Jupiter,1.89813e27,69911,1326,0.343,109.9,5.203,4332.589,0.0487,165
+Saturn,5.6832e26,58232,687,0.342,81.0,9.537,10755.699,0.0520,134
+Uranus,8.6811e25,25362,1270,0.300,58.1,19.191,30685.4,0.0469,76
+Neptune,1.02409e26,24622,1638,0.290,46.6,30.069,60189.018,0.0097,72

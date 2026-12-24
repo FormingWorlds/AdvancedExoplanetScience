@@ -1,0 +1,58 @@
+% Slides of the MSc course Exoplanets: the lab theme on a light ground, plus the course logo.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{exoplanets}[2026/12/24 Exoplanets course slides]
+\providecommand{\fwlfontpath}{../theme/fwl-fonts/}
+\providecommand{\fwlassetpath}{../theme/fwl-assets/}
+\usetheme{fwl}
+\graphicspath{{figures/}{../theme/}}
+% No word breaks on slides
+\hyphenpenalty=10000 \exhyphenpenalty=10000
+\AtBeginDocument{\hyphenpenalty=10000 \exhyphenpenalty=10000}
+% Short journal names in the references
+\fwljournal{The Astronomical Journal}{AJ}
+\fwljournal{The Astrophysical Journal Supplement Series}{ApJS}
+\fwljournal{Astronomy and Astrophysics}{A\&A}
+\fwljournal{Publications of the Astronomical Society of the Pacific}{PASP}
+\fwljournal{Journal of Astronomical Telescopes, Instruments, and Systems}{JATIS}
+\fwljournal{Proceedings of the National Academy of Sciences}{PNAS}
+\fwljournal{Proceedings of the National Academy of Science}{PNAS}
+\fwljournal{Annual Review of Astronomy and Astrophysics}{ARA\&A}
+\fwljournal{Annual Review of Earth and Planetary Sciences}{AREPS}
+\fwljournal{The Planetary Science Journal}{PSJ}
+\fwljournal{Journal of Geophysical Research (Planets)}{JGR Planets}
+\fwljournal{Journal of Geophysical Research}{JGR}
+\fwljournal{Earth and Planetary Science Letters}{EPSL}
+\fwljournal{Geophysical Research Letters}{GRL}
+\fwljournal{Nature Astronomy}{Nat. Astron.}
+\fwljournal{Nature Geoscience}{Nat. Geosci.}
+\fwljournal{Nature Communications}{Nat. Commun.}
+\fwljournal{Science Advances}{Sci. Adv.}
+\fwljournal{Space Science Reviews}{SSRv}
+\makeatletter
+% The course logo stands above the date on the title slide.
+\newcommand{\courselogo}{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \node[anchor=south west,inner sep=0]
+      at ([xshift=15.2pt,yshift=44pt]current page.south west)
+      {\includegraphics[height=52pt]{exoplanets-logo-ink}};
+  \end{tikzpicture}}
+\renewcommand{\titleframe}{{\fwl@titlepagetrue\begin{frame}\titlepage\courselogo\end{frame}}}
+\makeatother
+% Numbered points for the summary slide: \point{1}{text}
+\newcommand{\point}[2]{%
+  \par\noindent\makebox[26pt][l]{\fwllight\fwlsize{60}\textcolor{fwlSignal500}{#1}}%
+  \parbox[t]{0.86\textwidth}{\fwllight\fwlsize{54}#2}\par\vspace{14pt}}
+
+% A wide figure: \wideframe{title}{image}{caption in 1 line}
+\newcommand{\wideframe}[3]{%
+  \begin{frame}{#1}
+    \begin{tikzpicture}[remember picture,overlay]
+      \node[anchor=center,inner sep=0]
+        at ([yshift=-\fpeval{45*0.2371}pt]current page.center)
+        {\includegraphics[width=\fpeval{1790*0.2371}pt,height=\fpeval{770*0.2371}pt,
+          keepaspectratio]{#2}};
+      \node[anchor=south,inner sep=0,text width=\fpeval{1500*0.2371}pt,align=center,
+          font=\fwllight\fwlsize{30},text=fwlInk800]
+        at ([yshift=\fpeval{70*0.2371}pt]current page.south) {#3};
+    \end{tikzpicture}
+  \end{frame}}

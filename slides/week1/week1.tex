@@ -1,0 +1,309 @@
+% !TeX program = lualatex
+% Week 1, 90 minutes. The parts follow the chapter book/weeks/week1.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\addbibresource{references.bib}
+
+\title{Introduction and\\brief history}
+\author{Tim Lichtenberg}
+\date{Exoplanets, week 1\\9 February 2027}
+
+\begin{document}
+
+\titleframe
+
+% ---------------------------------------------------------------- The question, 10 min
+\questionframe[The question of this course]{How unique is \fwlhl{Earth}?}
+
+\figureframe{6,488 planets, and Earth is almost \fwlhl{alone}}
+  {Each grey point is a planet with a measured radius.\\[8pt]
+   Are planets like Earth rare, or do we not find them?\slideref{Christiansen2025}}
+  {earth_among_thousands}
+
+\wideframe{What does “like Earth” \fwlhl{mean}?}
+  {four_meanings}{Four different statements, and four different methods}
+
+\statementframe{No known planet has the size, the mass and the orbit of Earth, and also a star like the Sun.}
+
+\wideframe{Eight weeks, \fwlhl{one} question}
+  {course_path}{The words at the arrows are terms that the next week needs}
+
+\begin{frame}{How the course \fwlhl{works}}
+  \vspace{10pt}
+  \begin{tabular}{@{}p{0.2\textwidth}p{0.7\textwidth}@{}}
+    \fwlhl{Tuesday} & Lecture, then two or three talks by students\\[7pt]
+    \fwlhl{Thursday} & Tutorial: recap, worksheet, response paper\\[7pt]
+    \fwlhl{Friday} & Discussion of the response papers\\[18pt]
+    \fwlhl{Grade} & Exam 40\,\%, response papers 28\,\%, talk 26\,\%,\\
+      & questions of the group 6\,\%\\
+  \end{tabular}
+\end{frame}
+
+\wideframe{The field is young, and it grows \fwlhl{fast}}
+  {planets_per_year}{Kepler changed the field from single planets to thousands\slideref{Christiansen2025}}
+
+% ---------------------------------------------------------------- Planets in numbers, 15 min
+\sectionframe{Planets in numbers}{The solar system as the ruler}
+
+\wideframe{Earth is \fwlhl{tiny} next to the Sun}
+  {sun_planets_scale}{The numbers are radii in units of the radius of Earth}
+
+\begin{frame}{Three planets to know \fwlhl{by heart}}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.2\textwidth}p{0.22\textwidth}p{0.22\textwidth}p{0.22\textwidth}@{}}
+    & \fwlhl{Earth} & \fwlhl{Neptune} & \fwlhl{Jupiter}\\
+    Mass & 1 & 17 & 318\\
+    Radius & 1 & 3.9 & 11\\
+    Density & 5.5 g/cm³ & 1.6 g/cm³ & 1.3 g/cm³\\
+    Orbit & 1 year & 165 years & 12 years\\
+  \end{tabular}
+\end{frame}
+
+\figureframe{Density tells \fwlhl{rock} from \fwlhl{gas}}
+  {Mass divided by volume.\\[8pt] Small planets are dense, large planets are light.}
+  {density_bars}
+
+\wideframe{\fwlhl{Three materials} build every planet}
+  {building_materials}{Rock and metal, “ice”, hydrogen and helium}
+
+\statementframe{“Ice” is the name of a material. Inside Neptune it is a \fwlhl{hot fluid}.}
+
+\figureframe{Pressure makes planets \fwlhl{denser}}
+  {Compare a planet with a curve at the same mass, and not with a stone.\slideref{Seager2007}}
+  {seager_2007_curves}
+
+\wideframe{A planet balances \fwlhl{light} and \fwlhl{heat}}
+  {energy_balance}{The balance gives the equilibrium temperature}
+
+\figureframe{Venus is far from its \fwlhl{balance}}
+  {Venus reflects 77\,\% of the light. Its calculated temperature is lower than that of Earth.}
+  {temperatures}
+
+\statementframe{An equilibrium temperature is a \fwlhl{calculated number}, and not the temperature of a surface.}
+
+\questionframe[Talk with your neighbour for one minute.]{You can measure only \fwlhl{one} number of a planet. Which one?}
+
+% ---------------------------------------------------------------- How to find a planet, 27 min
+\sectionframe{How to find a planet}{The planet is hidden, so we watch the star}
+
+\statementframe{The Sun is about ten billion times \fwlhl{brighter} than Earth in visible light.}
+
+\wideframe{The star moves \fwlhl{too}}
+  {star_moves}{Star and planet move around their common centre of mass}
+
+\wideframe{A line that moves gives a \fwlhl{velocity}}
+  {line_to_velocity}{The shift is drawn far too large: Jupiter changes a wavelength by 4 parts in 100 million}
+
+\begin{frame}{What sets the size of the \fwlhl{signal}?}
+  \vspace{4pt}
+  \[ K = \left(\frac{2\pi G}{P}\right)^{1/3} \frac{m_{\rm p}\sin i}{\left(M_\star+m_{\rm p}\right)^{2/3}} \frac{1}{\sqrt{1-e^{2}}} \]
+  \vspace{2pt}
+
+  Large for a \fwlhl{heavy} planet, a \fwlhl{short} period and a \fwlhl{light} star.\\[8pt]
+  Example with the Sun: Jupiter 12.5 m/s, Earth 0.089 m/s.
+  \slideref{Lovis2010}
+\end{frame}
+
+\wideframe{Jupiter is easy, Earth is \fwlhl{not}}
+  {earth_jupiter_velocity}{Velocity of the Sun caused by one planet alone}
+
+\statementframe{Earth moves the Sun by 9 centimetres per second. You walk about \fwlhl{15 times} faster.}
+
+\wideframe{One curve, three different \fwlhl{bodies}}
+  {minimum_mass}{Radial velocity gives only a minimum mass}
+
+\figureframe{Seven of these “planets” were \fwlhl{not planets}}
+  {Gaia measured the true mass.\\[8pt] 30 Ari B b: from 9.9 to 147 Jupiter masses.\slideref{Kiefer2021}}
+  {kiefer_2021_true_mass}
+
+\wideframe{A transit, \fwlhl{step by step}}
+  {transit_steps}{The depth gives the size, and the time between two transits gives the period}
+
+\begin{frame}{The depth gives the \fwlhl{radius}}
+  \vspace{8pt}
+  \[ \delta \simeq \left(\frac{R_{\rm p}}{R_\star}\right)^{2} \]
+  \vspace{6pt}
+
+  In front of the Sun:\\[6pt]
+  \begin{tabular}{@{}p{0.2\textwidth}p{0.4\textwidth}@{}}
+    Jupiter & 1.0\,\%\\
+    Neptune & 0.13\,\%\\
+    \fwlhl{Earth} & \fwlhl{0.0084\,\%}\\
+  \end{tabular}
+  \slideref{Fressin2013}
+\end{frame}
+
+\wideframe{A transit of Earth is almost \fwlhl{invisible}}
+  {transit_depths}{The first three panels have the same axis}
+
+\wideframe{A transit needs \fwlhl{luck}}
+  {transit_geometry}{The chance is about the radius of the star divided by the distance of the planet}
+
+\statementframe{For each planet like Earth that transits, about \fwlhl{200} others do not.}
+
+\begin{frame}{Two methods, one \fwlhl{density}}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.34\textwidth}p{0.55\textwidth}@{}}
+    Radial velocity & minimum mass\\
+    Transit & radius and tilt of the orbit\\
+    \fwlhl{Both together} & \fwlhl{true mass and density}\\
+  \end{tabular}
+\end{frame}
+
+\questionframe[Talk with your neighbour for one minute.]{A star becomes a little fainter every three days. Is it a \fwlhl{planet}?}
+
+\wideframe{Stars can \fwlhl{imitate} a planet}
+  {impostors}{The most frequent case for Kepler: a larger planet at an unseen companion star\slideref{Fressin2013}}
+
+\figureframe{About \fwlhl{one in ten} signals is false}
+  {Calculated for Kepler.\\[8pt] For giant planets with short periods, measured velocities gave about 35\,\%.\slideref{Fressin2013}}
+  {false_positive_rates}
+
+\wideframe{The star is \fwlhl{louder} than an Earth}
+  {luhn_2023_noise_top}{Simulated surveys of ten years: active regions make the signal 5.5 times weaker\slideref{Luhn2023}}
+
+\begin{frame}{How sure are we that it is a \fwlhl{planet}?}
+  \vspace{16pt}
+  \point{1}{\fwlhl{Candidate}: it looks like a planet.}
+  \point{2}{\fwlhl{Validated}: other causes are very improbable.}
+  \point{3}{\fwlhl{Confirmed}: a second, independent proof.}
+\end{frame}
+
+\wideframe{Five methods, five \fwlhl{quantities}}
+  {all_methods}{Transit and radial velocity found more than nine of ten known planets}
+
+% ---------------------------------------------------------------- History, 10 min
+\sectionframe{A brief history}{From false alarms to thousands of planets}
+
+\wideframe{The history begins with \fwlhl{errors}}
+  {history_timeline}{Claims above the line, accepted discoveries below it}
+
+\statementframe{Barnard's star, 1963: a planet is claimed. Ten years later, two other telescopes do \fwlhl{not} see it.\slideref{vandeKamp1963}\slideref{Gatewood1973}}
+
+\figureframe{A real planet that nobody \fwlhl{claimed}}
+  {Gamma Cephei: a first hint in 1988, doubt in 1992, accepted in 2003 after 21 years of data.\slideref{Hatzes2003}}
+  {hatzes_2003_gamma_cephei}
+
+\figureframe{The first planets orbit a \fwlhl{dead star}}
+  {The pulses of a pulsar arrive a little early and a little late.\\[8pt] Two planets, 66.6 and 98.2 days.\slideref{Wolszczan1992}}
+  {wolszczan_1992_periods}
+
+\figureframe{51 Pegasi b: a giant with a \fwlhl{4-day} orbit}
+  {The first planet at a star like the Sun.\\[8pt] At least half the mass of Jupiter.\slideref{Mayor1995}}
+  {mayor_1995_51_pegasi}
+
+\statementframe{“\ldots{} certainly \fwlhl{not predicted} by current models of giant planet formation.”\slideref{Mayor1995}}
+
+\wideframe{The proof: the planet passes \fwlhl{on time}}
+  {charbonneau_2000_transit}{HD 209458 b, September 1999: two transits at the times that the velocities had predicted\slideref{Charbonneau2000}}
+
+\statementframe{0.63 Jupiter masses in 1.27 Jupiter radii: only a \fwlhl{gas giant} is so light.\slideref{Charbonneau2000}}
+
+\begin{frame}{From single planets to \fwlhl{thousands}}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.24\textwidth}p{0.66\textwidth}@{}}
+    \fwlhl{Kepler}, 2009 & watched 156,000 stars at the same time\\
+    \fwlhl{TESS}, 2018 & watches almost the whole sky, at stars that are 10 to 100 times brighter\\
+  \end{tabular}
+  \slideref{Borucki2010}\slideref{Ricker2015}
+\end{frame}
+
+% ---------------------------------------------------------------- The planets that we know, 18 min
+\sectionframe{The planets that we know}{Maps, names and what they hide}
+
+\figureframe{The \fwlhl{map} of the known planets}
+  {First read the axes: period and radius.\\[8pt] Then find the four groups.\slideref{Christiansen2025}}
+  {period_radius}
+
+\statementframe{Two of three measured planets have a size between Earth and Neptune. The solar system has \fwlhl{none}.}
+
+\begin{frame}{The names describe a \fwlhl{size}}
+  \vspace{16pt}
+  \point{1}{\fwlhl{Super-Earth}: larger than Earth, nothing more.}
+  \point{2}{\fwlhl{Sub-Neptune}: smaller than Neptune.}
+  \point{3}{\fwlhl{Hot Jupiter}: a giant with an orbit of days.}
+\end{frame}
+
+\figureframe{Small planets follow the \fwlhl{rock} curve}
+  {Most planets above 1.6 Earth radii need something lighter.\slideref{Seager2007}\slideref{Christiansen2025}}
+  {mass_radius}
+
+\figureframe{Three groups, \fwlhl{without} a model}
+  {688 planets.\\[8pt] The slope changes at 4.4 and at 127 Earth masses.\slideref{Mueller2024}}
+  {muller_2024_groups}
+
+\questionframe[Talk with your neighbour for one minute.]{A planet lies between the curves of rock and water. What is it \fwlhl{made of}?}
+
+\wideframe{A small star makes Earth \fwlhl{visible}}
+  {small_star}{The same planet, and a transit that is 70 times deeper}
+
+\figureframe{\fwlhl{Seven} planets at one small star}
+  {TRAPPIST-1: 0.76 to 1.13 Earth radii.\\[8pt] All seven transit.\slideref{Gillon2017}}
+  {gillon_2017_trappist}
+
+\wideframe{TRAPPIST-1 is \fwlhl{tiny}}
+  {compact_systems}{All seven planets would fit inside the orbit of Mercury}
+
+\figureframe{The \fwlhl{nearest} star has a planet}
+  {Proxima Centauri b: 1.4 m/s, 11.2 days, at least 1.3 Earth masses.\\[8pt] No transit, so no radius.\slideref{AngladaEscude2016}}
+  {anglada_2016_proxima}
+
+\wideframe{One side always sees the \fwlhl{star}}
+  {locked_rotation}{A planet with locked rotation does rotate: exactly once per orbit}
+
+\statementframe{For most exoplanets, locked rotation is \fwlhl{expected}. Nobody has measured it.}
+
+\figureframe{Each method sees its own \fwlhl{corner}}
+  {Earth lies outside all of them.\slideref{Christiansen2025}}
+  {survey_limits}
+
+\statementframe{We see what exists, multiplied by what we can \fwlhl{detect}.}
+
+\wideframe{Kepler tested \fwlhl{itself}}
+  {thompson_2018_tests}{Weak signals with 200 to 500 days, stars like the Sun: only 50.5\,\% of the candidates are real signals\slideref{Thompson2018}}
+
+% ---------------------------------------------------------------- How to read a paper, 10 min
+\sectionframe{Your work in this course}{How to read a paper}
+
+\wideframe{\fwlhl{Four questions} for each paper}
+  {paper_questions}{Read the conclusion last\slideref{Charbonneau2000}}
+
+\statementframe{Most papers measure the star. An error in the star is an error in the \fwlhl{planet}.}
+
+\wideframe{One question, \fwlhl{many answers}}
+  {fernandes_2025_eta}{How many planets like Earth does a star like the Sun have? From about 0.02 to about 1\slideref{Fernandes2025}}
+
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.7\textwidth}p{0.2\textwidth}@{}}
+    HD 209458 b is a gas giant that transits & \fwlhl{high}\\
+    Most Kepler candidates are planets & \fwlhl{medium}\\
+    Planets below 1.6 Earth radii are mostly rock & \fwlhl{medium}\\
+    Planets like Earth are common & \fwlhl{low}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{We find planets through their star.}
+  \point{2}{The map shows what we can detect.}
+  \point{3}{Ask what was measured and what was assumed.}
+\end{frame}
+
+\begin{frame}{This \fwlhl{week}}
+  \vspace{10pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.27\textwidth}p{0.63\textwidth}@{}}
+    \fwlhl{Now} & Choose the paper of your talk\\
+    \fwlhl{Thursday}, 11:00 & Tutorial: how to search and how to write a response paper\\
+    \fwlhl{Friday}, 11:00 & Discussion of the first papers\\
+  \end{tabular}
+\end{frame}
+
+\closingframe[Tuesday 16 February, 13:00, room 5419.0257]{Next week: what \fwlhl{light} tells us}
+
+\end{document}

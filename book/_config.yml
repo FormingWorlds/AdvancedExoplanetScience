@@ -14,7 +14,11 @@ bibtex_bibfiles:
 sphinx:
   extra_extensions:
     - sphinx_proof
+    - sphinx.ext.extlinks
   config:
+    # {script}`week1/name` links to the script of a figure
+    extlinks:
+      script: ["https://github.com/FormingWorlds/AdvancedExoplanetScience/blob/main/scripts/figures/%s.py", "%.0sdata and code"]
     bibtex_reference_style: author_year
     bibtex_default_style: chicago
     numfig: true

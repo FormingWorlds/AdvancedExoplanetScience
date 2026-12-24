@@ -1,0 +1,6 @@
+# Run in the folder of a week: latexmk -r ../latexmkrc week1.tex
+$pdf_mode = 4;
+$bibtex_use = 2;
+$bibtex_fudge = 0;
+ensure_path('TEXINPUTS', '../theme//');
+ensure_path('BIBINPUTS', '../../book//');

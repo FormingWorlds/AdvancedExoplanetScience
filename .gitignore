@@ -10,3 +10,6 @@ build/
 
 # System files
 .DS_Store
+
+# Slide builds; the finished PDF files are in book/_static/slides
+slides/*/build/
