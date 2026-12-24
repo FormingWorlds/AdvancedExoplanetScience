@@ -176,6 +176,10 @@ This is a model, not a measurement.
 Predicted eclipse depth of LHS 3844 b against the surface pressure, for oxygen mixed with different amounts of carbon dioxide. The black line with the grey band is the measured depth with its error. Solid blue line: pure carbon dioxide. Other blue lines: oxygen with a little carbon dioxide. Orange arrow: pressures that the data exclude. Pink arrow: thin air that the wind of the star removes in a model. Reproduced from {cite:t}`Kreidberg2019`.
 ```
 
+JWST has made this result stronger.
+{cite:t}`Zieba2026` measured the spectrum of the day side between 5 and 12 micrometres, which fits best with a dark surface that contains little silica, such as basalt ({ref}`week 6 <week6>`).
+Together with the Spitzer data, it lowers the limit from 10 bar to about 1 bar, the pressure on Earth, for all compositions that they tested, if there are no clouds.
+
 ### TRAPPIST-1 b and c: one clear case and one open case
 
 The small star TRAPPIST-1 has seven rocky planets ({ref}`week 1 <week1>`).
@@ -252,6 +256,14 @@ However, the low value of the first visit depends on the data analysis, because 
 
 Eclipse depth of 55 Cancri e at 4.5 micrometres for five visits of JWST, with errors. The first depth is consistent with zero. Values from Table 1 of {cite:t}`Patel2024`. Course-original figure ({script}`week7/cancri_eclipses`).
 ```
+
+Two studies of 2026 disagree about the gas.
+{cite:t}`Snellen2026`, in a preprint, searched the same five visits for the spectral lines of carbon monoxide.
+They found bright lines at about 8σ on 18 November, the visit with the smallest eclipse depth, weak signs at about 3σ in two other visits, and nothing in the other two.
+Their best models contain much hydrogen and at least 1000 times less carbon dioxide than carbon monoxide.
+In contrast, {cite:t}`Zhan2026` compared the spectrum of Hu and colleagues with models in three dimensions and found at least 10 bar of air with more than 1 percent carbon dioxide.
+Weather in these models is too weak to explain the changes between the visits.
+Both studies thus support an atmosphere, although their main evidence comes from different days.
 
 TOI-561 b is a second case, and its density of 4.3 g/cm³, which is low for a rocky planet of about 1.4 Earth radii, was the first hint of a thick atmosphere.
 {cite:t}`Teske2025` measured a day side between 1800 and 2150 K, depending on the analysis, whereas a dark rock without heat transport would have 2950 K.
@@ -549,15 +561,15 @@ Strength of the signal of water (left), carbon monoxide (centre) and both togeth
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. | The rotation is locked, and the air is oxygen or nitrogen with carbon dioxide. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, because three results agree. Thin air of some gases is not excluded by the data alone. |
+| LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019,Zieba2026`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. The spectrum of the day side from 5 to 12 micrometres. | The rotation is locked, and the air is oxygen, nitrogen or carbon dioxide without clouds. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, because two telescopes agree. The newer limit of about 1 bar depends on models without clouds. Thinner air of some gases is not excluded by the data alone. |
 | TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Zieba2023`. | Eclipses and one phase curve at 15 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the slow changes of the signal that come from the detector are removed correctly, and one wavelength band represents the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where the errors are larger. The result depends on climate models and on one wavelength band. |
-| 55 Cancri e has an atmosphere {cite:p}`Hu2024,Patel2024`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium** for an atmosphere, because the low temperature is hard to explain without air. **Low** for the type of gas, which may be carbon dioxide or carbon monoxide. |
+| 55 Cancri e has an atmosphere {cite:p}`Hu2024,Patel2024,Snellen2026,Zhan2026`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. Lines of carbon monoxide, strong in one of these five. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium** for an atmosphere. The low temperature is hard to explain without air, and carbon monoxide that moves with the planet makes the case stronger. However, its lines are strong in only one visit, and no realistic model reaches their full strength. **Low** for the type of gas, because one study finds carbon monoxide with hydrogen and another finds thick carbon dioxide. |
 | WASP-43 b has clouds on its night side {cite:p}`Bell2024`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction {cite:p}`Komacek2016` or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
 ```
 
 ## Where beginners get lost
 
-- **"No thick atmosphere" does not mean "no atmosphere".** The data exclude thick air, for example more than 10 bar on LHS 3844 b. Thin air is often still possible.
+- **"No thick atmosphere" does not mean "no atmosphere".** The data exclude thick air, for example more than about 1 bar on LHS 3844 b. Thinner air is often still possible.
 - **A cold day side does not always mean that winds carry heat away.** A bright surface or clouds also make the day side colder, and a gas that absorbs in the observed band makes it look colder. TOI-561 b is an example where heat transport alone may not be enough: with 1800 to 2150 K it looks colder than a dark planet with full heat transport, which would have 2310 K.
 - **East and west, morning and evening are easy to mix up.** A hot spot in the east makes the peak come before the eclipse. During a transit, the leading edge is the morning edge with air from the night side, and the trailing edge is the evening edge with air from the day side.
 - **The black body equation does not work for every star.** It works for LHS 3844 b at 4.5 micrometres. For TRAPPIST-1 b at 15 micrometres it gives a depth that is much too small, because this cool star is fainter there than a black body of 2566 K. Real studies use a measured or modelled spectrum of the star.
@@ -565,7 +577,7 @@ Strength of the signal of water (left), carbon monoxide (centre) and both togeth
 ## Open questions
 
 - **Does any rocky planet of a small red star have an atmosphere, and what observation would prove it?** Start with {cite:t}`Hammond2025`, {cite:t}`Gillon2026`, {cite:t}`Koll2019` and {cite:t}`Zahnle2017`.
-- **Why does the light of 55 Cancri e change within days, and can very hot rocky planets keep an atmosphere for billions of years?** Start with {cite:t}`Patel2024`, {cite:t}`Hu2024` and {cite:t}`Teske2025`.
+- **Which gas surrounds 55 Cancri e, why does its light change within days, and can very hot rocky planets keep an atmosphere for billions of years?** Start with {cite:t}`Patel2024`, {cite:t}`Snellen2026`, {cite:t}`Zhan2026` and {cite:t}`Teske2025`.
 - **What are the clouds on hot planets made of, and why do models still not reproduce the night side of WASP-43 b and the two edges of WASP-39 b?** Start with {cite:t}`Bell2024` and {cite:t}`Espinoza2024`.
 
 ```{admonition} Links to the other weeks
