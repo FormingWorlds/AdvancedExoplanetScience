@@ -19,7 +19,7 @@ def make():
     ok = np.isfinite(a['pl_orbper'] + a['pl_rade'] + a['pl_radeerr1'])
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     ax.scatter(a['pl_orbper'][ok], a['pl_rade'][ok], s=2.2, c=BLUE, alpha=0.35, lw=0)
-    for y in (1.25, 1.6, 4, 8):
+    for y in (1.25, 1.75, 3.5, 8):
         ax.axhline(y, color=GREY, lw=0.6, ls=(0, (4, 3)), zorder=0)
     place = {
         'Mercury': (6, 0, 'left'),
@@ -28,8 +28,8 @@ def make():
         'Mars': (5, 0, 'left'),
         'Jupiter': (-6, 1, 'right'),
         'Saturn': (6, 2, 'left'),
-        'Uranus': (-5, -6, 'right'),
-        'Neptune': (0, -8, 'center'),
+        'Uranus': (-5, 5, 'right'),
+        'Neptune': (4, 8, 'center'),
     }
     for n, v in solar_system().items():
         dx, dy, ha = place[n]
@@ -48,9 +48,9 @@ def make():
     ax.text(2.4e5, 24, 'cold giants', color=INK, va='center', ha='right')
     for y, name in (
         (16, 'giant planets'),
-        (5.7, 'Neptune size'),
+        (5.2, 'Neptune size'),
         (2.5, 'sub-Neptunes'),
-        (1.42, 'super-Earths'),
+        (1.48, 'super-Earths'),
         (0.7, 'Earth size\nand smaller'),
     ):
         ax.text(1.02, y, name, transform=ax.get_yaxis_transform(), color=INK, va='center')
