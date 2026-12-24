@@ -1,3 +1,9 @@
+---
+myst:
+  html_meta:
+    description: "How the magma ocean and the first atmosphere of a rocky planet control each other, and why Earth and Venus became so different."
+---
+
 (week5)=
 
 # Week 5: Interior and atmospheric evolution
@@ -33,7 +39,7 @@ After this week you can
 
 {ref}`Week 4 <week4>` explained how a planet loses its air, and this week asks where this air comes from.
 Venus and Earth have almost the same size and formed around the same star, but Earth has oceans, whereas the surface of Venus has a temperature of 737 K.
-Some of the steps that made them so different may have happened when both planets were still molten, and almost no trace of that time remains at their surfaces.
+Some of the steps that made them so different may have happened when both planets were still molten.
 This chapter therefore follows a planet from its molten beginning to its first ocean.
 
 ## Inside a rocky planet, and where its heat comes from
@@ -45,10 +51,10 @@ In {ref}`week 3 <week3>` and {ref}`week 4 <week4>` the word core mostly meant th
 The mantle is covered by the **crust**, a thin skin of lighter rock.
 In Earth the core reaches out to 3,480 km from the centre, and the mantle fills almost all of the rest up to 6,371 km.
 These borders were derived from the waves of earthquakes, which change their speed from layer to layer {cite:p}`Dziewonski1981`.
-The atmosphere is thin in comparison: three quarters of the air lie below a height of about 10 km, which is one part in 600 of the radius.
 
 ```{figure} ../figures/week5/earth_cut.avif
 :name: fig:w5-earth-cut
+:alt: Cut through Earth with a grey iron core that fills about half of the radius, a brown mantle around it, and a zoom that shows how thin the crust and the air are.
 :width: 100%
 :align: center
 
@@ -62,31 +68,32 @@ Molten rock is called **magma**, or simply melt.
 ### Three sources of heat
 
 The heat that melts a young planet has three main sources: the impacts that built the planet, the sinking of iron, and the decay of radioactive elements.
-When heavy iron falls to the centre and forms the core, it sets free energy in the same way as a falling stone.
+When heavy iron falls to the centre and forms the core, it releases energy like a falling stone.
 The radioactive elements in the rock heat the present Earth slowly, whereas short-lived ones such as aluminium-26 released much heat at the very beginning {cite:p}`Lebrun2013`.
 
 A planet like Earth gains about 38 million joules for each kilogram from the impacts while it grows ({numref}`fig:w5-energy-budget`).
-Heating cold rock by 2000 K, which takes it above its melting temperature at the surface, requires only about 2.4 million joules per kilogram, and melting it another 0.4 million {cite:p}`KrissansenTotton2021`.
+Heating cold rock by 2000 K requires only about 2.4 million joules per kilogram, and melting it another 0.4 million {cite:p}`KrissansenTotton2021`.
 Thus, the impacts bring about 13 times the sum of the two, enough to melt the whole planet, although deep rock melts only at a higher temperature.
-The planet melts only if it keeps a good part of this heat, which is difficult when many small bodies hit it, because the surface cools again between the impacts.
-The giant impacts of {ref}`week 3 <week3>`, in contrast, typically come at the end of the growth and deliver their heat much faster than the surface can radiate it away.
+However, the planet melts only if it keeps a good part of this heat.
+Between many small impacts the surface cools again, whereas the giant impacts of {ref}`week 3 <week3>` deliver their heat much faster than the surface can radiate it away.
 
 ```{figure} ../figures/week5/energy_budget.avif
 :name: fig:w5-energy-budget
+:alt: Bar chart in which the growth of Earth by impacts releases 38 million joules per kilogram, far above the 2.4 million that heat rock and the 0.4 million that melt it.
 :width: 70%
 :align: center
 
-Energy for each kilogram of planet, on a logarithmic axis. The growth of Earth from small pieces sets free about 38 million joules per kilogram. This is far more than the energy that heats rock by 2000 K or melts it. The growth energy is $3GM/(5R)$, with the mass $M$ and the radius $R$ of Earth. Own estimate with the values for rock of {cite:t}`KrissansenTotton2021`. Course-original figure ({script}`week5/energy_budget`).
+Energy for each kilogram of planet, on a logarithmic axis. Red is the growth of Earth from small pieces, and blue is the energy that heats rock by 2000 K or melts it. The growth energy is $3GM/(5R)$, with the mass $M$ and the radius $R$ of Earth. Own estimate with the values for rock of {cite:t}`KrissansenTotton2021`. Course-original figure ({script}`week5/energy_budget`).
 ```
 
 {numref}`fig:w5-heat-then-now` compares the heat from inside with the sunlight.
 Bare magma at 2000 K radiates about 900,000 W per square metre, while Earth, with an albedo of 0.3, absorbs about 240 W/m² of sunlight today.
-The heat from inside Earth is only 0.09 W/m², or 47 terawatts in total, which {cite:t}`Davies2010` derived from 38,347 measurements of the heat flow through the ground.
-Therefore, the Sun determines the temperature of our surface today.
-At a surface of bare magma, in contrast, the heat from inside far exceeds the sunlight.
+The heat from inside Earth is only 0.09 W/m², or 47 terawatts in total {cite:p}`Davies2010`.
+Therefore, the Sun determines the temperature of our surface today, whereas at a surface of bare magma the heat from inside far exceeds the sunlight.
 
 ```{figure} ../figures/week5/heat_then_now.avif
 :name: fig:w5-heat-then-now
+:alt: Bar chart on a logarithmic axis with 900,000 watts per square metre from bare magma, 240 from absorbed sunlight and only 0.09 from the inside of Earth today.
 :width: 70%
 :align: center
 
@@ -101,9 +108,9 @@ The equilibrium temperature of Earth, at which it emits as much heat as it absor
 This difference of about 33 K is the greenhouse effect of the atmosphere.
 
 A **greenhouse gas** such as water vapour or carbon dioxide lets most of the sunlight pass, but it absorbs infrared light, in which a planet gives off its heat.
-Infrared light from the warm ground is absorbed and emitted again on its way up, until it reaches a height above which the air is so thin that the light escapes to space.
-This height is the **emission layer**.
-Its temperature must be about 255 K, because it is the layer that balances the absorbed sunlight.
+Infrared light from the warm ground is absorbed and emitted again on its way up, until it reaches the **emission layer**.
+Above this layer the air is so thin that the light escapes to space.
+The emission layer balances the absorbed sunlight, so its temperature must be about 255 K.
 
 Air becomes colder with height, by about 6.5 K for each kilometre, so an emission layer at 2 km lies above a ground that is 13 K warmer.
 More greenhouse gas moves the emission layer up to a colder height.
@@ -113,6 +120,7 @@ The equilibrium temperature is only 227 K ({ref}`week 1 <week1>`), but the surfa
 
 ```{figure} ../figures/week5/emission_height.avif
 :name: fig:w5-emission-height
+:alt: Two parallel lines of temperature that falls with height, in which more gas raises the emission layer at the same 255 kelvin and makes the ground warmer.
 :width: 70%
 :align: center
 
@@ -122,60 +130,60 @@ Temperature against height for a planet with little and with much greenhouse gas
 ### Steam has an upper limit
 
 Warm air holds more water vapour than cold air, and water vapour is itself a greenhouse gas.
-Therefore, each warming brings more water into the air, and this water warms the planet further.
-On Earth today this effect strengthens a warming, but the warming stays limited because a warmer planet also radiates more heat.
+Therefore, each warming brings more water into the air, which warms the planet further.
+On Earth today this effect stays limited, because a warmer planet also radiates more heat.
 
-However, in a thick atmosphere of pure steam a warmer surface may no longer increase the heat loss.
-In thick steam, heat escapes only from a high level, above which only a small mass of steam is left.
+However, under a thick atmosphere of pure steam, a warmer surface may no longer increase the heat loss.
+There, heat escapes only from a high level with little steam above it.
 The pressure at a level is determined by the weight of the gas above it, so this level always lies at about the same pressure.
-High up, the steam is so cold that droplets form.
-There it is in balance with liquid water, so it has one fixed temperature at each pressure.
+At this height the steam is so cold that droplets form, and steam in balance with liquid water has one fixed temperature at each pressure.
 Therefore, this level also keeps nearly the same temperature, between about 250 and 300 K, even if the ground below is much hotter {cite:p}`Goldblatt2013`.
 The loss of heat reaches an upper limit, the **radiation limit** ({numref}`fig:w5-radiation-limit`).
 
 ```{figure} ../figures/week5/radiation_limit.avif
 :name: fig:w5-radiation-limit
+:alt: Line plot in which the heat loss of a planet under thick steam stays flat at about 280 watts per square metre up to 1600 kelvin, while a bare planet loses steeply more.
 :width: 70%
 :align: center
 
-Heat loss to space against the temperature of the surface, for a planet without an atmosphere (dashed line) and for a planet under thick steam (solid line). The steam curve is flat at about 280 W/m² and rises again only when the surface is very hot. Schematic, after the idea of {cite:t}`Nakajima1992`, with values from {cite:t}`Goldblatt2013`. Course-original figure ({script}`week5/radiation_limit`).
+Heat loss to space against the temperature of the surface, for a planet without an atmosphere (dashed line) and under thick steam (solid line). Schematic, after the idea of {cite:t}`Nakajima1992`, with values from {cite:t}`Goldblatt2013`. Course-original figure ({script}`week5/radiation_limit`).
 ```
 
-{cite:t}`Nakajima1992` explained this limit with a simple model of one column of air, in which the heat loss under pure water vapour becomes flat at about 293 W/m² ({numref}`fig:w5-nakajima`).
-{cite:t}`Goldblatt2013` repeated the calculation without clouds and with modern data for the absorption of water, and found 282 W/m², which we round to 280 W/m².
-In this newer model the heat loss rises again when the surface is hotter than about 1600 K.
-Steam absorbs weakly near a wavelength of 4 micrometres, so this light then escapes from deeper and hotter layers.
+{cite:t}`Nakajima1992` explained this limit with a simple model, in which the heat loss under pure water vapour becomes flat at about 293 W/m² ({numref}`fig:w5-nakajima`).
+A later calculation without clouds and with modern data for the absorption of water found 282 W/m² {cite:p}`Goldblatt2013`, which we round to 280 W/m².
+In this newer model the heat loss rises again above a surface temperature of about 1600 K, because light from deeper and hotter layers then escapes.
 
 <!-- Fig. 3 of Nakajima et al. 1992 -->
 ```{figure} ../figures/week5/nakajima_1992_limit.avif
 :name: fig:w5-nakajima
+:alt: Line plot of infrared heat loss against surface temperature in which the curve for pure water vapour rises and then stays flat near 293 watts per square metre up to 600 kelvin.
 :width: 60%
 :align: center
 
-Infrared light that leaves the top of the atmosphere (vertical axis, W/m²) against the temperature of the surface (horizontal axis, K) in a simple model. The lowest curve is an atmosphere of water vapour only. The curve above it contains 1 bar of another gas that does not absorb. The steep line is a black body, and the dashed line (Komabayashi-Ingersoll limit) is a second, higher limit that follows from the uppermost layer of the atmosphere alone. Reproduced from {cite:t}`Nakajima1992`.
+Infrared light that leaves the top of the atmosphere (vertical axis) against the temperature of the surface (horizontal axis) in a simple model. The lowest curve is pure water vapour, and the curve above it contains 1 bar of another gas that does not absorb. The steep line is a black body. The dashed line is a second, higher limit from the uppermost layer alone. Reproduced from {cite:t}`Nakajima1992`.
 ```
 
 A planet that absorbs more sunlight than this limit cannot get rid of the extra heat, so the temperature rises and the ocean evaporates completely.
 This is the **runaway greenhouse**.
 The temperature stops rising when the planet again loses as much heat as it absorbs.
-If one ocean of water (the mass of the oceans of Earth) has become steam, this happens when the surface has reached about 1500 K to more than 2000 K, depending on the model {cite:p}`Kasting1988,Goldblatt2013,Boer2025`.
+For one ocean of water (the mass of Earth's oceans), this happens at a surface temperature of about 1500 K to more than 2000 K, depending on the model {cite:p}`Kasting1988,Goldblatt2013,Boer2025`.
 At such a temperature the rock at the surface begins to melt.
 
 In the classic model of {cite:t}`Kasting1988` without clouds, the runaway starts at 1.4 times the sunlight of Earth today.
-At 1.1 times, much water already reaches the upper atmosphere, where sunlight splits it and the hydrogen escapes to space.
-In newer models without clouds, both happen with less sunlight ({ref}`week 8 <week8>`).
+Newer models without clouds find a lower value ({ref}`week 8 <week8>`).
 
 We can now compare Earth and Venus with the limit ({numref}`fig:w5-earth-venus-limit`).
-The young Sun had about 70 percent of its brightness today {cite:p}`Kasting1988`, so a young Earth that reflected 30 percent of the light absorbed 167 W/m², which is far below the limit.
+The young Sun had about 70 percent of its brightness today {cite:p}`Kasting1988`.
+A young Earth that reflected 30 percent of the light therefore absorbed 167 W/m², which is far below the limit.
 A young Venus with the same albedo absorbed 319 W/m², which is above it.
 The albedo of the young Venus is unknown, and bright clouds that reflected 70 percent of the light would lower the absorbed sunlight to only 137 W/m².
-The clouds of Venus reflect even more today, but for a young planet under steam this is an extreme case.
-In newer models, atmospheres rich in water reflect little light, even with thick clouds.
-A brighter planet is possible if it rotates slowly, or if its air is rich in carbon dioxide and poor in water {cite:p}`Marcq2017`.
-Clouds also hold back heat: in the model of these authors, a complete cover of thick clouds lowers the limit by up to 40 percent.
+For a young planet under steam this is an extreme case, because in newer models atmospheres rich in water reflect little light, even with thick clouds {cite:p}`Marcq2017`.
+A planet reflects more if it rotates slowly, or if its air is rich in carbon dioxide and poor in water.
+Clouds also hold back heat: in the same study, a complete cover of thick clouds lowers the limit by up to 40 percent.
 
 ```{figure} ../figures/week5/earth_venus_limit.avif
 :name: fig:w5-earth-venus-limit
+:alt: Bar chart of absorbed sunlight in which the young Earth lies far below the steam limit of 280 watts per square metre, Venus lies above it, and Venus with bright clouds lies below it.
 :width: 70%
 :align: center
 
@@ -184,8 +192,7 @@ Sunlight that Earth and Venus absorbed when the Sun had 70 percent of its bright
 
 The radiation limit above was calculated for thick steam above solid ground.
 Molten rock dissolves water, so the limit may not hold above magma.
-We return to this question when we know how much water magma dissolves.
-Until then we use the limit, as our own estimate and the models of Hamano and Lebrun and their colleagues do.
+We return to this question below, and until then we use the limit.
 
 ## A molten planet cools under its atmosphere
 
@@ -194,21 +201,20 @@ Until then we use the limit, as our own estimate and the models of Hamano and Le
 Giant impacts can melt a large part of the mantle, and the result is a **magma ocean**: a deep layer of molten rock that covers the whole planet ({numref}`fig:w5-impact-to-surface`).
 The magma cools from the top, but in the simple picture it becomes solid from below.
 The reason is that with depth the melting temperature of rock rises faster than the temperature of the well-mixed magma {cite:p}`Bower2022`.
-While the mantle becomes solid, it releases gas.
-This release is called **outgassing**, and it builds an atmosphere.
+While the mantle becomes solid, it releases gas, and this **outgassing** builds an atmosphere.
 At the end a solid surface remains, and if there is enough water and the air can cool, the steam condenses to the first ocean.
 
 ```{figure} ../figures/week5/impact_to_surface.avif
 :name: fig:w5-impact-to-surface
+:alt: Four sketches on a time axis that lead from a giant impact to an orange magma ocean, to a mantle that turns solid from below under thick air, and to a solid surface.
 :width: 100%
 :align: center
 
-Four steps from a giant impact to a solid surface: impact, global magma ocean, a mantle that becomes solid from below under a thick atmosphere, and a solid surface with or without an ocean. Grey is the iron core, brown is solid rock, orange is molten rock, light blue is the atmosphere and darker blue is the ocean. The times are orders of magnitude from the models of {cite:t}`Lebrun2013` and {cite:t}`Nicholls2024`. Schematic, not to scale. Course-original figure ({script}`week5/impact_to_surface`).
+Four steps from a giant impact to a solid surface with or without an ocean. Grey is the iron core, brown is solid rock, orange is molten rock, light blue is the atmosphere and darker blue is the ocean. The times are orders of magnitude from the models of {cite:t}`Lebrun2013` and {cite:t}`Nicholls2024`. Schematic, not to scale. Course-original figure ({script}`week5/impact_to_surface`).
 ```
 
 How long does this take?
-The time is the heat stored in the molten mantle, divided by the rate at which it leaves through the surface.
-Our estimate follows the model of {cite:t}`Hamano2013`.
+The time is the heat stored in the molten mantle, divided by the rate at which it leaves through the surface {cite:p}`Hamano2013`.
 
 ```{math}
 :label: eq:w5-cooling
@@ -233,14 +239,14 @@ This assumes that the steam mixes down to the surface. In newer models the lowes
 ```
 
 An atmosphere of steam makes the cooling about 8,000 times slower in this estimate ({numref}`fig:w5-cooling-time`), which assumes that thick steam exists from the start.
-With one ocean, most of the water is at first dissolved in the magma, as we calculate below, so the early cooling is faster.
 In the full model of {cite:t}`Lebrun2013`, Earth becomes solid in 4,000 years without an atmosphere, and in 1.5 million years with one of steam and carbon dioxide.
-A later correction, which we discuss below, makes the second time shorter {cite:p}`Marcq2017`.
-In this model the factor is thus at most about 400, far below our 8,000.
+A later correction makes the second time shorter {cite:p}`Marcq2017`.
+The factor in this model is thus at most about 400, far below our 8,000.
 The main reason is that bare magma radiates less and less while it cools, whereas our estimate keeps the heat loss of 2000 K.
 
 ```{figure} ../figures/week5/cooling_time.avif
 :name: fig:w5-cooling-time
+:alt: Falling straight line of cooling time against heat loss, both logarithmic, with a point for bare magma at 440 years and a point for a steam atmosphere at 3.5 million years.
 :width: 70%
 :align: center
 
@@ -251,114 +257,111 @@ Cooling time of the molten mantle of Earth against its net heat loss, for a fixe
 
 {cite:t}`Hamano2013` calculated the cooling for planets at different distances from the Sun, together with the escape of hydrogen to space, and found two types ({numref}`fig:w5-hamano`).
 A planet of **type I** is far enough from its star to absorb less sunlight than the radiation limit.
-Unless it is close to the border, it becomes solid within several million years.
+Unless it is close to the border between the two types, it becomes solid within several million years.
 If it also starts with one ocean of water or more, it keeps most of this water, which forms the first ocean.
-A planet of **type II** is too close.
-It cools only as fast as it loses its steam to space.
+A planet of **type II** is closer to the star, and it cools only as fast as it loses its steam to space.
 At 0.7 au it can stay molten for about 100 million years if it starts with five oceans of water, and longer with more.
-When it is finally solid, most of the water is gone.
+At the end, most water is gone.
 
 <!-- Fig. 4 of Hamano et al. 2013 -->
 ```{figure} ../figures/week5/hamano_2013_two_types.avif
 :name: fig:w5-hamano
+:alt: Two line plots against orbital distance, in which the time to become solid peaks near 0.76 astronomical units and the water left at the end jumps from very little inside to almost all outside.
 :width: 60%
 :align: center
 
-Two types of rocky planet in a model. (a) Time until the magma ocean is solid. (b) Water that is left at this time. The horizontal axis is the distance from a star like the young Sun. The colours give the water at the start, from 0.01 to 10 oceans of Earth. The dotted lines show the time that a planet needs to lose all its water, and the thick black line is the longest time for planets of type I. The upper axis gives the sunlight that the planet absorbs, and $F_{\rm lim}$ marks the radiation limit. At about 0.76 au, planets with much water change from slow and dry (left) to fast and wet (right). Reproduced from {cite:t}`Hamano2013`.
+Two types of rocky planet in a model: (a) time until the magma ocean is solid, and (b) water that is left then, against the distance from a star like the young Sun. The colours give the water at the start in oceans of Earth. Dotted lines show the time to lose all water, the thick black line the longest time for type I, and $F_{\rm lim}$ the radiation limit. Reproduced from {cite:t}`Hamano2013`.
 ```
 
 In this model the border lies at about 0.76 au, and with other assumptions between 0.6 and 0.8 au.
-Earth at 1 au is clearly type I, but Venus at 0.72 au is so close to the border that the model cannot say which type it is.
+Earth is clearly type I.
+Venus at 0.72 au, however, is so close to the border that the model cannot say which type it is.
 In the model of {cite:t}`Lebrun2013`, water condenses after 0.1 million years on Mars, 1.5 million years on Earth and 10 million years on Venus ({numref}`fig:w5-first-ocean-times`).
 These times assume that thick clouds reflect 70 percent of the light.
 Venus can also end without any ocean.
-The same group later changed two things {cite:p}`Marcq2017`.
-First, they corrected an error in the atmosphere of this model, which had lost only about half as much heat as it should.
-In a test at 1 au, the corrected model becomes solid about 2.5 times faster, but the two types of planet remain.
-Second, they replaced the 70 percent by 20 percent, because thick steam reflects little light in newer calculations.
-This second change slows the cooling, because a darker planet absorbs more sunlight.
-The young Venus would then absorb about 365 W/m², which is above the limit.
-In our estimate it would then have no ocean, unless slow rotation or air rich in carbon dioxide kept it bright.
+The same group later corrected an error in the atmosphere of this model, which had lost only about half as much heat as it should {cite:p}`Marcq2017`.
+In a test at 1 au, the planet in the corrected model becomes solid about 2.5 times faster, but the two types of planet remain.
+They also assumed that the planet reflects 20 percent of the light instead of 70 percent.
+A darker planet absorbs more sunlight and therefore cools more slowly.
+The young Venus would absorb about 365 W/m², which is above the limit, so in our estimate it would have no ocean, unless slow rotation or air rich in carbon dioxide kept it bright.
 The times in the figure are therefore uncertain, most of all for Venus.
 
 ```{figure} ../figures/week5/first_ocean_times.avif
 :name: fig:w5-first-ocean-times
+:alt: Three horizontal time bars that show water condensing after 0.1 million years on Mars, 1.5 million years on Earth and 10 million years or never on Venus.
 :width: 100%
 :align: center
 
-Model times until water condenses on Mars, Earth and Venus, on a logarithmic axis. The hatched bar means that Venus can also have no ocean at all in the same type of model. Values from {cite:t}`Lebrun2013`. A corrected version of the model cools about 2.5 times faster at 1 au, but darker clouds would slow the cooling down {cite:p}`Marcq2017`. Course-original figure ({script}`week5/first_ocean_times`).
+Model times until water condenses on Mars, Earth and Venus, on a logarithmic axis. The hatched bar means that Venus can also have no ocean at all in the same type of model. Values from {cite:t}`Lebrun2013`. A corrected version cools about 2.5 times faster at 1 au, but darker clouds would slow the cooling down {cite:p}`Marcq2017`. Course-original figure ({script}`week5/first_ocean_times`).
 ```
 
 ### Did Venus ever have an ocean?
 
 The atmosphere of Venus contains almost no water today, but its hydrogen still shows a trace of the past.
-Deuterium, the heavy form of hydrogen from {ref}`week 1 <week1>`, has one more neutron, so it is twice as heavy as normal hydrogen.
-When hydrogen escapes to space, the light form leaves more easily and the heavy form stays behind.
-{cite:t}`Donahue1992` analysed the data of a probe that fell through the atmosphere of Venus, and confirmed a ratio of deuterium to hydrogen that is about 100 times higher than on Earth.
+Deuterium, the heavy form of hydrogen from {ref}`week 1 <week1>`, is twice as heavy as normal hydrogen, so it escapes to space less easily and stays behind.
+The data of a probe that fell through the atmosphere of Venus confirm that the ratio of deuterium to hydrogen is about 100 times higher than on Earth {cite:p}`Donahue1992`.
 Others quote about 150 times {cite:p}`Way2016`.
 This suggests that Venus lost water.
 A strong wind of hydrogen can also carry the heavy form away ({ref}`week 4 <week4>`), so the ratio gives only a lower limit for the lost water {cite:p}`KrissansenTotton2021`.
 However, a steady supply of new water, for example from comets, could also explain the ratio {cite:p}`Kasting1988`.
-Donahue and Hodges argue against such a balance between supply and escape, although they state that the ratio alone does not show how much water there was at the start or how it got there.
-In their view, the early Venus had at least 100 times more water than today.
-The ratio also leaves open whether the water was ever liquid.
+{cite:t}`Donahue1992` argue against such a balance, and conclude that the early Venus had at least 100 times more water than today.
+The ratio alone does not show how much water there was in total, how it got there, or whether it was ever liquid.
 
 Two histories therefore remain possible ({numref}`fig:w5-venus-histories`).
 In the first one, Venus is a planet of type II, whose water escaped early as steam, so there was never an ocean.
 In the second one, the steam condensed, and Venus had an ocean and a moderate climate until a later runaway greenhouse ended it.
-Either the slowly brightening Sun or a large release of carbon dioxide by volcanoes could have started it {cite:p}`KrissansenTotton2021`.
-The climate of such a Venus was calculated in three dimensions for two moments, 2.9 and 0.7 billion years ago {cite:p}`Way2016`.
-This model assumes a shallow ocean and an atmosphere like that of Earth, with about 1 bar of nitrogen and little carbon dioxide.
-Because Venus rotates very slowly, thick clouds grow on the day side in the model and reflect much of the sunlight.
-Under these conditions the model finds moderate temperatures at both times.
+Either the slowly brightening Sun or a large release of carbon dioxide by volcanoes could have started this runaway {cite:p}`KrissansenTotton2021`.
+In a climate model in three dimensions, such a Venus had moderate temperatures both 2.9 and 0.7 billion years ago {cite:p}`Way2016`.
+The model assumes a shallow ocean and air like that of Earth, and thick clouds on the day side of the slowly rotating planet reflect much of the sunlight.
 {cite:t}`KrissansenTotton2021` coupled the interior, the atmosphere and the loss of gas in one model, which can reproduce the Venus of today with and without an ocean in the past.
-In both cases the escape of hydrogen leaves oxygen, which then reacts with the rock.
 If a cool upper atmosphere of mostly carbon dioxide slowed the loss of water, the model slightly favours the ocean, but the present data do not decide.
-The isotopes of krypton and xenon could help to decide, because they constrain how gas escaped from Venus, and the planned DAVINCI mission aims to measure them {cite:p}`KrissansenTotton2021`.
+The isotopes of krypton and xenon, which the planned DAVINCI mission aims to measure, could help to decide, because they constrain how gas escaped from Venus {cite:p}`KrissansenTotton2021`.
 
 ```{figure} ../figures/week5/venus_histories.avif
 :name: fig:w5-venus-histories
+:alt: Two horizontal time bars for Venus, one that is dry almost from the start and one with an ocean until about 0.7 billion years ago, which both end dry today.
 :width: 100%
 :align: center
 
-Two histories of Venus that end with the same dry planet. The bars are schematic, and orange is the time of the magma ocean and its steam. The ocean is drawn from the end of the magma ocean, and in the longest model cases it still exists 1 to 0.7 billion years ago {cite:p}`KrissansenTotton2021,Way2016`. {cite:t}`Way2016` calculated the climate only at 2.9 and 0.7 billion years ago. The high ratio of deuterium to hydrogen is measured, and neither of the two models calculates it. Course-original figure ({script}`week5/venus_histories`).
+Two histories of Venus that end with the same dry planet. The bars are schematic, and orange is the time of the magma ocean and its steam. In the longest model cases the ocean still exists 1 to 0.7 billion years ago {cite:p}`KrissansenTotton2021,Way2016`. The ratio of deuterium to hydrogen is measured, and neither model calculates it. Course-original figure ({script}`week5/venus_histories`).
 ```
 
 ### The orbit matters most, but the gases matter too
 
 The estimates above treat the atmosphere as mostly steam, although magma can release many other gases.
-A larger set of models therefore covers 1,029 cases of a planet like Earth around a star like the Sun, with different orbits and different amounts of hydrogen, carbon and oxygen that is free to react (explained below) {cite:p}`Nicholls2024`.
-The models do not include the escape of gas, so they predict which planets stay molten, but not which planets become dry.
+A larger set of models therefore covers 1,029 cases of a planet like Earth around a star like the Sun, with different orbits and amounts of hydrogen, carbon and available oxygen (explained below) {cite:p}`Nicholls2024`.
+The models do not include the escape of gas, so they cannot show which planets become dry.
 In 40 percent of the cases the planet became solid, and in 60 percent it kept a permanent magma ocean.
-This share depends on the distances that the authors chose, so it is not a frequency of real planets.
+This share depends on the chosen distances.
 The orbit has the largest effect ({numref}`fig:w5-nicholls`).
-At distances of 0.74 au and less, only a small part of the planets becomes solid.
+Beyond 2 au all planets become solid, whereas at 0.74 au only a small part does, and at the three distances closer to the star none.
 The amount of hydrogen comes second.
 A thick layer of H₂ causes a strong greenhouse effect, because H₂ molecules absorb infrared light when they collide.
 
 <!-- Fig. 5 of Nicholls et al. 2024, panels a, e, i and m with their colour scales -->
 ```{figure} ../figures/week5/nicholls_2024_solidification.avif
 :name: fig:w5-nicholls
+:alt: Four stacked plots of the share of planets that are solid against time, in which the curves for different orbital distances spread far apart and those for the other three properties end close together.
 :width: 50%
 :align: center
 
-Number of model planets, in tenths, that are solid before a given time. Each panel sorts the same planets by another property, shown by the colour: (a) carbon relative to hydrogen, (e) available oxygen, (i) distance from the star, (m) hydrogen in oceans of Earth. Planets that never become solid are missing, so a curve that ends at 4 means that 6 of 10 planets stay molten. The planets nearest to the star never become solid, so their colours are missing in panel (i). There, the short olive curve is 0.74 au, the green curve 1.05 au, and the two light blue curves 2.1 and 3.2 au. The curves differ most in panel (i). The upper three panels cover a slightly wider range of time than the lowest one, so their large ticks, which mark the same times of 1, 10 and 100 million years, do not line up with the labels below. Reproduced from {cite:t}`Nicholls2024`.
+Number of model planets, in tenths, that are solid before a given time, so a curve that ends at 4 means that 6 of 10 stay molten. The colours sort the same planets by (a) carbon relative to hydrogen, (e) available oxygen, (i) distance and (m) hydrogen in oceans. In panel (i), olive is 0.74 au, green 1.05 au and light blue 2.1 and 3.2 au. The lowest time axis is slightly shorter. Reproduced from {cite:t}`Nicholls2024`.
 ```
 
 ## Gas in magma
 
-Most of the water of a largely molten planet is dissolved in the magma, which affects both the time at which an atmosphere forms and its composition.
+Most of the water of a largely molten planet is dissolved in the magma, which affects when an atmosphere forms and what it consists of.
 
 ### Magma dissolves gas, as soda does
 
 A closed bottle of soda holds much carbon dioxide in the water, and when it is opened, the pressure drops and bubbles come out.
 Magma does the same with water vapour and other gases ({numref}`fig:w5-soda-magma`).
 The amount of gas that a liquid can dissolve is its **solubility**.
-Gas also leaves when the magma becomes solid.
-Crystals take up very little water, so it goes into the magma that remains, and finally into the air.
+Gas also leaves when the magma becomes solid, because crystals take up very little water.
 
 ```{figure} ../figures/week5/soda_magma.avif
 :name: fig:w5-soda-magma
+:alt: Four sketches in which gas stays in a closed bottle and in a molten mantle, but escapes from an open bottle and from a mantle that is almost solid.
 :width: 100%
 :align: center
 
@@ -366,16 +369,15 @@ Gas in soda and in a magma ocean. The points are gas molecules. Gas leaves a liq
 ```
 
 The dissolved amount of water grows with the square root of the pressure.
-A water molecule splits when it enters the magma, and together with an oxygen atom of the magma it forms two OH groups.
-Because each molecule forms two groups, the pressure of the water vapour in balance with the magma is proportional to the square of the dissolved amount.
+A water molecule splits when it enters the magma and forms two OH groups with an oxygen atom of the magma.
+Therefore, the pressure of the water vapour in balance with the magma is proportional to the square of the dissolved amount.
 
 ```{math}
 :label: eq:w5-solubility
 X_{\rm H_2O} = S\,\sqrt{p_{\rm H_2O}}, \qquad S = 524\ \text{ppm bar}^{-1/2}
 ```
 
-$X_{\rm H_2O}$ is the mass of dissolved water divided by the mass of the magma, $p_{\rm H_2O}$ the pressure of the water vapour in bar, and $S$ the solubility constant in parts per million (ppm).
-The value of $S$ comes from the experiments of {cite:t}`Sossi2023`, which we discuss below.
+$X_{\rm H_2O}$ is the mass of dissolved water divided by the mass of the magma, $p_{\rm H_2O}$ the pressure of the water vapour in bar, and $S$ the solubility constant in parts per million (ppm) {cite:p}`Sossi2023`.
 
 ```{admonition} Example in numbers
 :class: note
@@ -393,46 +395,43 @@ Mantle rock was melted at 2173 K in gases with a known amount of water vapour an
 Infrared light then showed how much water the glass contains {cite:p}`Sossi2023`.
 The fitted exponent is 0.47, close to the 0.5 of a square root.
 However, the experiments reached only 0.027 bar of water vapour, so the values for a real magma ocean with tens or hundreds of bar are an extrapolation.
-Experiments with other types of magma support the square root up to about 1000 bar.
 
 <!-- Fig. 4 of Sossi et al. 2023 -->
 ```{figure} ../figures/week5/sossi_2023_solubility.avif
 :name: fig:w5-sossi-solubility
+:alt: Scatter plot with two parallel fitted lines, in which the water in molten rock rises steadily with the pressure of water vapour on logarithmic axes.
 :width: 60%
 :align: center
 
-Water in molten mantle rock (vertical axis, parts per million by mass) against the fugacity of water, which is its effective pressure (horizontal axis, bar). Both axes show logarithms. On the axes, C means concentration and f means fugacity, so CH₂O is not a molecule here. White and black points use the same data with two calibrations of the infrared measurement. A slope of 0.5 is a square root, and the lines have a slope of 0.47. They do not include the diamonds, which are samples in gas with more H₂ than H₂O. Reproduced from {cite:t}`Sossi2023`.
+Water in molten mantle rock (vertical axis, parts per million by mass) against the fugacity of water, which is its effective pressure (horizontal axis, bar), both as logarithms. C means concentration and f means fugacity. White and black points use the same data with two calibrations. The fitted lines do not include the diamonds, which are samples in gas with more H₂ than H₂O. Reproduced from {cite:t}`Sossi2023`.
 ```
 
 ### Water comes out late
 
 {numref}`fig:w5-ocean-partition` follows one ocean of water while the mantle becomes solid.
-When half of the mantle is molten, 99 percent of the water is dissolved, and at 30 percent still 98 percent, with only 5 bar of steam in the air.
+When 30 percent of the mantle is molten, 98 percent of the water is still dissolved, with only 5 bar of steam in the air.
 Most of the water comes out while the last tenth of the mantle becomes solid.
-Crystals and trapped melt, which this calculation ignores, would keep even more water inside.
 Hence, a planet with one ocean first cools faster than in our estimate above, and the slow cooling under thick steam begins late.
 
 ```{figure} ../figures/week5/ocean_partition.avif
 :name: fig:w5-ocean-partition
+:alt: Two line plots in which the steam in the air rises from 0.4 to 211 bar and the dissolved share of water drops from almost 100 to about 20 percent as the mantle solidifies.
 :width: 100%
 :align: center
 
-One ocean of water in Earth while the mantle becomes solid. Left: pressure of the steam in the atmosphere. Right: part of the water that is dissolved in the magma. Time runs from left to right, but the horizontal axis shows the molten part, on a logarithmic scale. Calculated with Eq. {eq}`eq:w5-solubility`, without water in crystals, other gases and trapped melt. Course-original figure ({script}`week5/ocean_partition`).
+One ocean of water in Earth while the mantle becomes solid: pressure of the steam (left) and dissolved part of the water (right). Time runs from left to right, but the horizontal axis shows the molten part, on a logarithmic scale. Calculated with Eq. {eq}`eq:w5-solubility` without other gases, crystals and trapped melt, of which the last two would keep more water inside. Course-original figure ({script}`week5/ocean_partition`).
 ```
 
 Carbon dioxide dissolves much less.
 In a calculation with 300 bar of each gas, a magma ocean as deep as the whole mantle dissolves more than 95 percent of the water, but only about 30 percent of the carbon dioxide {cite:p}`Hirschmann2012`.
-The same study shows that carbon also enters liquid iron, so a part can disappear into the core.
-Nevertheless, the first atmosphere above a deep magma ocean is probably rich in carbon and poor in steam.
+Therefore, the first atmosphere above a deep magma ocean is probably rich in carbon and poor in steam.
 
 ### Does the limit hold above magma?
 
-We now return to the radiation limit.
 In the model of {cite:t}`Boer2025`, one ocean of water makes an atmosphere of 269 bar above solid ground, but only 0.4 bar above a fully molten mantle.
 Such thin air holds back little heat.
-Therefore, even with pure steam the heat loss above a fully molten mantle exceeds the limit when the surface is hotter than about 500 K.
-Above a half molten mantle this happens at 750 K.
-The model chooses the molten part of the mantle and the surface temperature independently of each other, which is a simplification below about 1200 to 1400 K, where the rock at the surface becomes solid.
+Therefore, even with pure steam the heat loss exceeds the radiation limit when the surface is hotter than about 500 K above a fully molten mantle, or 750 K above a half molten one.
+The model sets the molten part and the surface temperature separately, which is a simplification below about 1200 to 1400 K, where the rock at the surface becomes solid.
 With a mixture of gases such as CO₂, CO and H₂, the curve of the heat loss has no flat part at all above molten mantles, whereas it keeps one above solid ground.
 Thus, a planet that warms up from a cold state meets the limit, but a planet that cools from a molten state may not.
 
@@ -440,56 +439,55 @@ Thus, a planet that warms up from a cold state meets the limit, but a planet tha
 
 Hydrogen and carbon can each leave the magma in two main forms, H₂ or H₂O and CO or CO₂, which differ in the number of oxygen atoms.
 If much oxygen is available in the magma, H₂O and CO₂ come out, and if little is available, H₂ and CO come out.
-Geologists call the first case **oxidised** and the second case **reduced**, and this property of a rock is called its **redox state**.
+Geologists call the first case **oxidised**, the second case **reduced**, and this property of a rock its **redox state**.
 
 The measure for the available oxygen is the **oxygen fugacity**, the effective pressure of oxygen that is in balance with the rock.
-Its values are tiny.
-They also change strongly with the temperature, so geologists compare the oxygen fugacity with that of a mixture of iron and iron oxide at the same temperature.
+Its values are tiny and change strongly with the temperature, so geologists compare it with the oxygen fugacity of a mixture of iron and iron oxide at the same temperature.
 On this scale, which is written **ΔIW**, zero means that iron metal and iron oxide exist next to each other, and +1 means that the oxygen fugacity is ten times higher.
 
-{numref}`fig:w5-oxygen-gases` shows the effect at one fixed temperature.
-Hydrogen changes from H₂ to H₂O at about ΔIW = +0.5, and carbon changes from CO to CO₂ at about ΔIW = +1.9.
+At one fixed temperature, hydrogen changes from H₂ to H₂O at about ΔIW = +0.5, and carbon changes from CO to CO₂ at about ΔIW = +1.9 ({numref}`fig:w5-oxygen-gases`).
 Between these two values, water and carbon monoxide are the main gases.
 
 ```{figure} ../figures/week5/oxygen_gases.avif
 :name: fig:w5-oxygen-gases
+:alt: Two plots with crossing curves in which water replaces hydrogen gas and, at higher available oxygen, carbon dioxide replaces carbon monoxide.
 :width: 100%
 :align: center
 
-Share of H₂ and H₂O (left) and of CO and CO₂ (right) in chemical balance at 2173 K, against the available oxygen, where one unit of ΔIW is a factor of 10. The solid lines are the forms with more oxygen. The dotted line is the value for the magma ocean of the young Earth. Calculated from the reactions with oxygen, with the ratios of {cite:t}`Sossi2020` as the reference and without methane (CH₄). Course-original figure ({script}`week5/oxygen_gases`).
+Share of H₂ and H₂O (left) and of CO and CO₂ (right) in chemical balance at 2173 K, against the available oxygen. Solid lines are the forms with more oxygen, and the dotted line is the magma ocean of the young Earth. Calculated with the ratios of {cite:t}`Sossi2020` as the reference and without methane (CH₄). Course-original figure ({script}`week5/oxygen_gases`).
 ```
 
 Which value did the young Earth have?
-In experiments, mantle rock was melted under gases with a known oxygen fugacity, and the part of the iron in its more oxidised form, Fe³⁺, was measured {cite:p}`Sossi2020` ({numref}`fig:w5-sossi-oxygen`).
+In experiments, mantle rock was melted under gases with a known oxygen fugacity, and the share of the more oxidised iron, Fe³⁺, was measured {cite:p}`Sossi2020` ({numref}`fig:w5-sossi-oxygen`).
 If the magma ocean contained as much Fe³⁺ as the mantle of today, its surface had ΔIW = +0.5 with an uncertainty of 0.7.
-From this value, and from an assumed 0.01 percent each of hydrogen and carbon and a trace of nitrogen in the rock, the same study calculated the first atmosphere.
-It contains about 100 bar of CO, about 7 bar each of H₂ and H₂O, 2.5 bar of nitrogen, and 16 to 21 bar of CO₂ (text and figure of the paper differ).
-When this gas cools, CO reacts with hydrogen, which forms CO₂, water and solid carbon, and the water condenses.
-An atmosphere of mostly CO₂ with some of the nitrogen remains, similar to that of Venus today.
+From this value, and from small assumed amounts of hydrogen, carbon and nitrogen in the rock, the same study calculated the first atmosphere.
+It contains about 100 bar of CO, 16 to 21 bar of CO₂, about 7 bar each of H₂ and H₂O, and 2.5 bar of nitrogen.
+When this gas cools, CO turns into CO₂ and the water condenses, so mostly CO₂ and some nitrogen remain, similar to Venus today.
 
 <!-- Fig. 2 and Fig. 3A of Sossi et al. 2020 -->
 ```{figure} ../figures/week5/sossi_2020_oxygen.avif
 :name: fig:w5-sossi-oxygen
+:alt: Two plots, on the left oxidised iron that rises with the available oxygen, and on the right gas pressures in which carbon monoxide is highest when hot and carbon dioxide when cool.
 :width: 100%
 :align: center
 
-Left: measured ratio of the more oxidised iron (Fe³⁺) to the less oxidised iron (Fe²⁺) in molten mantle rock against the oxygen fugacity ΔIW. The dashed line is a fit, and the grey lines show its uncertainty. In the printed equation of this fit, the second "log" is a misprint, because ΔIW is already a logarithm. The grey area (BSE) is the range of the mantle of Earth, which consists mostly of the rock peridotite. Right: calculated pressure of the gases on the early Earth while the atmosphere cools from the temperature of the magma (right edge) to about 300 K (left end of the curves). $P_{\rm T}$ is the total pressure. The vertical dashed lines mark, from right to left, where the rock is fully solid, where solid carbon forms and where water condenses. The left panel is an experiment, and the right panel is a calculation. Reproduced from {cite:t}`Sossi2020`.
+Left, from an experiment: ratio of more to less oxidised iron (Fe³⁺/Fe²⁺) in molten mantle rock, with the mantle of Earth in grey (BSE). In the printed equation, the second "log" is a misprint. Right, from a calculation: gases on the early Earth while the air cools from right to left, with the total pressure $P_{\rm T}$. Dashed lines mark where the rock is solid, solid carbon forms and water condenses. Reproduced from {cite:t}`Sossi2020`.
 ```
 
 Solubility and available oxygen act together while the magma ocean becomes solid ({numref}`fig:w5-bower`).
-In the models of {cite:t}`Bower2022`, carbon gases dominate at the start in all three cases: CO with little and medium oxygen, and CO₂ with much oxygen.
+In the models of {cite:t}`Bower2022`, carbon gases dominate at the start: CO with little and medium oxygen, and CO₂ with much oxygen.
 Most of the steam comes out when less than about 30 percent of the mantle is molten.
 At about this point the mantle changes from a liquid with crystals to a stiff mush, and a solid lid can form at the surface.
-If this happens, the rest of the water stays trapped inside.
-Thus, a large part of the water that a planet receives can survive the magma ocean in the mantle.
+If this happens, the rest of the water stays trapped, so a large part of the water that a planet receives can survive the magma ocean in the mantle.
 
 <!-- Fig. 5 of Bower et al. 2022, panels a, d and g -->
 ```{figure} ../figures/week5/bower_2022_gases.avif
 :name: fig:w5-bower
+:alt: Three line plots in which carbon monoxide or carbon dioxide has the highest pressure while the mantle is molten, and water or hydrogen rises steeply as the last melt disappears.
 :width: 100%
 :align: center
 
-Pressure of the gases above a magma ocean with as much hydrogen as one ocean of water contains, while the molten part of the mantle (melt) decreases from 100 percent (left) to zero (right). From left to right, the panels have little (ΔIW = −2), medium (+0.5) and much (+4) available oxygen. Red is CO, green CO₂, orange H₂, blue H₂O and purple CH₄. Solid lines have equal masses of carbon and hydrogen, and dashed lines have five times more carbon. Reproduced from {cite:t}`Bower2022`.
+Pressure of the gases above a magma ocean while the molten part of the mantle (melt) decreases from 100 percent to zero. From left to right, the panels have little (ΔIW = −2), medium (+0.5) and much (+4) available oxygen. The planet has the hydrogen of one ocean of water, and as much carbon by mass (solid lines) or five times more (dashed lines). Reproduced from {cite:t}`Bower2022`.
 ```
 
 ## Open question: do sub-Neptunes make their own water?
@@ -497,10 +495,8 @@ Pressure of the gases above a magma ocean with as much hydrogen as one ocean of 
 Sub-Neptunes, the planets with about 1.75 to 3.5 Earth radii from {ref}`week 1 <week1>`, can have a thick envelope of hydrogen gas above hot magma.
 This is one of the two explanations of {ref}`week 3 <week3>` for their size.
 The magma has never been observed, because the gas hides it.
-In a basic model, most of the hydrogen goes into the magma, where it hardly changes the radius, and how much goes in depends on the iron oxide {cite:p}`Kite2020`.
-Therefore, two planets with the same radius can differ by a factor of 20 in their total gas content.
 
-Hydrogen and magma also react ({numref}`fig:w5-hydrogen-makes-water`).
+Where hydrogen and magma touch, they can react ({numref}`fig:w5-hydrogen-makes-water`).
 Magma contains iron oxide, FeO, and hydrogen can take the oxygen away from the iron, so that water and metallic iron remain.
 
 $$ \mathrm{FeO + H_2 \rightarrow Fe + H_2O} $$
@@ -509,6 +505,7 @@ Therefore, water in an atmosphere does not prove that a planet received ice or f
 
 ```{figure} ../figures/week5/hydrogen_makes_water.avif
 :name: fig:w5-hydrogen-makes-water
+:alt: Sketch of hydrogen gas above orange magma, with arrows that show hydrogen and iron oxide meeting at the surface and turning into iron and water in the gas and the magma.
 :width: 100%
 :align: center
 
@@ -517,54 +514,54 @@ Hydrogen makes water from rock. Hydrogen gas reacts with iron oxide in the magma
 
 This reaction was tested in the laboratory ({numref}`fig:w5-miozzi`).
 Small pieces of rock in gas with hydrogen were pressed between two diamonds to 160,000 to 600,000 bar (16 to 60 gigapascal), and heated with a laser to 4000 K and more {cite:p}`Miozzi2025`.
-In most samples the iron oxide disappeared from the melt, and small drops rich in iron appeared.
-The melt took up as much hydrogen as 5.3 to 6.5 percent of water by mass would contain.
+In most samples the iron oxide disappeared from the melt, small drops rich in iron appeared, and the melt took up much hydrogen.
 The authors conclude that free water formed as well.
-This water was not seen directly, but they explain empty holes in the samples at lower pressure by water that escaped when the samples returned to normal pressure.
+It was not seen directly, but they explain empty holes in the samples at lower pressure by the escape of this water.
 Although the experiments leave open how much water a whole planet makes, they show that the reaction works at high pressure.
 
 <!-- Fig. 1 of Miozzi et al. 2025 -->
 ```{figure} ../figures/week5/miozzi_2025_experiment.avif
 :name: fig:w5-miozzi
+:alt: Two electron microscope images of a tiny sample with an outlined melt pocket, next to colour maps in which hydrogen is bright in the melt and silicon is weak.
 :width: 85%
 :align: center
 
-A sample after an experiment at 22.4 gigapascal and 4100 K. Left: images from an electron microscope of its two sides. The yellow line surrounds the melt that became solid last, inside rock that became solid earlier. Right: maps of hydrogen and silicon in the area of the white box, with a scale in micrometres. The colours give the strength of the signal (red is strong), and hydrogen is measured as OH (16O 1H). Hydrogen is concentrated in this last melt. The light blue circle marks a drop rich in iron ("Fe-enriched bleb"), as expected from the reaction. The dashed lines in the maps mark the edge of the sample (red), rock that became solid earlier (white) and the area behind an iron drop (light blue). The image shows the products and not the reaction itself. Reproduced from {cite:t}`Miozzi2025`.
+A sample after an experiment at 22.4 gigapascal and 4100 K. Left: its two sides under an electron microscope, where the yellow line surrounds the melt that became solid last. Right: maps of hydrogen (measured as OH) and silicon in the white box, where red is a strong signal. Hydrogen is concentrated in this last melt. The light blue circle marks a drop rich in iron. Reproduced from {cite:t}`Miozzi2025`.
 ```
 
 Two models of whole planets use different methods and find the same main effect: added hydrogen dilutes the water ({numref}`fig:w5-two-models`).
 {cite:t}`Werlen2025` took a computed population of planets at the moment when the gas disk is gone, and calculated the chemical balance of metal, magma and gas once.
 Even planets that had received up to 30 percent of ice lost most of it to reactions with the interior, and no planet kept more than 1.5 percent of its mass as water.
 The share of water in the atmosphere alone is often much higher.
-It is 10 to 90 percent if the atmosphere has less than a tenth of the mass of the planet, but mostly below 10 percent if it has more.
-The highest shares belong to planets that formed with the least ice, because their thin envelopes of hydrogen dilute the water from the magma only a little.
+It is 10 to 90 percent if the atmosphere is thin, but mostly below 10 percent if it has more than a tenth of the mass of the planet.
 {cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a fixed store of reactive oxygen in the magma.
 Above about 3 Earth masses this store typically runs out before the disk is gone.
 Hydrogen that arrives later then dilutes the water, to about 15 percent of the lower atmosphere at 5 Earth masses in the standard case.
-The share rises to about 25 to 30 percent if the gas disk is hotter, and falls to about 2 percent if the magma has as little iron oxide as Earth.
-Thus, in this model magma alone cannot keep the envelope rich in water, and another source is required, for example icy bodies that arrive late.
+With other assumptions about the disk and the iron oxide it is about 2 to 30 percent.
+Thus, in this model the envelope stays rich in water only with another source, for example icy bodies that arrive late.
 
 ```{figure} ../figures/week5/two_models.avif
 :name: fig:w5-two-models
+:alt: Table that compares two models, one with often 10 to 90 percent water in thin atmospheres and mostly below 10 percent in thick ones, the other with about 15 percent.
 :width: 100%
 :align: center
 
-Two models for the water in the atmospheres of sub-Neptunes, with their methods and results. The percentages of water are parts of the mass of the atmosphere, not of the planet. For {cite:t}`Kimura2026` they count only the lower layer, which is mixed with the gas from the magma. Thin means that the atmosphere has less than a tenth of the mass of the planet. Values from {cite:t}`Werlen2025` and {cite:t}`Kimura2026`. Course-original figure ({script}`week5/two_models`).
+Two models for the water in the atmospheres of sub-Neptunes. The percentages are parts of the mass of the atmosphere, for {cite:t}`Kimura2026` only of the lower layer that is mixed with the gas from the magma. Thin means that the atmosphere has less than a tenth of the mass of the planet. Values from {cite:t}`Werlen2025` and {cite:t}`Kimura2026`. Course-original figure ({script}`week5/two_models`).
 ```
 
 Both models assume that a surface separates the gas from the magma.
 Other calculations predict instead that hydrogen and molten silicate mix completely above about 4000 K at the high pressures inside a sub-Neptune, as water and alcohol do.
 In a model that includes this result, a cooling sub-Neptune has no fixed surface of magma {cite:p}`Rogers2025` ({numref}`fig:w5-rogers`).
-The border between the mixed interior and the gas above it is where the mixture separates into gas and melt, and it moves inward while the planet cools.
-Young planets can store tens of percent of their hydrogen in the mixed interior and release it later.
+The border of the mixed interior moves inward while the planet cools, so a young planet can store tens of percent of its hydrogen inside and release it later.
 
 <!-- Fig. 2 of Rogers et al. 2025 -->
 ```{figure} ../figures/week5/rogers_2025_structure.avif
 :name: fig:w5-rogers
+:alt: Quarter cut through a planet that changes smoothly from an orange mixed interior through a layer of silicate rain to a blue envelope of almost pure hydrogen.
 :width: 65%
 :align: center
 
-Interior of a sub-Neptune in which hydrogen and silicate mix (schematic, from the paper). In the orange interior both form one fluid that is neither liquid nor gas (supercritical). At the black dashed line, called the binodal, it separates into gas and drops of melt that rain out. RCB marks the borders between layers that move (convective) and layers that do not. Farther out, the envelope becomes almost pure hydrogen. Reproduced from {cite:t}`Rogers2025`.
+Interior of a sub-Neptune in which hydrogen and silicate mix (schematic). In the orange interior both form one fluid that is neither liquid nor gas (supercritical). At the black dashed line, called the binodal, it separates into gas and drops of melt that rain out. RCB marks the borders between layers that move (convective) and layers that do not. Reproduced from {cite:t}`Rogers2025`.
 ```
 
 Can an observation tell where the water comes from?
@@ -581,7 +578,7 @@ Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| Magma dissolves much water, and the amount follows the square root of the water pressure {cite:p}`Sossi2023`. | The water in 14 samples of molten mantle rock at about 2173 K and 1 bar total pressure, with up to 0.027 bar of water vapour. | The same law holds at the tens to hundreds of bar and the higher temperatures of a real magma ocean. | **High** for the law at low pressure, **medium** for the exact amount in a planet. The calibration changes the result by about 23 percent, and the pressure is extrapolated. |
+| Magma dissolves much water, and the amount follows the square root of the water pressure {cite:p}`Sossi2023`. | The water in 14 samples of molten mantle rock at about 2173 K and 1 bar total pressure, with up to 0.027 bar of water vapour. | The same law holds at the tens to hundreds of bar and the higher temperatures of a real magma ocean. | **High** for the law at low pressure, **medium** for the exact amount in a planet. The calibration changes the result by about 23 percent, and the pressure is extrapolated, although other types of magma follow the law up to about 1000 bar. |
 | Venus lost a large part of its early water {cite:p}`Donahue1992,Way2016`. | The ratio of deuterium to hydrogen in the atmosphere of Venus, about 100 to 150 times the value of Earth. | Venus and Earth started with a similar ratio, light hydrogen escaped more easily than deuterium, and no steady supply of new water keeps the ratio high. | **Medium to high.** The loss is well supported. The amount at the start, the time of the loss and an early ocean are not known. |
 | The distance from the star is the main factor that decides if a molten planet becomes solid fast with water, or stays molten and becomes dry {cite:p}`Hamano2013,Lebrun2013,Nicholls2024`. | No cooling magma ocean was ever measured directly. We know only the present state of Venus and Earth, and traces in old rocks of the Moon. | An atmosphere of mostly steam ({cite:t}`Hamano2013` and {cite:t}`Lebrun2013`), a limit of the heat loss, a known albedo, and a simple exchange of gas between magma and air. | **Medium.** Several models agree on the main idea. The border moves with clouds and with the type of gas. {cite:t}`Boer2025` argue against a classification by sunlight alone, because the limit is absent above molten mantles in their model. Of the three studies in the first column, only {cite:t}`Hamano2013` calculate that the planet becomes dry. |
 | Magma makes an important part of the water in the atmospheres of sub-Neptunes {cite:p}`Miozzi2025,Werlen2025,Kimura2026`. | Laboratory experiments on the reaction of hydrogen with molten rock. No observation of a planet proves this origin of its water. | Magma and gas touch and are in chemical balance, and enough iron oxide is available. | **Low.** The reaction is real, but hydrogen dilutes the water in both models of whole planets. They use different methods and were not compared for the same planets. Hydrogen and rock can also mix completely {cite:p}`Rogers2025`. |
