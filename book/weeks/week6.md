@@ -32,7 +32,7 @@ After this week you can
 
 How does the interior of a rocky planet work, and how much of it can we learn from far away?
 You do not need any geology for this chapter, because each topic starts with Earth or with Io, a moon of Jupiter.
-The bulk density of a planet is its mass divided by its volume, and the mass-radius diagram compares planets with curves for pure materials ({ref}`Week 1 <week1>`).
+The bulk density of a planet is its mass divided by its volume, and the mass-radius diagram compares planets with curves for pure materials ({ref}`week 1 <week1>`).
 {ref}`Week 5 <week5>` described how a growing rocky planet melts, which produces a magma ocean, a deep layer of molten rock, and how its heavy iron sinks to the centre.
 
 From the same week we need the core (the ball of iron at the centre), the mantle (the thick layer of rock around it) and the crust (a thin skin of lighter rock).
@@ -120,7 +120,7 @@ Pressures inside rocky planets (left) and pressures of laser experiments with si
 
 ### Does the star tell us the mixture?
 
-A star and its planets form from the same disk of gas and dust ({ref}`Week 3 <week3>`), and the light of the star records how much iron and magnesium this material contained.
+A star and its planets form from the same disk of gas and dust ({ref}`week 3 <week3>`), and the light of the star records how much iron and magnesium this material contained.
 Because iron collects mostly in the core and magnesium in the rock, their ratio predicts the size of the core.
 
 However, it is disputed how closely real planets follow this prediction.
@@ -149,7 +149,7 @@ Hot rock under stress nevertheless deforms slowly, like the ice of a glacier.
 The mantle therefore flows by some centimetres per year, about as fast as a fingernail grows.
 
 Heat drives this flow.
-The interior of Earth is still hot from its formation, and the decay of radioactive elements in the rock continues to heat it ({ref}`Week 5 <week5>`).
+The interior of Earth is still hot from its formation, and the decay of radioactive elements in the rock continues to heat it ({ref}`week 5 <week5>`).
 Rock expands when it becomes warmer, so that hot rock is less dense than its surroundings and rises.
 Near the surface it loses its heat, becomes denser and sinks again.
 This circulation is called **convection** ({numref}`fig:w6-convection`), as in a pot of soup on a stove, only much slower.
@@ -305,7 +305,7 @@ Radar images of a volcanic vent on Venus from February 1991 (left, looking east)
 
 ### Larger planets: the models disagree
 
-No observation can show yet whether super-Earths, with about 1.25 to 1.75 Earth radii ({ref}`Week 1 <week1>`), have plates.
+No observation can show yet whether super-Earths, with about 1.25 to 1.75 Earth radii ({ref}`week 1 <week1>`), have plates.
 All answers come from models, which disagree ({numref}`fig:w6-models`).
 An early argument was that a planet with a larger mass has plates more easily, even without water, because the stress of its convection is higher {cite:p}`Korenaga2010`.
 {cite:t}`ONeill2007` scaled Earth up in a computer model and found instead that plates become less likely, because the higher pressure in a larger planet strengthens the faults, which are the fractures along which rock slides.
@@ -360,7 +360,7 @@ The Moon and Io have almost the same size and mass {cite:p}`Peale1979`, and yet 
 Tides explain this difference.
 
 Jupiter pulls more strongly on the near side of Io than on its far side, which stretches Io along the line to Jupiter into the shape of a rugby ball.
-On a circular orbit with locked rotation ({ref}`Week 1 <week1>`) this shape would never change, and no heat would be produced.
+On a circular orbit with locked rotation ({ref}`week 1 <week1>`) this shape would never change, and no heat would be produced.
 However, the orbit of Io is slightly elongated, so that Io is stretched more when it is close to Jupiter and less when it is far away ({numref}`fig:w6-tides`).
 The rock is therefore deformed again and again, and friction inside the rock turns this motion into heat, which we call **tidal heating**.
 
@@ -374,7 +374,7 @@ Tidal heating. Left: on an elongated orbit the body is stretched more when it is
 
 Friction should make the orbit circular.
 Then the heating would end.
-For Io this does not happen, because Io, Europa and Ganymede move in an orbital resonance ({ref}`Week 3 <week3>`), with periods in ratios close to 1 : 2 : 4.
+For Io this does not happen, because Io, Europa and Ganymede move in an orbital resonance ({ref}`week 3 <week3>`), with periods in ratios close to 1 : 2 : 4.
 The regular pull of the other two moons keeps the orbit of Io elongated.
 {cite:t}`Peale1979` calculated an eccentricity of only 0.0043 and showed that this is probably enough to melt a large part of Io.
 Their paper appeared only days before the spacecraft Voyager 1 passed Io.
@@ -403,9 +403,9 @@ Tides may also heat rocky planets of other stars, and L 98-59 b is a promising c
 It has about 0.84 Earth radii and orbits a nearby M dwarf.
 {cite:t}`BelloArufe2025` observed four of its transits with JWST and published "evidence for a volcanic atmosphere".
 
-**What was measured** is a transmission spectrum, which is the depth of the transit at each infrared wavelength ({numref}`fig:w6-l9859b`, and {ref}`Week 2 <week2>` for the method).
+**What was measured** is a transmission spectrum, which is the depth of the transit at each infrared wavelength ({numref}`fig:w6-l9859b`, and {ref}`week 2 <week2>` for the method).
 A model with an atmosphere of sulfur dioxide is preferred by 3.6 sigma in a Bayesian comparison over a flat line, which stands for a planet without air.
-Volcanoes on Earth and Io release this gas, which {ref}`Week 2 <week2>` introduced.
+Volcanoes on Earth and Io release this gas, which {ref}`week 2 <week2>` introduced.
 An analysis with a second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line.
 According to the authors, neither a planet without air nor spots on the star can be formally rejected.
 They do not claim a detection.
@@ -550,7 +550,7 @@ The first test is gas from volcanoes, as proposed for L 98-59 b.
 The same gas can also have another source, but if it comes from volcanoes, rock melts inside the planet.
 
 The second test is the infrared light of a planet without air, because each mineral absorbs and emits at its own wavelengths.
-Laboratory measurements of how rocks reflect light allow us to calculate this light for a planet like LHS 3844 b, a hot rocky planet without thick air ({ref}`Week 7 <week7>`) {cite:p}`Paragas2025`.
+Laboratory measurements of how rocks reflect light allow us to calculate this light for a planet like LHS 3844 b, a hot rocky planet without thick air ({ref}`week 7 <week7>`) {cite:p}`Paragas2025`.
 The total reflectivity of one rock can change by up to a factor of seven between a solid slab and a fine powder ({numref}`fig:w6-rocks`), and it is therefore a poor guide to the type of rock.
 The wavelengths at which the minerals absorb are a better guide.
 
@@ -596,16 +596,16 @@ Because each test can mislead us, a convincing case requires more than one of th
 | The TRAPPIST-1 planets contain less iron than Earth, or more light material {cite:p}`Agol2021,Rogers2010`. | Four years of shifted transit times give the masses to 3 to 6 percent. With the radii, all seven planets follow one mass-radius curve, with lower densities than a planet like Earth. | No thick atmosphere, layers like in Earth, the behaviour of rock, iron and water at high pressure, and the mass and radius of the star. | **High for the low density, low for the cause.** Less iron, a water layer on the outer four planets, or oxidised iron without a core fit the same data. |
 | The iron content of rocky planets follows the iron content of their stars {cite:p}`Brinkman2024`. | Masses and radii of 20 planets, and the iron and magnesium in the light of their stars. | The surface of the star shows the composition of the disk. The planets have only a core and a mantle, without much water or gas. | **Low to medium.** Two methods give slopes of 1.3 ± 1.0 and 5.6 ± 1.6 for the same data. About 75 percent of the planets agree with their star within 1 sigma, but in our reading the large errors help this agreement. |
 | Rocky planets that are larger than Earth have plate tectonics {cite:p}`Korenaga2010,Noack2014,ONeill2016,ONeill2007`. | Nothing on exoplanets. One planet with plates today, and data on the surfaces of Venus and Mars. | The strength of the lithosphere, the amount of water, the viscosity at high pressure and the temperature after formation. | **Low.** The answer changes with the assumptions, and plates may be only a phase in time. |
-| L 98-59 b has volcanoes that are driven by tides and feed an atmosphere of sulfur dioxide {cite:p}`BelloArufe2025,Nicholls2025`. | The transmission spectrum from four transits with JWST. A model with sulfur dioxide is preferred over a flat line by 3.6 sigma, a value that looks too strong ({ref}`Week 2 <week2>`). A second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line. | The signal comes from the planet and not from spots on the star. Volcanoes replace the gas that escapes. The orbit stays slightly elongated. | **Low.** A planet without air also fits the data. Volcanoes and tidal heat are not seen, and models of the tidal heat differ by up to a factor of 100. |
+| L 98-59 b has volcanoes that are driven by tides and feed an atmosphere of sulfur dioxide {cite:p}`BelloArufe2025,Nicholls2025`. | The transmission spectrum from four transits with JWST. A model with sulfur dioxide is preferred over a flat line by 3.6 sigma, a value that looks too strong ({ref}`week 2 <week2>`). A second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line. | The signal comes from the planet and not from spots on the star. Volcanoes replace the gas that escapes. The orbit stays slightly elongated. | **Low.** A planet without air also fits the data. Volcanoes and tidal heat are not seen, and models of the tidal heat differ by up to a factor of 100. |
 | The surface of LHS 3844 b is dark and shows no strong sign of silica {cite:p}`Paragas2026,Zieba2026`. | Eleven eclipses with JWST from 5 to 12 micrometres, and an older measurement with Spitzer. In the first three eclipses, slabs of basalt and of a granite with less silica fit, and the granite with the most silica disagrees at 8.9 sigma. | The surface has no air above it and resembles rocks from laboratory collections. | **High for the dark surface, low for the type of rock.** The combined spectrum of all eleven eclipses has a weak feature beyond 10 micrometres, which none of the earlier rock samples fits, unless it comes from the instrument. The first data also fit a powder that small impacts and the stellar wind have darkened. The later data speak against loose grains. |
 ```
 
 ## Where beginners get lost
 
-- **The mantle of Earth is not liquid magma.** It is almost completely solid, and solid rock flows very slowly when it is hot. Only a small part melts, mostly near the surface. A magma ocean ({ref}`Week 5 <week5>`) is a different state.
+- **The mantle of Earth is not liquid magma.** It is almost completely solid, and solid rock flows very slowly when it is hot. Only a small part melts, mostly near the surface. A magma ocean ({ref}`week 5 <week5>`) is a different state.
 - **A higher Rayleigh number does not mean plate tectonics.** It means strong convection. Plates also need a lithosphere that breaks.
 - **Starlight is not one more source of heat for the interior.** It heats the surface, and almost all of it goes back to space.
-- **A magnetic field is not a proven shield for an atmosphere.** A field stops some types of loss and can help others ({ref}`Week 4 <week4>`). Venus has no strong field of its own today, but it has a thick atmosphere.
+- **A magnetic field is not a proven shield for an atmosphere.** A field stops some types of loss and can help others ({ref}`week 4 <week4>`). Venus has no strong field of its own today, but it has a thick atmosphere.
 
 ## Open questions
 
