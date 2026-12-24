@@ -1,21 +1,20 @@
 """How unique is Earth? One property per week and what we know about it today."""
 
-from scripts.figures.common import GREEN, GREY, INK, OCHRE, PALE, RED, save, sketch
+from scripts.figures.common import GREEN, GREY, INK, OCHRE, PALE, save, sketch
 
 ROWS = [
-    ('1', 'Size of Earth', 'common', 'hundreds of such planets are known'),
+    ('1', 'Size of Earth', 'common', 'close to stars, after correction (week 3)'),
     ('2', 'Mixture of our air', 'unknown', 'no such spectrum has been measured yet'),
-    ('3', 'Growth of small planets', 'common', 'found at many stars'),
+    ('3', 'Growth of small planets', 'common', 'small planets are frequent, after correction'),
     ('4', 'Air that does not escape', 'unknown', 'depends on the star and the mass'),
     ('5', 'Oxygen in the rock', 'unknown', 'it sets the gases, but we have only models'),
-    ('6', 'Moving plates', 'rare', 'today only Earth in the solar system'),
+    ('6', 'Moving plates', 'unknown', 'one example today: Earth'),
     ('7', 'Air on a rocky planet', 'unknown', 'no thick air on TRAPPIST-1 b and c'),
     ('8', 'Stable climate and life', 'unknown', 'one example: Earth'),
 ]
 MARK = {
     'common': ('o', GREEN, 'common'),
     'unknown': ('s', OCHRE, 'not known'),
-    'rare': ('^', RED, 'perhaps rare'),
 }
 
 

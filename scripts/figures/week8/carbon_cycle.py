@@ -41,20 +41,31 @@ def make():
     # The feedback
     x, y, r = 8.25, 2.35, 1.35
     ax.text(x, 4.62, 'The thermostat', ha='center', va='center', fontweight='bold', color=INK)
-    nodes = [
-        ('warmer', 90, ORANGE),
-        ('faster reaction\nwith rock', 0, INK),
-        ('cooler', 270, BLUE),
-        ('less CO$_2$\nin the air', 180, INK),
-    ]
-    for a0 in (62, -28, -118, -208):
-        a = np.radians(np.linspace(a0, a0 - 34, 20))
+    nodes = (
+        ('warmer', ORANGE),
+        ('faster\nreaction', INK),
+        ('less CO$_2$', INK),
+        ('cooler', BLUE),
+        ('slower\nreaction', INK),
+        ('more CO$_2$', INK),
+    )
+    for i, (name, c) in enumerate(nodes):
+        mid = 90 - 60 * i
+        b = np.radians(mid)
+        ax.text(
+            x + r * np.cos(b),
+            y + r * np.sin(b),
+            name,
+            ha='center',
+            va='center',
+            color=c,
+            linespacing=1.1,
+            fontsize=8,
+        )
+        a = np.radians(np.linspace(mid - 22, mid - 38, 20))
         px, py = x + r * np.cos(a), y + r * np.sin(a)
         ax.plot(px[:-2], py[:-2], color=GREY, lw=1.2)
         arrow(ax, (px[-4], py[-4]), (px[-1], py[-1]), GREY, lw=1.2)
-    order = [nodes[0], nodes[1], nodes[3], nodes[2]]
-    for (name, _, c), (dx, dy) in zip(order, ((0, r), (r - 0.28, 0), (0, -r), (-r + 0.1, 0)), strict=True):
-        ax.text(x + dx, y + dy, name, ha='center', va='center', color=c, linespacing=1.1, fontsize=8)
     return fig
 
 

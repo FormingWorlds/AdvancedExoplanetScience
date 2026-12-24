@@ -15,7 +15,7 @@ from scripts.figures.common import (
     star,
 )
 
-EDGES = (0.99, 1.70)  # au, Kopparapu et al. (2013), ApJ 765, 131, abstract
+EDGES = (0.99, 1.67)  # au, Table 1 of the erratum, ApJ 770, 82, to Kopparapu et al. (2013), ApJ 765, 131
 
 
 def make():

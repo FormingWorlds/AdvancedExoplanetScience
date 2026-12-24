@@ -27,24 +27,3 @@ def drop(ax, x, y, r, color, z=3):
     px = np.concatenate([[x], x + r * np.cos(a)])
     py = np.concatenate([[y + 2.1 * r], y + r * np.sin(a)])
     ax.add_patch(plt.Polygon(np.c_[px, py], fc=color, lw=0, zorder=z))
-
-
-def zone_limits(teff=5780.0, lum=1.0):
-    """Return the inner and the outer edge of the habitable zone in au.
-
-    Parameters
-    ----------
-    teff : float
-        Temperature of the star in K, from 2600 to 7200.
-    lum : float
-        Light of the star in units of the Sun.
-
-    Notes
-    -----
-    Eqs. 2 and 3 and Table 3 of Kopparapu et al. (2013), ApJ 765, 131, for the
-    limits "moist greenhouse" and "maximum greenhouse" (coefficients of the paper).
-    """
-    t = teff - 5780.0
-    moist = 1.0140 + 8.1774e-5 * t + 1.7063e-9 * t**2 - 4.3241e-12 * t**3 - 6.6462e-16 * t**4
-    outer = 0.3438 + 5.8942e-5 * t + 1.6558e-9 * t**2 - 3.0045e-12 * t**3 - 5.2983e-16 * t**4
-    return np.sqrt(lum / moist), np.sqrt(lum / outer)
