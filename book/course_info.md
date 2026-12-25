@@ -19,6 +19,7 @@ The official course entry is in [Ocasys](https://ocasys.rug.nl/2026-2027/catalog
 | **Language** | English |
 | **Institute** | [Kapteyn Astronomical Institute](https://www.astro.rug.nl/), Faculty of Science and Engineering |
 | **Coordinator and lecturer** | dr. [Tim Lichtenberg](https://timlichtenberg.net/) |
+| **Guest lecturer** | Mara Attia (week 4) |
 | **Teaching assistants** | [Ioannis Panagiotou](https://formingworlds.space/team/), [Emeline Decocq](https://formingworlds.space/team/), [Saphira Brandenberger](https://saphirabrandenberger.github.io/) |
 | **Timetable** | [rooster.rug.nl](https://rooster.rug.nl/2026-2027?courseOffering=WMAS026-05.2026-2027.1) |
 | **Contact** | [tim.lichtenberg@rug.nl](mailto:tim.lichtenberg@rug.nl) |

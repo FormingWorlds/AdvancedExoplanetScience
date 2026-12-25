@@ -27,7 +27,6 @@ For the first response paper you choose one of {ref}`three papers <first-papers>
 |---|---|
 | Lecture slides | [Slides of week 1 (PDF)](../_static/slides/week1.pdf) |
 | Papers for the first response paper | {ref}`Three papers to choose from <first-papers>` |
-| Worksheet | Coming soon |
 
 ```{admonition} Learning goals
 :class: tip
