@@ -253,7 +253,7 @@ Light at a planet that will be at the inner edge of the habitable zone when its 
 TRAPPIST-1 e is a test of whether such planets keep their air.
 It has 0.92 Earth radii, orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
 The two innermost planets of this star, b and c, probably have no thick atmosphere with a strong greenhouse effect, although the data for c are less certain ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
-For planet e, a transmission spectrum ({ref}`week 2 <week2>`) was measured in four transits with the James Webb Space Telescope (JWST) and corrected for the spots on the star ({numref}`fig:w8-glidden-trappist`) {cite:p}`Glidden2025`.
+For planet e, a transmission spectrum ({ref}`week 2 <week2>`) was measured in four transits with the James Webb Space Telescope (JWST) and partly corrected for the spots on the star ({numref}`fig:w8-glidden-trappist`) {cite:p}`Glidden2025`.
 The corrected spectrum excludes an atmosphere of hydrogen with CO₂ and methane, and it weakly disfavours an atmosphere rich in CO₂.
 There is no strong evidence for or against air in general, because both a bare rock and air of N₂ with a little methane fit the data.
 
@@ -264,7 +264,7 @@ There is no strong evidence for or against air in general, because both a bare r
 :width: 95%
 :align: center
 
-Transmission spectrum of TRAPPIST-1 e from four transits. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. Yellow points: data, corrected for the spots of the star ("decontaminated"). Dotted line: no atmosphere, or very high clouds. Coloured curves: models with N₂ and CH₄. The labels show where CH₄ would absorb, or N₂ molecules while they collide (N₂-N₂). Reproduced from {cite:t}`Glidden2025`.
+Transmission spectrum of TRAPPIST-1 e from four transits. Horizontal axis: wavelength in micrometres. Vertical axis: change of the transit depth in parts per million. Yellow points: data, partly corrected for the spots of the star ("decontaminated"). Dotted line: no atmosphere, or very high clouds. Coloured curves: models with N₂ and CH₄. The labels show where CH₄ would absorb, or N₂ molecules while they collide (N₂-N₂). Reproduced from {cite:t}`Glidden2025`.
 ```
 
 ## Signs of life, and how nature can imitate them

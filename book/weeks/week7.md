@@ -475,7 +475,7 @@ The air at the equator is pushed to the east until a strong wind, called a **jet
 :width: 100%
 :align: center
 
-How waves make a jet, on a map of the planet with the heated side in the centre. Ovals: tilted crest (high pressure) and trough (low pressure) of one wave as large as the planet, without its part at the equator, which is shifted to the east. Dashed arrows: eastward momentum that the wave brings to the equator. Thick arrow: the jet. Schematic, after Fig. 1 of {cite:t}`Showman2011`. Course-original figure ({script}`week7/waves_make_jet`).
+How waves make a jet, on a map of the planet with the heated side in the centre. Ovals: tilted crest (high pressure) and trough (low pressure) of waves as large as the planet. A second kind of wave at the equator, shifted to the east, is not drawn. Dashed arrows: eastward momentum that the waves bring to the equator. Thick arrow: the jet. Schematic, after Fig. 1 of {cite:t}`Showman2011`. Course-original figure ({script}`week7/waves_make_jet`).
 ```
 
 This state is called **superrotation**, because the air at the equator moves around the planet faster than the planet itself rotates.

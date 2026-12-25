@@ -485,7 +485,8 @@ Left, from an experiment: ratio of more to less oxidised iron (Fe³⁺/Fe²⁺) 
 ```
 
 Solubility and available oxygen act together while the magma ocean becomes solid ({numref}`fig:w5-bower`).
-In the models of {cite:t}`Bower2022`, carbon gases dominate at the start: CO with little and medium oxygen, and CO₂ with much oxygen.
+In the models of {cite:t}`Bower2022`, carbon gases almost always dominate at the start: CO with little and medium oxygen, and CO₂ with much oxygen.
+Only with ten oceans of hydrogen and little oxygen does H₂ dominate.
 Most of the steam comes out when less than about 30 percent of the mantle is molten.
 At about this point the mantle changes from a liquid with crystals to a stiff mush, and a solid lid can form at the surface.
 If this happens, the rest of the water stays trapped, so a large part of the water that a planet receives can survive the magma ocean in the mantle.
@@ -543,7 +544,7 @@ Two models of whole planets use different methods and find the same main effect:
 {cite:t}`Werlen2025` took a computed population of planets at the moment when the gas disk is gone, and calculated the chemical balance of metal, magma and gas once.
 Even planets that had received up to 30 percent of their mass as water ice lost most of this water, because its hydrogen became H₂ gas or went into the rock and the metal.
 The atmosphere contains mostly less than 10 percent of water by mass if it has more than a tenth of the mass of the planet, and often more if it is thin.
-{cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a fixed store of oxygen that hydrogen can take from the magma.
+{cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a limited store of oxygen in the magma that hydrogen uses up and new rock refills.
 Above about 3 Earth masses this store typically runs out before the disk is gone.
 Hydrogen that arrives later then dilutes the water, to about 15 percent of the lower atmosphere at 5 Earth masses in the standard case.
 With other assumptions about the disk and the iron oxide it is about 2 to 30 percent.
