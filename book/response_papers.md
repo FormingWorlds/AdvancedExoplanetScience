@@ -51,6 +51,16 @@ There, in place of new questions, you answer the main question of the course in 
 
 You start each response paper in the tutorial, where you can ask questions about your paper.
 
+(ai-tools)=
+
+## AI tools
+
+You can use AI tools to find papers, to understand a paper and to correct your language.
+The text of your response papers and talks must be your own.
+If you use an AI tool in another way, write in the form which tool you used and for what.
+The assistants can ask you to explain your text in the discussion.
+The [basic rules of the University](https://www.rug.nl/about-ug/organization/quality-assurance/education/artificial-intelligence-ai/?lang=en) for AI tools also apply.
+
 (natural-next-questions)=
 
 ## Natural next questions

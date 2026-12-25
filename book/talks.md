@@ -33,6 +33,9 @@ The papers are not covered in the lecture, so your talk adds something new for t
 
 You have 15 minutes: 10 minutes for the talk, with slides, and 5 minutes for questions.
 
+The rule for {ref}`AI tools <ai-tools>` also holds for your talk.
+If you use such a tool in another way, write it on your last slide.
+
 ## Marking scheme
 
 Each talk is marked out of 10 points and counts for 26% of the final grade.
