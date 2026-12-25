@@ -51,11 +51,33 @@ There, in place of new questions, you answer the main question of the course in 
 
 You start each response paper in the tutorial, where you can ask questions about your paper.
 
+(natural-next-questions)=
+
 ## Natural next questions
 
 In the group discussion you explain your paper to a small group.
 In weeks 1 to 6, each group then writes down one natural next question: the question that takes us one step closer to knowing how unique Earth is.
 This question then guides the search for the next response paper.
+
+Think of the question as an arrow that starts at what your group knows now and points to the goal of the course.
+Three criteria make it a good question:
+
+- **Value** is the direction of the arrow. Does the answer bring us closer to knowing how unique Earth is?
+- **Scale** is its length. Can you answer the question, or a large part of it, with one paper per person? It must not be so small that a quick search gives the answer.
+- **Clarity** is how precisely it points. Do all readers understand the question in the same way?
+
+These criteria come from the [Question Productivity Index](https://beaglelearning.com/question-productivity-index-qpi) of Beagle Learning, described by Lindy Elkins-Tanton.
+Each group question gets 0 to 5 points per criterion, so 15 points in total, and counts for 1% of the final grade.
+All members of the group who are present get the same points.
+
+| Points | Value | Scale | Clarity |
+|---|---|---|---|
+| 5 | The answer directly helps to answer the main question. | The size is right for one response paper per person. | The question is clear and easy to understand. |
+| 3 | The answer might help. | The question is too big and must be split into smaller ones. | Some words are vague, but others can still understand it. |
+| 1 | The answer does not help. | A quick search gives the answer. | It is not clear what the question means or how to answer it. |
+| 0 | It is not a question. | It is not a question. | It is not a question. |
+
+We give 4 or 2 points for a question between two rows.
 
 ## Marking scheme
 

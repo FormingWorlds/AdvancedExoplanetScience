@@ -59,14 +59,18 @@ The assessment consists of the {doc}`written exam <exam>`, the {doc}`response pa
 | Student talk | 26% |
 | Questions from the group discussions | 6% (group grade) |
 
-To pass the course, your weighted average must be at least 5.5.
+To pass the course, you need a weighted average of at least 5.5 and an exam grade of at least 5.0.
 The marking scheme and the deadlines of the response papers are on {doc}`their own page <response_papers>`.
 The marking scheme of the student talks is on the {doc}`page about the talks <talks>`.
-The marking scheme for the questions from the group discussions will follow.
+The marking scheme for the questions from the group discussions is in the section {ref}`natural-next-questions`.
+
+You can miss lectures and tutorials, but the group discussions are mandatory.
+If you miss a discussion in weeks 1 to 6 without a good reason, you get no points for the question of that week.
 
 ## Course materials
 
 The page of each week has the text of the lecture with its figures and references, the slides, the worksheet, and, from week 2, the papers for the student talks.
+The solutions of the worksheet follow on Thursday, after the tutorial.
 The {doc}`glossary <glossary>` explains the technical words, and one page collects all {doc}`equations <equations>`.
 
 The material on this website is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse it if you name the author.
