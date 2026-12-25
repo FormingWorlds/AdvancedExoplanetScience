@@ -148,7 +148,8 @@ The pressure of the gas falls outward and therefore supports the gas against a p
 A pebble therefore feels a constant wind from the front, loses energy and moves toward the star, which is called **radial drift**.
 
 The next step, from pebbles to larger bodies, also requires this gas, and we know it mostly from computer simulations ({numref}`fig:w3-johansen-clumps`).
-Pebbles that drift as a group feel less wind than single ones and drift more slowly, so pebbles from farther out catch up with them and the group becomes denser.
+Pebbles that drift as a group drag the gas along with them, feel less wind than single ones and drift more slowly.
+Pebbles from farther out therefore catch up with them, and the group becomes denser.
 In a simulation with pebbles of a few centimetres, dense clumps appear when the amount of pebbles rises from 1 to 2 percent of the gas {cite:p}`Johansen2009`.
 A disk with the composition of the Sun offers only about one percent in pebbles.
 Newer simulations, however, form clumps already with 0.4 percent, if the disk has no turbulence and the pebbles have the size that clumps most easily {cite:p}`LiYoudin2021`.
@@ -188,7 +189,7 @@ Two ways to grow a core, seen from the core. Left: gravity alone brings only one
 Jupiter consists mostly of hydrogen and helium, and this gas must come from the disk.
 The main idea for its origin is **core accretion**, in which a solid core grows first and then attracts gas.
 At the beginning, the envelope of gas around the core is thin and hot, and it can only grow while it loses heat, because it then shrinks and makes room for more gas.
-When the envelope becomes about as heavy as the core, the planet takes up gas faster and faster {cite:p}`Lambrechts2012`.
+When the envelope becomes about as heavy as the core, its own gravity attracts more gas, and the planet takes up gas faster and faster {cite:p}`Lambrechts2012`.
 Solid bodies that still fall onto the core heat the envelope and delay its growth.
 Without them, the growth time depends strongly on the mass of the core, as a fit to calculated models shows {cite:p}`Ikoma2000`:
 
@@ -309,7 +310,7 @@ If this core forms early, much hafnium-182 is still left in the mantle, the thic
 A larger share of the tungsten in the mantle is then tungsten-182 than in primitive meteorites, which have hardly changed since the solar system formed.
 For Earth this excess is only about 2 parts in 10,000, which slow growth can explain directly.
 A planet that grows fast also forms its core early, and growth within 5 million years alone would lead to 10 to 20 parts.
-Fast growth can still explain the small excess if the iron of Theia mixed thoroughly with the mantle and carried tungsten into the core {cite:p}`Morbidelli2025`.
+Fast growth can still explain the small excess if the iron of Theia mixed thoroughly with the mantle and exchanged tungsten with it, because the tungsten in this iron contains less tungsten-182 {cite:p}`Morbidelli2025`.
 
 **Test 2: where did the material come from?**
 Meteorites fall into two groups with small differences in their isotopes, of which one probably formed in the inner disk and the other in the outer disk.
@@ -326,7 +327,9 @@ Its evidence is limited, because iron in the mantle records only about the secon
 **Test 3: how many giant impacts were there?**
 The collision model predicts several giant impacts, whereas the pebble model predicts one.
 The Moon is evidence for at least one.
-An indirect argument points to at least two: when an impact melts the mantle and removes the air, the ratio of helium to neon in the mantle rises, and one such event cannot explain the measured ratio {cite:p}`Morbidelli2025`.
+An indirect argument points to at least two.
+Helium dissolves in magma more easily than neon, so the ratio of helium to neon in the mantle rises each time that an impact melts the mantle and removes the air.
+One such event cannot explain the measured ratio {cite:p}`Morbidelli2025`.
 
 ```{figure} ../figures/week3/two_models.avif
 :name: fig:w3-two-models
@@ -419,6 +422,7 @@ At 1 au, the chance of a transit alone makes one detected planet stand for about
 After the correction for missed planets, the result is 0.130 planets per star with 2 to 4 Earth radii, but only 0.013 with 8 to 32 Earth radii.
 Close to these stars, small planets are therefore about ten times more common than giant planets.
 A later study with more data and better stellar radii found about twice as many planets of 2 to 4 Earth radii, 0.25 per star {cite:p}`Fulton2017`, which shows how much such a number depends on the data.
+Radial velocities give a similar number of small planets but more than twice as many hot Jupiters as Kepler, a difference that the authors could not explain {cite:p}`Howard2012`.
 
 ```{figure} ../figures/week3/size_groups.avif
 :name: fig:w3-size-groups
@@ -452,8 +456,8 @@ In one explanation, planets above the valley keep an envelope of hydrogen, which
 
 The position of the valley depends on the period: its radius changes as the period to the power of about −0.09, so it falls toward longer periods ({numref}`fig:w3-valley-slope`).
 Although the change is small, its direction distinguishes between explanations.
-Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period.
-A falling valley is consistent with planets that lost their hydrogen because of the light of the star ({ref}`week 4 <week4>`).
+Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, because more solid material is available farther out.
+A falling valley is consistent with planets that lost their hydrogen because of the light of the star ({ref}`week 4 <week4>`): farther out this light is weaker, and only smaller planets lose their hydrogen.
 
 ```{figure} ../figures/week3/valley_slope.avif
 :name: fig:w3-valley-slope

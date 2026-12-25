@@ -106,6 +106,7 @@ F_{\rm net} &= \begin{cases} \sigma T_{\rm s}^4 & \text{no atmosphere}\\ F_{\rm 
 \end{aligned}
 ```
 
+- **Absorbed sunlight:** $F_{\rm abs} = \sigma T_{\rm eq}^4$, with the equilibrium temperature {eq}`eq:w1-teq`. The limit $F_{\rm limit}$ is about 280 W/m² for a planet like Earth.
 - **Holds when** the heat loss stays the same during the whole time, and when the planet absorbs less sunlight than the radiation limit. The result is an order of magnitude.
 - **Example:** Earth needs about 440 years without an atmosphere and about 3.5 million years under thick steam.
 

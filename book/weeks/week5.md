@@ -230,7 +230,8 @@ Here $M_{\rm m}$ is the mass of the mantle, $c_p$ the heat that warms one kilogr
 $L$ is the heat that one kilogram gives off when it becomes solid, and $R$ is the radius of the planet.
 $F_{\rm net}$ is the net heat loss of each square metre.
 Without an atmosphere it follows from the surface temperature $T_{\rm s}$ and the constant $\sigma$ of the radiation of a black body, and the absorbed sunlight is negligible.
-Under steam it is only the difference between the radiation limit $F_{\rm limit}$ and the absorbed sunlight $F_{\rm abs}$.
+Under steam it is only the difference between the radiation limit $F_{\rm limit}$, about 280 W/m² for a planet like Earth, and the absorbed sunlight $F_{\rm abs}$.
+The absorbed sunlight follows from the equilibrium temperature of {ref}`week 1 <week1>`, $F_{\rm abs} = \sigma T_{\rm eq}^4$.
 
 ```{admonition} Example in numbers
 :class: note
@@ -342,7 +343,7 @@ This share depends on the chosen distances, so it is not the share among real pl
 The orbit has the largest effect ({numref}`fig:w5-nicholls`).
 Beyond 2 au all planets become solid, whereas at 0.74 au only a small part does, and at the three smallest distances none.
 The amount of hydrogen comes second.
-A thick layer of H₂ causes a strong greenhouse effect, because H₂ molecules absorb infrared light when they collide.
+A thick layer of H₂ causes a strong greenhouse effect, because H₂ molecules absorb infrared light when they collide, although a single one absorbs almost none.
 
 <!-- Fig. 5 of Nicholls et al. 2024, panels a, e, i and m with their colour scales -->
 ```{figure} ../figures/week5/nicholls_2024_solidification.avif
@@ -377,6 +378,7 @@ Gas in soda and in a magma ocean. The points are gas molecules. Gas leaves a liq
 
 The dissolved amount of water grows with the square root of the pressure.
 A water molecule splits when it enters the magma and forms two OH groups with an oxygen atom of the magma.
+Two of these groups must meet before a molecule can leave again.
 Therefore, the pressure of the water vapour in balance with the magma is proportional to the square of the dissolved amount.
 
 ```{math}

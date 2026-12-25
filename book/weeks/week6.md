@@ -207,7 +207,7 @@ A layer starts to convect when its Rayleigh number exceeds a critical value of a
 
 ```{admonition} Example in numbers
 :class: note
-The mantle of Earth, with rounded values: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K {cite:p}`Tachinami2011`, $\Delta T = 2500$ K {cite:p}`ONeill2016`, $D = 2{,}900$ km, $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
+The mantle of Earth, with rounded values: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K {cite:p}`Tachinami2011`, $\Delta T = 2500$ K {cite:p}`ONeill2016`, $D = 2{,}900$ km ($2.9\times10^6$ m), $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
 This gives $\mathrm{Ra} = 7.3$ million, about 7,300 times the critical value.
 With a viscosity of $10^{21}$ Pa s, which is also a reasonable value, the result is ten times larger.
 Papers that use the much lower viscosity of the shallow mantle, about $10^{19}$ Pa s, even quote billions {cite:p}`Korenaga2010`.
@@ -512,7 +512,7 @@ How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red)
 
 The liquid moves partly because the mantle removes heat from the core, so that the iron at the top cools and sinks.
 In addition, iron freezes onto the inner core while the core cools, and the light elements that do not fit into the solid stay in the liquid and rise.
-In the model of {cite:t}`Tachinami2011`, the dynamo stops when the mantle removes less heat than the iron can transport by conduction alone.
+In the model of {cite:t}`Tachinami2011`, the dynamo stops when the mantle removes less heat than the iron can transport by conduction alone, because the iron then does not have to move.
 This rule leaves out the stirring by the light elements, which can keep a dynamo running with less cooling.
 Hence, the convection of the mantle controls the magnetic field.
 
@@ -550,6 +550,7 @@ Parts of the orbit of tau Bootis b that LOFAR observed in 2017 and in 2020 (blue
 ```
 
 For beta Pictoris b, a young giant planet, a preprint of 2026 reports radio bursts that require a field of at least 0.63 or 1.25 kilogauss, depending on how the waves form {cite:p}`OrtizCeballos2026`.
+The position of the bursts on the sky fits the planet and not its star.
 For comparison, the field at the magnetic poles of Earth is about 0.6 gauss, calculated from the magnetic moment in {cite:t}`Gunell2018`.
 If other groups confirm the bursts, this will be the first direct limit on the field strength of an exoplanet.
 

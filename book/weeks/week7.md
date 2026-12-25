@@ -370,9 +370,10 @@ Temperature around the equator of a planet with locked rotation, seen from above
 
 Among nine hot Jupiters ({ref}`week 1 <week1>`), the hotter planets tend to have a larger contrast between day and night ({numref}`fig:w7-komacek-contrast`), although the sample is small and two values are lower limits.
 One explanation comes from models, in which the uneven heating starts waves that travel toward the night side and level out the temperature {cite:p}`Komacek2016`.
-Hotter planets lose their heat faster, which weakens these waves, so the contrast stays larger.
+Hotter planets lose their heat faster, because the emitted heat rises with the fourth power of the temperature.
+This weakens the waves, so the contrast stays larger.
 
-Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules split on the day side and release heat when they join again on the night side.
+Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules take up heat when they split on the day side and release it when they join again on the night side.
 This can explain the small contrast of several very hot planets {cite:p}`Showman2020`, although WASP-12 b in the figure has a large one.
 
 <!-- Fig. 1 of Komacek and Showman 2016 -->

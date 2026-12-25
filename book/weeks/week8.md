@@ -100,7 +100,8 @@ The habitable zone of the Sun in a model without clouds. The horizontal axis is 
 
 The two edges have different causes.
 Closer to the star the surface is warmer and more water evaporates, which warms the surface further because water vapour is itself a greenhouse gas.
-When the surface of the model reaches about 340 K, much water vapour rises high into the atmosphere.
+On Earth today, most of the vapour becomes clouds and rain before it rises high.
+When the surface of the model reaches about 340 K, however, much water vapour rises high into the atmosphere.
 There, ultraviolet light splits it and the hydrogen escapes, as in {ref}`week 4 <week4>`.
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>` begins only a little closer to the star, at 0.97 to 0.98 au {cite:p}`Kopparapu2013`.
@@ -197,8 +198,8 @@ In the newer formula the reaction depends mainly on the flow of water, because a
 This limit rises with the CO₂ in the air, and at low CO₂ a warmer planet also has more rain.
 The removal of CO₂ therefore first rises with the CO₂, but it falls at high CO₂, where it rains less ({numref}`fig:w8-thermostat-curve`).
 The climate is in balance where this removal equals the supply by volcanoes, which happens at two places.
-At the round point a small change of CO₂ dies away.
-At the triangle a small rise of CO₂ leads to a further rise, and the thermostat fails.
+At the round point more CO₂ also means a faster removal, so a small change dies away.
+At the triangle more CO₂ means a slower removal, so a small rise leads to a further rise, and the thermostat fails.
 
 ```{figure} ../figures/week8/thermostat_curve.avif
 :name: fig:w8-thermostat-curve
@@ -286,7 +287,7 @@ Since O₂ reacts easily with rock and with volcanic gas, it would slowly disapp
 
 However, the history of Earth shows that life and O₂ do not always occur together ({numref}`fig:w8-oxygen-history`).
 Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ for about 3 billion years or longer {cite:p}`Meadows2018`.
-For a long time, the air nevertheless contained almost no O₂.
+For a long time, the air nevertheless contained almost no O₂, probably because volcanic gases and rock removed it as fast as life produced it {cite:p}`Meadows2018`.
 Rocks record when the O₂ first appeared, and the age of volcanic layers in South Africa dates this record: the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 Between about 2.2 and 2.0 billion years ago the O₂ may even have reached the present value.
 It then fell again and stayed far below this value for much of the next billion years {cite:p}`Meadows2018`.

@@ -254,6 +254,7 @@ If such a planet is hot and orbits close to a bright star, a spectrograph that s
 The planet moves quickly on its orbit, so its lines shift back and forth by the Doppler effect, while the lines of the star hardly move.
 In the light of HD 179949 b, observed with the Very Large Telescope, such moving lines of carbon monoxide and water show that the planet reaches a radial velocity of about 143 km/s ({numref}`fig:w2-brogi-velocity`) {cite:p}`Brogi2014`.
 Star and planet move around their common centre of mass, so the ratio of their speeds gives the ratio of their masses.
+The tilt of the orbit reduces both measured speeds by the same factor, so it does not change this ratio.
 With the known mass of the star, the planet has a true mass of 0.98 Jupiter masses.
 
 <!-- Fig. 4 of Brogi et al. 2014 -->
@@ -272,8 +273,8 @@ Clouds on the planet, spots on the star and noise in the data also shape a spect
 
 ### Clouds and haze hide the gases
 
-**Clouds** are drops or crystals that condense from a gas.
-**Haze** consists of fine particles that form when starlight breaks molecules and the fragments combine.
+**Clouds** are drops or crystals that condense from a gas at the heights where the air is cold enough.
+**Haze** consists of fine particles that form higher up, where starlight breaks molecules and the fragments combine.
 Both block starlight high in the atmosphere ({numref}`fig:w2-clear-cloudy-hazy`).
 A high cloud works like a false ground: we see only the gas above it, and the lower parts of the bands disappear.
 Small haze particles block blue light more strongly than red light, so they produce a slope at short wavelengths.
@@ -322,6 +323,7 @@ Left: a planet crosses a clean part of a star with cool spots, and the pale stri
 
 In calculations for M dwarfs, the small and cool stars from week 1, many small spots can change the transit depth more than ten times as much as the expected atmosphere of a rocky planet {cite:p}`Rackham2018`.
 In the same calculations, the effect of a few giant spots is smaller than the signal of the planet, because giant spots cover less of the star for the same change of its brightness.
+Many small spots are spread over the whole star, so the brightness hardly changes when the star rotates, although the spots cover a large area.
 The spots can also imitate molecules, because a spot on a small star is cool enough to contain water vapour.
 
 Two transits of the rocky planet GJ 486 b, observed with JWST, show a spectrum that rises toward short wavelengths {cite:p}`Moran2023`.
@@ -480,7 +482,7 @@ Models in three dimensions predict about 600 to 900 K there, instead of the 1100
 In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen.
 JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
 The missing methane has several possible explanations.
-One is a larger amount of heavy elements, which makes carbon monoxide and carbon dioxide more common compared with methane.
+One is a larger amount of heavy elements, which makes carbon monoxide and carbon dioxide more common compared with methane, because each molecule of methane requires four atoms of hydrogen.
 Another is a hotter edge, as a later analysis of the same data suggests.
 It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
 In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
@@ -523,6 +525,7 @@ The authors describe the gases as consistent with chemistry in balance, so no ph
 However, they adjusted the amounts to fit the data.
 In one of their own calculations, an extreme case, most of the silicon monoxide disappears when clouds of silicate form.
 They do not exclude sulfur dioxide or claim that their solution is unique.
+Water and carbon dioxide are also part of their solution.
 In {numref}`fig:w2-one-bump` the bump consists of only a few points, but data with higher resolution also show it {cite:p}`Rustamkulov2023`, so noise is an unlikely cause.
 
 ```{figure} ../figures/week2/one_bump.avif

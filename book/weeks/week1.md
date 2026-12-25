@@ -198,6 +198,7 @@ T_{\rm eq} = T_\star \sqrt{\frac{R_\star}{2a}} \left(1-A\right)^{1/4}
 ```
 
 Here $T_\star$ and $R_\star$ are the temperature and the radius of the star, $a$ is the distance of the planet and $A$ is its albedo.
+One page collects the {doc}`equations of all weeks <../equations>` with the constants that they need.
 
 ```{admonition} Example in numbers
 :class: note
@@ -306,7 +307,7 @@ This product is called the **minimum mass**.
 A planet seen from the side and a heavier body on a tilted orbit produce exactly the same curve ({numref}`fig:w1-minimum-mass`).
 In most cases the difference is small.
 The true mass is more than twice the minimum mass only when the tilt is below 30°, because $\sin 30° = 0.5$.
-For random directions, only about 13 percent of all orbits have such a small tilt.
+For random directions, only about 13 percent of all orbits have such a small tilt, because there are many more directions that show an orbit almost from the side than almost from above.
 
 ```{figure} ../figures/week1/minimum_mass.avif
 :name: fig:w1-minimum-mass
@@ -434,11 +435,13 @@ Calculated fraction of false signals among the planet candidates of Kepler, for 
 
 The star itself can also imitate a planet, and it can hide one.
 The surface of a star moves, and it carries **active regions**, where strong magnetic fields produce dark spots and bright patches.
+One side of a rotating star moves toward us and the other side away from us, so a dark spot on one side removes light of only this velocity and shifts the mean position of the line.
 The motion and the active regions change the lines of the spectrum by more than a planet like Earth does.
 Simulated surveys that watch Sun-like stars for ten years show how large this problem is {cite:p}`Luhn2023` ({numref}`fig:w1-luhn-noise`).
 For a planet like Earth, the changes of the star make the ratio of signal to noise between four and nine times smaller than for a quiet star, depending on the telescopes.
 Most of this comes from the active regions.
 Even the best survey measured only 17 percent of the masses to within 10 percent after ten years, and about a third after 15 years, although all orbits were seen from the side.
+The changes last for days to weeks, so measurements within this time share the same error, and their mean improves only slowly.
 Better instruments alone therefore do not solve this problem.
 
 <!-- Fig. 6 of Luhn et al. 2023 -->
@@ -559,7 +562,7 @@ Velocity of the star 51 Pegasi against the phase of the orbit: all measurements 
 ```
 
 Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`, because a star that pulsates can change its velocity in a similar way.
-However, a pulsation would also change the shape of the spectral lines.
+However, a pulsation would also change the shape of the spectral lines, whereas a planet moves the whole star and only shifts them.
 The discovery paper had found no such change {cite:p}`Mayor1995`, and by 1998 further studies of these shapes supported the planet {cite:p}`Hatzes2003`.
 The direct proof came in September 1999.
 Radial velocities had revealed a planet around the star HD 209458 and predicted when it could pass in front of the star, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
@@ -589,7 +592,8 @@ On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates 
 {numref}`fig:w1-gaia-candidates` shows 2,110 candidates that are probably planets.
 Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
 Only about 400 confirmed planets with 1 to 13 Jupiter masses are known in this region.
-The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, and each planet requires a second proof.
+The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, because both of them shine and the centre of their light hardly moves.
+Each planet therefore requires a second proof.
 
 ```{figure} ../figures/week1/gaia_candidates.avif
 :name: fig:w1-gaia-candidates
