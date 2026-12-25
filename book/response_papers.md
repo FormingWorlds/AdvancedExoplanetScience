@@ -17,7 +17,7 @@ You write seven response papers, one in each of weeks 1 to 7.
 ## The first response paper
 
 In week 1 you do not search for a paper yet.
-You choose one of three papers about the first discoveries of exoplanets, and you read it with the main question of the course in mind: *How unique is Earth?*
+You choose one of three papers about the first discoveries of exoplanets, and your current question is the main question of the course: *How unique is Earth?*
 
 | Paper | Published in |
 |---|---|
@@ -41,9 +41,9 @@ A *secondary source*, for example a review, summarises the work of others.
 
 A response paper has three parts:
 
-1. **The paper:** the citation, and whether it is a primary or a secondary source.
-2. **The content:** the main result in one figure, the assumptions of the authors, and the limitations of the work.
-3. **The next step:** how the paper helps with the current question, and which question should follow.
+1. **The paper:** the current natural next question, the citation of the paper, and whether it is a primary or a secondary source.
+2. **The content:** one figure with the interpretation of the authors and your own interpretation of another feature, the assumptions of the authors, a limitation of the work, and how to improve it.
+3. **The next step:** how the paper helps with the current question, and which new questions should follow.
 
 You start each response paper in the tutorial, where you can ask questions about your paper.
 
@@ -53,7 +53,26 @@ In the group discussion you explain your paper to a small group.
 In weeks 1 to 6, each group then writes down one natural next question: the question that takes us one step closer to knowing how unique Earth is.
 This question then guides the search for the next response paper.
 
-## Template, deadlines, and grading
+## Marking scheme
 
-Each response paper counts for 4% of the final grade.
-The template, the deadlines, and the marking scheme will be published here.
+Each response paper is marked out of 10 points and counts for 4% of the final grade.
+
+| Part | What we mark | Points |
+|---|---|---|
+| **1. The paper** | The current natural next question | 0.5 |
+| | The citation | 0.25 |
+| | The type of source, primary or secondary | 0.25 |
+| **2. The content** | The new result that the figure shows | 1 |
+| | How the authors interpret it | 1 |
+| | Another feature of the figure, with your own interpretation | 1 |
+| | The assumptions of the authors | 1 |
+| | A limitation of the work | 1 |
+| | An improvement that the authors suggest | 1 |
+| | Another improvement, based on your own knowledge | 1 |
+| **3. The next step** | How the paper helps with the current question | 1 |
+| | New natural next questions | 1 |
+| **Total** | | **10** |
+
+## Template and deadlines
+
+The template and the deadlines will be published here.

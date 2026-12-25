@@ -59,7 +59,8 @@ The assessment consists of the {doc}`written exam <exam>`, the {doc}`response pa
 | Questions from the group discussions | 6% (group grade) |
 
 To pass the course, your weighted average must be at least 5.5.
-The deadlines and the marking schemes will be published here.
+The marking scheme of the response papers is on {doc}`their own page <response_papers>`.
+The deadlines and the other marking schemes will follow.
 
 ## Course materials
 
