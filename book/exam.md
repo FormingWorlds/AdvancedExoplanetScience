@@ -29,5 +29,7 @@ Each week page starts with its learning goals, and the worksheets train them.
 Test yourself: can you do what each goal says, without looking at the page?
 The table of claims and the section *Where beginners get lost* help you to say what a result shows and what it does not show.
 
+A practice exam with the same form as the exam comes online here on Monday 15 March 2027, and its solutions on Friday 2 April, after the review session.
+
 The session on Friday 2 April, 15:00 to 17:00, is a review session.
 Bring your questions about the lectures and the worksheets.
