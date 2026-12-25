@@ -25,7 +25,7 @@ The tutorial and the Friday review session prepare you for the {doc}`exam <../ex
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 8 (PDF)](../_static/slides/week8.pdf) |
-| Papers for the student talks | Coming soon |
+| Papers for the student talks | [Sagan et al. (1993)](https://doi.org/10.1038/365715a0), [Narita et al. (2015)](https://doi.org/10.1038/srep13977), [Wogan et al. (2024)](https://doi.org/10.3847/2041-8213/ad2616) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals

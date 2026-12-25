@@ -27,7 +27,7 @@ The papers are not covered in the lecture, so your talk adds something new for t
 | 5 | {doc}`Interior and atmospheric evolution <weeks/week5>` | [Elkins-Tanton (2008)](https://doi.org/10.1016/j.epsl.2008.03.062), [Turbet et al. (2021)](https://doi.org/10.1038/s41586-021-03873-w) ([arXiv](https://arxiv.org/abs/2110.08801)), [Horn et al. (2025)](https://doi.org/10.1038/s41586-025-09630-7) |
 | 6 | {doc}`Exoplanetary geophysics <weeks/week6>` | Coming soon |
 | 7 | {doc}`Exoplanet atmospheres with JWST <weeks/week7>` | [Showman and Guillot (2002)](https://doi.org/10.1051/0004-6361:20020101) ([arXiv](https://arxiv.org/abs/astro-ph/0202236)), [Koll (2022)](https://doi.org/10.3847/1538-4357/ac3b48) ([arXiv](https://arxiv.org/abs/1907.13145)), [Ducrot et al. (2025)](https://doi.org/10.1038/s41550-024-02428-z) ([arXiv](https://arxiv.org/abs/2412.11627)) |
-| 8 | {doc}`Habitability and biosignatures <weeks/week8>` | Coming soon |
+| 8 | {doc}`Habitability and biosignatures <weeks/week8>` | [Sagan et al. (1993)](https://doi.org/10.1038/365715a0), [Narita et al. (2015)](https://doi.org/10.1038/srep13977) ([arXiv](https://arxiv.org/abs/1509.03123)), [Wogan et al. (2024)](https://doi.org/10.3847/2041-8213/ad2616) ([arXiv](https://arxiv.org/abs/2401.11082)) |
 
 ## Give the talk
 
