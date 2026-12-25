@@ -30,8 +30,11 @@ atmospheric circulation
 band
   Many neighbouring lines of a molecule that together absorb over a range of wavelengths. ({ref}`week 2 <week2>`)
 
+bar
+  A unit of pressure, 100,000 pascal, about the air pressure at the surface of Earth. ({ref}`week 1 <week1>`)
+
 Bayes factor
-  The ratio of how well two models explain the same data. A value of 10 means that the data favour one model by odds of 10 to 1. ({ref}`week 2 <week2>`)
+  The ratio of how well two models explain the same data. A value of 10 means that the data are ten times more probable with one model than with the other. This gives odds of 10 to 1 if both models had the same chance at the start. ({ref}`week 2 <week2>`)
 
 biosignature
   A substance or a pattern that life can produce and that we can observe. ({ref}`week 8 <week8>`)
@@ -151,7 +154,7 @@ false negative
   A planet with life that shows no signal. ({ref}`week 8 <week8>`)
 
 false positive
-  A signal that looks like the one that we search for but has another cause. ({ref}`week 1 <week1>` and {ref}`week 8 <week8>`)
+  A signal that looks like the one that we search for but has another cause. In week 1 the rate counts false signals among all candidates, in week 8 among all planets without life. ({ref}`week 1 <week1>` and {ref}`week 8 <week8>`)
 
 fixed lid
   The state of a planet whose cold outer shell stays in one piece and does not move. Papers call it a stagnant lid. ({ref}`week 6 <week6>`)
@@ -193,7 +196,7 @@ hydrodynamic escape
   The loss of gas as a flow, in which the light gas can carry heavier particles with it. ({ref}`week 4 <week4>`)
 
 ice
-  Water and other compounds of light elements as a building material, also when they are hot and fluid. In {ref}`week 3 <week3>`, ice is frozen material. ({ref}`week 1 <week1>`)
+  Water and other compounds of light elements as a building material, also when they are hot and fluid. In the formation of planets, ice is frozen material. ({ref}`week 1 <week1>` and {ref}`week 3 <week3>`)
 
 inner core and outer core
   The solid centre of the iron core of Earth, and the liquid layer of iron around it that makes the magnetic field. ({ref}`week 6 <week6>`)
@@ -235,7 +238,7 @@ magma
   Molten rock. ({ref}`week 5 <week5>`)
 
 magma ocean
-  A deep layer of molten rock that covers a young planet. ({ref}`week 5 <week5>`)
+  A deep layer of molten rock that covers a young planet, or the day side of a very hot one. ({ref}`week 5 <week5>` and {ref}`week 6 <week6>`)
 
 mantle
   The thick layer of rock between the core and the crust. ({ref}`week 5 <week5>`)
@@ -283,7 +286,7 @@ partial melt
   The liquid that forms when only a part of a rock melts. ({ref}`week 6 <week6>`)
 
 pebble
-  A body with a size of about a millimetre to a metre in a disk, which drifts through the gas. ({ref}`week 3 <week3>`)
+  A body with a size of millimetres to centimetres in a disk, which drifts through the gas. ({ref}`week 3 <week3>`)
 
 pebble accretion
   The growth of a core from pebbles that the gas slows down near it. ({ref}`week 3 <week3>`)
@@ -301,7 +304,7 @@ photosynthesis
   The process in which plants and many microbes use light to build sugar from carbon dioxide and water, with oxygen as the waste. ({ref}`week 8 <week8>`)
 
 planetesimal
-  A solid body with a radius of about 100 to 200 km, a building block of planets. ({ref}`week 3 <week3>`)
+  A solid building block of planets, with a radius of about one to a few hundred kilometres. ({ref}`week 3 <week3>`)
 
 plate tectonics
   The motion of the broken lithosphere of Earth, in which some plates sink into the mantle. ({ref}`week 6 <week6>`)
@@ -322,7 +325,7 @@ radial velocity
   The part of the velocity of a star that points toward us or away from us. ({ref}`week 1 <week1>`)
 
 radiation limit
-  The largest heat flux that a planet with a thick atmosphere of steam can send to space. ({ref}`week 5 <week5>`)
+  The heat flux of about 280 W/m² that a planet with a thick atmosphere of steam cannot exceed over a wide range of surface temperatures. Above about 1600 K the heat loss rises again. ({ref}`week 5 <week5>`)
 
 radius valley
   The lack of planets between about 1.5 and 2 Earth radii, which separates super-Earths from sub-Neptunes around stars like the Sun. ({ref}`week 3 <week3>`)
@@ -349,7 +352,7 @@ scale height
   The height over which the pressure of an atmosphere falls by a factor of about 2.7. ({ref}`week 2 <week2>`)
 
 sigma
-  The unit for the strength of a signal compared with its error. ({ref}`week 2 <week2>`)
+  The unit for the strength of a signal compared with its error. Some studies also express a Bayes factor in sigma, which makes a result look stronger than it is. ({ref}`week 2 <week2>`)
 
 silica
   A simple compound of silicon and oxygen, and a part of many rocks. ({ref}`week 6 <week6>`)

@@ -114,7 +114,7 @@ Methane is strong at 3.3 µm and carbon monoxide at 4.7 µm.
 
 ```{figure} ../figures/week2/gas_fingerprints.avif
 :name: fig:w2-gas-fingerprints
-:alt: Four stacked plots of absorption strength against wavelength, in which water absorbs over almost the whole range, carbon dioxide has its tallest peak at 4.3 micrometres, methane peaks near 3.3 and 8, and carbon monoxide has three narrow bands.
+:alt: Four stacked plots of absorption strength against wavelength, in which water absorbs over almost the whole range, carbon dioxide has its tallest peak at 4.3 micrometres, methane peaks near 3.3 and 8, and carbon monoxide has three clear and narrow bands.
 :width: 100%
 :align: center
 
@@ -154,13 +154,15 @@ A band that is 10,000 times stronger than its surroundings therefore corresponds
 ```{admonition} Example in numbers
 :class: note
 WASP-39 b orbits a star of about 0.9 solar radii {cite:p}`Christiansen2025`, and its transit depth is 2.1 percent.
-One scale height ($n = 1$) changes this depth by about 425 parts per million, or 0.0425 percent.
+The planet has 1.27 Jupiter radii, and one Jupiter radius is 0.103 solar radii.
+One scale height ($n = 1$) then changes the depth by about 425 parts per million, or 0.0425 percent.
 Earth in front of the Sun gives 0.2 parts per million for one scale height.
 Earth in front of a small star with 0.12 solar radii gives 15 parts per million.
 ```
 
 Hot giant planets were studied first, because they are large and their light, hot gas has a large scale height.
 Rocky planets can be studied in this way only around small stars, and even there the signal is close to the limit of our instruments.
+We therefore cannot see yet whether a planet like Earth, around a star like the Sun, has air like ours.
 
 ## Three views of a planet
 
@@ -221,7 +223,8 @@ Better data through the same filters then required no inversion, and a spectrum 
 
 ### Next to the star: a direct image
 
-If a planet is far enough from its star, we can block the light of the star and take a picture of the planet itself, which is called **direct imaging**.
+If a planet is far enough from its star, we can block the light of the star and take a picture of the planet itself.
+This is called **direct imaging**.
 Three giant planets around the star HR 8799 were found in this way, at distances of 24, 38 and 68 au as they appear on the sky ({numref}`fig:w2-marois-planets`) {cite:p}`Marois2008`.
 
 <!-- Fig. 1 (lower panel) of Marois et al. 2008; arrows from the positions in Table 1 -->
@@ -474,10 +477,12 @@ Carbon is the best example, because in an atmosphere of hydrogen a cool gas hold
 At 1 bar the change happens near 1150 K ({numref}`fig:w2-balance`).
 The spectrum of WASP-39 b, however, probes the edge of the planet at only about 0.0001 to 0.002 bar, where the change happens at only about 650 to 750 K.
 Models in three dimensions predict about 600 to 900 K there, instead of the 1100 K used above {cite:p}`Wakeford2018`.
-In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen, but JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
+In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen.
+JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
 The missing methane has several possible explanations.
 One is a larger amount of heavy elements, which makes carbon monoxide and carbon dioxide more common compared with methane.
-Another is a hotter edge, as a later analysis of the same data suggests: 889 K on the morning side and 1068 K on the evening side, with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
+Another is a hotter edge, as a later analysis of the same data suggests.
+It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
 In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
 Mixing and starlight, the topic of the next section, can also change the amount of methane.
 The missing methane alone therefore does not prove that the planet has more heavy elements, and the strong band of carbon dioxide is the better sign of them {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
@@ -526,7 +531,7 @@ In {numref}`fig:w2-one-bump` the bump consists of only a few points, but data wi
 :width: 75%
 :align: center
 
-The bump near 4.05 µm in WASP-39 b. Points: JWST data of {cite:t}`Rustamkulov2023`. Curves: models of {cite:t}`Thorngren2026` (no extra gas, sulfur dioxide) and {cite:t}`Ma2026` (silicon monoxide). The curve of silicon monoxide was fitted to several instruments with small shifts between them, so the figure cannot show which gas fits better. All values are read from the figures of {cite:t}`Thorngren2026` and {cite:t}`Ma2026`, where the points lie about 0.024 percent lower than in {numref}`fig:w2-rustamkulov-spectrum`. Course-original figure ({script}`week2/one_bump`).
+The bump near 4.05 µm in WASP-39 b. Points: JWST data of {cite:t}`Rustamkulov2023`. Curves: models of {cite:t}`Thorngren2026` (no extra gas, sulfur dioxide) and {cite:t}`Ma2026` (silicon monoxide). The curve of silicon monoxide was fitted to several instruments with small shifts between them, so the figure cannot show which gas fits better. All values are read from the figures of {cite:t}`Thorngren2026` and {cite:t}`Ma2026`, where the points lie about 240 parts per million lower than in {numref}`fig:w2-rustamkulov-spectrum`. Course-original figure ({script}`week2/one_bump`).
 ```
 
 ### When is a molecule detected?
@@ -535,7 +540,8 @@ A telescope measures a spectrum, so a molecule is always inferred.
 We compare two models, one with the molecule and one without it.
 For each model we average the agreement with the data over all values that the prior allows.
 The ratio of the two averages is the **Bayes factor**.
-A value of 10 means odds of 10 to 1: the data are ten times more probable with one model than with the other.
+A value of 10 means that the data are ten times more probable with one model than with the other.
+If both models had the same chance at the start, the odds are then 10 to 1, and we always quote odds in this sense.
 
 Many papers translate this number into **sigma**, which says how rarely noise alone would produce such a signal, counted in standard deviations (3 sigma means 0.27 percent).
 However, {cite:t}`Thorngren2026` showed that the usual translation makes results look too strong, because it takes an upper limit of the Bayes factor for its value ({numref}`fig:w2-evidence-scale`).
@@ -595,7 +601,7 @@ Has the signal been seen more than once, and with more than one instrument?
 - {ref}`Week 1 <week1>` explains the transit, the transit depth, the spots of a star, M dwarfs and the radial velocity.
 - {ref}`Week 3 <week3>` uses the ratio of carbon to oxygen from such spectra as a possible trace of the birth place of a planet.
 - {ref}`Week 4 <week4>` needs the scale height for the upper end of an atmosphere, and transits in lines of hydrogen and helium show gas that escapes.
-- {ref}`Week 5 <week5>` builds the greenhouse effect on the temperature profile and on the absorption of infrared light. It also explains which gases come out of magma.
+- {ref}`Week 5 <week5>` builds the greenhouse effect on the temperature profile and on the absorption of infrared light. It also explains which gases come out of magma, which is molten rock.
 - {ref}`Week 6 <week6>` applies transmission spectra, star spots and the comparison of models to L 98-59 b, a rocky planet that may have volcanoes.
 - {ref}`Week 7 <week7>` uses eclipses and emission spectra for rocky planets, and clouds and haze for gaseous ones. GJ 1214 b returns there with new data. WASP-39 b returns too, with an explanation of why its morning and evening edges differ.
 - {ref}`Week 8 <week8>` returns to the prior, the posterior and the question of when a molecule is detected, with the planet K2-18 b.

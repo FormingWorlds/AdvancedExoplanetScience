@@ -34,11 +34,12 @@ After this week you can
 - explain the greenhouse effect, and why the heat loss of a planet under thick steam reaches a limit,
 - estimate how long a molten planet needs to become solid, with and without an atmosphere,
 - calculate how much water a magma ocean dissolves, and say how the available oxygen decides which gas comes out,
-- compare two possible histories of Venus, and say which observation supports each step.
+- compare two possible histories of Venus, and say which steps an observation supports and which come only from a model.
 ```
 
 {ref}`Week 4 <week4>` explained how a planet loses its air, and this week asks where this air comes from.
 Venus and Earth have almost the same size and formed around the same star, but Earth has oceans, whereas the surface of Venus has a temperature of 737 K.
+A similar size and the same star are therefore not enough to make a second Earth.
 Some of the steps that made them so different may have happened when both planets were still molten.
 This chapter therefore follows a planet from its molten beginning to its first ocean.
 
@@ -83,7 +84,7 @@ Between many small impacts the surface cools again, whereas the giant impacts of
 :width: 70%
 :align: center
 
-Energy for each kilogram of planet, on a logarithmic axis. Red is the growth of Earth from small pieces, and blue is the energy that heats rock by 2000 K or melts it. The growth energy is $3GM/(5R)$, with the mass $M$ and the radius $R$ of Earth. Own estimate with the values for rock of {cite:t}`KrissansenTotton2021`. Course-original figure ({script}`week5/energy_budget`).
+Energy for each kilogram of planet, on a logarithmic axis. Orange is the growth of Earth from small pieces, and blue is the energy that heats rock by 2000 K or melts it. The growth energy is $3GM/(5R)$, with the mass $M$ and the radius $R$ of Earth. Own estimate with the values for rock of {cite:t}`KrissansenTotton2021`. Course-original figure ({script}`week5/energy_budget`).
 ```
 
 {numref}`fig:w5-heat-then-now` compares the heat from inside with the sunlight.
@@ -318,7 +319,8 @@ Either the slowly brightening Sun or a large release of carbon dioxide by volcan
 In a climate model in three dimensions, such a Venus had moderate temperatures both 2.9 and 0.7 billion years ago {cite:p}`Way2016`.
 The model assumes a shallow ocean and air like that of Earth, and thick clouds on the day side of the slowly rotating planet reflect much of the sunlight.
 {cite:t}`KrissansenTotton2021` coupled the interior, the atmosphere and the loss of gas in one model, which can reproduce the Venus of today with and without an ocean in the past.
-If a cool upper atmosphere of mostly carbon dioxide slowed the loss of water, the model slightly favours the ocean, but the present data do not decide.
+If a cool upper atmosphere of mostly carbon dioxide slowed the loss of water, the model slightly favours the ocean.
+However, the present data do not decide.
 The isotopes of krypton and xenon, which the planned DAVINCI mission aims to measure, could help to decide, because they constrain how gas escaped from Venus {cite:p}`KrissansenTotton2021`.
 
 ```{figure} ../figures/week5/venus_histories.avif
@@ -538,8 +540,8 @@ A sample after an experiment at 22.4 gigapascal and 4100 K. Left: its two sides 
 
 Two models of whole planets use different methods and find the same main effect: added hydrogen dilutes the water ({numref}`fig:w5-two-models`).
 {cite:t}`Werlen2025` took a computed population of planets at the moment when the gas disk is gone, and calculated the chemical balance of metal, magma and gas once.
-Even planets that had received up to 30 percent of ice lost most of it to reactions with the interior, and no planet kept more than 1.5 percent of its mass as water.
-The share of water in the atmosphere alone is often much higher.
+Even planets that had received up to 30 percent of their mass as water ice lost most of this water to reactions with the interior, and no planet kept more than 1.5 percent of its mass as water.
+The share of water in the mass of the atmosphere alone is often much higher.
 It often lies between 10 and 90 percent if the atmosphere is thin, but mostly below 10 percent if it has more than a tenth of the mass of the planet.
 {cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a fixed store of oxygen that hydrogen can take from the magma.
 Above about 3 Earth masses this store typically runs out before the disk is gone.
@@ -574,7 +576,7 @@ Interior of a sub-Neptune in which hydrogen and silicate mix (schematic). In the
 
 Can an observation tell where the water comes from?
 In the model of {cite:t}`Kite2020`, hydrogen from the disk that reacts with magma cannot make a gas whose particles have a mean mass above about 7, on a scale where H₂ has 2 and H₂O has 18.
-This corresponds to about 20 percent of hydrogen and 80 percent of water by mass.
+This corresponds to about 20 percent of hydrogen and 80 percent of water by mass, or to only about 31 percent of water when we count molecules.
 Thus, a gas with heavier particles would point to water or carbon that arrived in solid bodies, as long as no hydrogen has escaped since.
 However, the test depends on the model, because {cite:t}`Werlen2025` find some atmospheres with even more water that was made mainly by reactions.
 Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a spectrum of the atmosphere is required, as for K2-18 b in {ref}`week 8 <week8>`.

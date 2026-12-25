@@ -30,7 +30,7 @@ Which rocky planets have atmospheres, what phase curves measure, and how the atm
 :class: tip
 After this week you can
 
-- explain how a secondary eclipse measures the temperature of the day side, and calculate this temperature for a dark rock and for a planet with thick air,
+- explain how a secondary eclipse measures the temperature of the day side, and calculate this temperature for a dark rock without air and for a planet whose air spreads the heat evenly,
 - read the day side, the night side and the shift of the hottest point from a phase curve,
 - judge for a rocky planet whether the data exclude thick air, also exclude thin air, or show that there is air,
 - describe how the heating of one side drives winds, and how clouds change what we see.
@@ -41,6 +41,7 @@ In {ref}`week 2 <week2>` we used spectra to find gases, and here we also use the
 The day side and the night side can differ by hundreds of degrees.
 The James Webb Space Telescope (JWST) can now compare the day side with the night side, and the morning with the evening.
 Two questions lead through the chapter: which rocky planets have air, and how does the air of hot planets move?
+The rocky planets that we test in this chapter are hotter than Earth, so they test whether a rocky planet keeps its air, but they cannot tell us how common air like ours is.
 
 ## Which rocky planets have atmospheres?
 
@@ -535,7 +536,7 @@ On the **morning edge**, the air comes from the cold night side.
 
 ```{figure} ../figures/week7/morning_evening.avif
 :name: fig:w7-morning-evening
-:alt: Drawing of a dark planet in front of its star, with a red evening edge on the left, a blue morning edge on the right and a jet arrow that points to the right.
+:alt: Drawing of a dark planet in front of its star, with an orange evening edge on the left, a blue morning edge on the right and a jet arrow that points to the right.
 :width: 90%
 :align: center
 
@@ -556,7 +557,7 @@ Models suggest that the morning edge also has more clouds, but the data do not p
 :width: 85%
 :align: center
 
-Spectra of the evening edge (red) and of the morning edge (blue) of WASP-39 b. The figure calls them terminators, or limbs. Vertical axis: the part of the transit depth that belongs to each half of the planet. Lines: best models. Large and small points: the same data in wide and in narrow wavelength bins. The bump at 4.4 micrometres is carbon dioxide. Reproduced from {cite:t}`Espinoza2024`.
+Spectra of the evening edge (red) and of the morning edge (blue) of WASP-39 b. The figure calls them terminators, or limbs. Vertical axis: the part of the transit depth that belongs to each half of the planet. Lines: best models. Large and small points: the same data in wide and in narrow wavelength bins. The bump between about 4.2 and 4.6 micrometres is the band of carbon dioxide from {ref}`week 2 <week2>`. Reproduced from {cite:t}`Espinoza2024`.
 ```
 
 ### The wind itself

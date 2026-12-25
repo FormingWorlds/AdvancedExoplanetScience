@@ -230,6 +230,7 @@ q \approx k\, \frac{\Delta T}{D} \left(\frac{\mathrm{Ra}}{\mathrm{Ra}_{c}}\right
 Here $q$ is the heat flux through the surface in watts per square metre, and $k$ is the **thermal conductivity**, which describes how easily heat passes through the rock.
 The first part, $k\,\Delta T/D$, is the flux that conduction alone would produce, and the bracket describes how many times convection increases it ({numref}`fig:w6-flux`).
 The formula is for a mantle whose cold top takes part in the flow {cite:p}`Korenaga2010`.
+We leave out a constant factor of about 1 to 2, for which {cite:t}`Tachinami2011` use 1.7.
 
 ```{admonition} Example in numbers
 :class: note
@@ -374,11 +375,12 @@ Jupiter pulls more strongly on the near side of Io than on its far side, which s
 On a circular orbit with locked rotation ({ref}`week 1 <week1>`) this shape would never change, and no heat would be produced.
 However, the orbit of Io is slightly elongated, so that Io is stretched more when it is close to Jupiter and less when it is far away ({numref}`fig:w6-tides`).
 The rock is therefore deformed again and again, and friction inside the rock turns this motion into heat, which we call **tidal heating**.
-The orbit of the Moon is elongated, too, but Earth has about 300 times less mass than Jupiter and stretches the Moon much less at a similar distance.
+The orbit of the Moon is elongated, too.
+However, Earth has about 300 times less mass than Jupiter and stretches the Moon much less at a similar distance.
 
 ```{figure} ../figures/week6/tides.avif
 :name: fig:w6-tides
-:alt: Two orbits side by side, an elongated one on which the body is long near the planet that it orbits and almost round far away, and a circular one on which its shape never changes.
+:alt: Two orbits side by side, an elongated one on which the body is long near the star that it orbits and almost round far away, and a circular one on which its shape never changes.
 :width: 100%
 :align: center
 
@@ -418,7 +420,7 @@ It has about 0.84 Earth radii {cite:p}`Christiansen2025` and orbits a nearby M d
 
 **What was measured** is a transmission spectrum, which is the depth of the transit at each infrared wavelength ({numref}`fig:w6-l9859b`, {ref}`week 2 <week2>`).
 A model with an atmosphere of sulfur dioxide is preferred by 3.6 sigma in a Bayesian comparison over a flat line, which stands for a planet without air.
-Volcanoes on Earth and Io release this gas ({ref}`week 2 <week2>`).
+Volcanoes on Earth and Io release this gas, but starlight can also make it from water and hydrogen sulfide ({ref}`week 2 <week2>`).
 An analysis with a second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line.
 According to the authors, neither a planet without air nor spots on the star can be formally rejected.
 They do not claim a detection.
@@ -467,7 +469,8 @@ The loop that limits tidal heating in a mantle that is already hot and partly mo
 
 ### Starlight: a surface that melts from outside
 
-The day side of a planet that is very close to its star can be hot enough to melt rock, and such a planet is called a **lava planet**.
+The day side of a planet that is very close to its star can be hot enough to melt rock.
+Such a planet is a **lava planet**.
 One example is K2-141 b, which orbits its star in less than seven hours {cite:p}`Christiansen2025`.
 Infrared observations show a day side at 2,050 ± 360 K, whereas the night side was not detected {cite:p}`Meier2026`.
 

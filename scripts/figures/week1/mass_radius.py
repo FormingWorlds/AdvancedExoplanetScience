@@ -24,6 +24,7 @@ def make():
     em = np.maximum(a['pl_bmasseerr1'], -a['pl_bmasseerr2']) / m
     er = np.maximum(a['pl_radeerr1'], -a['pl_radeerr2']) / r
     ok = (a['pl_bmassprov'] == 'Mass') & (a['pl_bmasselim'] == 0) & (em < 0.25) & (er < 0.08)
+    ok &= a['discoverymethod'] != 'Imaging'  # these radii come from models
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     ax.scatter(m[ok], r[ok], s=4, c=BLUE, alpha=0.4, lw=0)
     x = np.logspace(-1.15, 1.34, 100)

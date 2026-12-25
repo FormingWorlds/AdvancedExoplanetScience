@@ -35,7 +35,7 @@ After this week you can
 - explain what determines the two edges of the habitable zone, and what the zone does not say about a planet,
 - describe how rock, rain and volcanoes can keep a climate stable, and why this may fail on other planets,
 - give reasons why a gas can be a sign of life, and find ways in which a lifeless planet can make the same gas,
-- compare three pictures of the planet K2-18 b with the data, and use Bayes' theorem to judge a claimed sign of life.
+- compare three pictures of the planet K2-18 b with the data, and use Bayes' theorem to show what we must know before a gas counts as a sign of life.
 ```
 
 Living things have changed the air of Earth so strongly that an observer at another star could notice it.
@@ -105,7 +105,8 @@ There, ultraviolet light splits it and the hydrogen escapes, as in {ref}`week 4 
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>` begins only a little closer to the star, at 0.97 to 0.98 au {cite:p}`Kopparapu2013`.
 A planet there receives 1.04 to 1.06 times the sunlight of Earth.
-In the older model of week 5 this limit was 1.4 times, because the water vapour absorbed less sunlight.
+This is enough to reach the limit of the heat loss from week 5, because the model has no clouds and its hot planet reflects only about 19 percent of the light, whereas Earth reflects 30 percent today.
+In the older model of week 5 the runaway began at 1.4 times the sunlight of Earth, because the water vapour absorbed less of this light.
 If clouds cool the planet, as the authors expect, the real inner edge is closer to the Sun than 0.99 au.
 
 Far from the star, a planet requires more CO₂ to stay warm.
@@ -168,7 +169,8 @@ Silicates are the common rocks of continents and sea floors, while a **carbonate
 Volcanoes release CO₂ into the air ({numref}`fig:w8-carbon-cycle`), where rain dissolves a little of it and becomes a weak acid.
 This acid attacks the silicate rock on land in a reaction that is called **weathering**.
 Rivers transport the products to the ocean, where they form carbonate that sinks to the sea floor.
-The moving plates of {ref}`week 6 <week6>` take part of the sea floor down into the mantle, where the carbonate becomes hot and releases its CO₂, which returns to the air through volcanoes.
+The moving plates of {ref}`week 6 <week6>` take part of the sea floor down into the mantle, where the carbonate becomes hot and releases its CO₂.
+Volcanoes return it to the air.
 
 ```{figure} ../figures/week8/carbon_cycle.avif
 :name: fig:w8-carbon-cycle
@@ -233,7 +235,8 @@ Clouds in a climate model, for a planet with locked rotation (left) and for one 
 The slow start of the star is a danger.
 A small star takes a long time to contract to its final size, and during this time it is 10 to 100 times brighter than later {cite:p}`Luger2015`.
 As it becomes fainter ({numref}`fig:w8-young-star`), its habitable zone moves inwards.
-A planet that forms within about 10 million years at the distance of the later habitable zone receives far too much light at first, so its water evaporates and the hydrogen escapes.
+A planet that forms within about 10 million years at the distance of the later habitable zone receives far too much light at first.
+Its water evaporates, and the hydrogen escapes.
 For the smallest stars this phase lasts up to about 1 billion years.
 In the calculations a planet that starts with enough water can then lose tens of times the water of all oceans of Earth.
 Therefore, a planet can be in the habitable zone today and still be dry.
@@ -249,7 +252,7 @@ Light at a planet that will be at the inner edge of the habitable zone when its 
 
 TRAPPIST-1 e is a test of whether such planets keep their air.
 It has 0.92 Earth radii, orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
-The two innermost planets of this star, b and c, have no thick atmosphere with a strong greenhouse effect ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
+The two innermost planets of this star, b and c, probably have no thick atmosphere with a strong greenhouse effect, although the data for c are less certain ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
 For planet e, a transmission spectrum ({ref}`week 2 <week2>`) was measured in four transits with the James Webb Space Telescope (JWST) and corrected for the spots on the star ({numref}`fig:w8-glidden-trappist`) {cite:p}`Glidden2025`.
 The corrected spectrum excludes an atmosphere of hydrogen with CO₂ and methane, and it weakly disfavours an atmosphere rich in CO₂.
 There is no strong evidence for or against air in general, because both a bare rock and air of N₂ with a little methane fit the data.
@@ -272,7 +275,8 @@ Living things take in substances, change them, and release what they do not use,
 The waste is often a gas, and if enough living things release it, the air of the whole planet changes.
 A **biosignature** is a substance or a pattern that life can produce and that we can observe.
 It is a hint and not a proof, because something else may produce it too.
-Two errors are thus possible: a **false positive** is a signal that looks like life but has another cause, and a **false negative** is a planet with life that shows no signal.
+Two errors are thus possible.
+A **false positive** is a signal that looks like life but has another cause, and a **false negative** is a planet with life that shows no signal.
 
 ### Oxygen
 
@@ -312,6 +316,7 @@ Simple model of the part of the sunlight that Earth reflects, scaled so that the
 A lifeless planet can accumulate O₂ too, in steps that we already know ({numref}`fig:w8-oxygen-without-life`): ultraviolet light splits water, the hydrogen escapes because of its low mass, and the oxygen stays.
 On a planet of a young small star this can happen to a whole ocean {cite:p}`Luger2015`.
 How much of the oxygen remains is uncertain, because rock, magma ({ref}`week 5 <week5>`) and volcanic gas can take it up again.
+Venus, for example, has almost no O₂ in its air today, so the oxygen from its lost water must have gone into the ground or into space {cite:p}`Luger2015`.
 
 ```{figure} ../figures/week8/oxygen_without_life.avif
 :name: fig:w8-oxygen-without-life
@@ -521,6 +526,7 @@ Here $P$ is a probability, the vertical bar means "if", and $D$ is the detection
 The prior $P(\mathrm{life})$ is the probability of life before the detection, and the posterior $P(\mathrm{life}\,|\,D)$ is the probability of life after it.
 $P(D\,|\,\mathrm{life})$ is the probability that a planet with life shows the signal.
 $P(D\,|\,\mathrm{no\ life})$ is the probability that a planet without life shows it, which is the rate of false positives.
+In {ref}`week 1 <week1>` we counted false signals among all candidates, but here we count them among all planets without life.
 The numerator is thus the chance of a detection from life, and the denominator $P(D)$ is the chance of a detection from any cause.
 
 ```{admonition} Example in numbers
@@ -547,7 +553,7 @@ Probability of life after a detection against the probability before it, from Eq
 
 ### How many second Earths are there?
 
-How many stars like the Sun have a rocky planet in the habitable zone?
+How many rocky planets in the habitable zone does a star like the Sun have on average?
 We know from {ref}`week 3 <week3>` how a survey is corrected for the planets that it misses, and for planets like Earth this correction becomes very uncertain.
 The published values range from about 0.02 to about 1 planet per star ({ref}`week 1 <week1>`) {cite:p}`Bryson2025,Fernandes2025`.
 Such planets lie at the detection limit of Kepler, so many of the values are extrapolated from larger or hotter planets.
@@ -603,6 +609,7 @@ After the correction for missed planets, there are about 0.16 of them per star l
 Planets between the sizes of Earth and Neptune are frequent, so the processes that build them work around many stars ({ref}`week 3 <week3>`).
 
 For the other six properties in the figure, the answer is not known.
+The numbers above count only sizes, and for most of these planets neither the mass nor the air was measured.
 The result for TRAPPIST-1 b and c, two planets of one star, does not show how frequent air is.
 Moving plates today, a stable climate and life are known only from Earth, and one case does not show how frequent they are.
 

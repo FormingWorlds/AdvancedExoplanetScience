@@ -33,7 +33,7 @@ def make():
     ax.text(365, 0.83, 'Earth', ha='center', va='center', color=ORANGE)
     arrow(ax, (60, 0.6), (225, 0.6), INK, lw=1.3)
     ax.text(55, 0.6, 'extrapolation', ha='right', va='center', color=INK)
-    ax.set(xscale='log', yscale='log', xlim=(0.4, 1500), ylim=(0.42, 5))
+    ax.set(xscale='log', yscale='log', xlim=(0.3, 1500), ylim=(0.28, 5))
     ax.set_xticks([1, 10, 100, 1000], ['1', '10', '100', '1000'])
     ax.set_yticks([0.5, 1, 2, 4], ['0.5', '1', '2', '4'])
     ax.minorticks_off()

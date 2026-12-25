@@ -1,4 +1,4 @@
-"""Temperature against height: the measured profile of Earth, and 2 simple profiles of a hot giant."""
+"""Temperature against height: the standard profile of Earth, and 2 simple profiles of a hot giant."""
 
 from scripts.figures.common import BLUE, GREY, RED, WIDE, np, plt, save
 

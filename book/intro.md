@@ -113,7 +113,7 @@ Each page has the full text of the lecture with its figures and references, and 
 It starts with the learning goals.
 Near the end, a table says for the main claims what was measured, what was assumed, and how sure we are.
 After it you find common mistakes, open questions with papers to start from, and links to the other weeks.
-The {doc}`glossary <glossary>` explains the technical words of all weeks, and one page collects all {doc}`equations <equations>`.
+The {doc}`glossary <glossary>` explains the technical words of all weeks, and one page collects the numbered {doc}`equations <equations>`.
 
 ## Assignments
 

@@ -33,7 +33,7 @@ We approach it in weekly steps: read a paper, ask the natural next question that
 
 - **Tuesday, lecture and student talks:** a lecture of 45 minutes on the topic of the week, followed by two or three student talks. The first lecture, on 9 February, takes 90 minutes and has no student talks.
 - **Thursday, tutorial:** a short recap of the lecture, a worksheet, and time to work on your response paper.
-- **Friday, group discussion:** small groups discuss their response papers and agree on the next question.
+- **Friday, group discussion:** small groups discuss their response papers. In weeks 1 to 6 they also agree on the next question.
 
 The {doc}`schedule <schedule>` lists all dates, including the exceptions in weeks 7 and 8.
 

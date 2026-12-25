@@ -101,7 +101,8 @@ Temperature of a typical disk against the distance from the star, with a logarit
 The same calculation suggests a test for the birthplace of a planet.
 Between the distances where water and carbon monoxide freeze, water ice removes oxygen from the gas while the carbon monoxide stays behind.
 This gas therefore contains more carbon per oxygen atom than the star.
-A giant planet that collects its gas there can keep this ratio, which the spectrum of its atmosphere can constrain ({ref}`week 2 <week2>`).
+A giant planet that collects its gas there can keep this ratio.
+The spectrum of its atmosphere ({ref}`week 2 <week2>`) can constrain it through gases that contain these atoms, such as water, CO and CO₂.
 However, the ratio is only a hint of the birthplace, because icy bodies that fall into the planet later add oxygen again, and the snow lines move when the star and the disk change.
 
 ### Disks have rings and gaps
@@ -123,7 +124,8 @@ Radio images of 20 disks at a wavelength of 1.25 mm. Bright colours show much em
 
 ## From dust to planets
 
-The grains in a young disk are about one micrometre large, whereas Earth has a diameter of almost 13,000 km, and no single process bridges this range.
+The grains in a young disk are about one micrometre large, whereas Earth has a diameter of almost 13,000 km.
+No single process bridges this range.
 {numref}`fig:w3-growth-ladder` shows the steps.
 
 ```{figure} ../figures/week3/growth_ladder.avif
@@ -150,7 +152,7 @@ Pebbles that drift as a group feel less wind than single ones and drift more slo
 In a simulation with pebbles of a few centimetres, dense clumps appear when the amount of pebbles rises from 1 to 2 percent of the gas {cite:p}`Johansen2009`.
 A disk with the composition of the Sun offers only about one percent in pebbles.
 Newer simulations, however, form clumps already with 0.4 percent, if the disk has no turbulence and the pebbles have the size that clumps most easily {cite:p}`LiYoudin2021`.
-In the simulation of {cite:t}`Johansen2009`, the clumps then collapse under their own gravity, and each contains enough mass for a **planetesimal**, a solid body with a radius of about 100 to 200 km.
+In the simulation of {cite:t}`Johansen2009`, the clumps then collapse under their own gravity, and each contains enough mass for a **planetesimal**, a solid building block of planets, which here has a radius of about 100 to 200 km.
 
 <!-- Figs. 1 and 3 of Johansen et al. 2009 -->
 ```{figure} ../figures/week3/johansen_2009_clumps.avif
@@ -302,7 +304,7 @@ Four steps from a giant impact to the Moon. The first three steps follow the sim
 **Test 1: how long did Earth grow?**
 The collision model predicts tens of millions of years, and the pebble model predicts 5 million years followed by one impact.
 A radioactive clock can measure the difference with **isotopes**, which are atoms of one element with different masses.
-The isotope hafnium-182 stays in rock and decays with a half-life of 8.9 million years to tungsten-182, whereas tungsten prefers the iron core, the metal centre of a planet.
+The isotope hafnium-182 stays in rock and decays with a half-life of 8.9 million years to tungsten-182, whereas tungsten prefers the iron core, which here means only the metal centre of a planet.
 If this core forms early, much hafnium-182 is still left in the mantle, the thick layer of rock around it, and later becomes tungsten-182 there.
 A larger share of the tungsten in the mantle is then tungsten-182 than in primitive meteorites, which have hardly changed since the solar system formed.
 For Earth this excess is only about 2 parts in 10,000, which slow growth can explain directly.
@@ -345,7 +347,8 @@ A planet that grows by collisions gains most of its mass without gas.
 
 ## Planets move
 
-The gravity of a planet produces waves in the gas disk, and these waves pull back on the planet and change its orbit, which is called **migration**.
+The gravity of a planet produces waves in the gas disk, and these waves pull back on the planet and change its orbit.
+This is called **migration**.
 The planet often moves toward the star, but direction and speed depend strongly on the disk {cite:p}`Dawson2018`.
 Therefore, we do not always see a planet at its birthplace.
 

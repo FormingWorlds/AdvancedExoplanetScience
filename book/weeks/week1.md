@@ -48,7 +48,7 @@ The page {doc}`Words of the course <../glossary>` lists the terms of all weeks.
 
 People have asked for more than two thousand years whether other worlds like ours exist, but only since the 1990s have there been measurements that can answer the question.
 On 24 December 2026 the NASA Exoplanet Archive {cite:p}`Christiansen2025`, which lists the confirmed planets, contained 6,488 of them, and most do not look like any planet of the solar system.
-{numref}`fig:w1-earth-among-thousands` shows the planets with a measured size and orbit, and Earth as one more point.
+{numref}`fig:w1-earth-among-thousands` shows the planets with a known size and orbit, and Earth as one more point.
 Earth stands almost alone, either because planets like Earth are rare, or because our methods rarely find them, or for both reasons.
 A large part of this chapter is about telling these explanations apart.
 
@@ -58,7 +58,7 @@ A large part of this chapter is about telling these explanations apart.
 :width: 70%
 :align: center
 
-Known planets with a measured orbital period and a measured radius (only values with an uncertainty, and without planets seen in direct images, whose radii come from models), and Earth. Both axes are logarithmic. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/earth_among_thousands`).
+Known planets with an orbital period and a radius (only values with an uncertainty, and without planets seen in direct images, whose radii come from models), and Earth. For a few planets that do not transit, the radius is estimated from the mass. Both axes are logarithmic. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/earth_among_thousands`).
 ```
 
 Before we can say how unique Earth is, we have to say what "like Earth" means.
@@ -122,7 +122,7 @@ The Sun, Jupiter, Neptune, Earth and Mars at the same scale. The numbers are rad
 
 {numref}`tab:w1-solar-system` lists the values of the solar system that we use as a ruler for all other planets, and the rows for Earth, Neptune and Jupiter are worth learning by heart.
 
-```{table} The planets of the solar system. The equilibrium temperature is explained below and calculated from the measured fraction of light that each planet reflects. The last column is the mean temperature of the surface, or for the four giant planets of the level with a pressure of 1 bar. This level is warmer than the equilibrium temperature, partly because it lies below the level from which most of the heat escapes to space. Mercury has almost no air, so its surface has no single temperature: the side toward the Sun reaches 590 to 725 K, and the night side is far colder. Values from the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html).
+```{table} The planets of the solar system. The equilibrium temperature is explained below and calculated from the measured fraction of light that each planet reflects. The last column is the mean temperature of the surface, or for the four giant planets of the level with a pressure of 1 bar, about the air pressure at the surface of Earth. This level is warmer than the equilibrium temperature, partly because it lies below the level from which most of the heat escapes to space. Mercury has almost no air, so its surface has no single temperature: the side toward the Sun reaches 590 to 725 K, and the night side is far colder. Values from the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html).
 :name: tab:w1-solar-system
 
 | Planet | Mass (Earth = 1) | Radius (Earth = 1) | Density (g/cm³) | Distance from the Sun (au) | Equilibrium temperature (K) | Measured temperature (K) |
@@ -156,7 +156,7 @@ Three building materials are enough for a first sketch of every planet ({numref}
 The first is rock and metal, which make up almost all of Earth.
 The second is water with other compounds of light elements, which planetary scientists call **ice**.
 The word describes a material and not a state: the ice inside Neptune is hot, and much of it is a fluid.
-In {ref}`week 3 <week3>`, however, ice means frozen material.
+When we discuss the formation of planets ({ref}`week 3 <week3>`), however, ice means frozen material.
 The third is hydrogen and helium, which make up most of Jupiter and Saturn.
 
 ```{figure} ../figures/week1/building_materials.avif
@@ -298,7 +298,7 @@ The effect of Earth is about 140 times smaller than that of Jupiter, so it is al
 :width: 100%
 :align: center
 
-Velocity of the Sun caused by Jupiter alone and by Earth alone. Left: both effects during 12 years. Right: Earth during 3 years, with the velocity axis enlarged 100 times. Calculated with Eq. {eq}`eq:w1-rv`. Course-original figure ({script}`week1/earth_jupiter_velocity`).
+Velocity of the Sun caused by Jupiter alone and by Earth alone. Left: both effects during 12 years. Right: Earth during 3 years, with the velocity axis enlarged 100 times. The amplitudes follow Eq. {eq}`eq:w1-rv`, and the curves are drawn for circular orbits. Course-original figure ({script}`week1/earth_jupiter_velocity`).
 ```
 
 The method has one basic limit: it measures the product $m_{\rm p}\sin i$ and not the mass itself, because the tilt of the orbit is unknown.
@@ -597,7 +597,7 @@ The objects of Gaia, however, are still candidates: a pair of two similar stars 
 :width: 85%
 :align: center
 
-Mass and distance from the star of the confirmed planets with a measured mass or minimum mass (grey) and of the candidates of Gaia that are planets with a probability above 50 percent (gold). For the candidates, the mass is a lower limit, and limits above 13 Jupiter masses are left out, which causes the sharp upper edge. Black: the solar system. Data: {cite:t}`GaiaCollaboration2026` and {cite:t}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/gaia_candidates`).
+Mass and distance from the star of the confirmed planets with a known mass or minimum mass (grey, and from models for planets seen in direct images) and of the candidates of Gaia that are planets with a probability above 50 percent (gold). For the candidates, the mass is a lower limit, and limits above 13 Jupiter masses are left out, which causes the sharp upper edge. Black: the solar system. Data: {cite:t}`GaiaCollaboration2026` and {cite:t}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/gaia_candidates`).
 ```
 
 Two more space telescopes will extend the search.
@@ -651,7 +651,7 @@ Many planets below about 1.6 Earth radii follow the curve of rock, whereas most 
 :width: 85%
 :align: center
 
-Radius against mass for planets with good data (errors below 25 percent for the mass and 8 percent for the radius), with the planets of the solar system in black. The curves are cold planets of water, rock and iron from {cite:t}`Seager2007`. Planet values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/mass_radius`).
+Radius against mass for planets with good data (errors below 25 percent for the mass and 8 percent for the radius, and without planets seen in direct images), with the planets of the solar system in black. The curves are cold planets of water, rock and iron from {cite:t}`Seager2007`. Planet values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/mass_radius`).
 ```
 
 Mass and radius alone, without any model of the inside, divide 688 planets with good data into three groups {cite:p}`Mueller2024` ({numref}`fig:w1-mueller-groups`).
@@ -759,7 +759,7 @@ If every star had a copy of the solar system, most of its planets would escape t
 :width: 85%
 :align: center
 
-Known planets with a measured mass or minimum mass, which are about half of all, against the distance from their star, coloured by the method that found them. A few planets found by other methods are not shown. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s. Black: the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
+Known planets with a mass or minimum mass, which are about half of all, against the distance from their star, coloured by the method that found them. A few planets found by other methods are not shown, and the masses of planets seen in direct images come from models. The dashed lines show the planets that move a star like the Sun by 1 m/s and by 0.1 m/s. Black: the solar system. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/survey_limits`).
 ```
 
 This difference between the planets that exist and the planets that we find is called **detection bias**.
@@ -841,7 +841,7 @@ Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Eart
 
 ## Open questions
 
-- **How many stars like the Sun have a planet with the size and the orbit of Earth?** Start with {cite:t}`Fernandes2025` and {cite:t}`Thompson2018`.
+- **How many planets with the size and the orbit of Earth does a star like the Sun have on average?** Start with {cite:t}`Fernandes2025` and {cite:t}`Thompson2018`.
 - **Can we measure the mass of a planet like Earth when the motions on the surface of its star are larger than the signal?** Start with {cite:t}`Luhn2023`.
 - **Is the order of the solar system, with small planets inside and giant planets outside, common or rare?** {cite:t}`Fulton2021` measured how often giant planets occur at each distance, which is one half of the answer.
 

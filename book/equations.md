@@ -8,7 +8,8 @@ myst:
 
 # Equations of the course
 
-This page collects the equations of all weeks.
+This page collects the numbered equations of all weeks.
+The examples in the chapters use a few more, for instance for the water in magma and air together ({ref}`week 5 <week5>`) and for the chance to find no life ({ref}`week 8 <week8>`).
 The number in brackets leads to the place in the chapter where the symbols and the source are explained.
 An equation is only as good as its assumptions, so each entry also says when it holds.
 
@@ -188,7 +189,7 @@ The papers of the field use the same letter for different quantities, and so do 
 | Letter | Meanings |
 |---|---|
 | $P$ | orbital period (week 1), pressure (week 2), probability (week 8) |
-| $f$ | planets per star (week 3), heat transport (week 7) |
+| $f$ | planets per star (week 3), heat transport (week 7), part of the planets with life (week 8) |
 | $p$ | chance of a transit (week 3), pressure of water vapour (week 5) |
 | $n$ | number of scale heights (week 2), number of planets or stars (week 3) |
 | $\kappa$ | opacity (week 3), thermal diffusivity (week 6) |
@@ -209,7 +210,7 @@ The papers of the field use the same letter for different quantities, and so do 
 | Mass of the hydrogen atom | $m_{\rm H}$ | 1.674 × 10⁻²⁷ kg |
 | Astronomical unit | au | 1.496 × 10¹¹ m |
 | Mass and radius of the Sun | $M_\odot$, $R_\odot$ | 1.988 × 10³⁰ kg, 6.957 × 10⁸ m |
-| Mass and radius of Jupiter | $M_{\rm J}$, $R_{\rm J}$ | 1.898 × 10²⁷ kg, 7.149 × 10⁷ m (at the equator) |
+| Mass and radius of Jupiter | $M_{\rm J}$, $R_{\rm J}$ | 1.898 × 10²⁷ kg, 7.149 × 10⁷ m (at the equator, the unit for exoplanets) or 6.991 × 10⁷ m (mean, used in week 1) |
 | Mass and radius of Earth | $M_\oplus$, $R_\oplus$ | 5.972 × 10²⁴ kg, 6.371 × 10⁶ m |
 | Pressure | 1 bar | 10⁵ Pa |
 | Year | 1 yr | 3.156 × 10⁷ s |

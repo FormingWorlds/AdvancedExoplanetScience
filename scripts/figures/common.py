@@ -90,7 +90,7 @@ def archive() -> dict[str, np.ndarray]:
 
 
 def mass_measured(a) -> np.ndarray:
-    """Return which planets of the archive have a measured mass or minimum mass, not only a limit."""
+    """Return which planets have a mass or minimum mass, not only a limit or an estimate from the radius."""
     return np.isin(a['pl_bmassprov'], ['Mass', 'Msini']) & (a['pl_bmasselim'] == 0)
 
 
