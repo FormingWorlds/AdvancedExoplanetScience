@@ -25,7 +25,7 @@ The date of the lecture and the content of this page are still to be confirmed w
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 4 (PDF)](../_static/slides/week4.pdf) |
-| Papers for the student talks | Coming soon |
+| Papers for the student talks | [Owen and Wu (2013)](https://doi.org/10.1088/0004-637x/775/2/105), [Spake et al. (2018)](https://doi.org/10.1038/s41586-018-0067-5), [Zhang et al. (2023)](https://doi.org/10.3847/1538-3881/aca75b) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals
