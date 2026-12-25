@@ -100,7 +100,7 @@ Full transport spreads the heat evenly over the planet and leads to $f = 1/4$, s
 
 ```{admonition} Example in numbers
 :class: note
-The rocky planet LHS 3844 b orbits a star of 3036 K at a distance of 7.1 star radii {cite:p}`Zieba2026`, and the ratio of the radii is $R_{\rm p}/R_\star = 0.0641$ {cite:p}`Kreidberg2019`.
+The rocky planet LHS 3844 b orbits a star of 3036 K at a distance of 7.1 star radii (values from the study of the first three JWST eclipses, cited in {ref}`week 6 <week6>`), and the ratio of the radii is $R_{\rm p}/R_\star = 0.0641$ {cite:p}`Kreidberg2019`.
 With an albedo of 0, a bare rock ($f = 2/3$) has a day side of 1030 K, and a planet with full heat transport ($f = 1/4$) is at 806 K.
 At a wavelength of 4.5 micrometres, Eq. {eq}`eq:w7-eclipse` turns these temperatures into eclipse depths of 360 and 148 ppm.
 The measured values are 1040 ± 40 K and 380 ± 40 ppm {cite:p}`Kreidberg2019`.
@@ -124,7 +124,7 @@ Three dark planets that receive the same starlight. Top: temperature of the plan
 {numref}`fig:w7-day-side` compares five rocky planets with a dark rock (upper line) and a dark planet with full heat transport (lower line).
 LHS 3844 b and TRAPPIST-1 b lie on or near the upper line, and TRAPPIST-1 c lies between the lines.
 However, 55 Cancri e and TOI-561 b, the two hottest planets, lie below the lower line, although for 55 Cancri e the difference is only about twice the error.
-These five planets were chosen because they differ, so they do not show how common air is: other rocky planets of small stars, such as GJ 486 b and GJ 1132 b in {ref}`week 2 <week2>`, also look like rock without thick air {cite:p}`WeinerMansfield2024,Bennett2025`.
+These five planets were chosen because they differ, so they do not show how common air is: other rocky planets of small stars, such as GJ 486 b and GJ 1132 b in {ref}`week 2 <week2>`, also look like rock without thick air.
 
 ```{figure} ../figures/week7/day_side_temperature.avif
 :name: fig:w7-day-side
@@ -132,7 +132,7 @@ These five planets were chosen because they differ, so they do not show how comm
 :width: 75%
 :align: center
 
-Temperature of the day side against the received energy for five rocky planets. Lines: Eq. {eq}`eq:w7-day-side` with an albedo of 0, for no heat transport (solid) and full heat transport (dashed). Points: brightness temperatures, measured at different wavelengths, with their errors {cite:p}`Kreidberg2019,Gillon2026,Hu2024,Teske2025`. TOI-561 b: middle and range of three analyses. Orange squares: probably no thick air. Green diamond: unclear. Blue circles: evidence for air. NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week7/day_side_temperature`).
+Temperature of the day side against the received energy for five rocky planets. Lines: Eq. {eq}`eq:w7-day-side` with an albedo of 0, for no heat transport (solid) and full heat transport (dashed). Points: brightness temperatures, measured at different wavelengths, with their errors {cite:p}`Kreidberg2019,Gillon2026,Hu2024,Teske2025`. TOI-561 b: middle and range of three analyses. Orange squares: probably no thick air. Green diamond: unclear. Blue circles: evidence for air. [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), 24 December 2026. Course-original figure ({script}`week7/day_side_temperature`).
 ```
 
 A cold day side has more than one possible reason.
@@ -145,7 +145,7 @@ If the rotation is locked and the heat from the interior is small, such light is
 
 ### LHS 3844 b: a dark bare rock
 
-LHS 3844 b has 1.3 Earth radii and orbits a small red star in only 11 hours {cite:p}`Christiansen2025`.
+LHS 3844 b has 1.3 Earth radii and orbits a small red star in only 11 hours ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
 The space telescope Spitzer observed it for 100 hours ({numref}`fig:w7-kreidberg-curve`) {cite:p}`Kreidberg2019`.
 Three results agree with a rock without air.
 The day side is at 1040 ± 40 K, which is the temperature of a dark bare rock.
@@ -181,7 +181,7 @@ In a model of the same study, however, the wind of the star removes such thin ai
 Predicted eclipse depth of LHS 3844 b against the surface pressure. Black line with grey band: measured depth with its error. Solid blue line: pure carbon dioxide, partly covered by the legend. Other blue lines: oxygen with a little carbon dioxide. Orange arrow: pressures that the data exclude. Pink arrow: thin air that the wind of the star removes in a model. Reproduced from {cite:t}`Kreidberg2019`.
 ```
 
-In three eclipses between 5 and 12 micrometres, JWST measured a day side of 985 K (+16, −17 K) {cite:p}`Zieba2026`.
+In three eclipses between 5 and 12 micrometres, JWST measured a day side of 985 K (+16, −17 K). The study is cited in {ref}`week 6 <week6>`.
 This is colder than the Spitzer value but consistent with it.
 Together with the Spitzer data, the JWST spectrum lowers the limit from 10 bar to about 1 bar.
 This limit holds for carbon dioxide or oxygen, both with a trace of sulfur dioxide and without clouds.
@@ -207,7 +207,7 @@ Eclipse of TRAPPIST-1 b at 15 micrometres, from five observations together: ligh
 ```
 
 TRAPPIST-1 c receives about half as much light as planet b.
-Its eclipse at the same wavelength corresponds to 380 ± 31 K {cite:p}`Zieba2023`.
+An earlier study of its eclipse at the same wavelength found 380 ± 31 K.
 This lies between the 430 K of a dark rock and the 340 K of a planet with full heat transport.
 However, the error is so large that the temperature alone excludes neither.
 Without clouds, the data exclude pure carbon dioxide of 0.1 bar or more, which would make the eclipse shallower.
@@ -235,7 +235,7 @@ Light of the TRAPPIST-1 system at 15 micrometres, relative to the star, against 
 
 The day sides of 55 Cancri e and TOI-561 b, which orbit stars like the Sun, are much colder than a dark rock without air would be.
 Is an atmosphere the reason?
-With about 1.9 Earth radii, 55 Cancri e has the size of a small sub-Neptune ({ref}`week 1 <week1>`), but its density of 6.7 g/cm³ {cite:p}`Christiansen2025` fits a planet that is mostly rock.
+With about 1.9 Earth radii, 55 Cancri e has the size of a small sub-Neptune ({ref}`week 1 <week1>`), but its density of 6.7 g/cm³ ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)) fits a planet that is mostly rock.
 The equilibrium temperature is about 2000 K, and the day side is expected to be molten rock, as on the lava planets of {ref}`week 6 <week6>`.
 Molten rock is dark, and a dark planet without heat transport would have a day side of 2511 K.
 However, JWST measured only 1796 ± 88 K, and a thin vapour of hot rock is not enough to explain this difference {cite:p}`Hu2024`.
@@ -304,14 +304,14 @@ The line follows $I \propto v^4$, and now we can test it with rocky exoplanets (
 :width: 85%
 :align: center
 
-Received energy against escape velocity for the solar system and for the five rocky planets of this section, with logarithmic axes. Dashed line: the cosmic shoreline, $I \propto v^4$, where {cite:t}`Zahnle2017` drew it by eye. Blue area: planets here can keep their air in the simple picture. Values of the exoplanets from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week7/shoreline_today`).
+Received energy against escape velocity for the solar system and for the five rocky planets of this section, with logarithmic axes. Dashed line: the cosmic shoreline, $I \propto v^4$, where {cite:t}`Zahnle2017` drew it by eye. Blue area: planets here can keep their air in the simple picture. Values of the exoplanets from the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), 24 December 2026. Course-original figure ({script}`week7/shoreline_today`).
 ```
 
 LHS 3844 b lies close to the line on the side without air, which is consistent with the lack of thick air.
 However, 55 Cancri e and TOI-561 b lie far on the same side and still show evidence for air, possibly because a magma ocean refills the atmosphere.
 TRAPPIST-1 b seems to be the opposite case, because it lies on the side with air although the data show no thick air.
 The vertical axis counts all light together, whereas small stars are estimated to emit a larger part of their light as X-rays and ultraviolet light, which can drive the escape {cite:p}`Zahnle2017`.
-In a newer model, the border therefore also depends on the luminosity of the star, and it rises more steeply, with about $v^{5.9}$ ({ref}`week 4 <week4>`) {cite:p}`BertaThompson2026`.
+In a newer model, the border therefore also depends on the luminosity of the star, and it rises more steeply, with about $v^{5.9}$ ({ref}`week 4 <week4>`).
 For a star as faint as TRAPPIST-1 this border lies at much weaker light, so that planet b is on the side without air.
 This agrees with the data.
 The agreement is not an independent test, because the planet was part of the data for the model.
@@ -371,10 +371,10 @@ Among nine hot Jupiters ({ref}`week 1 <week1>`), the hotter planets tend to have
 One explanation comes from models, in which the uneven heating starts waves that travel toward the night side and level out the temperature {cite:p}`Komacek2016`.
 Hotter planets lose their heat faster, because the emitted heat rises with the fourth power of the temperature.
 This weakens the waves, so the contrast stays larger.
-However, the night sides of twelve hot Jupiters are mostly near 1100 K and become only a little hotter in stronger light, which suggests that clouds there also control how much heat we see {cite:p}`Keating2019`.
+However, the night sides of twelve hot Jupiters are mostly near 1100 K and become only a little hotter in stronger light, which suggests that clouds there also control how much heat we see.
 
-Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules take up heat when they split on the day side and release it when they join again on the night side.
-This can explain the small contrast of several very hot planets {cite:p}`Showman2020`, although WASP-12 b in the figure has a large one.
+Newer models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules take up heat when they split on the day side and release it when they join again on the night side.
+This can explain the small contrast of several very hot planets, although WASP-12 b in the figure has a large one.
 
 <!-- Fig. 1 of Komacek and Showman 2016 -->
 ```{figure} ../figures/week7/komacek_2016_contrast.avif
@@ -405,7 +405,7 @@ Phase curve of HD 189733 b at 8 micrometres (left) and the map of its brightness
 
 ### GJ 1214 b: a mirror of haze or clouds
 
-JWST extends this method to smaller and cooler planets such as GJ 1214 b, a sub-Neptune with about 2.7 Earth radii {cite:p}`Christiansen2025`.
+JWST extends this method to smaller and cooler planets such as GJ 1214 b, a sub-Neptune with about 2.7 Earth radii ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
 Its transmission spectrum from Hubble is flat, which indicates that clouds or haze hide the gas ({ref}`week 2 <week2>`).
 The observation lasted 41 hours, a little longer than one orbit ({numref}`fig:w7-kempton-curve`) {cite:p}`Kempton2023`.
 The day side is at 553 ± 9 K and the night side at 437 ± 19 K.
@@ -479,8 +479,8 @@ How waves make a jet, on a map of the planet with the heated side in the centre.
 ```
 
 This state is called **superrotation**, because the air at the equator moves around the planet faster than the planet itself rotates.
-In models of hot Jupiters the jet typically reaches 2 to 4 km/s {cite:p}`Showman2020`.
-Strong friction, for example by a magnetic field, can weaken the jet, and the air then flows mostly from the day side to the night side {cite:p}`Showman2020`.
+In models of hot Jupiters the jet typically reaches 2 to 4 km/s.
+Strong friction, for example by a magnetic field, can weaken the jet, and the air then flows mostly from the day side to the night side.
 {numref}`fig:w7-showman-jet` shows the jet in a GCM of HD 189733 b, where the hottest region lies east of the point below the star, as in the measured map ({numref}`fig:w7-knutson-map`).
 
 <!-- Fig. 12, top panel, of Showman and Polvani 2011 -->
@@ -589,8 +589,8 @@ Signal of water (left), carbon monoxide (centre) and both together (right) in WA
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019,Zieba2026`. | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. The spectrum of the day side from 5 to 12 micrometres, with 985 K (+16, −17 K). | The rotation is locked. The limit of 10 bar is for oxygen or nitrogen with carbon dioxide. The limit of about 1 bar is for carbon dioxide or oxygen, both with at least 1 ppm of sulfur dioxide and without clouds. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, which the light of a full orbit excludes. The day side in the JWST data also looks like dark rock. The limit of about 1 bar holds only for these mixtures. Thinner air of some gases still fits, and 1 bar of pure oxygen or nitrogen was not tested. |
-| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023,Zieba2023`. | Eclipses and one phase curve at 15 micrometres, and for planet b also an eclipse at 12.8 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the slow changes of the signal that come from the detector are removed correctly, and one or two wavelength bands represent the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where the errors are larger. The result depends on climate models and, for planet c, on one wavelength band. |
+| LHS 3844 b has no thick atmosphere {cite:p}`Kreidberg2019` (JWST data: study cited in {ref}`week 6 <week6>`). | The light at 4.5 micrometres during 100 hours: a day side of 1040 ± 40 K, a night side that is not detected, and no shift of the peak. The spectrum of the day side from 5 to 12 micrometres, with 985 K (+16, −17 K). | The rotation is locked. The limit of 10 bar is for oxygen or nitrogen with carbon dioxide. The limit of about 1 bar is for carbon dioxide or oxygen, both with at least 1 ppm of sulfur dioxide and without clouds. The step to "no air at all" needs a model of the wind of the star. | **High** for more than 10 bar, which the light of a full orbit excludes. The day side in the JWST data also looks like dark rock. The limit of about 1 bar holds only for these mixtures. Thinner air of some gases still fits, and 1 bar of pure oxygen or nitrogen was not tested. |
+| TRAPPIST-1 b and c have no thick atmosphere with a strong greenhouse effect {cite:p}`Gillon2026,Greene2023`. | Eclipses and one phase curve at 15 micrometres, and for planet b also an eclipse at 12.8 micrometres. Day sides: 490 ± 17 K for b and 369 ± 23 K for c. | The rotation is locked, the flares of the star and the slow changes of the signal that come from the detector are removed correctly, and one or two wavelength bands represent the heat of the planet. | **Medium.** Strong for planet b, weaker for planet c, where the errors are larger. The result depends on climate models and, for planet c, on one wavelength band. |
 | 55 Cancri e has an atmosphere {cite:p}`Hu2024,Patel2024,Snellen2026,Zhan2026`. | The spectrum of the eclipse from 4 to 12 micrometres, with 1796 ± 88 K instead of 2511 K, and five eclipses at 4.5 micrometres with depths from about 0 to 119 ppm. Lines of carbon monoxide, strong in one of these five. | The noise at short wavelengths does not change the shape of the spectrum, two dates four months apart can be combined, and molten rock is dark. | **Medium** for an atmosphere. The low temperature is hard to explain without air, and carbon monoxide makes the case stronger, but its lines are strong in only one visit. **Low** for the type of gas. One study finds hydrogen and carbon monoxide with almost no carbon dioxide, and another finds at least 1 percent carbon dioxide, with a rest of carbon monoxide or nitrogen. |
 | WASP-43 b has clouds on its night side {cite:p}`Bell2024`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction {cite:p}`Komacek2016` or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
 ```

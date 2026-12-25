@@ -50,7 +50,7 @@ In the middle is the **core**, which consists mostly of iron.
 Around it lies the **mantle**, a thick layer of **silicate** rock, which is made of silicon, oxygen and metals such as magnesium and iron.
 In {ref}`week 3 <week3>` and {ref}`week 4 <week4>` the word core mostly meant the whole solid body below the gas, but here it means only the iron centre.
 The mantle is covered by the **crust**, a thin skin of lighter rock.
-The borders between these layers in Earth were derived from the waves of earthquakes, which change their speed from layer to layer {cite:p}`Dziewonski1981`.
+The borders between these layers in Earth were derived from the waves of earthquakes, which change their speed from layer to layer.
 
 ```{figure} ../figures/week5/earth_cut.avif
 :name: fig:w5-earth-cut
@@ -58,7 +58,7 @@ The borders between these layers in Earth were derived from the waves of earthqu
 :width: 100%
 :align: center
 
-Cut through Earth, with all layers to scale. The numbers at the bottom are distances from the centre. The zoom on the right shows 100 km of height at the surface, and the small square that marks its place is drawn larger. The blue colour follows the density of the air. Values from {cite:t}`Dziewonski1981` and the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html). Course-original figure ({script}`week5/earth_cut`).
+Cut through Earth, with all layers to scale. The numbers at the bottom are distances from the centre. The zoom on the right shows 100 km of height at the surface, and the small square that marks its place is drawn larger. The blue colour follows the density of the air. Values from PREM, the standard model of the inside of Earth from 1981, and the [NASA Planetary Fact Sheets](https://nssdc.gsfc.nasa.gov/planetary/planetfact.html). Course-original figure ({script}`week5/earth_cut`).
 ```
 
 The mantle of Earth is solid rock today, although it flows very slowly, like the solid ice of a glacier.
@@ -88,7 +88,7 @@ Energy for each kilogram of planet, on a logarithmic axis. Orange is the growth 
 
 {numref}`fig:w5-heat-then-now` compares the heat from inside with the sunlight.
 Bare magma at 2000 K radiates about 900,000 W per square metre, while Earth, with an albedo of 0.3, absorbs about 240 of the 340 W/m² of sunlight that arrive on average today.
-The heat from inside Earth is only 0.09 W/m², or 47 terawatts in total {cite:p}`Davies2010`.
+The heat from inside Earth is only 0.09 W/m², or 47 terawatts in total.
 Therefore, the Sun determines the temperature of our surface today, whereas at a surface of bare magma the heat from inside far exceeds the sunlight.
 
 ```{figure} ../figures/week5/heat_then_now.avif
@@ -97,7 +97,7 @@ Therefore, the Sun determines the temperature of our surface today, whereas at a
 :width: 70%
 :align: center
 
-Three heat flows on a logarithmic axis: the heat that bare magma at 2000 K radiates, the sunlight that Earth absorbs today as a mean over the whole surface, and the heat that comes from inside Earth today {cite:p}`Davies2010`. Course-original figure ({script}`week5/heat_then_now`).
+Three heat flows on a logarithmic axis: the heat that bare magma at 2000 K radiates, the sunlight that Earth absorbs today as a mean over the whole surface, and the heat that comes from inside Earth today (from Davies and Davies, 2010). Course-original figure ({script}`week5/heat_then_now`).
 ```
 
 ## The greenhouse effect and its runaway
@@ -166,13 +166,13 @@ Infrared light that leaves the top of the atmosphere (vertical axis) against the
 A planet that absorbs more sunlight than this limit cannot get rid of the extra heat, so the temperature rises and the ocean evaporates completely.
 This is the **runaway greenhouse**.
 The temperature stops rising when the planet again loses as much heat as it absorbs.
-For one ocean of water (the mass of Earth's oceans), this happens at a surface temperature of about 1500 K to more than 2000 K, depending on the model {cite:p}`Kasting1988,Goldblatt2013,Boer2025`.
+For one ocean of water (the mass of Earth's oceans), this happens at a surface temperature of about 1600 K to more than 2000 K, depending on the model {cite:p}`Goldblatt2013,Boer2025`.
 At such a temperature the rock at the surface begins to melt.
 These models assume that rising and sinking gas mixes the steam down to the ground, and without this mixing the surface stays cooler {cite:p}`Nicholls2024`.
 
 
 We can now compare Earth and Venus with the limit ({numref}`fig:w5-earth-venus-limit`).
-The young Sun had about 70 percent of its brightness today {cite:p}`Kasting1988`.
+The young Sun had about 70 percent of its brightness today.
 A young Earth that reflected 30 percent of the light therefore absorbed 167 W/m², which is far below the limit.
 A young Venus with the same albedo absorbed 319 W/m², which is above it.
 The albedo of the young Venus is unknown, and bright clouds that reflected 70 percent of the light would lower the absorbed sunlight to only 137 W/m².
@@ -307,7 +307,7 @@ The data of a probe that fell through the atmosphere of Venus show that the rati
 Another study gives about 150 times {cite:p}`Way2016`.
 This suggests that Venus lost water.
 A strong wind of hydrogen can also carry the heavy form away ({ref}`week 4 <week4>`), so the ratio gives only a lower limit for the lost water {cite:p}`KrissansenTotton2021`.
-However, a steady supply of new water, for example from comets, could also explain the ratio {cite:p}`Kasting1988`.
+However, a steady supply of new water, for example from comets, could also explain the ratio.
 {cite:t}`Donahue1992` argue against such a balance between supply and loss, and conclude that the early Venus had at least 100 times more water than today.
 The ratio alone does not show how much water there was in total, how it got there, or whether it was ever liquid.
 
@@ -429,7 +429,7 @@ One ocean of water in Earth while the mantle becomes solid: pressure of the stea
 ```
 
 Carbon dioxide dissolves much less.
-In a calculation with 300 bar of each gas, a magma ocean as deep as the whole mantle dissolves more than 95 percent of the water, but only about 30 percent of the carbon dioxide {cite:p}`Hirschmann2012`.
+In a published calculation with 300 bar of each gas, a magma ocean as deep as the whole mantle dissolves more than 95 percent of the water, but only about 30 percent of the carbon dioxide.
 Therefore, the first atmosphere above a deep magma ocean is probably rich in carbon and poor in steam.
 
 ### Does the limit hold above magma?
@@ -581,7 +581,7 @@ This corresponds to about 20 percent of hydrogen and 80 percent of water by mass
 Thus, a gas with heavier particles would point to water or carbon that arrived in solid bodies, as long as no hydrogen has escaped since.
 However, the test depends on the model, because {cite:t}`Werlen2025` find some atmospheres with even more water that was made mainly by reactions.
 Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a spectrum of the atmosphere is required, as for K2-18 b in {ref}`week 8 <week8>`.
-A spectrum shows only the upper air, however, which can contain less water than the gas below, because water condenses on the way up and its heavy vapour rises poorly in light hydrogen {cite:p}`Leconte2024`.
+A spectrum shows only the upper air, however, which can contain less water than the gas below, because water condenses on the way up and its heavy vapour rises poorly in light hydrogen.
 
 ## How sure are we?
 

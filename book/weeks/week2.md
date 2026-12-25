@@ -136,7 +136,7 @@ The transit depth measured at many wavelengths is the **transmission spectrum**.
 The same planet in front of its star at two wavelengths. At wavelength A the ring of atmosphere is transparent. At wavelength B it is opaque, and the transit is deeper (the dashed line repeats the depth at A). Right: the transit depth against wavelength is the transmission spectrum. The ring is drawn far too thick. Course-original figure ({script}`week2/ring_two_colours`).
 ```
 
-{cite:t}`Seager2000` predicted this effect.
+This effect was predicted in 2000.
 The change of the transit depth is approximately {cite:p}`Brown2001`
 
 ```{math}
@@ -152,7 +152,7 @@ If the mixture absorbs 10,000 times more strongly in the band than beside it, $n
 
 ```{admonition} Example in numbers
 :class: note
-WASP-39 b orbits a star of about 0.9 solar radii {cite:p}`Christiansen2025`, and its transit depth is 2.1 percent.
+WASP-39 b orbits a star of about 0.9 solar radii ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)), and its transit depth is 2.1 percent.
 The planet has 1.27 Jupiter radii, and one Jupiter radius is 0.103 solar radii.
 One scale height ($n = 1$) then changes the depth by about 425 parts per million, or 0.0425 percent.
 Earth in front of the Sun gives 0.2 parts per million for one scale height.
@@ -190,7 +190,7 @@ Just before that, we receive the light of the star and of the day side of the pl
 The small loss is the brightness of the day side, and in the infrared most of it is the heat of the planet itself.
 The brightness of the planet at many wavelengths is its **emission spectrum**.
 
-In 2005 two studies reported the first eclipses of hot Jupiters, both observed with the infrared space telescope Spitzer: HD 209458 b {cite:p}`Deming2005` and TrES-1 ({numref}`fig:w2-charbonneau-eclipse`) {cite:p}`Charbonneau2005`.
+In 2005 two studies reported the first eclipses of hot Jupiters, both observed with the infrared space telescope Spitzer: one of HD 209458 b, the other of TrES-1 ({numref}`fig:w2-charbonneau-eclipse`) {cite:p}`Charbonneau2005`.
 The eclipse depths of TrES-1 at 4.5 and 8.0 µm correspond to a temperature of about 1060 K if the planet shines like a black body.
 However, one black body fits the two depths only roughly, as we expect if gases change the brightness at some wavelengths.
 
@@ -286,7 +286,7 @@ Transmission spectra of the same planet with a clear atmosphere, with a high clo
 A well-known case is GJ 1214 b, a sub-Neptune ({ref}`week 1 <week1>`) whose spectrum from 12 transits with Hubble is flat ({numref}`fig:w2-kreidberg-flat`) {cite:p}`Kreidberg2014`.
 A flat spectrum can mean that the planet has no atmosphere, that a heavy gas has a small scale height, or that something blocks the view.
 Here the data were precise enough to reveal even an atmosphere of pure water vapour or pure carbon dioxide without clouds, and neither agrees with them.
-The planet cannot be a bare rock either, because its bulk density is only about 2.3 g/cm³ {cite:p}`Christiansen2025`.
+The planet cannot be a bare rock either, because its bulk density is only about 2.3 g/cm³ ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
 The remaining explanation is a layer of clouds or haze high in the atmosphere.
 
 <!-- Fig. 2b of Kreidberg et al. 2014 -->
@@ -415,7 +415,7 @@ However, a model with as much water and a slightly lower cloud would fit again, 
 Information of another kind is therefore required, such as the starlight that gas molecules scatter, blue light most of all (**Rayleigh scattering**).
 In a hot giant planet most of the scattering comes from hydrogen, the main gas.
 Its strength therefore shows how much gas lies at the measured radius, which gives the missing pressure.
-In calculations without haze, this signal can therefore determine the amounts of the absorbing gases, if the data also contain at least one band of each of them {cite:p}`Benneke2012`.
+In calculations without haze, this signal can therefore determine the amounts of the absorbing gases, if the data also contain at least one band of each of them.
 Haze, however, adds its own slope at short wavelengths and can hide the signal.
 In a real atmosphere, colliding hydrogen molecules also absorb infrared light, which our example leaves out.
 With it, the data can give a lower limit on the water, although a cloud of unknown height still leaves the exact amount open {cite:p}`Welbanks2019`.
@@ -428,7 +428,7 @@ In 2022 JWST observed the same planet, and the first result was a strong band of
 A second study then covered the range from 0.5 to 5.5 µm in one piece ({numref}`fig:w2-rustamkulov-spectrum`) {cite:p}`Rustamkulov2023`.
 Find sodium at the left edge, the bands of water between 1 and 3 µm, and the tall peak of carbon dioxide with carbon monoxide on its right side.
 A small bump lies near 4 µm, just before this peak, and we return to it below.
-The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but these data do not detect the three. Another instrument of JWST does see potassium {cite:p}`Feinstein2023`.
+The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but these data do not detect the three. Another instrument of JWST does see potassium.
 
 <!-- Fig. 4 of Rustamkulov et al. 2023 -->
 ```{figure} ../figures/week2/rustamkulov_2023_spectrum.avif
@@ -483,7 +483,7 @@ JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
 The missing methane has several possible explanations.
 One is a larger amount of heavy elements: with more oxygen, a larger part of the carbon forms carbon monoxide and carbon dioxide.
 Another is a hotter edge, as a later analysis of the same data suggests.
-It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
+It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K. The study is explained in {ref}`week 7 <week7>`.
 In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
 Mixing and starlight can also change the amount of methane.
 The missing methane alone therefore does not prove that the planet has more heavy elements, and the strong band of carbon dioxide is the better sign of them {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
@@ -505,7 +505,7 @@ The first is mixing: gas moves up faster than it can react, so it carries the mi
 The second is ultraviolet light from the star, which splits molecules, and the fragments form new ones.
 This is **photochemistry**.
 
-In calculations for the hot Jupiters HD 189733 b and HD 209458 b, mixing makes methane and ammonia more common than in balance, mainly on the cooler planet HD 189733 b, while starlight destroys both gases again higher up {cite:p}`Moses2011`.
+In calculations for the hot Jupiters HD 189733 b and HD 209458 b, mixing makes methane and ammonia more common than in balance, mainly on the cooler planet HD 189733 b, while starlight destroys both gases again higher up.
 A gas that is out of balance therefore tells us about mixing and starlight.
 {ref}`Week 8 <week8>` asks whether it can even indicate life.
 

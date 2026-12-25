@@ -399,7 +399,7 @@ Observers in the coloured zone see the transit of the planet. The zone is wide f
 
 The two methods complement each other.
 The transit gives the radius and shows that the tilt is close to 90°, so the radial velocity then gives the true mass, and mass and radius together give the density.
-In a system with several planets close together, such as TRAPPIST-1 (more below), the planets also pull on each other and shift the times of their transits, which gives their masses without radial velocities {cite:p}`Agol2021`.
+In a system with several planets close together, such as TRAPPIST-1 (more below), the planets also pull on each other and shift the times of their transits, which gives their masses without radial velocities ({ref}`week 6 <week6>`).
 
 ### Signals that are not planets
 
@@ -486,20 +486,20 @@ The history of this field begins with errors that are still possible today ({num
 :width: 100%
 :align: center
 
-Claims, doubts and accepted discoveries in the history of exoplanets. The references are in the text. Course-original figure ({script}`week1/history_timeline`).
+Claims, doubts and accepted discoveries in the history of exoplanets. The text describes these events. Course-original figure ({script}`week1/history_timeline`).
 ```
 
 The best known false alarm is **Barnard's star**, one of the nearest stars.
-{cite:t}`vandeKamp1963` reported that a small regular motion of this star on the sky showed a planet.
+In 1963, Peter van de Kamp reported that a small regular motion of this star on the sky showed a planet.
 In van de Kamp's analysis of 1969, the motion had an amplitude of 0.028 seconds of arc.
-With two other telescopes, however, {cite:t}`Gatewood1973` found only $0.004 \pm 0.003$ seconds of arc, which is consistent with no motion at all.
+With two other telescopes, however, a study of 1973 found only $0.004 \pm 0.003$ seconds of arc, which is consistent with no motion at all.
 
 {cite:t}`Campbell1988` followed 16 stars for six years with a precision of 13 m/s.
 One of them, **gamma Cephei**, which has a second star as a companion, showed a small extra signal with a period of about 2.7 years ({numref}`fig:w1-campbell-gamma-cephei`).
 They listed it as a probable third body with at least 1.7 Jupiter masses and continued to observe it.
-Four years later, however, {cite:t}`Walker1992` found that the activity of the star seemed to change with the same period.
+Four years later, however, a new analysis found that the activity of the star seemed to change with the same period.
 Active regions turn with the star and can change the measured velocity once per rotation.
-The authors took the star for a giant, and such a large star can need years for one rotation.
+The authors of this new analysis took the star for a giant, and such a large star can need years for one rotation.
 They therefore preferred the rotation as the cause, although a planet was still possible.
 
 <!-- Fig. 5 of Campbell et al. 1988 -->
@@ -559,12 +559,12 @@ Such planets are now called **hot Jupiters**.
 Velocity of the star 51 Pegasi against the phase of the orbit: all measurements are folded onto one period of 4.23 days. The amplitude is 59 m/s. Reproduced from {cite:t}`Mayor1995`.
 ```
 
-Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`, because a star that pulsates can change its velocity in a similar way.
+Some astronomers still doubted that such signals came from planets, because a star that pulsates can change its velocity in a similar way.
 However, a pulsation would also change the shape of the spectral lines, whereas a planet moves the whole star and only shifts them.
 The discovery paper had found no such change {cite:p}`Mayor1995`.
 The direct proof came in September 1999.
 Radial velocities had revealed a planet around the star HD 209458 and predicted when it could pass in front of the star, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
-{cite:t}`Henry2000` independently observed a part of a transit of the same planet.
+A second team independently observed a part of a transit of the same planet.
 The two full transits and the velocities together showed a planet with 0.63 Jupiter masses and 1.27 Jupiter radii, and thus with a density of only about 0.4 g/cm³ {cite:p}`Charbonneau2000`.
 No rock and no ice is so light, so the planet has to be a gas giant.
 
@@ -579,8 +579,8 @@ The first transits of an exoplanet, HD 209458 b, in September 1999. Left: bright
 ```
 
 The next step was the change from single planets to large samples.
-Kepler started on 6 March 2009 and watched about 156,000 stars at the same time, with the goal of finding planets of the size of Earth {cite:p}`Borucki2010`.
-Since 2018 the space telescope TESS has searched almost the whole sky for transits, and its stars are 10 to 100 times brighter than those of Kepler {cite:p}`Ricker2015`.
+Kepler started on 6 March 2009 and watched about 156,000 stars at the same time, with the goal of finding planets of the size of Earth.
+Since 2018 the space telescope TESS has searched almost the whole sky for transits, and its stars are 10 to 100 times brighter than those of Kepler.
 Other telescopes can therefore study its planets in detail.
 
 Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
@@ -601,7 +601,7 @@ Mass and distance from the star of the confirmed planets with a known mass or mi
 
 Two more space telescopes will extend the search.
 [Roman](https://science.nasa.gov/mission/roman-space-telescope/exoplanets/), which was launched on 30 August 2026, will look for cold planets with microlensing.
-[PLATO](https://www.esa.int/missions/about-us/directorates/science/plato), with a launch planned for April 2027, will look for transits of small planets around bright stars like the Sun {cite:p}`Rauer2025`.
+[PLATO](https://www.esa.int/missions/about-us/directorates/science/plato), with a launch planned for April 2027, will look for transits of small planets around bright stars like the Sun.
 
 ## The planets that we know
 
@@ -748,7 +748,7 @@ Earth lies outside the main part of all these regions.
 Besides a large enough signal, most methods require a large part of an orbit, so they miss most planets with orbits that take much longer than the survey.
 Only three planets in this diagram are within a factor of about two of Earth in mass and distance, and all three were found by microlensing.
 None of them orbits a star like the Sun.
-Two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star {cite:p}`Zhang2024`.
+Two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star.
 If every star had a copy of the solar system, most of its planets would escape the surveys of today.
 
 ```{figure} ../figures/week1/survey_limits.avif
@@ -841,7 +841,7 @@ Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Eart
 
 - **How many planets with the size and the orbit of Earth does a star like the Sun have on average?** Start with {cite:t}`Fernandes2025` and {cite:t}`Thompson2018`.
 - **Can we measure the mass of a planet like Earth when the motions on the surface of its star are larger than the signal?** Start with {cite:t}`Luhn2023`.
-- **Is the order of the solar system, with small planets inside and giant planets outside, common or rare?** {cite:t}`Fulton2021` measured how often giant planets occur at each distance, which is one half of the answer.
+- **Is the order of the solar system, with small planets inside and giant planets outside, common or rare?** A survey in {ref}`week 3 <week3>` measured how often giant planets occur at each distance, which is one half of the answer.
 
 ```{admonition} Links to the other weeks
 :class: seealso

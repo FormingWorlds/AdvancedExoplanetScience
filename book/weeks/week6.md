@@ -50,7 +50,7 @@ However, a planet can contain at least four materials (iron, rock, water and gas
 Two planets with different interiors can therefore have the same mass and radius.
 
 {numref}`fig:w6-mass-radius` shows the mass-radius diagram for small planets, in which Earth and Venus lie on the curve of a planet with an iron core like that of Earth.
-For planets without a substantial atmosphere, such curves can distinguish planets that consist mostly of iron, rock or water ice if the errors in mass and radius are 5 percent {cite:p}`Seager2007`.
+For planets without a substantial atmosphere, such curves can distinguish planets that consist mostly of iron, rock or water ice if the errors in mass and radius are 5 percent.
 The exact amounts, however, remain open.
 
 ```{figure} ../figures/week6/mass_radius_curves.avif
@@ -59,7 +59,7 @@ The exact amounts, however, remain open.
 :width: 75%
 :align: center
 
-Radius against mass for small planets. Solid curves: planets of water ice, rock and iron (like the liquid core of Earth, with some lighter elements). Dashed curve: a planet like Earth, with 32.5 percent of its mass in the iron core. Diamonds: Venus and Earth. Points with error bars: the seven planets of TRAPPIST-1 {cite:p}`Agol2021`. Material laws: {cite:t}`Zeng2016` for iron and rock, {cite:t}`Seager2007` for water. Course-original figure ({script}`week6/mass_radius_curves`).
+Radius against mass for small planets. Solid curves: planets of water ice, rock and iron (like the liquid core of Earth, with some lighter elements). Dashed curve: a planet like Earth, with 32.5 percent of its mass in the iron core. Diamonds: Venus and Earth. Points with error bars: the seven planets of TRAPPIST-1 {cite:p}`Agol2021`. Material laws: {cite:t}`Zeng2016` for iron and rock, and for water the study behind {numref}`fig:w1-seager-curves` in {ref}`week 1 <week1>`. Course-original figure ({script}`week6/mass_radius_curves`).
 ```
 
 The seven planets of the small star TRAPPIST-1 pull on each other, which shifts the times of their transits.
@@ -85,7 +85,7 @@ Three interiors that fit TRAPPIST-1 f, with 1.04 Earth masses and 1.045 Earth ra
 ```
 
 A situation in which different answers fit the same data is called a **degeneracy**.
-A triangle, in which each point is one mixture of iron, rock and water, makes this problem visible ({numref}`fig:w6-triangle`) {cite:p}`Rogers2010`.
+A triangle, in which each point is one mixture of iron, rock and water, makes this problem visible ({numref}`fig:w6-triangle`).
 Even an exact mass and radius determine only a line in the triangle.
 The errors of the measurement widen this line into a band, and better data can only make the band thinner.
 
@@ -95,7 +95,7 @@ The errors of the measurement widen this line into a band, and better data can o
 :width: 65%
 :align: center
 
-All mixtures of iron, rock and water that fit the mass and the radius of TRAPPIST-1 f. A corner is a planet of one material, and the marks on the sides are steps of 25 percent. Black line: the exact central values. Dark band: within the errors of {cite:t}`Agol2021`. Light band: within twice the errors. Material laws as in {numref}`fig:w6-mass-radius`, style of {cite:t}`Rogers2010`. Course-original figure ({script}`week6/mixture_triangle`).
+All mixtures of iron, rock and water that fit the mass and the radius of TRAPPIST-1 f. A corner is a planet of one material, and the marks on the sides are steps of 25 percent. Black line: the exact central values. Dark band: within the errors of {cite:t}`Agol2021`. Light band: within twice the errors. Material laws as in {numref}`fig:w6-mass-radius`, style of Rogers and Seager (2010). Course-original figure ({script}`week6/mixture_triangle`).
 ```
 
 ### How we know rock and iron at high pressure
@@ -104,7 +104,7 @@ The curves in the mass-radius diagram are only as good as our knowledge of the m
 Rock and iron become denser under pressure, and the law that describes the density of a material at each pressure is called its **equation of state**.
 
 Inside Earth, we can test this law with earthquakes, because the travel times of their waves depend on the density and the stiffness of the material along the way.
-The pressure is about 140 gigapascal (GPa) at the base of the mantle and about 360 GPa at the centre {cite:p}`Dziewonski1981`.
+In PREM, the standard model of the inside of Earth, the pressure is about 140 gigapascal (GPa) at the base of the mantle and about 360 GPa at the centre.
 One GPa is about ten thousand times the air pressure at sea level.
 This law is fitted to Earth, so that the curves agree with Earth by construction, and for rocky planets with other masses it is extrapolated {cite:p}`Zeng2016`.
 
@@ -131,7 +131,7 @@ However, it is disputed how closely real planets follow this prediction.
 {cite:t}`Brinkman2024` compared 20 rocky planets with their stars ({numref}`fig:w6-brinkman`), and a planet that copies its star would lie on a line with a slope of 1.
 The same data result in a slope of 1.3 ± 1.0 with one common method of fitting a line, and of 5.6 ± 1.6 with a second method, which treats the errors of the two axes differently.
 The first value agrees with a slope of 1, but it is only 1.3 sigma above zero, which would mean no relation.
-An earlier study had reported a separate group of planets with very large iron cores, called **super-Mercuries** {cite:p}`Adibekyan2021`, which the new comparison does not find.
+An earlier study had reported a separate group of planets with very large iron cores, called **super-Mercuries**, which the new comparison does not find.
 Because the errors are large, the present data cannot decide how closely rocky planets follow their stars.
 
 <!-- Fig. 5 of Brinkman et al. 2024 -->
@@ -232,7 +232,7 @@ We leave out a constant factor of about 1 to 2, for which {cite:t}`Tachinami2011
 The same mantle with $k = 4$ W/m/K.
 Conduction alone gives 0.0034 W/m², or 1.8 TW.
 Convection carries 19 times as much heat, about 0.07 W/m², which is 34 TW for the whole Earth.
-The measured value is about 47 TW {cite:p}`Davies2010`.
+The measured value is about 47 TW ({ref}`week 5 <week5>`).
 ```
 
 ```{figure} ../figures/week6/heat_flux_rayleigh.avif
@@ -273,7 +273,7 @@ Because cold rock is also strong, however, the surface can only take part in the
 On Earth, the lithosphere is broken into **plates** that move over the mantle.
 At some borders one plate sinks below another one, which is called **subduction**.
 The motion of all plates together is called **plate tectonics**.
-The cold, sinking part of a plate pulls the rest behind it, and this pull provides about half of the force that moves the plates {cite:p}`Conrad2002`.
+The cold, sinking part of a plate pulls the rest behind it, and this pull provides about half of the force that moves the plates.
 If the lithosphere is too strong, it remains in one piece and does not move, while convection continues below it.
 This state is a **fixed lid**, in the literature a stagnant lid.
 A planet with a fixed lid loses heat less efficiently, because the heat has to pass the thick lid by conduction, unless much magma rises through it.
@@ -364,7 +364,7 @@ The life of a planet with the size of Earth in one model that starts hot. The mo
 
 ### Tides: the lesson of Io
 
-The Moon and Io have almost the same size and mass {cite:p}`Peale1979`.
+The Moon and Io have almost the same size and mass.
 The Moon has no active volcanoes, while Io is the most volcanically active body in the solar system {cite:p}`Pettine2024`.
 Tides explain this difference.
 
@@ -387,17 +387,17 @@ Tidal heating. Left: on an elongated orbit the body is stretched more when it is
 Friction should make the orbit circular, which would end the heating.
 For Io this does not happen, because Io, Europa and Ganymede move in an orbital resonance ({ref}`week 3 <week3>`).
 The regular pull of the other two moons keeps the orbit of Io elongated.
-{cite:t}`Peale1979` calculated an eccentricity ({ref}`week 1 <week1>`) of only 0.0043 and showed that this is probably enough to melt a large part of Io.
-Only days after this paper appeared, the spacecraft Voyager 1 passed Io.
-One of its images shows two volcanic plumes, the first evidence of active volcanism outside Earth {cite:p}`Morabito1979`.
+In 1979, Stanton Peale and two colleagues calculated an eccentricity ({ref}`week 1 <week1>`) of only 0.0043 and showed that this is probably enough to melt a large part of Io.
+Only days after their paper appeared, the spacecraft Voyager 1 passed Io.
+One of its images shows two volcanic plumes, the first evidence of active volcanism outside Earth.
 
 It is still disputed where in Io the heat is produced.
 Heating in a soft layer near the top and heating deep in the mantle predict different patterns at the surface.
 {cite:t}`Pettine2024` tested these patterns with infrared images from the spacecraft Juno, which also observed the poles ({numref}`fig:w6-io`).
 No model matches their map of the volcanoes well.
 A uniform distribution fits the map better than any one of the models.
-The authors reject the conclusion that the volcanoes show shallow heating, whereas {cite:t}`Davies2024` find the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
-Measurements of the gravity by Juno exclude one of these answers: the tides change the shape of Io too little for a global magma ocean near the surface {cite:p}`Park2025`.
+The authors reject the conclusion that the volcanoes show shallow heating, whereas another team finds the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
+Measurements of the gravity by Juno exclude one of these answers: the tides change the shape of Io too little for a global magma ocean near the surface.
 
 <!-- Fig. 1 of Pettine et al. 2024, rows 2 to 4 -->
 ```{figure} ../figures/week6/pettine_2024_io.avif
@@ -412,7 +412,7 @@ Volcanoes of Io and two of the three models in the paper. Left: infrared light a
 ### A claim to judge: volcanoes on L 98-59 b
 
 Tides may also heat rocky planets of other stars, and L 98-59 b is a promising candidate.
-It has about 0.84 Earth radii {cite:p}`Christiansen2025` and orbits a nearby M dwarf.
+It has about 0.84 Earth radii ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)) and orbits a nearby M dwarf.
 {cite:t}`BelloArufe2025` observed four of its transits with JWST and published "evidence for a volcanic atmosphere".
 
 **What was measured** is a transmission spectrum, which is the depth of the transit at each infrared wavelength ({numref}`fig:w6-l9859b`, {ref}`week 2 <week2>`).
@@ -425,7 +425,7 @@ They do not claim a detection.
 **What was assumed** is, first, that the signal comes from the planet and not from spots on the star or from the instrument.
 Without a supply, an atmosphere with a pressure of 10 bar would escape within about 0.01 billion years, and volcanoes are the proposed supply.
 Tides on an elongated orbit are thought to provide the heat, which grows with the square of the eccentricity.
-Newer data give an eccentricity of about 0.03 with an error of about 0.02, and in one model this is enough for a partly molten mantle and a heat flow like that of Io {cite:p}`Cadieux2025`.
+Newer data give an eccentricity of about 0.03 with an error of about 0.02, and in one model this is enough for a partly molten mantle and a heat flow like that of Io.
 Neither a volcano nor the tidal heat has been observed directly.
 
 <!-- Fig. 2 of Bello-Arufe et al. 2025 -->
@@ -435,7 +435,7 @@ Neither a volcano nor the tidal heat has been observed directly.
 :width: 90%
 :align: center
 
-Transit depth of L 98-59 b in parts per million. White points: data in wide bins. Grey points: the same data in narrow bins, which were used for the fits. Coloured curves: models with sulfur dioxide, one of them a prediction from {cite:t}`Seligman2024`. Orange band: 2 sigma range of the best-fit atmosphere. Dashed line: a planet without an atmosphere, with one level for each detector. Reproduced from {cite:t}`BelloArufe2025`.
+Transit depth of L 98-59 b in parts per million. White points: data in wide bins. Grey points: the same data in narrow bins, which were used for the fits. Coloured curves: models with sulfur dioxide, one of them a prediction from a study of 2024. Orange band: 2 sigma range of the best-fit atmosphere. Dashed line: a planet without an atmosphere, with one level for each detector. Reproduced from {cite:t}`BelloArufe2025`.
 ```
 
 ```{admonition} Judge for yourself
@@ -467,7 +467,7 @@ The loop that limits tidal heating in a mantle that is already hot and partly mo
 
 The day side of a planet that is very close to its star can be hot enough to melt rock.
 Such a planet is a **lava planet**.
-One example is K2-141 b, which orbits its star in less than seven hours {cite:p}`Christiansen2025`.
+One example is K2-141 b, which orbits its star in less than seven hours ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
 Infrared observations show a day side at 2050 ± 360 K, whereas the night side was not detected {cite:p}`Meier2026`.
 
 A surface at 2000 K radiates about 900,000 W/m², about ten million times the heat flux from the interior of Earth.
@@ -503,7 +503,7 @@ The rotation of the planet helps to order the flow and to produce a large, regul
 :width: 100%
 :align: center
 
-How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red), loses heat at the top and sinks again (blue). Red arrows in the mantle: heat that leaves the core. Blue lines outside Earth: the magnetic field. A sketch. The radii of the inner core and the outer core are to scale {cite:p}`Dziewonski1981`. Course-original figure ({script}`week6/dynamo`).
+How the dynamo of Earth works. Arrows in the outer core: liquid iron rises (red), loses heat at the top and sinks again (blue). Red arrows in the mantle: heat that leaves the core. Blue lines outside Earth: the magnetic field. A sketch. The radii of the inner core and the outer core are to scale (values from PREM). Course-original figure ({script}`week6/dynamo`).
 ```
 
 The liquid moves partly because the mantle removes heat from the core, so that the iron at the top cools and sinks.
@@ -547,7 +547,7 @@ Parts of the orbit of tau Bootis b that LOFAR observed in 2017 and in 2020 (blue
 
 For beta Pictoris b, a young giant planet, a preprint of 2026 reports radio bursts that require a field of at least 0.63 or 1.25 kilogauss, depending on how the waves form {cite:p}`OrtizCeballos2026`.
 The position of the bursts on the sky fits the planet and not its star.
-For comparison, the field at the magnetic poles of Earth is about 0.6 gauss, calculated from the magnetic moment in {cite:t}`Gunell2018`.
+For comparison, the field at the magnetic poles of Earth is about 0.6 gauss, calculated from its magnetic moment.
 If other groups confirm the bursts, this will be the first direct limit on the field strength of an exoplanet.
 
 ### How can we see the interior of an exoplanet?
@@ -613,7 +613,7 @@ Because each test can mislead us, a convincing case requires more than one of th
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| The TRAPPIST-1 planets contain less iron than Earth, or more light material {cite:p}`Agol2021,Rogers2010`. | Four years of shifted transit times give the masses to 3 to 6 percent. With the radii, all seven planets follow one mass-radius curve, with lower densities than a planet like Earth. | No thick atmosphere, layers like in Earth, the behaviour of rock, iron and water at high pressure, and the mass and radius of the star. | **High for the low density, low for the cause.** Less iron, a water layer on the outer four planets, or oxidised iron without a core fit the same data. |
+| The TRAPPIST-1 planets contain less iron than Earth, or more light material {cite:p}`Agol2021`. | Four years of shifted transit times give the masses to 3 to 6 percent. With the radii, all seven planets follow one mass-radius curve, with lower densities than a planet like Earth. | No thick atmosphere, layers like in Earth, the behaviour of rock, iron and water at high pressure, and the mass and radius of the star. | **High for the low density, low for the cause.** Less iron, a water layer on the outer four planets, or oxidised iron without a core fit the same data. |
 | The iron content of rocky planets follows the iron content of their stars {cite:p}`Brinkman2024`. | Masses and radii of 20 planets, and the iron and magnesium in the light of their stars. | The surface of the star shows the composition of the disk. The planets have only a core and a mantle, without much water or gas. | **Low to medium.** Two methods give slopes of 1.3 ± 1.0 and 5.6 ± 1.6 for the same data. About 75 percent of the planets agree with their star within 1 sigma, but in our reading the large errors help this agreement. |
 | Rocky planets that are larger than Earth have plate tectonics {cite:p}`Korenaga2010,Noack2014,ONeill2016,ONeill2007`. | Nothing on exoplanets. One planet with plates today, and data on the surfaces of Venus and Mars. | The strength of the lithosphere, the amount of water, the viscosity at high pressure and the temperature after formation. | **Low.** The answer changes with the assumptions, and plates may be only a phase in time. |
 | L 98-59 b has volcanoes that are driven by tides and feed an atmosphere of sulfur dioxide {cite:p}`BelloArufe2025,Nicholls2025`. | The transmission spectrum from four transits with JWST. A model with sulfur dioxide is preferred over a flat line by 3.6 sigma, a value that looks too strong ({ref}`week 2 <week2>`). A second computer code prefers sulfur dioxide over other atmospheres by 2.2 sigma, but finds only a weak preference for an atmosphere over a flat line. | The signal comes from the planet and not from spots on the star. Volcanoes replace the gas that escapes. The orbit stays slightly elongated. | **Low.** A planet without air also fits the data. Volcanoes and tidal heat are not seen, and models of the tidal heat differ by up to a factor of 100. |

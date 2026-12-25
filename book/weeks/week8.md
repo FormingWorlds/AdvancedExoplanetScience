@@ -84,7 +84,7 @@ Left: Earth absorbs sunlight and emits heat. Right: the temperature that follows
 
 The **habitable zone** is the range of distances from a star where a rocky planet with a suitable atmosphere can have liquid water on its surface.
 Here, suitable means an atmosphere of N₂, CO₂ and H₂O, in amounts that can be very different from those on Earth.
-The classic definition is that of {cite:t}`Kasting1993`, in which the amount of CO₂ adjusts to the temperature and keeps the climate stable between the two edges (next section).
+In the classic definition from 1993, the amount of CO₂ adjusts to the temperature and keeps the climate stable between the two edges (next section).
 The edges were calculated again with better data on how H₂O and CO₂ absorb light, in a climate model with one dimension, the height in the atmosphere, and without clouds {cite:p}`Kopparapu2013`.
 For the Sun it predicts a habitable zone from 0.99 to 1.67 au ({numref}`fig:w8-habitable-zone`), which includes a later [correction](https://doi.org/10.1088/0004-637X/770/1/82) by the authors.
 Earth is thus very close to the inner edge in this model.
@@ -105,7 +105,7 @@ When the surface of the model reaches about 340 K, however, much water vapour ri
 There, ultraviolet light splits it and the hydrogen escapes, as in {ref}`week 4 <week4>`.
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>` begins only a little closer to the star, at 0.97 to 0.98 au {cite:p}`Kopparapu2013`.
-In a model with three dimensions and clouds, dry regions of the air let more heat escape, and the runaway greenhouse begins only at about 0.95 au {cite:p}`Leconte2013`.
+In a model with three dimensions and clouds, dry regions of the air let more heat escape, and the runaway greenhouse begins only at about 0.95 au.
 
 Far from the star, a planet requires more CO₂ to stay warm.
 However, CO₂ has two effects: it absorbs infrared light, and in large amounts it also scatters starlight back to space.
@@ -220,7 +220,7 @@ Such a star differs from the Sun in two ways that matter here: its habitable zon
 The short distance may help a planet to stay cool, because its rotation is probably locked, so that one side always faces the star.
 In climate models in three dimensions, moist air rises continuously below the star and forms thick clouds ({numref}`fig:w8-yang-clouds`), which reflect the starlight {cite:p}`Yang2013`.
 In these models, a planet with slow and locked rotation can therefore keep a mild surface at twice the starlight of the inner edge in models with one dimension.
-Planets in the habitable zone of the smallest stars orbit and rotate faster, so the wind spreads the clouds and the gain is smaller {cite:p}`Kopparapu2016`.
+In later models, planets in the habitable zone of the smallest stars orbit and rotate faster, so the wind spreads the clouds and the gain is smaller.
 
 <!-- Fig. 1 of Yang et al. 2013 -->
 ```{figure} ../figures/week8/yang_2013_clouds.avif
@@ -251,8 +251,8 @@ Light at a planet that will be at the inner edge of the habitable zone when its 
 ```
 
 TRAPPIST-1 e is a test of whether such planets keep their air.
-It has 0.92 Earth radii, orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives {cite:p}`Christiansen2025`.
-The two innermost planets of this star, b and c, probably have no thick atmosphere with a strong greenhouse effect, although the data for c are less certain ({ref}`week 7 <week7>`, {cite:t}`Gillon2026`).
+It has 0.92 Earth radii, orbits in the habitable zone of a very small star and receives 0.65 of the starlight that Earth receives ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
+The two innermost planets of this star, b and c, probably have no thick atmosphere with a strong greenhouse effect, although the data for c are less certain ({ref}`week 7 <week7>`).
 For planet e, a transmission spectrum ({ref}`week 2 <week2>`) was measured in four transits with the James Webb Space Telescope (JWST) and partly corrected for the spots on the star ({numref}`fig:w8-glidden-trappist`) {cite:p}`Glidden2025`.
 The corrected spectrum excludes an atmosphere of hydrogen with CO₂ and methane, and it weakly disfavours an atmosphere rich in CO₂.
 There is no strong evidence for or against air in general, because both a bare rock and air of N₂ with a little methane fit the data.
@@ -287,7 +287,7 @@ Since O₂ reacts easily with rock and with volcanic gas, it would slowly disapp
 However, the history of Earth shows that life and O₂ do not always occur together ({numref}`fig:w8-oxygen-history`).
 Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ probably for about 3 billion years or longer {cite:p}`Meadows2018`.
 For a long time, the air nevertheless contained almost no O₂, probably because volcanic gases and rock removed it as fast as life produced it {cite:p}`Meadows2018`.
-Some authors, however, place the start of this photosynthesis only shortly before the rise of O₂ {cite:p}`Fischer2016`.
+Some authors, however, place the start of this photosynthesis only shortly before the rise of O₂.
 Rocks show that the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 Between about 2.2 and 2.0 billion years ago the O₂ may even have reached the present value.
 It then fell again and stayed far below this value for much of the next billion years {cite:p}`Meadows2018`.
@@ -359,7 +359,7 @@ A source without life that supplies the first two would normally also supply CO.
 Volcanoes that release much methane probably also release much CO, whereas many microbes use CO as food and remove it ({numref}`fig:w8-methane-table`).
 Therefore, much methane together with CO₂ and little CO is a possible sign of life on a rocky planet in the habitable zone of an old star.
 The rule does not apply to planets with much hydrogen, such as the planet in the next section.
-It also cannot be turned around: near M dwarfs the light helps CO to build up, so much CO does not prove that a planet is without life {cite:p}`Schwieterman2019`.
+It also cannot be turned around: near M dwarfs the light helps CO to build up, so much CO does not prove that a planet is without life.
 
 ```{figure} ../figures/week8/methane_table.avif
 :name: fig:w8-methane-table
@@ -374,10 +374,10 @@ Two sources of an atmosphere with much methane on a rocky planet. The size of th
 
 ### One mass, one radius, three pictures
 
-The planet K2-18 b is 124 light years away and orbits an M dwarf once every 33 days {cite:p}`Christiansen2025`.
+The planet K2-18 b is 124 light years away and orbits an M dwarf once every 33 days ([NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/)).
 With 2.6 Earth radii and 8.6 Earth masses {cite:p}`Madhusudhan2023` it is a sub-Neptune ({ref}`week 1 <week1>`), and it receives about as much starlight as Earth ({numref}`fig:w8-k2-18b-size`).
 This does not place it in the habitable zone above, which holds for air of N₂, CO₂ and H₂O and not for a thick layer of hydrogen.
-Its density of about 2.7 g/cm³ lies between that of Earth and that of Neptune, also with the 2.37 Earth radii and 8.9 Earth masses of the archive, which give about 3.7 g/cm³ {cite:p}`Christiansen2025`.
+Its density of about 2.7 g/cm³ lies between that of Earth and that of Neptune, also with the 2.37 Earth radii and 8.9 Earth masses of the archive, which give about 3.7 g/cm³.
 We know from {ref}`week 6 <week6>` that such a density does not determine a unique composition.
 Three pictures of the planet are therefore discussed at the moment ({numref}`fig:w8-three-models`).
 
@@ -387,7 +387,7 @@ Three pictures of the planet are therefore discussed at the moment ({numref}`fig
 :width: 90%
 :align: center
 
-Earth, K2-18 b and Neptune at the same scale. Below: light of the star that arrives at each planet. Radius of K2-18 b from {cite:t}`Madhusudhan2023`, starlight from the NASA Exoplanet Archive {cite:p}`Christiansen2025`. Course-original figure ({script}`week8/k2_18b_size`).
+Earth, K2-18 b and Neptune at the same scale. Below: light of the star that arrives at each planet. Radius of K2-18 b from {cite:t}`Madhusudhan2023`, starlight from the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/). Course-original figure ({script}`week8/k2_18b_size`).
 ```
 
 The first picture is an ocean of water below a thin layer of hydrogen, which is called a **hycean** planet, from "hydrogen" and "ocean".
@@ -552,7 +552,7 @@ Probability of life after a detection against the probability before it, from Eq
 
 How many rocky planets in the habitable zone does a star like the Sun have on average?
 We know from {ref}`week 3 <week3>` how a survey is corrected for the planets that it misses, and for planets like Earth this correction becomes very uncertain.
-The published values range from about 0.02 to about 1 planet per star ({ref}`week 1 <week1>`) {cite:p}`Bryson2025,Fernandes2025`.
+The published values range from about 0.02 to about 1 planet per star ({ref}`week 1 <week1>`).
 Such planets lie at the detection limit of Kepler, so many of the values are extrapolated from larger or hotter planets.
 The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Kepler planet, and its star is cooler than the Sun.
 
@@ -562,7 +562,7 @@ The box around Earth in {numref}`fig:w8-kepler-box` contains one confirmed Keple
 :width: 80%
 :align: center
 
-Orbital period and radius of the confirmed Kepler planets with up to 5 Earth radii, both on logarithmic axes. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, and the arrow shows the direction of the extrapolation. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
+Orbital period and radius of the confirmed Kepler planets with up to 5 Earth radii, both on logarithmic axes. The box is one definition of planets like Earth, with 237 to 860 days and 0.5 to 1.5 Earth radii {cite:p}`Bryson2025`. The diamond is Kepler-62 f, and the arrow shows the direction of the extrapolation. Values from the [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), 24 December 2026. Course-original figure ({script}`week8/kepler_box`).
 ```
 
 ### Telescopes that could look for life
@@ -602,7 +602,7 @@ What we learn if we find nothing. Horizontal axis: number of tested planets with
 
 {ref}`Week 1 <week1>` asked how unique Earth is, and {numref}`fig:w8-unique-answer` shows one answer per week.
 Planets that are slightly larger than Earth are common close to their stars.
-After the correction for missed planets, there are about 0.16 of them per star like the Sun (4700 to 6500 K), with 1.16 to 1.43 Earth radii and periods below 100 days {cite:p}`Fulton2017`.
+In the Kepler survey that shows the radius valley ({ref}`week 3 <week3>`), corrected for missed planets, there are about 0.16 of them per star like the Sun (4700 to 6500 K), with 1.16 to 1.43 Earth radii and periods below 100 days.
 Planets between the sizes of Earth and Neptune are frequent, so the processes that build them work around many stars ({ref}`week 3 <week3>`).
 
 For the other six properties in the figure, the answer is not known.
@@ -620,7 +620,7 @@ How unique is Earth? One property per week of this course, the answer today, and
 ```
 
 Week 1 gave four meanings of "like Earth": size, mass, temperature and air.
-In size and mass Earth is not alone, because TRAPPIST-1 f has 1.04 Earth masses and 1.05 Earth radii {cite:p}`Agol2021`, but its star is an M dwarf.
+In size and mass Earth is not alone, because TRAPPIST-1 f has 1.04 Earth masses and 1.05 Earth radii ({ref}`week 6 <week6>`), but its star is an M dwarf.
 The temperature of a small planet can be measured only when it is hotter than Earth, and no spectrum shows air like ours.
 We know no second Earth, but our methods could hardly find one.
 
@@ -647,7 +647,7 @@ We know no second Earth, but our methods could hardly find one.
 ## Open questions
 
 - **Can a rocky planet of a small star keep its atmosphere and its water for billions of years?** Start with {cite:t}`Luger2015`, {cite:t}`Glidden2025` and {cite:t}`Yang2013`.
-- **Does the carbon cycle keep the climate stable on planets other than Earth?** Start with {cite:t}`Walker1981`, {cite:t}`Kasting1993` and {cite:t}`Graham2024`.
+- **Does the carbon cycle keep the climate stable on planets other than Earth?** Start with {cite:t}`Walker1981` and {cite:t}`Graham2024`.
 - **Which planet is K2-18 b: does it have an ocean of water, an ocean of magma or only deep gas?** Start with {cite:t}`Hu2025`, {cite:t}`Schmidt2025`, {cite:t}`Rigby2024` and {cite:t}`Leconte2024`.
 
 ```{admonition} Links to the other weeks
