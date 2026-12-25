@@ -40,15 +40,15 @@ def make():
     fig, ax = plt.subplots(figsize=(4.4, 2.86))
     m = a['pl_bmasse']
     ok &= (dist >= 0.008) & (dist <= 700) & (m >= 0.03) & (m <= 1.2e4)  # inside the axes
-    ax.scatter(dist[ok], m[ok], s=3.2, c=GREY, alpha=0.4, lw=0, label=f'confirmed, mass known ({ok.sum()})')
-    ax.scatter(x, y, s=2.8, c=OCHRE, alpha=0.6, lw=0, label=f'candidates of Gaia ({len(x)})')
+    ax.scatter(dist[ok], m[ok], s=3.2, c=GREY, alpha=0.4, lw=0, label=f'confirmed planets ({ok.sum():,})')
+    ax.scatter(x, y, s=2.8, c=OCHRE, alpha=0.6, lw=0, label=f'candidates of Gaia ({len(x):,})')
     for n, v in solar_system().items():
         ax.plot(v['a_au'], v['m'], 'o', ms=4, color=INK)
         if n in ('Earth', 'Jupiter', 'Neptune'):
             ax.annotate(
                 n,
                 (v['a_au'], v['m']),
-                (7, -6 if n != 'Neptune' else 4),
+                (7, {'Earth': -6, 'Neptune': 4, 'Jupiter': 6}[n]),
                 textcoords='offset points',
                 bbox=dict(fc='white', ec='none', pad=0.4, alpha=0.85),
                 color=INK,
