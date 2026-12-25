@@ -39,7 +39,8 @@ A *secondary source*, for example a review, summarises the work of others.
 
 ## What you write
 
-A response paper has three parts:
+A response paper has at most 800 words, without the citation.
+It has three parts:
 
 1. **The paper:** the current natural next question, the citation of the paper, and whether it is a primary or a secondary source.
 2. **The content:** one figure with the interpretation of the authors and your own interpretation of another feature, the assumptions of the authors, a limitation of the work, and how to improve it.
