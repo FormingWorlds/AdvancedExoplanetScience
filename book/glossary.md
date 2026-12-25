@@ -313,7 +313,7 @@ posterior
   What remains probable after we use the data. ({ref}`week 2 <week2>`)
 
 prior
-  What we allow before we look at the data. ({ref}`week 2 <week2>`)
+  How probable we call each value before we look at the data. ({ref}`week 2 <week2>`)
 
 pulsar
   The rotating remnant of an exploded star, which sends radio pulses with the precision of a clock. ({ref}`week 1 <week1>`)

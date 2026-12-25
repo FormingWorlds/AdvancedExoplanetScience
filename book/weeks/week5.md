@@ -182,7 +182,7 @@ It received about 1.3 times the sunlight of Earth today, which is less than the 
 The albedo of the young Venus is unknown, and bright clouds that reflected 70 percent of the light would lower the absorbed sunlight to only 137 W/m².
 For a young planet under steam this is an extreme case, because in newer models atmospheres rich in water reflect little light, even with thick clouds {cite:p}`Marcq2017`.
 A planet reflects more if its air is rich in carbon dioxide and poor in water.
-Slow rotation, as on Venus today, creates bright clouds on the day side only if the planet already has an ocean.
+In climate models, slow rotation creates bright clouds of water on the day side if the planet already has an ocean.
 Above hot steam the clouds form mainly on the night side, where they hold back heat {cite:p}`Turbet2023`.
 In the study of {cite:t}`Marcq2017`, a complete cover of thick clouds lowers the limit by up to 40 percent.
 
@@ -323,7 +323,7 @@ In the second one, the steam condensed, and Venus had an ocean and a moderate cl
 Either the slowly brightening Sun or a large release of carbon dioxide by volcanoes could have started this runaway {cite:p}`KrissansenTotton2021`.
 In a climate model in three dimensions, such a Venus had moderate temperatures both 2.9 and 0.7 billion years ago {cite:p}`Way2016`.
 The model assumes a shallow ocean and air like that of Earth, and thick clouds on the day side of the slowly rotating planet reflect much of the sunlight.
-In another model, which starts with hot steam, clouds on the night side always keep Venus too warm for an ocean {cite:p}`Turbet2023`.
+In another model, which starts with hot steam, clouds on the night side keep Venus too warm for an ocean {cite:p}`Turbet2023`.
 {cite:t}`KrissansenTotton2021` coupled the interior, the atmosphere and the loss of gas in one model, which can reproduce the Venus of today with and without an ocean in the past.
 If a cool upper atmosphere of mostly carbon dioxide slowed the loss of water, the model slightly favours the ocean.
 On the other hand, water that is lost late leaves oxygen in the air, which a solid planet removes less easily than a magma ocean, and Venus has almost no O₂ today.
@@ -450,7 +450,7 @@ Above a fully molten mantle this happens when the surface is hotter than about 5
 The model sets the molten part and the surface temperature separately, which is a simplification below about 1200 to 1400 K, where the rock at the surface becomes solid.
 With a mixture of gases such as CO₂, CO and H₂, the curve of the heat loss has no flat part at all above molten mantles, whereas it keeps one above solid ground.
 Thus, a planet that warms up from a cold state meets the limit, but a planet that cools from a molten state may not.
-This holds for one ocean of water and while much of the mantle is molten, because the steam comes out and the air becomes thick when the mantle becomes solid.
+This holds while much of the mantle is molten, because more steam comes out when the mantle becomes solid, and the limit then returns.
 
 ### The available oxygen decides which gas comes out
 
@@ -477,11 +477,11 @@ Share of H₂ and H₂O (left) and of CO and CO₂ (right) in chemical balance a
 Which value did the young Earth have?
 In experiments, mantle rock was melted under gases with a known oxygen fugacity, and the share of the more oxidised iron, Fe³⁺, was measured {cite:p}`Sossi2020` ({numref}`fig:w5-sossi-oxygen`).
 If the magma ocean contained as much Fe³⁺ as the mantle of today, its surface had ΔIW = +0.5 with an uncertainty of 0.7.
-On smaller planets, contact with the iron of the core probably kept the magma more reduced, near ΔIW = −2 {cite:p}`Sossi2020`.
 From this value, and from small assumed amounts of hydrogen, carbon and nitrogen in the rock, the same study calculated the first atmosphere.
 It contains about 100 bar of CO, 16 to 21 bar of CO₂, about 7 bar each of H₂ and H₂O, and 2.5 bar of nitrogen.
 When this gas cools, a part of the CO turns into CO₂ and a part into solid carbon, and the water condenses.
 Mostly CO₂ and some nitrogen remain in the air, similar to Venus today.
+On smaller planets, contact with the iron of the core probably kept the magma more reduced, near ΔIW = −2 {cite:p}`Sossi2020`.
 
 <!-- Fig. 2 and Fig. 3A of Sossi et al. 2020 -->
 ```{figure} ../figures/week5/sossi_2020_oxygen.avif
@@ -592,7 +592,7 @@ This corresponds to about 20 percent of hydrogen and 80 percent of water by mass
 Thus, a gas with heavier particles would point to water or carbon that arrived in solid bodies, as long as no hydrogen has escaped since.
 However, the test depends on the model, because {cite:t}`Werlen2025` find some atmospheres with even more water that was made mainly by reactions.
 Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a spectrum of the atmosphere is required, as for K2-18 b in {ref}`week 8 <week8>`.
-A spectrum shows only the upper air, however, which can contain less water than the gas near the magma, because heavy vapour rises poorly in light hydrogen {cite:p}`Leconte2024`.
+A spectrum shows only the upper air, however, which can contain less water than the gas below, because water condenses on the way up and its heavy vapour rises poorly in light hydrogen {cite:p}`Leconte2024`.
 
 ## How sure are we?
 

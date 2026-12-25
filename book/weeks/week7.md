@@ -374,7 +374,7 @@ Among nine hot Jupiters ({ref}`week 1 <week1>`), the hotter planets tend to have
 One explanation comes from models, in which the uneven heating starts waves that travel toward the night side and level out the temperature {cite:p}`Komacek2016`.
 Hotter planets lose their heat faster, because the emitted heat rises with the fourth power of the temperature.
 This weakens the waves, so the contrast stays larger.
-However, the night sides of twelve hot Jupiters are all close to 1100 K, which suggests that clouds there also control how much heat we see {cite:p}`Keating2019`.
+However, the night sides of twelve hot Jupiters are mostly near 1100 K and become only a little hotter in stronger light, which suggests that clouds there also control how much heat we see {cite:p}`Keating2019`.
 
 Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules take up heat when they split on the day side and release it when they join again on the night side.
 This can explain the small contrast of several very hot planets {cite:p}`Showman2020`, although WASP-12 b in the figure has a large one.

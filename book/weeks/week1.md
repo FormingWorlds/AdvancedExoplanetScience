@@ -288,7 +288,7 @@ Jupiter with a period of 11.86 years gives $K = 12.5$ m/s.
 Earth with a period of 1 year gives $K = 0.089$ m/s, or 9 cm/s.
 A person walks about 15 times faster.
 One measurement with the best instruments of today has an error of about 0.3 m/s {cite:p}`Luhn2023`, which is enough for Jupiter but more than three times the effect of Earth.
-Hundreds of measurements reduce a random error below the effect of Earth, but not the changes of the star itself.
+Hundreds of measurements reduce a random error below the effect of Earth, but the changes of the star itself are much harder to average out.
 ```
 
 The formula predicts which planets are easy to find: heavy planets, planets with short periods, and planets of stars with a low mass.
@@ -631,7 +631,7 @@ This count alone does not show that such planets are common, because it also dep
 :width: 85%
 :align: center
 
-Radius of the known planets against their orbital period, for the same planets as in {numref}`fig:w1-earth-among-thousands`. Orange: the solar system. The limits between the size classes on the right follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius. The one at 1.75 Earth radii lies in a real gap ({ref}`week 3 <week3>`), and the others are a convention. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
+Radius of the known planets against their orbital period, for the same planets as in {numref}`fig:w1-earth-among-thousands`. Orange: the solar system. The limits at 1.75 and 3.5 Earth radii follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius. The one at 1.75 lies in a real gap ({ref}`week 3 <week3>`), and the other limits are a convention. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
 ```
 
 The names super-Earth and sub-Neptune describe a size and nothing else.
@@ -756,7 +756,7 @@ Why does Earth stand alone in {numref}`fig:w1-earth-among-thousands`?
 {numref}`fig:w1-survey-limits` shows planets with their distance and mass, coloured by method, and each method covers its own region.
 Transits find planets close to the star, radial velocities find heavy planets out to several au, microlensing finds planets at a few au, and direct images find giant planets far outside.
 Earth lies outside the main part of all these regions.
-Besides a large enough signal, most methods require a complete orbit, so they miss planets that need longer for it than the survey lasts.
+Besides a large enough signal, most methods require a large part of an orbit, so they miss most planets with orbits that take much longer than the survey.
 Only three planets in this diagram are within a factor of about two of Earth in mass and distance, and all three were found by microlensing.
 None of them orbits a star like the Sun.
 Two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star {cite:p}`Zhang2024`.

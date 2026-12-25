@@ -148,7 +148,7 @@ The change of the transit depth is approximately {cite:p}`Brown2001`
 Here $R_{\mathrm{p}}$ is the radius of the planet, $R_\star$ is the radius of the star, and $H$ is the scale height.
 The number $n$ counts the scale heights between the height up to which the ring is opaque at weak absorption and the height up to which it is opaque at strong absorption.
 The equation is the area of the ring between these two heights, $2\pi R_{\mathrm{p}}\, n H$, divided by the area of the star, $\pi R_\star^2$.
-Because the gas thins out exponentially, $n$ is about the natural logarithm of the ratio of the absorption strengths, where we count all gases and clouds together.
+Because the gas thins out exponentially, $n$ is about the natural logarithm of the ratio of the absorption strengths, where we count all gases together.
 If the mixture absorbs 10,000 times more strongly in the band than beside it, $n$ is about 9.
 
 ```{admonition} Example in numbers
@@ -332,7 +332,7 @@ Judged by the typical distance between points and model, even a flat line fits a
 The data are nevertheless 16 to 255 times more probable with spots than with a flat line, depending on how the raw data are processed.
 Two eclipses in 2023 then tested the two models, and they showed that the day side is at 865 K {cite:p}`WeinerMansfield2024`.
 This is almost the highest temperature that a bare rock can reach at this distance from the star, whereas a thick atmosphere would carry heat to the night side and make the day side cooler.
-The light of the day side also lacks the bands of water that such an atmosphere would show.
+The light of the day side also lacks the bands of water that an atmosphere rich in water would show.
 Thin or very dry atmospheres remain possible, whereas the data exclude pure water vapour of more than about 0.1 bar and pure carbon dioxide of more than about 0.0001 bar.
 Because the planet may also have lost thin air to space over more than six billion years, the authors conclude that the planet is most likely a rock without air.
 The eclipses therefore suggest that the spots of the star shaped the signal of the transits.
@@ -422,7 +422,8 @@ In a hot giant planet most of the scattering comes from hydrogen, the main gas.
 Its strength therefore shows how much gas lies at the measured radius, which gives the missing pressure.
 In calculations without haze, this signal can therefore determine the amounts of the absorbing gases, if the data also contain at least one band of each of them {cite:p}`Benneke2012`.
 Haze, however, adds its own slope at short wavelengths and can hide the signal.
-In a real atmosphere, colliding hydrogen molecules also absorb infrared light, which our example leaves out and which can help in the same way {cite:p}`Welbanks2019`.
+In a real atmosphere, colliding hydrogen molecules also absorb infrared light, which our example leaves out.
+With it, the data can give a lower limit on the water, although a cloud of unknown height still leaves the exact amount open {cite:p}`Welbanks2019`.
 
 ### The real case: WASP-39 b
 

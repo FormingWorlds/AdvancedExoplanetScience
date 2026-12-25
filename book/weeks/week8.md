@@ -212,7 +212,7 @@ Schematic curve for the newer formula, without a scale: removal of CO₂ by rock
 
 This result is itself uncertain, because the climate model contains no clouds.
 We know the cycle only from Earth, and it uses moving plates, which no other planet is known to have ({ref}`week 6 <week6>`).
-Whether it also works below a fixed lid is an open question.
+Whether it also works on a planet with a fixed lid is an open question.
 For exoplanets the thermostat therefore remains a hypothesis.
 
 ### Planets around small stars
@@ -288,8 +288,9 @@ Plants and many microbes use the energy of light to build sugar from CO₂ and w
 Since O₂ reacts easily with rock and with volcanic gas, it would slowly disappear if photosynthesis stopped.
 
 However, the history of Earth shows that life and O₂ do not always occur together ({numref}`fig:w8-oxygen-history`).
-Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ probably for about 3 billion years or longer {cite:p}`Meadows2018`, although some authors place its start only shortly before the rise of O₂ {cite:p}`Fischer2016`.
+Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ probably for about 3 billion years or longer {cite:p}`Meadows2018`.
 For a long time, the air nevertheless contained almost no O₂, probably because volcanic gases and rock removed it as fast as life produced it {cite:p}`Meadows2018`.
+Some authors, however, place the start of this photosynthesis only shortly before the rise of O₂ {cite:p}`Fischer2016`.
 Rocks record when the O₂ first appeared, and the age of volcanic layers in South Africa dates this record: the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 Between about 2.2 and 2.0 billion years ago the O₂ may even have reached the present value.
 It then fell again and stayed far below this value for much of the next billion years {cite:p}`Meadows2018`.

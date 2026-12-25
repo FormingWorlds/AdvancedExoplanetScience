@@ -270,7 +270,7 @@ After the gas is gone, the orbits of the embryos cross and the embryos hit each 
 In 16 computer simulations, this last stage started with about 150 embryos and mostly ended with three or four rocky planets {cite:p}`Chambers2001`.
 In the median of these simulations, the model planet that resembles Earth reached half of its mass after 20 million years and 90 percent after 54 million years.
 This slow growth agrees with a radioactive clock in the rocks (test 1).
-However, the model planets at the place of Mars are usually too heavy, unless all the solid material starts in a narrow ring between 0.7 and 1 au {cite:p}`Hansen2009`.
+However, the model planets at the place of Mars are usually too heavy, unless the solid material of the inner planets starts in a narrow ring between 0.7 and 1 au {cite:p}`Hansen2009`.
 
 In the **pebble model**, Earth grows mostly from pebbles that drift inward while the gas is still there.
 In one calculation, Earth has 60 percent of its mass when the gas disk ends after 5 million years {cite:p}`Johansen2021`.
