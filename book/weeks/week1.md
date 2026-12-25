@@ -334,7 +334,7 @@ The changes of its velocity may have another cause than a companion {cite:p}`Gai
 :width: 75%
 :align: center
 
-True mass, estimated with data of Gaia, against minimum mass. Only the round points are measured masses, and the arrows are upper limits. Black: Gaia detected a motion of the star, blue: it did not. Black line: equal masses. Green line: 13.5 Jupiter masses. Two of the seven bodies that are too heavy are not shown, and the lowest round point is only probably too heavy. Reproduced from {cite:t}`Kiefer2021`.
+True mass, estimated with data of Gaia, against minimum mass. Only the round points are estimated masses, and the arrows are upper limits. Black: Gaia detected a motion of the star, blue: it did not. Black line: equal masses. Green line: 13.5 Jupiter masses. Two of the seven bodies that are too heavy are not shown, and the lowest round point is only probably too heavy. Reproduced from {cite:t}`Kiefer2021`.
 ```
 
 ### Transit: the planet blocks some light
@@ -399,7 +399,7 @@ Observers in the coloured zone see the transit of the planet. The zone is wide f
 
 The two methods complement each other.
 The transit gives the radius and shows that the tilt is close to 90°, so the radial velocity then gives the true mass, and mass and radius together give the density.
-In a system with several planets close together, such as TRAPPIST-1, the planets also pull on each other and shift the times of their transits, which gives their masses without radial velocities {cite:p}`Agol2021`.
+In a system with several planets close together, such as TRAPPIST-1 (more below), the planets also pull on each other and shift the times of their transits, which gives their masses without radial velocities {cite:p}`Agol2021`.
 
 ### Signals that are not planets
 
@@ -825,7 +825,7 @@ Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Eart
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
 | HD 209458 b is a gas giant that passes in front of its star {cite:p}`Charbonneau2000`. | Two dips in the brightness at the times that the radial velocities had predicted, and the velocity of the star. | The mass and the radius of the star (1.1 solar masses and 1.1 solar radii), which come from models of stars. | **High.** Two independent methods agree, and the density is too low for rock or ice. |
-| Most planet candidates of Kepler are real planets {cite:p}`Fressin2013,Thompson2018`. | Repeated dips in the brightness of thousands of stars. | The number of star pairs that imitate a planet, and tests of the software. | **High** for the list as a whole: about 3 percent are noise, and in the calculation about 10 percent are other false signals, such as star pairs. **Low to medium** for giant candidates, and for weak signals with long periods, of which about half can be noise for stars like the Sun. |
+| Most planet candidates of Kepler are real planets {cite:p}`Fressin2013,Thompson2018`. | Repeated dips in the brightness of thousands of stars. | The number of star pairs that imitate a planet, and tests of the software. | **High** for the list as a whole: about 3 percent are noise, and in the calculation about 9 percent are other false signals, such as star pairs. **Low to medium** for giant candidates, and for weak signals with long periods, of which about half can be noise for stars like the Sun. |
 | Planets below about 1.6 Earth radii consist mostly of rock and metal, and most larger planets also contain lighter material {cite:p}`Mueller2024,Seager2007`. | Mass and radius of 688 planets, and a change of the density with radius. | The calculated curves for rock and iron, and that the change is a change of material. | **Medium.** The change is clear, but mass and radius do not give a unique composition. |
 | Planets with the size and the orbit of Earth are common around stars like the Sun. This claim is still open {cite:p}`Fernandes2025,Thompson2018`. | A few weak candidates at the limit of Kepler, and many planets that are larger or closer to their star. | That the number of planets changes smoothly toward planets like Earth. | **Low.** The published values differ by more than a factor of 10. |
 ```

@@ -8,7 +8,7 @@ myst:
 
 # Week 2: Observations and atmospheric retrievals
 
-How we detect exoplanets, how we measure their spectra, and how we infer the composition and temperature of their atmospheres.
+How we measure the spectra of exoplanets, and how we infer the composition and temperature of their atmospheres.
 
 ## Sessions
 
@@ -582,7 +582,7 @@ Has the signal been seen more than once, and with more than one instrument?
 | The atmosphere of WASP-39 b contains water and carbon dioxide {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Rustamkulov2023,Ma2026`. | The transit depth against wavelength, with Hubble (water at 0.95, 1.2 and 1.4 µm) and with JWST (a strong band at 4.3 µm). | The absorption data of the gases are correct, and the star does not make these bands. | **High.** The bands are strong, two telescopes see water, and studies that disagree about other gases still find both. |
 | WASP-39 b has more heavy elements relative to hydrogen than the Sun {cite:p}`Wakeford2018,JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Ma2026`. | The size and the shape of the bands of water and, with JWST, of carbon dioxide. | One mean temperature profile describes the full edge of the planet, clouds are simple, and in many models the gases are in balance. | **Medium.** Many studies find more than the Sun, but the published values range from less than the value of the Sun to 300 times this value. The error bar of one study does not include the choice of the model. |
 | The bump near 4.05 µm in WASP-39 b is sulfur dioxide that starlight makes {cite:p}`Rustamkulov2023,Powell2024,Thorngren2026,Ma2026`. | A small extra absorption near 4.05 µm, and features between 7 and 9 µm with a second instrument. | The list of possible gases is complete, and the model without sulfur dioxide is a fair comparison. | **Medium to high.** Two instruments support it. One study explains the same data with silicon monoxide and silicate clouds, and another shows that sigma values converted from Bayes factors overstate the evidence. The study that first named the gas found odds of only about 9 to 1 (2.7 sigma after conversion), but later data support the gas more firmly. |
-| The rocky planet GJ 486 b has an atmosphere rich in water {cite:p}`Moran2023,Rackham2018,WeinerMansfield2024`. | A spectrum from two transits that differs from a flat line by 2.2 to 3.3 sigma (converted Bayes factors, so probably too high). | The light behind the planet is the same as the mean light of the star. | **Low.** A star with spots explains the transits equally well, and the hot day side excludes pure water vapour of more than about 0.1 bar. |
+| The rocky planet GJ 486 b has an atmosphere rich in water {cite:p}`Moran2023,Rackham2018,WeinerMansfield2024`. | A spectrum from two transits that fits better with water, on the planet or in star spots, than with a flat line. For the spots the odds are between 16 and 255 to 1. | The light behind the planet is the same as the mean light of the star. | **Low.** A star with spots explains the transits equally well, and the hot day side excludes pure water vapour of more than about 0.1 bar. |
 ```
 
 ## Where beginners get lost
