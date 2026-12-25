@@ -204,6 +204,9 @@ inner core and outer core
 inner edge and outer edge
   The two borders of the habitable zone. At the inner edge a planet with an ocean loses its water, and at the outer edge carbon dioxide gives the largest possible warming. ({ref}`week 8 <week8>`)
 
+instruments of JWST
+  NIRSpec and NIRISS measure spectra in the near infrared, and MIRI measures them at longer wavelengths, from about 5 micrometres. A label such as G395H in a figure names a setting of the instrument. ({ref}`week 2 <week2>`)
+
 ion
   A particle with an electric charge. ({ref}`week 4 <week4>`)
 
