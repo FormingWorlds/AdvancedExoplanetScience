@@ -33,3 +33,25 @@ div.citation p { display: inline; margin: 0; }
   .bd-article table.table :is(td, th) { padding: .35rem .3rem; }
   .bd-article table.table caption { position: sticky; left: 0; width: calc(100vw - 2rem); text-align: left; }
 }
+
+/* Print and "save as PDF": white paper in both colour modes, compact text, and each figure on one page with its caption */
+@page { margin: 16mm 15mm; }
+@media print {
+  html[data-theme] {
+    --pst-color-background: #FFFFFF; --pst-color-on-background: #FFFFFF; --pst-color-surface: #F3F6F9; --pst-color-on-surface: #111C24;
+    --pst-color-text-base: #111C24; --pst-color-text-muted: #475159; --pst-color-heading: #010305; --pst-color-border: #CBD2D7;
+    --pst-color-link: #005B87; --pst-color-primary: #005B87; --pst-color-table-row-zebra-low-bg: #FFFFFF; --pst-color-table-row-zebra-high-bg: #F3F6F9;
+    font-size: 9.5pt; background: #FFFFFF !important;
+  }
+  body, .bd-main .bd-content, .bd-main .bd-content .bd-article-container { background: #FFFFFF !important; margin: 0; padding: 0; max-width: none; }
+  .bd-main .bd-content { margin-left: 0 !important; }
+  .bd-main .bd-content #jb-print-docs-body h1 { font-size: 2em; margin: 0 0 .5em; text-align: left; }
+  #jb-print-toc { display: none; }
+  .bd-article h2 { font-size: 1.5em; margin: 1.2em 0 .4em; }
+  .bd-article h3 { font-size: 1.2em; margin: 1em 0 .3em; }
+  .bd-article p { margin-bottom: .55em; line-height: 1.4; orphans: 3; widows: 3; }
+  .bd-article figure { break-inside: avoid; margin: .8em auto; }
+  .bd-article figure img { width: auto !important; max-width: 78%; max-height: 8cm; }
+  .bd-article figure figcaption { max-width: 92%; margin: .3em auto 0; font-size: .9em; }
+  .bd-article .admonition, .bd-article div.math { break-inside: avoid; box-shadow: none; }
+}
