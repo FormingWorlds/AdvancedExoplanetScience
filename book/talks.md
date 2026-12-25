@@ -14,7 +14,9 @@ The talks follow the lectures of weeks 2 to 8.
 ## Choose a paper
 
 Each topic comes with three papers.
-You choose your paper in the first lecture, on Tuesday 9 February 2027, and every topic needs at least two talks.
+You choose your paper in the first lecture, on Tuesday 9 February 2027.
+We draw lots for the order in which you choose.
+Every topic needs at least two talks, so the third paper of a topic is free only when all topics have two talks.
 The papers are not covered in the lecture, so your talk adds something new for the class.
 
 | Week | Topic | Papers |
