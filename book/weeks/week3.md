@@ -340,7 +340,7 @@ Two models for the growth of Earth and three tests. The two coloured columns sho
 
 The debate is open.
 {cite:t}`Johansen2021` conclude that pebbles can explain the masses and orbits of Venus, Earth and Mars, and roughly the isotopes of Earth and Mars, whereas {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
-The first test depends on the size of Theia and on how well its iron mixed with the mantle, and published studies disagree about this mixing {cite:p}`Morbidelli2025`.
+The first test depends on the size of Theia and on how well its iron mixed with the mantle, and {cite:t}`Morbidelli2025` argue that large impacts mix the iron less than the pebble model needs.
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
 The answer also matters for exoplanets.
 A planet that grows from pebbles gains most of its mass while the gas is still there, so it can keep an envelope of this gas.

@@ -711,7 +711,7 @@ Distances in three systems: the large moons of Jupiter, the planets of TRAPPIST-
 
 The star that is nearest to the Sun, **Proxima Centauri**, is also an M dwarf.
 It has a planet with a period of 11.2 days, which changes the velocity of the star by only 1.4 m/s {cite:p}`AngladaEscude2016` ({numref}`fig:w1-anglada-proxima`).
-The discovery paper gives a minimum mass of 1.3 Earth masses, and newer data give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
+The discovery paper gives a minimum mass of 1.3 Earth masses, and newer data in the NASA Exoplanet Archive give a slightly lower value of about 1.1 {cite:p}`Christiansen2025`.
 No transit is known, and the radius of the planet is therefore unknown.
 
 <!-- Fig. 2 of Anglada-Escude et al. 2016 -->

@@ -546,7 +546,7 @@ A value of 10 means that the data are ten times more probable with one model tha
 If both models had the same chance at the start, the odds are then 10 to 1, and we always quote odds in this sense.
 
 Many papers translate this number into **sigma**, which says how rarely noise alone would produce such a signal, counted in standard deviations (3 sigma means 0.27 percent).
-However, {cite:t}`Thorngren2026` showed that the usual translation makes results look too strong, because it takes an upper limit of the Bayes factor for its value ({numref}`fig:w2-evidence-scale`).
+However, {cite:t}`Thorngren2026` showed that the usual translation is not valid for such models and makes results look too strong, because its formula was derived for a different kind of test ({numref}`fig:w2-evidence-scale`).
 Their example is the sulfur dioxide of WASP-39 b.
 The study that first named the gas reported 2.7 sigma, which is also a converted value and corresponds to odds of only about 9 to 1 {cite:p}`Rustamkulov2023`.
 With their own model, {cite:t}`Thorngren2026` prefer the model with sulfur dioxide by odds of 221 to 1, which the usual conversion turns into about 3.7 sigma, above the common limit of 3 sigma.
