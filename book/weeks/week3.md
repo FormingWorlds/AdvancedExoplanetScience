@@ -66,6 +66,7 @@ Warm dust close to a star emits infrared light, which makes a star with a disk b
 {cite:t}`Haisch2001` counted such stars in six young clusters ({numref}`fig:w3-disk-lifetime`).
 In the youngest clusters at least 80 percent of the stars have a disk.
 About half of the stars have lost it after 3 million years or less, and almost all of them after about 6 million years.
+In distant clusters, however, faint stars are easily missed, and a study of only the nearest clusters finds that half of the small stars keep their disk for 5 to 10 million years {cite:p}`Pfalzner2022`.
 
 ```{figure} ../figures/week3/disk_lifetime.avif
 :name: fig:w3-disk-lifetime
@@ -211,7 +212,9 @@ If the envelope contains little dust and the opacity is only 0.01 cm²/g, all ti
 ```
 
 Even when the envelope contains much dust, a core of about 10 Earth masses can become a giant planet within the lifetime of the disk ({numref}`fig:w3-gas-race`), whereas a core with the mass of Earth is far too slow.
+With little dust, even such a small core could become a giant, which raises the question why most small planets did not.
 The core itself must also grow in time, but its growth by collisions with planetesimals alone probably takes more than 10 million years beyond 5 au {cite:p}`Lambrechts2012`.
+Pebbles are faster, and their supply ends by itself: a heavy core opens a gap in the disk that holds them back, and then its envelope can cool and collapse {cite:p}`Lambrechts2014`.
 
 ```{figure} ../figures/week3/gas_race.avif
 :name: fig:w3-gas-race
@@ -244,6 +247,7 @@ The cores in this disk should therefore grow faster, and more of them should bec
 A comparison of 850 stars shows this trend ({numref}`fig:w3-fischer-metals`) {cite:p}`Fischer2005`.
 Taken together, fewer than 3 percent of the stars with fewer metals than the Sun have a detected giant planet with a period below four years.
 Among the stars with more than twice the metals of the Sun, 25 percent have one.
+The smallest planets do not follow this trend: planets of 1 to 1.7 Earth radii with periods of 10 to 100 days are equally common around stars with few and with many metals {cite:p}`Petigura2018`.
 
 <!-- Fig. 5 of Fischer & Valenti 2005 -->
 ```{figure} ../figures/week3/fischer_2005_metals.avif
@@ -266,7 +270,7 @@ After the gas is gone, the orbits of the embryos cross and the embryos hit each 
 In 16 computer simulations, this last stage started with about 150 embryos and mostly ended with three or four rocky planets {cite:p}`Chambers2001`.
 In the median of these simulations, the model planet that resembles Earth reached half of its mass after 20 million years and 90 percent after 54 million years.
 This slow growth agrees with a radioactive clock in the rocks (test 1).
-However, the model planets at the place of Mars are usually too heavy.
+However, the model planets at the place of Mars are usually too heavy, unless all the solid material starts in a narrow ring between 0.7 and 1 au {cite:p}`Hansen2009`.
 
 In the **pebble model**, Earth grows mostly from pebbles that drift inward while the gas is still there.
 In one calculation, Earth has 60 percent of its mass when the gas disk ends after 5 million years {cite:p}`Johansen2021`.
@@ -346,7 +350,7 @@ The first test would tell us more if we knew how large Theia was and how well it
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
 The answer also matters for exoplanets.
 A planet that grows from pebbles gains most of its mass while the gas is still there, so it can keep an envelope of this gas.
-A planet that grows by collisions gains most of its mass without gas.
+A planet that grows as slowly as Earth in the collision model gains most of its mass after the gas is gone.
 
 ## Planets move
 
@@ -421,7 +425,7 @@ At 1 au, the chance of a transit alone makes one detected planet stand for about
 {cite:t}`Howard2012` counted planets with periods below 50 days around 58,041 stars similar to the Sun ({numref}`fig:w3-size-groups`).
 After the correction for missed planets, the result is 0.130 planets per star with 2 to 4 Earth radii, but only 0.013 with 8 to 32 Earth radii.
 Close to these stars, small planets are therefore about ten times more common than giant planets.
-A later study with more data and better stellar radii found about twice as many planets of 2 to 4 Earth radii, 0.25 per star {cite:p}`Fulton2017`, which shows how much such a number depends on the data.
+A later study with more data and better stellar radii found about twice as many planets of 2 to 4 Earth radii within the same 50 days, 0.25 per star {cite:p}`Fulton2017`, which shows how much such a number depends on the data.
 Compared with this first Kepler count, radial velocities give a similar number of small planets but more than twice as many hot Jupiters, a difference that {cite:t}`Howard2012` could not explain.
 
 ```{figure} ../figures/week3/size_groups.avif

@@ -52,7 +52,7 @@ However, a planet can contain at least four materials (iron, rock, water and gas
 Two planets with different interiors can therefore have the same mass and radius.
 
 {numref}`fig:w6-mass-radius` shows the mass-radius diagram for small planets, in which Earth and Venus lie on the curve of a planet with an iron core like that of Earth.
-For planets without a substantial atmosphere, such curves tell us whether iron, rock or water ice dominates if the errors in mass and radius are 5 percent {cite:p}`Seager2007`.
+For planets without a substantial atmosphere, such curves can distinguish planets that consist mostly of iron, rock or water ice if the errors in mass and radius are 5 percent {cite:p}`Seager2007`.
 The exact amounts, however, remain open.
 
 ```{figure} ../figures/week6/mass_radius_curves.avif
@@ -71,7 +71,7 @@ All seven planets lie slightly above the curve of an Earth-like mixture, which m
 Even if the planets have no thick atmosphere of light gas, at least three explanations remain ({numref}`fig:w6-interiors`).
 First, the planets could contain less iron than Earth, about 21 instead of 32 percent of their mass.
 Second, they could contain as much iron as Earth and a layer of water on top, which would be about 5 percent of the mass for the outer four planets.
-On the inner three planets, which are too warm for liquid water, steam with less than 0.01 percent of the mass would be enough to explain the size.
+On the inner three planets, which are probably too warm for liquid water, steam with less than 0.01 percent of the mass would be enough to explain the size.
 Newer data, however, speak against thick air on planets b and c ({ref}`week 7 <week7>`).
 Third, the iron may never have formed a core.
 Iron that has reacted with oxygen, as in rust, is called **oxidised iron**, and it stays in the rock of the mantle instead of sinking to the centre.
@@ -279,9 +279,10 @@ On Earth, the lithosphere is broken into **plates** that move over the mantle.
 At some borders one plate sinks below another one, which is called **subduction**.
 The sinking plate brings water into the mantle, where the water lowers the melting temperature of the rock, so volcanoes also form above such plates.
 The motion of all plates together is called **plate tectonics**.
+The cold, sinking part of a plate pulls the rest behind it, and this pull provides about half of the force that moves the plates {cite:p}`Conrad2002`.
 If the lithosphere is too strong, it remains in one piece and does not move, while convection continues below it.
 This state is a **fixed lid**, in the literature a stagnant lid.
-A planet with a fixed lid loses heat less efficiently, because the heat has to pass the thick lid by conduction.
+A planet with a fixed lid loses heat less efficiently, because the heat has to pass the thick lid by conduction, unless much magma rises through it.
 
 Moving plates and a fixed lid both occur in a computer model in which the lithosphere breaks when the stress is high enough {cite:p}`Moresi1998`.
 For a medium strength the model shows a third state, in which the lid is quiet for a long time, then breaks and sinks, and then grows again ({numref}`fig:w6-modes`).
@@ -372,7 +373,7 @@ The Moon and Io have almost the same size and mass {cite:p}`Peale1979`, and yet 
 Tides explain this difference.
 
 Jupiter pulls more strongly on the near side of Io than on its far side, which stretches Io into the shape of a rugby ball.
-On a circular orbit with locked rotation ({ref}`week 1 <week1>`) this shape would never change, and no heat would be produced.
+On a circular orbit with locked rotation ({ref}`week 1 <week1>`) and an upright axis, this shape would never change, and no heat would be produced.
 However, the orbit of Io is slightly elongated, so that Io is stretched more when it is close to Jupiter and less when it is far away ({numref}`fig:w6-tides`).
 The rock is therefore deformed again and again, and friction inside the rock turns this motion into heat, which we call **tidal heating**.
 The orbit of the Moon is elongated, too.
@@ -384,7 +385,7 @@ However, Earth has about 300 times less mass than Jupiter and stretches the Moon
 :width: 100%
 :align: center
 
-Tidal heating. Left: on an elongated orbit the body is stretched more when it is near its star or planet and less when it is far away. Right: on a circular orbit with locked rotation the shape stays the same, and there is no heat. Dotted circles: the round shape. The stretching and the shape of the orbit are drawn far too large. Course-original figure ({script}`week6/tides`).
+Tidal heating. Left: on an elongated orbit the body is stretched more when it is near its star or planet and less when it is far away. Right: on a circular orbit with locked rotation and an upright axis the shape stays the same, and there is no heat. Dotted circles: the round shape. The stretching and the shape of the orbit are drawn far too large. Course-original figure ({script}`week6/tides`).
 ```
 
 Friction should make the orbit circular, which would end the heating.
@@ -427,9 +428,9 @@ They do not claim a detection.
 
 **What was assumed** is, first, that the signal comes from the planet and not from spots on the star or from the instrument.
 Without a supply, an atmosphere with a pressure of 10 bar would escape within about 0.01 billion years, and volcanoes are the proposed supply.
-This scenario requires at least eight times the volcanic activity of Io per unit of mass, and tides on an elongated orbit are assumed to provide the heat.
-This heat grows with the square of the eccentricity, for which published values lie between 0.03 and 0.17 {cite:p}`BelloArufe2025,Christiansen2025`.
-The errors are so large that these values hardly disagree, but between the lowest and the highest one the heat changes by a factor of about 30.
+In this estimate, the volcanoes must be at least eight times as active as those of Io per unit of mass, a number that depends on the assumed rate of escape and on the assumed gas in the magma.
+Tides on an elongated orbit are thought to provide the heat, which grows with the square of the eccentricity.
+Newer data give an eccentricity of about 0.03 with an error of about 0.02, and in one model this is enough for a partly molten mantle and a heat flow like that of Io {cite:p}`Cadieux2025`.
 Neither a volcano nor the tidal heat has been observed directly.
 
 <!-- Fig. 2 of Bello-Arufe et al. 2025 -->
@@ -498,7 +499,7 @@ Cut through the lava planet K2-141 b in models with a strong lithosphere and a d
 
 The magnetic field of Earth originates in its core, where a solid **inner core** of iron is surrounded by a liquid **outer core**.
 Liquid iron conducts electricity, and when it moves through a magnetic field, it produces electric currents, which in turn produce a magnetic field.
-If the liquid moves fast enough, the field maintains itself, and this process is called a **dynamo** ({numref}`fig:w6-dynamo`).
+If the liquid moves fast enough and in a suitable pattern, the field maintains itself, and this process is called a **dynamo** ({numref}`fig:w6-dynamo`).
 The rotation of the planet helps to order the flow and to produce a large, regular field.
 
 ```{figure} ../figures/week6/dynamo.avif
@@ -514,7 +515,7 @@ The liquid moves partly because the mantle removes heat from the core, so that t
 In addition, iron freezes onto the inner core while the core cools, and the light elements that do not fit into the solid stay in the liquid and rise.
 In the model of {cite:t}`Tachinami2011`, the dynamo stops when the mantle removes less heat than the iron can transport by conduction alone, because the iron then does not have to move.
 This rule leaves out the stirring by the light elements, which can keep a dynamo running with less cooling.
-Hence, the convection of the mantle controls the magnetic field.
+Hence, the magnetic field depends on the convection of the mantle as well as on the core.
 
 How long the field lasts depends on the model, and the viscosity of deep rock is again a main unknown.
 The model of Tachinami and colleagues covers planets from 0.1 to 10 Earth masses ({numref}`fig:w6-lifetime`).

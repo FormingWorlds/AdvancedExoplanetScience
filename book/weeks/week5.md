@@ -169,6 +169,7 @@ This is the **runaway greenhouse**.
 The temperature stops rising when the planet again loses as much heat as it absorbs.
 For one ocean of water (the mass of Earth's oceans), this happens at a surface temperature of about 1500 K to more than 2000 K, depending on the model {cite:p}`Kasting1988,Goldblatt2013,Boer2025`.
 At such a temperature the rock at the surface begins to melt.
+These models assume that rising and sinking gas mixes the steam down to the ground, and without this mixing the surface stays cooler {cite:p}`Nicholls2024`.
 
 In the classic model of {cite:t}`Kasting1988` without clouds, the runaway starts at 1.4 times the sunlight of Earth today.
 Newer models without clouds find a lower value ({ref}`week 8 <week8>`).
@@ -180,8 +181,10 @@ A young Venus with the same albedo absorbed 319 W/m², which is above it.
 It received about 1.3 times the sunlight of Earth today, which is less than the classic value for the runaway but more than the newer ones.
 The albedo of the young Venus is unknown, and bright clouds that reflected 70 percent of the light would lower the absorbed sunlight to only 137 W/m².
 For a young planet under steam this is an extreme case, because in newer models atmospheres rich in water reflect little light, even with thick clouds {cite:p}`Marcq2017`.
-A planet reflects more if it rotates slowly, as Venus does today, or if its air is rich in carbon dioxide and poor in water.
-Clouds also hold back heat: in the same study, a complete cover of thick clouds lowers the limit by up to 40 percent.
+A planet reflects more if its air is rich in carbon dioxide and poor in water.
+Slow rotation, as on Venus today, creates bright clouds on the day side only if the planet already has an ocean.
+Above hot steam the clouds form mainly on the night side, where they hold back heat {cite:p}`Turbet2023`.
+In the study of {cite:t}`Marcq2017`, a complete cover of thick clouds lowers the limit by up to 40 percent.
 
 ```{figure} ../figures/week5/earth_venus_limit.avif
 :name: fig:w5-earth-venus-limit
@@ -268,6 +271,7 @@ If it also starts with one ocean of water or more, it keeps most of this water, 
 A planet of **type II** is closer to the star and absorbs more than the limit, so it cools only as fast as it loses its steam to space.
 At 0.7 au it can stay molten for about 100 million years if it starts with five oceans of water, and longer with more.
 At the end, most water is gone.
+Much of its oxygen stays behind, because hydrogen escapes more easily, and the magma can take up this oxygen {cite:p}`Hamano2013`.
 
 <!-- Fig. 4 of Hamano et al. 2013 -->
 ```{figure} ../figures/week5/hamano_2013_two_types.avif
@@ -289,7 +293,7 @@ The same group later corrected an error in the atmosphere of this model, which h
 In a test at 1 au, the planet in the corrected model becomes solid about 2.5 times faster, but the two types of planet remain.
 The same authors also assumed that the planet reflects 20 percent of the light instead of 70 percent.
 A darker planet absorbs more sunlight and therefore cools more slowly.
-The young Venus would absorb about 365 W/m², which is above the limit, so in our estimate it would have no ocean, unless slow rotation or air rich in carbon dioxide and poor in water kept it bright.
+The young Venus would absorb about 365 W/m², which is above the limit, so in our estimate it would have no ocean, unless air rich in carbon dioxide and poor in water kept it bright.
 The times in the figure are therefore uncertain, most of all for Venus.
 
 ```{figure} ../figures/week5/first_ocean_times.avif
@@ -319,9 +323,11 @@ In the second one, the steam condensed, and Venus had an ocean and a moderate cl
 Either the slowly brightening Sun or a large release of carbon dioxide by volcanoes could have started this runaway {cite:p}`KrissansenTotton2021`.
 In a climate model in three dimensions, such a Venus had moderate temperatures both 2.9 and 0.7 billion years ago {cite:p}`Way2016`.
 The model assumes a shallow ocean and air like that of Earth, and thick clouds on the day side of the slowly rotating planet reflect much of the sunlight.
+In another model, which starts with hot steam, clouds on the night side always keep Venus too warm for an ocean {cite:p}`Turbet2023`.
 {cite:t}`KrissansenTotton2021` coupled the interior, the atmosphere and the loss of gas in one model, which can reproduce the Venus of today with and without an ocean in the past.
 If a cool upper atmosphere of mostly carbon dioxide slowed the loss of water, the model slightly favours the ocean.
-However, the present data do not decide.
+On the other hand, water that is lost late leaves oxygen in the air, which a solid planet removes less easily than a magma ocean, and Venus has almost no O₂ today.
+The present data do not decide.
 The isotopes of krypton and xenon, which the planned DAVINCI mission aims to measure, could help to decide, because they constrain how gas escaped from Venus {cite:p}`KrissansenTotton2021`.
 
 ```{figure} ../figures/week5/venus_histories.avif
@@ -444,6 +450,7 @@ Above a fully molten mantle this happens when the surface is hotter than about 5
 The model sets the molten part and the surface temperature separately, which is a simplification below about 1200 to 1400 K, where the rock at the surface becomes solid.
 With a mixture of gases such as CO₂, CO and H₂, the curve of the heat loss has no flat part at all above molten mantles, whereas it keeps one above solid ground.
 Thus, a planet that warms up from a cold state meets the limit, but a planet that cools from a molten state may not.
+This holds for one ocean of water and while much of the mantle is molten, because the steam comes out and the air becomes thick when the mantle becomes solid.
 
 ### The available oxygen decides which gas comes out
 
@@ -470,6 +477,7 @@ Share of H₂ and H₂O (left) and of CO and CO₂ (right) in chemical balance a
 Which value did the young Earth have?
 In experiments, mantle rock was melted under gases with a known oxygen fugacity, and the share of the more oxidised iron, Fe³⁺, was measured {cite:p}`Sossi2020` ({numref}`fig:w5-sossi-oxygen`).
 If the magma ocean contained as much Fe³⁺ as the mantle of today, its surface had ΔIW = +0.5 with an uncertainty of 0.7.
+On smaller planets, contact with the iron of the core probably kept the magma more reduced, near ΔIW = −2 {cite:p}`Sossi2020`.
 From this value, and from small assumed amounts of hydrogen, carbon and nitrogen in the rock, the same study calculated the first atmosphere.
 It contains about 100 bar of CO, 16 to 21 bar of CO₂, about 7 bar each of H₂ and H₂O, and 2.5 bar of nitrogen.
 When this gas cools, a part of the CO turns into CO₂ and a part into solid carbon, and the water condenses.
@@ -512,6 +520,8 @@ Magma contains iron oxide, FeO, and hydrogen can take the oxygen away from the i
 
 $$ \mathrm{FeO + H_2 \rightarrow Fe + H_2O} $$
 
+At high pressure, hydrogen and metallic iron can also take oxygen from the silicate itself {cite:p}`Kimura2026`.
+
 Therefore, water in an atmosphere does not prove that a planet received ice or formed beyond the snow line of {ref}`week 3 <week3>`.
 
 ```{figure} ../figures/week5/hydrogen_makes_water.avif
@@ -542,7 +552,7 @@ A sample after an experiment at 22.4 gigapascal and 4100 K. Left: its two sides 
 
 Two models of whole planets use different methods and find the same main effect: added hydrogen dilutes the water ({numref}`fig:w5-two-models`).
 {cite:t}`Werlen2025` took a computed population of planets at the moment when the gas disk is gone, and calculated the chemical balance of metal, magma and gas once.
-Even planets that had received up to 30 percent of their mass as water ice lost most of this water to reactions with the interior, and no planet kept more than 1.5 percent of its mass as water.
+Even planets that had received up to 30 percent of their mass as water ice lost most of this water, because its hydrogen became H₂ gas or went into the rock and the metal, and no planet kept more than 1.5 percent of its mass as water.
 The share of water in the mass of the atmosphere alone is often much higher.
 It often lies between 10 and 90 percent if the atmosphere is thin, but mostly below 10 percent if it has more than a tenth of the mass of the planet.
 {cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a fixed store of oxygen that hydrogen can take from the magma.
@@ -582,6 +592,7 @@ This corresponds to about 20 percent of hydrogen and 80 percent of water by mass
 Thus, a gas with heavier particles would point to water or carbon that arrived in solid bodies, as long as no hydrogen has escaped since.
 However, the test depends on the model, because {cite:t}`Werlen2025` find some atmospheres with even more water that was made mainly by reactions.
 Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a spectrum of the atmosphere is required, as for K2-18 b in {ref}`week 8 <week8>`.
+A spectrum shows only the upper air, however, which can contain less water than the gas near the magma, because heavy vapour rises poorly in light hydrogen {cite:p}`Leconte2024`.
 
 ## How sure are we?
 
@@ -600,7 +611,7 @@ Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a
 
 - **A greenhouse gas is not a glass roof that traps the air.** The gas absorbs infrared light, so the planet radiates to space from a higher and colder layer, and the surface must be warmer to balance the sunlight.
 - **In a runaway greenhouse the temperature does not rise without end.** The heating stops when the planet again gives off as much heat as it absorbs.
-- **Reduced and oxidised do not tell us whether the air contains O₂.** The words describe the rock. Even an oxidised magma ocean releases very little free O₂, and mostly H₂O and CO₂.
+- **Reduced and oxidised do not tell us whether the air contains O₂.** The words describe the rock. Even an oxidised magma ocean releases very little free O₂, and mostly H₂O and CO₂. O₂ can build up later, when light splits water and the hydrogen escapes.
 - **A magma ocean does not always have a thick atmosphere of steam.** A deep magma ocean keeps most of its water dissolved, so the steam comes late.
 - **The mantle of Earth is not liquid today.** It is almost completely solid rock that flows slowly.
 

@@ -113,7 +113,7 @@ A dark rock without air thus has the hottest day side that is possible in this s
 Because its night side is very cold, the light of the planet changes strongly during an orbit ({numref}`fig:w7-three-planets`).
 Very thin air moves almost no heat, so the planet looks like bare rock unless the gas absorbs strongly at the observed wavelength {cite:p}`Kreidberg2019`.
 Air of medium thickness moves a part of the heat to the night side.
-Thick air makes both sides almost equally warm, so the light of the planet hardly changes.
+Thick air can make both sides almost equally warm, so that the light of the planet hardly changes, but on very hot planets the difference can stay large, as we see below for hot Jupiters.
 
 ```{figure} ../figures/week7/three_planets.avif
 :name: fig:w7-three-planets
@@ -127,6 +127,7 @@ Three dark planets that receive the same starlight. Top: temperature of the plan
 {numref}`fig:w7-day-side` compares five rocky planets with a dark rock (upper line) and a dark planet with full heat transport (lower line).
 LHS 3844 b and TRAPPIST-1 b lie on or near the upper line, and TRAPPIST-1 c lies between the lines.
 However, 55 Cancri e and TOI-561 b, the two hottest planets, lie below the lower line, although for 55 Cancri e the difference is only about twice the error.
+These five planets were chosen because they differ, so they do not show how common air is: other rocky planets of small stars, such as GJ 486 b and GJ 1132 b in {ref}`week 2 <week2>`, also look like rock without thick air {cite:p}`WeinerMansfield2024,Bennett2025`.
 
 ```{figure} ../figures/week7/day_side_temperature.avif
 :name: fig:w7-day-side
@@ -289,7 +290,7 @@ So much air cannot escape this fast, so this study prefers other reasons, for ex
 Nevertheless, both studies support an atmosphere.
 
 TOI-561 b is a second case.
-Its density of 4.3 g/cm³, low for a rocky planet of about 1.4 Earth radii, was the first hint of a thick atmosphere.
+Its density of 4.3 g/cm³, low for a rocky planet of about 1.4 Earth radii, was the first hint of a thick atmosphere, although its star contains little iron, so a small iron core could also explain a part of it.
 The measured day side is between 1800 and 2150 K, depending on the analysis, whereas a dark rock without heat transport would be at 2950 K {cite:p}`Teske2025`.
 No single gas is detected.
 Therefore, the main evidence for an atmosphere is this low temperature.
@@ -334,6 +335,7 @@ The light that remains just before and after the transit measures the brightness
 The time of the maximum shows where the hottest region lies, the **hot spot**.
 Without winds, the hot spot lies directly below the star, and the curve has its peak at phase 0.5, where the eclipse hides it.
 If the peak comes earlier, the hot spot lies east of this point, and the angle between the hot spot and this point is the **hot spot offset**.
+This holds for infrared light, the heat of the planet, whereas in visible light bright clouds can also move the peak.
 
 ```{figure} ../figures/week7/read_phase_curve.avif
 :name: fig:w7-read-phase-curve
@@ -372,6 +374,7 @@ Among nine hot Jupiters ({ref}`week 1 <week1>`), the hotter planets tend to have
 One explanation comes from models, in which the uneven heating starts waves that travel toward the night side and level out the temperature {cite:p}`Komacek2016`.
 Hotter planets lose their heat faster, because the emitted heat rises with the fourth power of the temperature.
 This weakens the waves, so the contrast stays larger.
+However, the night sides of twelve hot Jupiters are all close to 1100 K, which suggests that clouds there also control how much heat we see {cite:p}`Keating2019`.
 
 Models predict that the contrast becomes smaller again above about 2300 K, because hydrogen molecules take up heat when they split on the day side and release it when they join again on the night side.
 This can explain the small contrast of several very hot planets {cite:p}`Showman2020`, although WASP-12 b in the figure has a large one.
@@ -482,6 +485,7 @@ How waves make a jet, on a map of the planet with the heated side in the centre.
 
 This state is called **superrotation**, because the air at the equator moves around the planet faster than the planet itself rotates.
 In models of hot Jupiters the jet typically reaches 2 to 4 km/s {cite:p}`Showman2020`.
+Strong friction, for example by a magnetic field, can weaken the jet, and the air then flows mostly from the day side to the night side {cite:p}`Showman2020`.
 {numref}`fig:w7-showman-jet` shows the jet in a GCM of HD 189733 b, where the hottest region lies east of the point below the star, as in the measured map ({numref}`fig:w7-knutson-map`).
 
 <!-- Fig. 12, top panel, of Showman and Polvani 2011 -->

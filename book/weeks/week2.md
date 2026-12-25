@@ -148,8 +148,8 @@ The change of the transit depth is approximately {cite:p}`Brown2001`
 Here $R_{\mathrm{p}}$ is the radius of the planet, $R_\star$ is the radius of the star, and $H$ is the scale height.
 The number $n$ counts the scale heights between the height up to which the ring is opaque at weak absorption and the height up to which it is opaque at strong absorption.
 The equation is the area of the ring between these two heights, $2\pi R_{\mathrm{p}}\, n H$, divided by the area of the star, $\pi R_\star^2$.
-Because the gas thins out exponentially, $n$ is about the natural logarithm of the ratio of the absorption strengths.
-A band that is 10,000 times stronger than its surroundings therefore corresponds to $n \approx 9$.
+Because the gas thins out exponentially, $n$ is about the natural logarithm of the ratio of the absorption strengths, where we count all gases and clouds together.
+If the mixture absorbs 10,000 times more strongly in the band than beside it, $n$ is about 9.
 
 ```{admonition} Example in numbers
 :class: note
@@ -332,6 +332,7 @@ Judged by the typical distance between points and model, even a flat line fits a
 The data are nevertheless 16 to 255 times more probable with spots than with a flat line, depending on how the raw data are processed.
 Two eclipses in 2023 then tested the two models, and they showed that the day side is at 865 K {cite:p}`WeinerMansfield2024`.
 This is almost the highest temperature that a bare rock can reach at this distance from the star, whereas a thick atmosphere would carry heat to the night side and make the day side cooler.
+The light of the day side also lacks the bands of water that such an atmosphere would show.
 Thin or very dry atmospheres remain possible, whereas the data exclude pure water vapour of more than about 0.1 bar and pure carbon dioxide of more than about 0.0001 bar.
 Because the planet may also have lost thin air to space over more than six billion years, the authors conclude that the planet is most likely a rock without air.
 The eclipses therefore suggest that the spots of the star shaped the signal of the transits.
@@ -352,7 +353,9 @@ The rocky planet GJ 1132 b was observed in two transits, only eight days apart (
 The way from the raw images to a spectrum is called the **reduction** of the data, and {cite:t}`May2023` did it in three independent ways.
 The second transit agrees with a flat line, while the first one shows structure in two of the three reductions.
 At 4.5 µm the two transits differ by about 100 parts per million, although the expected signal of an atmosphere is only about 20 parts per million.
-The authors tested the planet, the star and the instrument as causes, and they consider random noise the most plausible reason.
+The authors tested the planet, the star and the instrument as causes, and they considered random noise the most plausible reason.
+Two more transits then pointed to the star, which probably had more cool spots during the first transit {cite:p}`Bennett2025`.
+All four transits together allow a thin atmosphere of steam, but without the first one the spectrum is flat.
 Therefore, a small signal must be seen more than once before we interpret it.
 
 <!-- Fig. 1 (lower panel) of May et al. 2023 -->
@@ -392,7 +395,7 @@ Simulated transit depths with error bars around one band of water, and three mod
 ```
 
 Before a retrieval starts, we must say which values are possible at all.
-This choice, made before we look at the data, is the **prior**.
+We also say how probable each value is, and this choice, made before we look at the data, is the **prior**.
 In our example, every amount of water between 0.001 and 10 percent and every cloud top between 0.00001 and 1 bar has the same chance, on a logarithmic scale.
 The **posterior** is what remains probable after we use the data ({numref}`fig:w2-posterior-stripe`).
 Here it is not a round spot around one best answer, but a long and narrow stripe: more water is possible if the cloud is higher.
@@ -419,6 +422,7 @@ In a hot giant planet most of the scattering comes from hydrogen, the main gas.
 Its strength therefore shows how much gas lies at the measured radius, which gives the missing pressure.
 In calculations without haze, this signal can therefore determine the amounts of the absorbing gases, if the data also contain at least one band of each of them {cite:p}`Benneke2012`.
 Haze, however, adds its own slope at short wavelengths and can hide the signal.
+In a real atmosphere, colliding hydrogen molecules also absorb infrared light, which our example leaves out and which can help in the same way {cite:p}`Welbanks2019`.
 
 ### The real case: WASP-39 b
 
@@ -429,7 +433,7 @@ In 2022 JWST observed the same planet, and the first result was a strong band of
 A second study then covered the range from 0.5 to 5.5 µm in one piece ({numref}`fig:w2-rustamkulov-spectrum`) {cite:p}`Rustamkulov2023`.
 Find sodium at the left edge, the bands of water between 1 and 3 µm, and the tall peak of carbon dioxide with carbon monoxide on its right side.
 A small bump lies near 4 µm, just before this peak, and we return to it below.
-The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but the data do not detect these three.
+The coloured areas belong to one model, which also contains methane, hydrogen sulfide and potassium, but these data do not detect the three. Another instrument of JWST does see potassium {cite:p}`Feinstein2023`.
 
 <!-- Fig. 4 of Rustamkulov et al. 2023 -->
 ```{figure} ../figures/week2/rustamkulov_2023_spectrum.avif
@@ -477,7 +481,7 @@ The result depends on the temperature, the pressure and the mix of elements.
 
 Carbon is the best example, because in an atmosphere of hydrogen a cool gas holds its carbon mostly as methane, while a hot gas holds it mostly as carbon monoxide.
 At 1 bar the change happens near 1150 K ({numref}`fig:w2-balance`).
-The spectrum of WASP-39 b, however, probes the edge of the planet at only about 0.0001 to 0.002 bar, where the change happens at only about 650 to 750 K.
+The spectrum of WASP-39 b, however, probes the edge of the planet mostly at only about 0.0001 to 0.002 bar, where the change happens at only about 650 to 750 K.
 Models in three dimensions predict about 600 to 900 K there, instead of the 1100 K used above {cite:p}`Wakeford2018`.
 In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen.
 JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
@@ -541,7 +545,7 @@ The bump near 4.05 µm in WASP-39 b. Points: JWST data of {cite:t}`Rustamkulov20
 
 A telescope measures a spectrum, so a molecule is always inferred.
 We compare two models, one with the molecule and one without it.
-For each model we average the agreement with the data over all values that the prior allows.
+For each model we average the agreement with the data over all values that the prior allows, and values that the prior calls more probable count more.
 The ratio of the two averages is the **Bayes factor**.
 A value of 10 means that the data are ten times more probable with one model than with the other.
 If both models had the same chance at the start, the odds are then 10 to 1, and we always quote odds in this sense.

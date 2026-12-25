@@ -287,7 +287,8 @@ The example is a star with the mass of the Sun and an orbit that is seen from th
 Jupiter with a period of 11.86 years gives $K = 12.5$ m/s.
 Earth with a period of 1 year gives $K = 0.089$ m/s, or 9 cm/s.
 A person walks about 15 times faster.
-The best instruments of today reach about 0.3 m/s {cite:p}`Luhn2023`, which is enough for Jupiter but more than three times the effect of Earth.
+One measurement with the best instruments of today has an error of about 0.3 m/s {cite:p}`Luhn2023`, which is enough for Jupiter but more than three times the effect of Earth.
+Hundreds of measurements reduce a random error below the effect of Earth, but not the changes of the star itself.
 ```
 
 The formula predicts which planets are easy to find: heavy planets, planets with short periods, and planets of stars with a low mass.
@@ -401,6 +402,7 @@ Observers in the coloured zone see the transit of the planet. The zone is wide f
 
 The two methods complement each other.
 The transit gives the radius and shows that the tilt is close to 90°, so the radial velocity then gives the true mass, and mass and radius together give the density.
+In a system with several planets close together, such as TRAPPIST-1, the planets also pull on each other and shift the times of their transits, which gives their masses without radial velocities {cite:p}`Agol2021`.
 
 ### Signals that are not planets
 
@@ -436,6 +438,7 @@ Calculated fraction of false signals among the planet candidates of Kepler, for 
 The star itself can also imitate a planet, and it can hide one.
 The surface of a star moves, and it carries **active regions**, where strong magnetic fields produce dark spots and bright patches.
 One side of a rotating star moves toward us and the other side away from us, so a dark spot on one side removes light with the velocity of that side and shifts the mean position of a spectral line.
+On the Sun, the bright patches have a larger effect, because their magnetic field slows the hot gas that rises toward us {cite:p}`Luhn2023`.
 The motion and the active regions change the lines of the spectrum by more than a planet like Earth does.
 Simulated surveys that watch Sun-like stars for ten years show how large this problem is {cite:p}`Luhn2023` ({numref}`fig:w1-luhn-noise`).
 For a planet like Earth, the changes of the star make the ratio of signal to noise between four and nine times smaller than for a quiet star, depending on the telescopes.
@@ -628,7 +631,7 @@ This count alone does not show that such planets are common, because it also dep
 :width: 85%
 :align: center
 
-Radius of the known planets against their orbital period, for the same planets as in {numref}`fig:w1-earth-among-thousands`. Orange: the solar system. The limits between the size classes on the right are a convention: 1.75 and 3.5 Earth radii follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius, and other authors use slightly different ones. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
+Radius of the known planets against their orbital period, for the same planets as in {numref}`fig:w1-earth-among-thousands`. Orange: the solar system. The limits between the size classes on the right follow {cite:t}`Fulton2017`, who count super-Earths from 1 Earth radius. The one at 1.75 Earth radii lies in a real gap ({ref}`week 3 <week3>`), and the others are a convention. Values from the NASA Exoplanet Archive {cite:p}`Christiansen2025`, 24 December 2026. Course-original figure ({script}`week1/period_radius`).
 ```
 
 The names super-Earth and sub-Neptune describe a size and nothing else.
@@ -664,6 +667,7 @@ Above 127 Earth masses it hardly changes, because the gravity of a gas giant com
 The density also changes its behaviour at a radius of $1.64 \pm 0.05$ Earth radii.
 It increases with the radius for smaller planets, where gravity compresses similar material, and it decreases for larger ones up to about 7 Earth radii.
 This suggests that larger planets contain more light material, but it does not prove the composition of a single planet.
+The limit at 4.4 Earth masses is not sharp either: some rocky planets are heavier, and some planets with much gas are lighter.
 A planet between the curves of rock and water can contain much water, or rock with a little hydrogen.
 {ref}`Week 6 <week6>` returns to this problem.
 
@@ -752,6 +756,7 @@ Why does Earth stand alone in {numref}`fig:w1-earth-among-thousands`?
 {numref}`fig:w1-survey-limits` shows planets with their distance and mass, coloured by method, and each method covers its own region.
 Transits find planets close to the star, radial velocities find heavy planets out to several au, microlensing finds planets at a few au, and direct images find giant planets far outside.
 Earth lies outside the main part of all these regions.
+Besides a large enough signal, most methods require a complete orbit, so they miss planets that need longer for it than the survey lasts.
 Only three planets in this diagram are within a factor of about two of Earth in mass and distance, and all three were found by microlensing.
 None of them orbits a star like the Sun.
 Two orbit stars with about a tenth of the mass of the Sun, and the third probably orbits a white dwarf, which is the remnant of a dead star {cite:p}`Zhang2024`.
@@ -831,7 +836,7 @@ Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Eart
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
 | HD 209458 b is a gas giant that passes in front of its star {cite:p}`Charbonneau2000`. | Two dips in the brightness at the times that the radial velocities had predicted, and the velocity of the star. | The mass and the radius of the star (1.1 solar masses and 1.1 solar radii), which come from models of stars. | **High.** Two independent methods agree, and the density is too low for rock or ice. |
-| Most planet candidates of Kepler are real planets {cite:p}`Fressin2013,Thompson2018`. | Repeated dips in the brightness of thousands of stars. | The number of star pairs that imitate a planet, and tests of the software. | **Medium.** The rate of false signals is low for most candidates, but for stars like the Sun about half of the weak signals with long periods can be noise. |
+| Most planet candidates of Kepler are real planets {cite:p}`Fressin2013,Thompson2018`. | Repeated dips in the brightness of thousands of stars. | The number of star pairs that imitate a planet, and tests of the software. | **High** for the list as a whole: about 3 percent are noise, and in the calculation about 10 percent are other false signals, such as star pairs. **Low to medium** for giant candidates, and for weak signals with long periods, of which about half can be noise for stars like the Sun. |
 | Planets below about 1.6 Earth radii consist mostly of rock and metal, and most larger planets also contain lighter material {cite:p}`Mueller2024,Seager2007`. | Mass and radius of 688 planets, and a change of the density with radius. | The calculated curves for rock and iron, and that the change is a change of material. | **Medium.** The change is clear, but mass and radius do not give a unique composition. |
 | Planets with the size and the orbit of Earth are common around stars like the Sun. This claim is still open {cite:p}`Fernandes2025,Thompson2018`. | A few weak candidates at the limit of Kepler, and many planets that are larger or closer to their star. | That the number of planets changes smoothly toward planets like Earth. | **Low.** The published values differ by more than a factor of 10. |
 ```

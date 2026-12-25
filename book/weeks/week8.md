@@ -63,7 +63,7 @@ Three needs of life as we know it, and whether we can test each one on a rocky e
 ```
 
 Of these three, liquid water depends most directly on the place of a planet, because the surface must be neither too hot nor too cold.
-It also requires air, because at very low pressure water either freezes or boils away.
+At an open surface it also requires air, because at very low pressure water either freezes or boils away.
 
 ### The energy balance, once more
 
@@ -108,7 +108,7 @@ The runaway greenhouse of {ref}`week 5 <week5>` begins only a little closer to t
 A planet there receives 1.04 to 1.06 times the sunlight of Earth.
 This is enough to reach the limit of the heat loss from week 5, because the model has no clouds and its hot planet reflects only about 19 percent of the light, whereas Earth reflects 30 percent today.
 In the older model of week 5 the runaway began at 1.4 times the sunlight of Earth, because the water vapour absorbed less of this light.
-If clouds cool the planet, as the authors expect, the real inner edge is closer to the Sun than 0.99 au.
+In a model with three dimensions and clouds, dry regions of the air let more heat escape, and the runaway greenhouse begins only at about 0.95 au {cite:p}`Leconte2013`.
 
 Far from the star, a planet requires more CO₂ to stay warm.
 However, CO₂ has two effects: it absorbs infrared light, and in large amounts it also scatters starlight back to space.
@@ -212,6 +212,7 @@ Schematic curve for the newer formula, without a scale: removal of CO₂ by rock
 
 This result is itself uncertain, because the climate model contains no clouds.
 We know the cycle only from Earth, and it uses moving plates, which no other planet is known to have ({ref}`week 6 <week6>`).
+Whether it also works below a fixed lid is an open question.
 For exoplanets the thermostat therefore remains a hypothesis.
 
 ### Planets around small stars
@@ -222,6 +223,7 @@ Such a star differs from the Sun in two ways that matter here: its habitable zon
 The short distance may help a planet to stay cool, because its rotation is probably locked, so that one side always faces the star.
 In climate models in three dimensions, moist air rises continuously below the star and forms thick clouds ({numref}`fig:w8-yang-clouds`), which reflect the starlight {cite:p}`Yang2013`.
 In these models, a planet with slow and locked rotation can therefore keep a mild surface at twice the starlight of the inner edge in models with one dimension.
+Planets in the habitable zone of the smallest stars orbit and rotate faster, so the wind spreads the clouds and the gain is smaller {cite:p}`Kopparapu2016`.
 
 <!-- Fig. 1 of Yang et al. 2013 -->
 ```{figure} ../figures/week8/yang_2013_clouds.avif
@@ -286,7 +288,7 @@ Plants and many microbes use the energy of light to build sugar from CO₂ and w
 Since O₂ reacts easily with rock and with volcanic gas, it would slowly disappear if photosynthesis stopped.
 
 However, the history of Earth shows that life and O₂ do not always occur together ({numref}`fig:w8-oxygen-history`).
-Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ for about 3 billion years or longer {cite:p}`Meadows2018`.
+Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ probably for about 3 billion years or longer {cite:p}`Meadows2018`, although some authors place its start only shortly before the rise of O₂ {cite:p}`Fischer2016`.
 For a long time, the air nevertheless contained almost no O₂, probably because volcanic gases and rock removed it as fast as life produced it {cite:p}`Meadows2018`.
 Rocks record when the O₂ first appeared, and the age of volcanic layers in South Africa dates this record: the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 Between about 2.2 and 2.0 billion years ago the O₂ may even have reached the present value.
@@ -358,6 +360,7 @@ A source without life that supplies the first two would normally also supply CO,
 Volcanoes that release much methane probably also release much CO, whereas many microbes use CO as food and remove it ({numref}`fig:w8-methane-table`).
 Therefore, much methane together with CO₂ and little CO is a possible sign of life on a rocky planet in the habitable zone of an old star.
 The rule does not apply to planets with much hydrogen, such as the planet in the next section.
+It also cannot be turned around: near M dwarfs the light helps CO to build up, so much CO does not prove that a planet is without life {cite:p}`Schwieterman2019`.
 
 ```{figure} ../figures/week8/methane_table.avif
 :name: fig:w8-methane-table
@@ -374,6 +377,7 @@ Two sources of an atmosphere with much methane on a rocky planet. The size of th
 
 The planet K2-18 b is 124 light years away and orbits an M dwarf once every 33 days {cite:p}`Christiansen2025`.
 With 2.6 Earth radii and 8.6 Earth masses {cite:p}`Madhusudhan2023` it is a sub-Neptune ({ref}`week 1 <week1>`), and it receives about as much starlight as Earth ({numref}`fig:w8-k2-18b-size`).
+This does not place it in the habitable zone above, which holds for air of N₂, CO₂ and H₂O and not for a thick layer of hydrogen.
 Its density of about 2.7 g/cm³ lies between that of Earth and that of Neptune, also with the 2.37 Earth radii and 8.9 Earth masses of the archive, which give about 3.7 g/cm³ {cite:p}`Christiansen2025`.
 We know from {ref}`week 6 <week6>` that such a density does not determine a unique composition.
 Three pictures of the planet are therefore discussed at the moment ({numref}`fig:w8-three-models`).
@@ -635,7 +639,7 @@ We know no second Earth, but our methods could hardly find one.
 
 | Claim | What was measured | What was assumed | How sure |
 |---|---|---|---|
-| A rocky planet with the right atmosphere can have liquid water between about 0.99 and 1.67 au from a star like the Sun {cite:p}`Kopparapu2013`. | The starlight and the climate of Earth, and laboratory data on how H₂O and CO₂ absorb light. | An atmosphere of N₂, CO₂ and H₂O, a model in one dimension without clouds, and a carbon cycle that adjusts the CO₂. | **Medium.** The physics of the edges is well known, but the model has no clouds, which can move the inner edge. The CO₂ thermostat is not tested on any exoplanet, and in one climate model it can fail in the outer part of the zone {cite:p}`Graham2024`. |
+| A rocky planet with the right atmosphere can have liquid water between about 0.99 and 1.67 au from a star like the Sun {cite:p}`Kopparapu2013`. | The starlight and the climate of Earth, and laboratory data on how H₂O and CO₂ absorb light. | An atmosphere of N₂, CO₂ and H₂O, a model in one dimension without clouds, and a carbon cycle that adjusts the CO₂. | **Medium.** The physics of the edges is understood, but clouds and winds, which this model leaves out, can move the inner edge. The CO₂ thermostat is not tested on any exoplanet, and in one climate model it can fail in the outer part of the zone {cite:p}`Graham2024`. |
 | O₂ can be a sign of life on a rocky exoplanet, but only together with information about the planet and its star {cite:p}`Gumsley2017,Meadows2018,Luger2015`. | The rise of O₂ in the rocks of Earth about 2.4 billion years ago. | Life on other planets also makes O₂, and models of lifeless planets include all important ways to make and to remove O₂. | **Medium.** The case of Earth is strong. The lifeless ways to O₂ come from models, and no O₂ has been detected on any rocky exoplanet. |
 | The atmosphere of K2-18 b contains methane and CO₂ {cite:p}`Hu2025,Madhusudhan2023,Schmidt2025`. | The size of the planet in transit at near infrared wavelengths with JWST. | Star spots, clouds and the noise of the instrument are described well enough in the models. | **High** for methane, which several teams find in different data reductions. **Medium** for CO₂: in one study, still a preprint, all three retrieval codes find odds better than 100 to 1, but another team did not find it in the first spectrum. The amounts are less certain. |
 | The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Hu2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of three JWST instruments and a study with four more transits find no strong evidence, and the result depends on the data reduction and on the molecules in the model. |
