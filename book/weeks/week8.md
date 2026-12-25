@@ -67,7 +67,8 @@ At an open surface it also requires air, because at very low pressure water eith
 
 ### The energy balance, once more
 
-For Earth, which reflects about 30 percent of the sunlight (its albedo is 0.3), the equilibrium temperature ({ref}`week 1 <week1>`) is about 255 K (-18 °C), whereas the mean temperature of the real surface is about 288 K (15 °C, {numref}`fig:w8-earth-balance`).
+Earth reflects about 30 percent of the sunlight, so its albedo is 0.3.
+Its equilibrium temperature ({ref}`week 1 <week1>`) is about 255 K (-18 °C), whereas the mean temperature of the real surface is about 288 K (15 °C, {numref}`fig:w8-earth-balance`).
 The difference of about 33 K is the greenhouse effect of {ref}`week 5 <week5>`, which water vapour, CO₂ and a few other gases produce.
 
 ```{figure} ../figures/week8/earth_balance.avif
@@ -336,7 +337,8 @@ On Earth this source is life.
 The pair is stronger evidence than either gas alone.
 
 Before the rise of O₂ the air of the young Earth probably contained another combination, methane together with CO₂.
-On a rocky planet in the habitable zone of a star like the Sun, reactions driven by light destroy the methane in less than about 1 million years, so it must be replaced {cite:p}`Thompson2022`.
+On a rocky planet in the habitable zone of a star like the Sun, reactions driven by light destroy the methane in less than about 1 million years {cite:p}`Thompson2022`.
+It must therefore be replaced.
 Life on Earth, human activity included, releases about 480 million tonnes of methane per year, and volcanoes on land release less than one ten-thousandth of this.
 Reactions of water with rock and the impacts of asteroids and comets can also produce methane ({numref}`fig:w8-thompson-methane`), although they are small sources on Earth today.
 

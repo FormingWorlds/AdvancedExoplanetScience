@@ -330,7 +330,8 @@ Published models of plate tectonics on planets that are larger than Earth, with 
 The Rayleigh number shows why the size could matter, because a larger planet has a deeper mantle and a higher gravity.
 If the viscosity stays the same, the Rayleigh number at five Earth masses is about 12 times that of Earth, so that convection pulls harder on the lithosphere {cite:p}`Korenaga2010`.
 However, the higher pressure can make the deep rock so stiff that it hardly moves.
-If this happens in the lower half of the mantle, the effective Rayleigh number falls to one eighth of its value for the whole mantle, because it grows with the third power of the depth ({numref}`fig:w6-mass`) {cite:p}`Noack2014`.
+If this happens in the lower half of the mantle, the effective Rayleigh number falls to one eighth of its value for the whole mantle ({numref}`fig:w6-mass`) {cite:p}`Noack2014`.
+The reason is the third power of the depth.
 Most of this gain can then disappear.
 
 ```{figure} ../figures/week6/rayleigh_mass.avif
@@ -363,7 +364,8 @@ The life of a planet with the size of Earth in one model that starts hot. The mo
 
 ### Tides: the lesson of Io
 
-The Moon and Io have almost the same size and mass {cite:p}`Peale1979`, and yet the Moon has no active volcanoes, while Io is the most volcanically active body in the solar system {cite:p}`Pettine2024`.
+The Moon and Io have almost the same size and mass {cite:p}`Peale1979`.
+The Moon has no active volcanoes, while Io is the most volcanically active body in the solar system {cite:p}`Pettine2024`.
 Tides explain this difference.
 
 Jupiter pulls more strongly on the near side of Io than on its far side, which stretches Io into the shape of a rugby ball.

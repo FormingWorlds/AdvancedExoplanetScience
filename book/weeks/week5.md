@@ -284,7 +284,9 @@ Earth is clearly type I.
 Venus at 0.72 au, however, is so close to the border that the model cannot say which type it is.
 In the model of {cite:t}`Lebrun2013`, water condenses after 0.1 million years on Mars, 1.5 million years on Earth and 10 million years on Venus ({numref}`fig:w5-first-ocean-times`).
 These times assume that thick clouds reflect 70 percent of the light.
-The same group later corrected an error in the atmosphere of this model, and the planet in the corrected model becomes solid about 2.5 times faster, but the two types of planet remain {cite:p}`Marcq2017`.
+The same group later corrected an error in the atmosphere of this model {cite:p}`Marcq2017`.
+In the corrected model the planet becomes solid about 2.5 times faster.
+The two types of planet remain.
 If the young Venus reflected only 20 percent of the light, it would absorb about 365 W/m², which is above the limit, so in our estimate it would end without an ocean.
 The times in the figure are therefore uncertain, most of all for Venus.
 
