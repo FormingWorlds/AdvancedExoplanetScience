@@ -328,7 +328,7 @@ Its evidence is limited, because iron in the mantle records only about the secon
 The collision model predicts several giant impacts, whereas the pebble model predicts one.
 The Moon is evidence for at least one.
 An indirect argument points to at least two.
-Helium dissolves in magma more easily than neon, so the ratio of helium to neon in the mantle rises each time that an impact melts the mantle and removes the air.
+Helium dissolves in molten rock more easily than neon, so the ratio of helium to neon in the mantle rises each time that an impact melts the mantle and removes the air.
 One such event cannot explain the measured ratio {cite:p}`Morbidelli2025`.
 
 ```{figure} ../figures/week3/two_models.avif
@@ -422,7 +422,7 @@ At 1 au, the chance of a transit alone makes one detected planet stand for about
 After the correction for missed planets, the result is 0.130 planets per star with 2 to 4 Earth radii, but only 0.013 with 8 to 32 Earth radii.
 Close to these stars, small planets are therefore about ten times more common than giant planets.
 A later study with more data and better stellar radii found about twice as many planets of 2 to 4 Earth radii, 0.25 per star {cite:p}`Fulton2017`, which shows how much such a number depends on the data.
-Radial velocities give a similar number of small planets but more than twice as many hot Jupiters as Kepler, a difference that the authors could not explain {cite:p}`Howard2012`.
+Compared with this first Kepler count, radial velocities give a similar number of small planets but more than twice as many hot Jupiters, a difference that {cite:t}`Howard2012` could not explain.
 
 ```{figure} ../figures/week3/size_groups.avif
 :name: fig:w3-size-groups
@@ -456,8 +456,8 @@ In one explanation, planets above the valley keep an envelope of hydrogen, which
 
 The position of the valley depends on the period: its radius changes as the period to the power of about −0.09, so it falls toward longer periods ({numref}`fig:w3-valley-slope`).
 Although the change is small, its direction distinguishes between explanations.
-Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, because more solid material is available farther out.
-A falling valley is consistent with planets that lost their hydrogen because of the light of the star ({ref}`week 4 <week4>`): farther out this light is weaker, and only smaller planets lose their hydrogen.
+Rocky planets that form late, after the gas is gone, would produce a valley that rises with the period, because more solid material is available farther out {cite:p}`VanEylen2018`.
+A falling valley is consistent with planets that lost their hydrogen because of the light of the star ({ref}`week 4 <week4>`): farther out this light is weaker, and only smaller planets lose their hydrogen {cite:p}`VanEylen2018`.
 
 ```{figure} ../figures/week3/valley_slope.avif
 :name: fig:w3-valley-slope

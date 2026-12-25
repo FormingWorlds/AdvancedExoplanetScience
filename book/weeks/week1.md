@@ -435,13 +435,13 @@ Calculated fraction of false signals among the planet candidates of Kepler, for 
 
 The star itself can also imitate a planet, and it can hide one.
 The surface of a star moves, and it carries **active regions**, where strong magnetic fields produce dark spots and bright patches.
-One side of a rotating star moves toward us and the other side away from us, so a dark spot on one side removes light of only this velocity and shifts the mean position of the line.
+One side of a rotating star moves toward us and the other side away from us, so a dark spot on one side removes light with the velocity of that side and shifts the mean position of a spectral line.
 The motion and the active regions change the lines of the spectrum by more than a planet like Earth does.
 Simulated surveys that watch Sun-like stars for ten years show how large this problem is {cite:p}`Luhn2023` ({numref}`fig:w1-luhn-noise`).
 For a planet like Earth, the changes of the star make the ratio of signal to noise between four and nine times smaller than for a quiet star, depending on the telescopes.
 Most of this comes from the active regions.
 Even the best survey measured only 17 percent of the masses to within 10 percent after ten years, and about a third after 15 years, although all orbits were seen from the side.
-The changes last for days to weeks, so measurements within this time share the same error, and their mean improves only slowly.
+These regions last for days to weeks, so measurements that are close together in time have similar errors, and their mean improves only slowly.
 Better instruments alone therefore do not solve this problem.
 
 <!-- Fig. 6 of Luhn et al. 2023 -->
@@ -593,7 +593,7 @@ On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates 
 Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
 Only about 400 confirmed planets with 1 to 13 Jupiter masses are known in this region.
 The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, because both of them shine and the centre of their light hardly moves.
-Each planet therefore requires a second proof.
+Each candidate therefore requires a second proof.
 
 ```{figure} ../figures/week1/gaia_candidates.avif
 :name: fig:w1-gaia-candidates

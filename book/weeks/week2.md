@@ -482,7 +482,7 @@ Models in three dimensions predict about 600 to 900 K there, instead of the 1100
 In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen.
 JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
 The missing methane has several possible explanations.
-One is a larger amount of heavy elements, which makes carbon monoxide and carbon dioxide more common compared with methane, because each molecule of methane requires four atoms of hydrogen.
+One is a larger amount of heavy elements: with more oxygen in the gas, a larger part of the carbon forms carbon monoxide and carbon dioxide, and a smaller part forms methane.
 Another is a hotter edge, as a later analysis of the same data suggests.
 It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
 In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
