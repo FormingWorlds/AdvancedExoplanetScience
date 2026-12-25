@@ -38,10 +38,8 @@ After this week you can
 
 How does the interior of a rocky planet work, and how much of it can we learn from far away?
 You do not need any geology for this chapter, because each topic starts with Earth or with Io, a moon of Jupiter.
-The bulk density of a planet is its mass divided by its volume, and the mass-radius diagram compares planets with curves for pure materials ({ref}`week 1 <week1>`).
 {ref}`Week 5 <week5>` described how a growing rocky planet melts into a magma ocean, a deep layer of molten rock, and how its heavy iron sinks to the centre.
 From the same week we need the core (the ball of iron at the centre), the mantle (the thick layer of rock around it) and the crust (a thin skin of lighter rock).
-In Earth, the core contains about one third of the mass, and the mantle is 2,900 km deep.
 
 ## Mass and radius are not enough
 
@@ -111,7 +109,6 @@ One GPa is about ten thousand times the air pressure at sea level.
 This law is fitted to Earth, so that the curves agree with Earth by construction, and for rocky planets with other masses it is extrapolated {cite:p}`Zeng2016`.
 
 The pressure in larger planets is higher than anywhere in Earth, and there we depend on experiments ({numref}`fig:w6-pressure`).
-A small sample can be compressed between two diamonds, or a strong laser can send a shock wave through it.
 In laser experiments, **silica**, a simple compound of silicon and oxygen, melts at 8,300 K when the pressure is 500 GPa {cite:p}`Millot2015`.
 This is comparable to the pressure at the base of the mantle of a planet with five Earth masses.
 For other materials we often rely on calculations.
@@ -174,7 +171,6 @@ A small part of the rising rock melts, because the pressure falls on the way up 
 This **partial melt** is lighter than the solid rock around it, so it can rise to the surface and feed volcanoes.
 
 Heat can also travel through rock that does not move, by **conduction**, in which fast atoms push their slower neighbours.
-In rock, conduction is extremely slow.
 The time in which heat crosses a layer by conduction is about the depth squared divided by the **thermal diffusivity**, which describes how fast a change in temperature spreads.
 For the mantle of Earth this time is about 270 billion years, so that without flow the deep interior would have lost almost none of its heat.
 
@@ -213,7 +209,6 @@ With a viscosity of $10^{21}$ Pa s, which is also a reasonable value, the result
 Papers that use the much lower viscosity of the shallow mantle, about $10^{19}$ Pa s, even quote billions {cite:p}`Korenaga2010`.
 ```
 
-In each case the mantle of Earth is far beyond the critical value.
 Because the depth enters with its third power, we expect strong convection in planets that are larger than Earth.
 The weak point of this argument is the viscosity, which falls steeply when rock becomes hotter.
 In most models it rises with the pressure, although it may fall again at the very high pressures of large planets {cite:p}`Noack2014`.
@@ -277,7 +272,6 @@ Because cold rock is also strong, however, the surface can only take part in the
 
 On Earth, the lithosphere is broken into **plates** that move over the mantle.
 At some borders one plate sinks below another one, which is called **subduction**.
-The sinking plate brings water into the mantle, where the water lowers the melting temperature of the rock, so volcanoes also form above such plates.
 The motion of all plates together is called **plate tectonics**.
 The cold, sinking part of a plate pulls the rest behind it, and this pull provides about half of the force that moves the plates {cite:p}`Conrad2002`.
 If the lithosphere is too strong, it remains in one piece and does not move, while convection continues below it.
@@ -399,7 +393,7 @@ It is still disputed where in Io the heat is produced.
 Heating in a soft layer near the top and heating deep in the mantle predict different patterns at the surface.
 {cite:t}`Pettine2024` tested these patterns with infrared images from the spacecraft Juno, which also observed the poles ({numref}`fig:w6-io`).
 No model matches their map of the volcanoes well.
-The map is anti-correlated with the patterns of both shallow and deep heating, and a uniform distribution fits better than any one of the models.
+A uniform distribution fits the map better than any one of the models.
 The authors reject the conclusion that the volcanoes show shallow heating, whereas {cite:t}`Davies2024` find the data of the same instrument consistent with heating in a shallow layer, a global magma ocean, or both.
 Measurements of the gravity by Juno exclude one of these answers: the tides change the shape of Io too little for a global magma ocean near the surface {cite:p}`Park2025`.
 
@@ -428,7 +422,6 @@ They do not claim a detection.
 
 **What was assumed** is, first, that the signal comes from the planet and not from spots on the star or from the instrument.
 Without a supply, an atmosphere with a pressure of 10 bar would escape within about 0.01 billion years, and volcanoes are the proposed supply.
-In this estimate, the volcanoes must be at least eight times as active as those of Io per unit of mass, a number that depends on the assumed rate of escape and on the assumed gas in the magma.
 Tides on an elongated orbit are thought to provide the heat, which grows with the square of the eccentricity.
 Newer data give an eccentricity of about 0.03 with an error of about 0.02, and in one model this is enough for a partly molten mantle and a heat flow like that of Io {cite:p}`Cadieux2025`.
 Neither a volcano nor the tidal heat has been observed directly.

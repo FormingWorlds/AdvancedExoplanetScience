@@ -103,13 +103,13 @@ The same calculation suggests a test for the birthplace of a planet.
 Between the distances where water and carbon monoxide freeze, water ice removes oxygen from the gas while the carbon monoxide stays behind.
 This gas therefore contains more carbon per oxygen atom than the star.
 A giant planet that collects its gas there can keep this ratio.
-The spectrum of its atmosphere ({ref}`week 2 <week2>`) can constrain it through gases that contain these atoms, such as water, CO and CO₂.
+The spectrum of its atmosphere ({ref}`week 2 <week2>`) can constrain it through gases such as water, CO and CO₂.
 However, the ratio is only a hint of the birthplace, because icy bodies that fall into the planet later add oxygen again, and the snow lines move when the star and the disk change.
 
 ### Disks have rings and gaps
 
-The radio telescope ALMA, an array of antennas in Chile, can see the cold solid grains in a disk.
-Its images of 20 disks have a resolution of about 5 au, the distance of Jupiter from the Sun ({numref}`fig:w3-andrews-gallery`).
+The radio telescope ALMA can see the cold solid grains in a disk.
+Its images of 20 disks have a resolution of about 5 au ({numref}`fig:w3-andrews-gallery`).
 Narrow bright rings and dark gaps are the most frequent pattern, although some disks show spirals.
 {cite:t}`Andrews2018` chose large and bright disks, so the 20 images do not represent disks in general, but in these disks the solid material is not spread smoothly.
 
@@ -171,7 +171,6 @@ Planetesimals collide and grow to **embryos**, which are bodies with a mass betw
 A large solid body that can later hold much gas is also called a **core**, and it can grow in two ways ({numref}`fig:w3-two-ways`).
 In the first way it collides with planetesimals, which are few and fast, so most of them fly past.
 In the second way, which is called **pebble accretion**, the gas slows a pebble that passes near the core until it falls onto the core.
-The core collects material from a much wider area.
 At 5 au, this growth requires a starting body of about 0.003 Earth masses.
 The pebbles must also have sunk into a thin layer in the middle of the disk, where they have about as much mass as the gas.
 Under these conditions, the core grows in calculations about 1000 times faster with pebbles than with planetesimals of about one kilometre {cite:p}`Lambrechts2012`.
@@ -225,11 +224,9 @@ Pebbles are faster, and their supply ends by itself: a heavy core opens a gap in
 Time in which a core that has stopped growing collects a massive gas envelope, against the mass of the core. The lines show three times the growth time of Eq. {eq}`eq:w3-gas-time` for a grain opacity of 1 cm²/g (solid) and 0.01 cm²/g (dashed), and the points show three times the growth time of single models with 1 cm²/g {cite:p}`Ikoma2000`, which differ from the simple fit by up to a factor of about two. The grey band shows the lifetime of disks, 3 to 6 million years {cite:p}`Haisch2001`. Course-original figure ({script}`week3/gas_race`).
 ```
 
-One young system shows a giant planet inside its disk.
 The star WISPIT 2 is about 5 million years old, and the planet WISPIT 2b orbits at about 57 au in a gap of its disk ({numref}`fig:w3-wispit`) {cite:p}`vanCapelleveen2025`.
 Its brightness, compared with models of young planets, suggests about five Jupiter masses.
-A heavy planet pushes gas and dust away from its orbit, and the width of the gap is consistent with this mass, although it allows any mass from about 0.5 to 16 Jupiter masses.
-Radio data show a gap in the gas at the same orbit, and the disk has a second giant planet, WISPIT 2c, at about 15 au {cite:p}`Benisty2026`.
+Radio data show a gap in the gas at the same orbit, and the disk has a second giant planet {cite:p}`Benisty2026`.
 
 <!-- Fig. 1 of van Capelleveen et al. 2025 -->
 ```{figure} ../figures/week3/vancapelleveen_2025_wispit.avif
@@ -269,14 +266,12 @@ In the **collision model**, planetesimals grow to many embryos while the gas dis
 After the gas is gone, the orbits of the embryos cross and the embryos hit each other in **giant impacts**, which are collisions between bodies as large as embryos or planets.
 In 16 computer simulations, this last stage started with about 150 embryos and mostly ended with three or four rocky planets {cite:p}`Chambers2001`.
 In the median of these simulations, the model planet that resembles Earth reached half of its mass after 20 million years and 90 percent after 54 million years.
-This slow growth agrees with a radioactive clock in the rocks (test 1).
 However, the model planets at the place of Mars are usually too heavy, unless the solid material of the inner planets starts in a narrow ring between 0.7 and 1 au {cite:p}`Hansen2009`.
 
 In the **pebble model**, Earth grows mostly from pebbles that drift inward while the gas is still there.
 In one calculation, Earth has 60 percent of its mass when the gas disk ends after 5 million years {cite:p}`Johansen2021`.
 Later a planet called Theia, with 40 percent of the mass of Earth, collides with Earth.
 The model offers a reason why the rocks of Earth and Moon are so similar: Earth and Theia grew from the same stream of pebbles.
-A difficulty of this model is its fast start, which fits the rocks only if the late impact mixed iron and rock very well (test 1).
 
 ```{figure} ../figures/week3/earth_growth.avif
 :name: fig:w3-earth-growth
@@ -320,7 +315,6 @@ Fast growth can still explain the small excess if the iron of Theia mixed thorou
 Meteorites fall into two groups with small differences in their isotopes, of which one probably formed in the inner disk and the other in the outer disk.
 The collision model predicts that Earth grew mostly from the inner disk, whereas the pebble model allows a large part from the outer disk and is tuned to give about 40 percent.
 However, the published estimates of this share range from about 4 to 43 percent {cite:p}`Morbidelli2025,Johansen2021`.
-Calcium, titanium and chromium allow the high values, whereas zinc and iron point to the low values.
 
 Before the newest data, iron was a main argument for pebbles, because the mantle of Earth has the same share of iron-54 as the CI chondrites, primitive meteorites that probably resemble the pebbles of the outer disk.
 However, new measurements show that mantle and chondrites differ in iron-58.
@@ -346,7 +340,7 @@ Two models for the growth of Earth and three tests. The two coloured columns sho
 
 The debate is open.
 {cite:t}`Johansen2021` conclude that pebbles can explain the masses and orbits of Venus, Earth and Mars, and roughly the isotopes of Earth and Mars, whereas {cite:t}`Morbidelli2025` conclude that collisions explain the data better.
-The first test would tell us more if we knew how large Theia was and how well its iron mixed with the mantle, but published studies disagree about this mixing {cite:p}`Morbidelli2025`.
+The first test depends on the size of Theia and on how well its iron mixed with the mantle, and published studies disagree about this mixing {cite:p}`Morbidelli2025`.
 A mixture is also possible, for example embryos that grow from pebbles and collide afterwards.
 The answer also matters for exoplanets.
 A planet that grows from pebbles gains most of its mass while the gas is still there, so it can keep an envelope of this gas.
@@ -368,7 +362,6 @@ The second route is migration through the disk, in which several planets can mov
 These planets often end in an **orbital resonance**, which means that their periods have a simple ratio such as 2 : 1, so a neighbour in resonance would support this route.
 The third route starts far from the star, where another planet or a star disturbs the giant until its orbit is very long and narrow.
 Each time the giant passes close to the star, tides ({ref}`week 1 <week1>`) take energy from the orbit, which shrinks and becomes round.
-For example, a hot Jupiter at 0.04 au today could once have had an orbit with a mean distance of 2 au and an eccentricity of 0.99.
 The eccentricity is 0 for a circle and close to 1 for a very long and narrow orbit.
 Some hot Jupiters still have an eccentricity of 0.2 to 0.6, which supports this route.
 However, the data of Kepler contain fewer giants on extremely long and narrow orbits than this route predicts {cite:p}`Dawson2018`.
@@ -455,7 +448,7 @@ This lack of planets is called the **radius valley**, and it separates the super
 Number of planets per star with periods below 100 days against their radius on a logarithmic axis, corrected for missed planets. The radius valley is the minimum near 1.7 Earth radii. The vertical lines show the errors, and the short bar shows the typical error of a radius. The light grey part is uncertain, because Kepler misses many of the smallest planets. Reproduced from {cite:t}`Fulton2017`.
 ```
 
-An independent method, which measures the radii of the stars from their vibrations, finds the same valley for 117 known Kepler planets around bright stars similar to the Sun {cite:p}`VanEylen2018`.
+An independent method finds the same valley for 117 Kepler planets around bright stars similar to the Sun {cite:p}`VanEylen2018`.
 In one explanation, planets above the valley keep an envelope of hydrogen, which makes them larger, whereas those below it have lost theirs.
 
 The position of the valley depends on the period: its radius changes as the period to the power of about −0.09, so it falls toward longer periods ({numref}`fig:w3-valley-slope`).
@@ -473,14 +466,12 @@ Radius against period for 106 of the 117 planets of {cite:t}`VanEylen2018`, on l
 ```
 
 The valley itself is measured, whereas its cause is inferred from models.
-Gas loss that is driven by the light of the star is one explanation, and the section {ref}`Born with hydrogen or born with water? <week3-water>` shows another one that does not depend on this light.
+The section {ref}`Born with hydrogen or born with water? <week3-water>` shows another explanation that does not depend on starlight.
 
 ### Peas in a pod
 
-The planets of one star are not a random mixture.
 {cite:t}`Weiss2018` studied 355 systems with 909 planets and found that neighbours have similar sizes, like peas in a pod.
 {numref}`fig:w3-peas` shows 19 systems, in which the radii of two neighbours typically differ by a factor of about 1.3.
-The ratios of neighbouring periods in one system also tend to be similar.
 Kepler-90 is an exception in size, with small planets inside and giant planets outside, like the solar system.
 
 ```{figure} ../figures/week3/peas_in_a_pod.avif
@@ -537,13 +528,13 @@ Two sub-Neptunes with the same mass and the same radius of about 2.4 Earth radii
 Two ideas about their history are discussed.
 In the first idea, small planets are born close to the star with a rocky core and an envelope of hydrogen, and those that lose the hydrogen become super-Earths.
 In the second idea, many sub-Neptunes form outside the snow line, where about half of the solid material can be ice, and then migrate inward.
-Simulations of many systems, from the disk to the final orbits, test this second idea against the observed planets {cite:p}`Izidoro2022`.
+Simulations of many systems test this second idea against the observed planets {cite:p}`Izidoro2022`.
 In these simulations all planets start with a little hydrogen, and late giant impacts are common and remove much of it.
 Only a mixture of rocky and water-rich planets then has a radius valley, whereas a population of only one kind has a single peak.
 In this model the light of the star is therefore not required for the valley.
 {cite:t}`VanEylen2018` interpret the valley differently: because it is so clear and lies where models with rocky cores predict it, they argue that the planets did not come from outside the snow line.
 
-A new survey of stars smaller than the Sun adds an argument for water.
+A new survey adds an argument for water.
 It contains 8,134 M dwarfs ({ref}`week 1 <week1>`), all below 0.4 solar masses, and 77 planet candidates with periods below 30 days {cite:p}`Gillis2026`.
 Around these stars the valley disappears: the distribution has one peak, at 1.25 Earth radii, and super-Earths are about 5.5 times more common than sub-Neptunes.
 The authors see this as support for sub-Neptunes with much water, because models with such planets predict that the valley fades toward small stars.
@@ -554,7 +545,7 @@ Very young planets could decide between the two ideas.
 A young planet is hot, and hot hydrogen expands much more than hot steam because its molecules are much lighter.
 In calculations, the model planet with hydrogen has about 4.3 Earth radii at an age of 10 million years, whereas the one with water has only 2.3 ({numref}`fig:w3-young-planets`) {cite:p}`Rogers2025b`.
 After about one billion years their sizes are almost equal.
-One survey with the satellite TESS found 14 planets younger than 40 million years, while the hydrogen model predicts about 15 detections for this survey and the water model about 3.
+One survey with TESS found 14 planets younger than 40 million years, while the hydrogen model predicts about 15 detections and the water model about 3.
 This result is a first hint for hydrogen, although the number of planets is still small and the hydrogen model predicts too many of them with short periods.
 
 ```{figure} ../figures/week3/young_planets.avif
