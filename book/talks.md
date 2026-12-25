@@ -21,7 +21,7 @@ The papers are not covered in the lecture, so your talk adds something new for t
 
 | Week | Topic | Papers |
 |---|---|---|
-| 2 | {doc}`Observations and atmospheric retrievals <weeks/week2>` | Coming soon |
+| 2 | {doc}`Observations and atmospheric retrievals <weeks/week2>` | [Charbonneau et al. (2002)](https://doi.org/10.1086/338770) ([arXiv](https://arxiv.org/abs/astro-ph/0111544)), [Snellen et al. (2010)](https://doi.org/10.1038/nature09111) ([arXiv](https://arxiv.org/abs/1006.4364)), [Tsai et al. (2023)](https://doi.org/10.1038/s41586-023-05902-2) ([arXiv](https://arxiv.org/abs/2211.10490)) |
 | 3 | {doc}`Planet formation and demographics <weeks/week3>` | Coming soon |
 | 4 | {doc}`Atmospheric escape <weeks/week4>` | Coming soon |
 | 5 | {doc}`Interior and atmospheric evolution <weeks/week5>` | Coming soon |
