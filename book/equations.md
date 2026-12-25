@@ -211,6 +211,7 @@ The papers of the field use the same letter for different quantities, and so do 
 | Mass of the hydrogen atom | $m_{\rm H}$ | 1.674 × 10⁻²⁷ kg |
 | Astronomical unit | au | 1.496 × 10¹¹ m |
 | Mass and radius of the Sun | $M_\odot$, $R_\odot$ | 1.988 × 10³⁰ kg, 6.957 × 10⁸ m |
+| Light of the Sun per second | $L_\odot$ | 3.828 × 10²⁶ W |
 | Mass and radius of Jupiter | $M_{\rm J}$, $R_{\rm J}$ | 1.898 × 10²⁷ kg, 7.149 × 10⁷ m (at the equator, the unit for exoplanets) or 6.991 × 10⁷ m (mean, used in week 1) |
 | Mass and radius of Earth | $M_\oplus$, $R_\oplus$ | 5.972 × 10²⁴ kg, 6.371 × 10⁶ m |
 | Pressure | 1 bar | 10⁵ Pa |
