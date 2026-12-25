@@ -37,7 +37,7 @@ def make():
     ax.text(100, -1.7, 'worse fit', color=GREY, ha='center', va='center')
     ax.axvline(1, color=GREY, lw=0.8, ls=(0, (4, 3)))
     ax.text(1.1, 0.62, 'the Sun', color=GREY, ha='left', va='center')
-    ax.set(xscale='log', ylim=(-3.55, 0.8), yticks=[], xlabel='Heavy elements (Sun = 1)')
+    ax.set(xscale='log', ylim=(-3.55, 0.8), yticks=[], xlabel='Elements heavier than helium (Sun = 1)')
     ax.set_xlim(0.9 / (400 / 0.9) ** (0.42 / 0.58), 400)
     ax.set_xticks([1, 10, 100], ['1', '10', '100'])
     ax.spines['left'].set_visible(False)
