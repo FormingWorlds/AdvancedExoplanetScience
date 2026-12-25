@@ -22,7 +22,7 @@ The papers are not covered in the lecture, so your talk adds something new for t
 | Week | Topic | Papers |
 |---|---|---|
 | 2 | {doc}`Observations and atmospheric retrievals <weeks/week2>` | [Charbonneau et al. (2002)](https://doi.org/10.1086/338770) ([arXiv](https://arxiv.org/abs/astro-ph/0111544)), [Snellen et al. (2010)](https://doi.org/10.1038/nature09111) ([arXiv](https://arxiv.org/abs/1006.4364)), [Tsai et al. (2023)](https://doi.org/10.1038/s41586-023-05902-2) ([arXiv](https://arxiv.org/abs/2211.10490)) |
-| 3 | {doc}`Planet formation and demographics <weeks/week3>` | Coming soon |
+| 3 | {doc}`Planet formation and demographics <weeks/week3>` | [Lin et al. (1996)](https://doi.org/10.1038/380606a0), [Lambrechts and Johansen (2012)](https://doi.org/10.1051/0004-6361/201219127) ([arXiv](https://arxiv.org/abs/1205.3030)), [Petigura et al. (2013)](https://doi.org/10.1073/pnas.1319909110) ([arXiv](https://arxiv.org/abs/1311.6806)) |
 | 4 | {doc}`Atmospheric escape <weeks/week4>` | [Owen and Wu (2013)](https://doi.org/10.1088/0004-637x/775/2/105) ([arXiv](https://arxiv.org/abs/1303.3899)), [Spake et al. (2018)](https://doi.org/10.1038/s41586-018-0067-5) ([arXiv](https://arxiv.org/abs/1805.01298)), [Zhang et al. (2023)](https://doi.org/10.3847/1538-3881/aca75b) ([arXiv](https://arxiv.org/abs/2207.13099)) |
 | 5 | {doc}`Interior and atmospheric evolution <weeks/week5>` | [Elkins-Tanton (2008)](https://doi.org/10.1016/j.epsl.2008.03.062), [Turbet et al. (2021)](https://doi.org/10.1038/s41586-021-03873-w) ([arXiv](https://arxiv.org/abs/2110.08801)), [Horn et al. (2025)](https://doi.org/10.1038/s41586-025-09630-7) |
 | 6 | {doc}`Exoplanetary geophysics <weeks/week6>` | Coming soon |

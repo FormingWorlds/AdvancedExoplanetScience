@@ -23,7 +23,7 @@ How planets form in disks around young stars, and what the observed population o
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 3 (PDF)](../_static/slides/week3.pdf) |
-| Papers for the student talks | Coming soon |
+| Papers for the student talks | [Lin et al. (1996)](https://doi.org/10.1038/380606a0), [Lambrechts and Johansen (2012)](https://doi.org/10.1051/0004-6361/201219127), [Petigura et al. (2013)](https://doi.org/10.1073/pnas.1319909110) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals
