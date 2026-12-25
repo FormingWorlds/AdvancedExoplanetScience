@@ -8,7 +8,9 @@ myst:
 
 # Exam
 
-The exam is a written exam about the content of the lectures and the worksheets.
+The exam is a written exam about the learning goals of the eight weeks.
+Each question belongs to one or more of these goals.
+The other parts of a chapter are background, and you do not need to learn them for the exam.
 
 | Exam | Date | Time |
 |---|---|---|
@@ -19,7 +21,8 @@ The room is listed on [rooster.rug.nl](https://rooster.rug.nl/2026-2027?courseOf
 
 ## Prepare for the exam
 
-Each week page starts with its learning goals, which you can use to test yourself.
+Each week page starts with its learning goals, and the worksheets train them.
+Test yourself: can you do what each goal says, without looking at the page?
 The table of claims and the section *Where beginners get lost* help you to say what a result shows and what it does not show.
 
 The session on Friday 2 April, 15:00 to 17:00, is a review session.
