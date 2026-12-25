@@ -485,7 +485,7 @@ The night side then has a cold solid surface with some melt below it, so that vo
 :width: 100%
 :align: center
 
-Cut through the lava planet K2-141 b in models with a strong lithosphere and a day side of 3000 K. Red: hot rock rises. Blue: cold rock sinks. Black: flow towards the border between day and night. Orange: melt. The magma ocean and the shell are drawn too thick. A model result that nobody has observed, sketched after {cite:t}`Meier2026`. Course-original figure ({script}`week6/lava_planet`).
+Cut through the lava planet K2-141 b in models with a strong lithosphere and a day side of 3000 K. Red: hot rock rises. Blue: cold rock sinks. Black: flow toward the border between day and night. Orange: melt. The magma ocean and the shell are drawn too thick. A model result that nobody has observed, sketched after {cite:t}`Meier2026`. Course-original figure ({script}`week6/lava_planet`).
 ```
 
 ## Magnetic fields, and three windows into a planet

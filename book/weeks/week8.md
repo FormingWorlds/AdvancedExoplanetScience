@@ -295,7 +295,7 @@ For a large part of its history, Earth was therefore a false negative.
 
 ```{figure} ../figures/week8/oxygen_history.avif
 :name: fig:w8-oxygen-history
-:alt: Band of the oxygen content over 4 billion years that is very low at first, jumps up at about 2.4 billion years ago, drops to a middle level and rises again towards today.
+:alt: Band of the oxygen content over 4 billion years that is very low at first, jumps up at about 2.4 billion years ago, drops to a middle level and rises again toward today.
 :width: 100%
 :align: center
 
@@ -392,7 +392,7 @@ Earth, K2-18 b and Neptune at the same scale. Below: light of the star that arri
 
 The first picture is an ocean of water below a thin layer of hydrogen, which is called a **hycean** planet, from "hydrogen" and "ocean".
 The second picture is an ocean of magma, as in {ref}`week 5 <week5>`, below a thicker layer of hydrogen, which keeps the rock hot enough to stay molten.
-The third picture is a gas-rich planet, whose deep atmosphere becomes hotter and denser towards the inside without any surface of water.
+The third picture is a gas-rich planet, whose deep atmosphere becomes hotter and denser toward the inside without any surface of water.
 Only the first picture contains an ocean in which life as we know it could exist.
 
 ```{figure} ../figures/week8/three_models.avif
