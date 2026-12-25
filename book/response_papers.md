@@ -74,6 +74,20 @@ Each response paper is marked out of 10 points and counts for 4% of the final gr
 | | New natural next questions | 1 |
 | **Total** | | **10** |
 
-## Template and deadlines
+## Deadlines and upload
 
-The template and the deadlines will be published here.
+You hand in your response paper on the day of the tutorial, before midnight.
+In week 7 the deadline is earlier, because the discussion is on the same day.
+
+| Response paper | Deadline |
+|---|---|
+| 1 | Thu 11 Feb 2027, 23:59 |
+| 2 | Thu 18 Feb 2027, 23:59 |
+| 3 | Thu 25 Feb 2027, 23:59 |
+| 4 | Thu 4 Mar 2027, 23:59 |
+| 5 | Thu 11 Mar 2027, 23:59 |
+| 6 | Thu 18 Mar 2027, 23:59 |
+| 7 | Thu 25 Mar 2027, 15:00 |
+
+Before the first deadline you get a personal link to a folder on Google Drive, where you upload your papers.
+The template will be published here.
