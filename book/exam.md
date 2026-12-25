@@ -12,6 +12,10 @@ The exam is a written exam about the learning goals of the eight weeks.
 Each question belongs to one or more of these goals.
 The other parts of a chapter are background, and you do not need to learn them for the exam.
 
+The exam has five questions, and you answer all of them.
+You get a sheet with all {doc}`equations <equations>` of the course, but without the explanations and the examples.
+So you do not need to learn the equations by heart, but you must know which one to use and when it holds.
+
 | Exam | Date | Time |
 |---|---|---|
 | Written exam | Tue 6 Apr 2027 | 11:45 to 13:45 |
