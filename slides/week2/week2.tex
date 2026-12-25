@@ -27,10 +27,11 @@
   \vspace{2pt}
   \renewcommand{\arraystretch}{1.4}
   \begin{tabular}{@{}p{0.2\textwidth}p{0.19\textwidth}p{0.17\textwidth}p{0.17\textwidth}l@{}}
-    & temperature & particle mass & gravity & \fwlhl{scale height}\\
+    & temperature & mass $\mu$ & gravity $g$ & \fwlhl{scale height}\\
     WASP-39 b & 1100 K & 2.3 & 4.3 m/s² & \fwlhl{920 km}\\
     Earth & 288 K & 29 & 9.8 m/s² & \fwlhl{8.4 km}\\
-  \end{tabular}\slideref{Brown2001}
+  \end{tabular}\\[8pt]
+  {\small $\mu$: mean mass of a particle, in hydrogen atoms ($m_{\mathrm{H}}$). $k_{\mathrm{B}}$: a constant.}\slideref{Brown2001}
 \end{frame}
 
 \wideframe{Temperature can fall or \fwlhl{rise} with height}
@@ -62,6 +63,8 @@
 \wideframe{Each view shows a different \fwlhl{part} of the planet}
   {three_views}{The edge, the day side, or the side that faces us}
 
+\questionframe[Talk with your neighbour for one minute.]{You want the \fwlhl{temperature} of the day side. Which view do you choose, and why?}
+
 \wideframe{Behind the star, the light of the day side \fwlhl{disappears}}
   {charbonneau_2005_eclipse}{TrES-1: a black body of about 1060 K fits the two depths only roughly\slideref{Charbonneau2005}}
 
@@ -71,8 +74,6 @@
 \figureframe{One image shows \fwlhl{three planets} around HR 8799}
   {Young giant planets.\\[8pt] They appear 24, 38 and 68 au from the star.\\[8pt] The arrows show the direction of motion, uncertain for d.\slideref{Marois2008}}
   {marois_2008_planets}
-
-\questionframe[Talk with your neighbour for one minute.]{You want the \fwlhl{temperature} of the day side. Which view do you choose, and why?}
 
 % ---------------------------------------------------------------- What misleads
 \sectionframe{What can mislead us}{Clouds, star spots and noise}
@@ -104,11 +105,11 @@
   {Simulated data, unknown pressure at the measured radius.\\[8pt] A and B both fit, although B has 100 times less water.}
   {three_models}
 
-\questionframe[Talk with your neighbour for one minute.]{Much water or little water: which new measurement would \fwlhl{decide}?}
-
 \figureframe{Here the answer is a \fwlhl{stripe}, not a point}
   {Prior: allowed before the data.\\[8pt] Posterior: probable after the data (dark blue).\\[8pt] At the sides: each unknown alone.}
   {posterior_stripe}
+
+\questionframe[Talk with your neighbour for one minute.]{Much water or little water: which other part of the spectrum can \fwlhl{decide}?}
 
 \statementframe{Better data of the same band give no lower limit on the amount of water. \fwlhl{Scattered blue light} can decide, if no haze hides it.\slideref{Benneke2012}}
 
@@ -117,7 +118,7 @@
   {rustamkulov_2023_spectrum}
 
 \wideframe{WASP-39 b: studies \fwlhl{disagree} on the heavy elements}
-  {heavy_elements}{7 to 151 times the Sun. If mixed evenly, the low density allows at most about 55\slideref{JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023}}
+  {heavy_elements}{These four studies: 7 to 151 times the Sun. If mixed evenly, the low density allows at most about 55\slideref{JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023}}
 
 % ---------------------------------------------------------------- Chemistry and evidence
 \sectionframe{Which gases do we expect?}{Chemistry, and how strong the evidence is}
@@ -132,7 +133,7 @@
   {one_bump}
 
 \wideframe{Is 221 to 1 a \fwlhl{detection}?}
-  {evidence_scale}{Sulfur dioxide in WASP-39 b: the usual 3.7 sigma is too strong, not clearly above 3\slideref{Thorngren2026}}
+  {evidence_scale}{Model with sulfur dioxide against one without it: 3.7 sigma is too strong, not clearly above 3\slideref{Thorngren2026}}
 
 \begin{frame}{Ask each claim \fwlhl{three questions}}
   \vspace{16pt}
@@ -156,7 +157,7 @@
   \vspace{16pt}
   \point{1}{A large scale height, a large planet and a small star make a large signal.}
   \point{2}{Clouds, star spots and noise can mislead us.}
-  \point{3}{A retrieval tests only our models.}
+  \point{3}{\raggedright Several atmospheres can fit one spectrum, and a retrieval tests only our models.}
 \end{frame}
 
 \closingframe[Tutorial: Thursday 18 February, 11:00, room 5419.0257]{Next week: how planets \fwlhl{form}}
