@@ -35,4 +35,18 @@ You have 15 minutes: 10 minutes for the talk, with slides, and 5 minutes for que
 
 ## Marking scheme
 
-Coming soon.
+Each talk is marked out of 10 points and counts for 26% of the final grade.
+Two members of the team mark each talk.
+
+| Part | What we mark | Points |
+|---|---|---|
+| **1. The content** | The question of the paper, and why it matters for how unique Earth is | 1 |
+| | The method, explained so that the class understands it | 1 |
+| | The main result, explained with one or two figures | 1.5 |
+| | Your own judgement, with one assumption and one limitation | 1.5 |
+| | The link to the lecture of the week | 1 |
+| **2. The presentation** | Clear slides with readable figures | 1 |
+| | Clear and free speech | 1 |
+| | A good structure within 10 minutes | 1 |
+| **3. The questions** | Your answers to the questions of the class | 1 |
+| **Total** | | **10** |
