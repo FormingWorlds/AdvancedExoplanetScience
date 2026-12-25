@@ -196,7 +196,7 @@ The small star TRAPPIST-1 has seven rocky planets ({ref}`week 1 <week1>`).
 JWST observed five eclipses of the innermost planet at 15 micrometres, a wavelength at which carbon dioxide absorbs, and found a depth of 861 ± 99 ppm ({numref}`fig:w7-greene-eclipse`) {cite:p}`Greene2023`.
 This depth corresponds to 503 ± 27 K, which is close to the 508 K of a black rock without heat transport.
 Full heat transport would lead to about 400 K, which does not agree with the data.
-A later eclipse at 12.8 micrometres left two possibilities {cite:p}`Gillon2026`.
+A later study added an eclipse at 12.8 micrometres, and two possibilities were left, which {cite:t}`Gillon2026` summarise.
 The first is a rock without air, and the second is a thick atmosphere of carbon dioxide, in which haze heats the upper air so that the gas adds light instead of removing it.
 
 <!-- Fig. 1a of Greene et al. 2023 -->

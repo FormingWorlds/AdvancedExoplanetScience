@@ -275,7 +275,7 @@ However, the model planets at the place of Mars are usually too heavy, unless al
 In the **pebble model**, Earth grows mostly from pebbles that drift inward while the gas is still there.
 In one calculation, Earth has 60 percent of its mass when the gas disk ends after 5 million years {cite:p}`Johansen2021`.
 Later a planet called Theia, with 40 percent of the mass of Earth, collides with Earth.
-The model explains why the rocks of Earth and Moon are so similar, because Earth and Theia grew from the same stream of pebbles.
+The model offers a reason why the rocks of Earth and Moon are so similar: Earth and Theia grew from the same stream of pebbles.
 A difficulty of this model is its fast start, which fits the rocks only if the late impact mixed iron and rock very well (test 1).
 
 ```{figure} ../figures/week3/earth_growth.avif
