@@ -448,7 +448,7 @@ This lack of planets is called the **radius valley**, and it separates the super
 Number of planets per star with periods below 100 days against their radius on a logarithmic axis, corrected for missed planets. The radius valley is the minimum near 1.7 Earth radii. The vertical lines show the errors, and the short bar shows the typical error of a radius. The light grey part is uncertain, because Kepler misses many of the smallest planets. Reproduced from {cite:t}`Fulton2017`.
 ```
 
-An independent method finds the same valley for 117 Kepler planets around bright stars similar to the Sun {cite:p}`VanEylen2018`.
+An independent method, which measures the radii of the stars from their vibrations, finds the same valley for 117 Kepler planets around bright stars similar to the Sun {cite:p}`VanEylen2018`.
 In one explanation, planets above the valley keep an envelope of hydrogen, which makes them larger, whereas those below it have lost theirs.
 
 The position of the valley depends on the period: its radius changes as the period to the power of about −0.09, so it falls toward longer periods ({numref}`fig:w3-valley-slope`).

@@ -432,6 +432,7 @@ The size of this problem is thus debated.
 
 The second problem is the methane, because light destroys it high in the atmosphere and a thin atmosphere above an ocean replaces little of it {cite:p}`Schmidt2025`.
 It would therefore have to come from a very large store that remains from the formation of the planet, or from another source, such as life.
+Whether chemistry without life could be this source is debated {cite:p}`Hu2025,Madhusudhan2025`.
 
 For the ocean of magma, the problem is the CO₂.
 One model of a magma ocean predicts far less of it than the first spectrum had shown, and more CO than CO₂ {cite:p}`Rigby2024`.

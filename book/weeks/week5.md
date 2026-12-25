@@ -285,7 +285,7 @@ Venus at 0.72 au, however, is so close to the border that the model cannot say w
 In the model of {cite:t}`Lebrun2013`, water condenses after 0.1 million years on Mars, 1.5 million years on Earth and 10 million years on Venus ({numref}`fig:w5-first-ocean-times`).
 These times assume that thick clouds reflect 70 percent of the light.
 The same group later corrected an error in the atmosphere of this model {cite:p}`Marcq2017`.
-In the corrected model the planet becomes solid about 2.5 times faster.
+In a test at 1 au, the planet in the corrected model becomes solid about 2.5 times faster.
 The two types of planet remain.
 If the young Venus reflected only 20 percent of the light, it would absorb about 365 W/m², which is above the limit, so in our estimate it would end without an ocean.
 The times in the figure are therefore uncertain, most of all for Venus.
@@ -409,7 +409,7 @@ However, the experiments reached only 0.027 bar of water vapour, so the values f
 :width: 60%
 :align: center
 
-Water in molten mantle rock (vertical axis, parts per million by mass) against the fugacity of water, which is its effective pressure (horizontal axis, bar), both as logarithms. C means concentration and f means fugacity. White and black points use the same data with two calibrations of the infrared measurement. The fitted lines do not include the diamonds, which are samples in gas with more H₂ than H₂O. Reproduced from {cite:t}`Sossi2023`.
+Water in molten mantle rock (vertical axis, parts per million by mass) against the fugacity of water, which is its effective pressure (horizontal axis, bar), both as logarithms. C means concentration and f means fugacity. White and black points use the same data with two calibrations of the measurement, which uses infrared light. The fitted lines do not include the diamonds, which are samples in gas with more H₂ than H₂O. Reproduced from {cite:t}`Sossi2023`.
 ```
 
 ### Water comes out late
@@ -617,7 +617,7 @@ A spectrum shows only the upper air, however, which can contain less water than 
 - {ref}`Week 4 <week4>` explains how hydrogen escapes to space, which is how Venus could lose its water.
 - {ref}`Week 6 <week6>` starts from the core, the mantle and their heat, and continues with convection, plates, tides and lava planets.
 - {ref}`Week 7 <week7>` uses magma oceans and outgassing to explain why a hot rocky planet such as 55 Cancri e can have an atmosphere.
-- {ref}`Week 8 <week8>` compares the runaway greenhouse with the inner edge of the habitable zone, and uses the available oxygen to test whether K2-18 b has a magma ocean.
+- {ref}`Week 8 <week8>` compares the runaway greenhouse with the inner edge of the habitable zone, and asks whether K2-18 b has a magma ocean.
 ```
 
 ## References

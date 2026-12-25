@@ -763,8 +763,9 @@ Known planets with a mass or minimum mass, which are about half of all, against 
 This difference between the planets that exist and the planets that we find is called **detection bias**.
 Hot Jupiters, for example, are rare, but they are frequent in the list because they are easy to find.
 To count planets correctly, a survey has to know what it misses.
-The Kepler team therefore put artificial transits into its data and counted how many of them the software found.
-It also turned the data upside down or changed their order, so that every planet found there was false {cite:p}`Thompson2018`.
+The software of Kepler searches for signals and then tests each signal automatically.
+The team therefore put artificial transits into the data and counted how many of them the software found.
+It also turned the data upside down or changed their order, so that no real transit remained, and counted how often the software still reported a planet {cite:p}`Thompson2018`.
 The final catalogue has 4,034 candidates, and for most of them the result of these tests is good ({numref}`fig:w1-thompson-tests`).
 At periods of 200 to 500 days, where a planet like Earth would be, the results are much worse for weak signals (MES below 10 in the figure).
 Only 37 percent of these candidates are real signals and not noise, and for stars like the Sun alone, which the figure does not show, the value is 50.5 percent.
