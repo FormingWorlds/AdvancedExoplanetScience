@@ -93,7 +93,26 @@ f = \sum_{j=1}^{n_{\rm det}} \frac{1}{p_j\, n_{\star,j}}, \qquad p_j \simeq \fra
 
 ## Week 4: Atmospheric escape
 
-The equations follow with the chapter.
+**Jeans parameter** {eq}`eq:w4-jeans`
+
+```{math}
+\begin{aligned}
+\lambda &= \frac{G M_{\rm p} m}{k_{\rm B} T r} = \left(\frac{v_{\rm esc}}{v_{\rm th}}\right)^{2} \\
+v_{\rm esc} &= \sqrt{\frac{2GM_{\rm p}}{r}}, \quad v_{\rm th}=\sqrt{\frac{2k_{\rm B}T}{m}}
+\end{aligned}
+```
+
+- **Holds when** the particles have the speeds of a gas in balance, and we use the values at the exobase. A large value means that almost no particle escapes in this way.
+- **Example:** about 7 for hydrogen atoms at the exobase of Earth, and 112 for oxygen atoms.
+
+**Energy limit** {eq}`eq:w4-energy`
+
+```{math}
+\dot{M} \simeq \varepsilon \, \frac{\pi F_{\rm XUV} R_{\rm p}^{3}}{G M_{\rm p}}
+```
+
+- **Holds when** the energy of the XUV light, and not the supply of gas from below, limits the loss. The efficiency $\varepsilon$ is uncertain.
+- **Example:** 87 million kg per second for a sub-Neptune of 5 Earth masses at 0.1 au from a young star, with an efficiency of 0.1.
 
 ## Week 5: Interior and atmospheric evolution
 
@@ -198,6 +217,7 @@ The papers of the field use the same letter for different quantities, and so do 
 | $e$ | eccentricity of an orbit (week 1), the number 2.718 (week 2) |
 | $L$ | heat from freezing one kilogram of magma (week 5), light of a star (week 8) |
 | $D$ | depth of the mantle (week 6), detection (week 8) |
+| $\lambda$ | Jeans parameter (week 4), wavelength (week 7) |
 
 ## Constants and units
 

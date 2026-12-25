@@ -1,0 +1,179 @@
+% !TeX program = lualatex
+% Week 4. The parts follow the chapter book/weeks/week4.md.
+\documentclass[aspectratio=169]{beamer}
+\usepackage{exoplanets}
+\addbibresource{references.bib}
+
+\title{Atmospheric\\escape}
+\author{}
+\date{Exoplanets, week 4\\2 March 2027}
+
+\begin{document}
+
+\titleframe
+
+% ---------------------------------------------------------------- The question
+\questionframe[The question of this week]{Which planets \fwlhl{keep} their atmosphere?}
+
+\begin{frame}{Escape affects \fwlhl{all} atmospheres}
+  \vspace{16pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.36\textwidth}p{0.56\textwidth}@{}}
+    Earth & about 1 to 4 kg per second\\
+    Mars & 2 to 3 kg per second\\
+    \fwlhl{GJ 436 b}, mass of Neptune & \fwlhl{estimated 100,000 to 1,000,000 kg per second}\\
+  \end{tabular}
+  \slideref{Gunell2018}\slideref{CatlingKasting2017}\slideref{Jakosky2018}\slideref{Ehrenreich2015}
+\end{frame}
+
+% ---------------------------------------------------------------- Thermal escape: basics and Jeans escape
+\sectionframe{Thermal escape}{Particle by particle}
+
+\statementframe{The exobase is the height where a particle can fly one scale height \fwlhl{without a collision}.}
+
+\questionframe[Pen and paper, one minute. At 250 km a particle flies about 1~km between two collisions, and the scale height is about 45~km.]{Is the exobase of Earth \fwlhl{above} or \fwlhl{below} 250 km?}
+
+\wideframe{Above about 500 km, collisions are \fwlhl{rare}}
+  {where_atmosphere_ends}{X-ray and UV light heats the thin gas high up to about 1000 K}
+
+\figureframe{At 1000 K, light particles are \fwlhl{faster}}
+  {Few atoms are fast enough to leave Earth (dashed line).\\[8pt]
+   Only the fast tail of hydrogen escapes by its heat alone.}
+  {speeds_of_particles}
+
+\figureframe{How fast is \fwlhl{fast enough}?}
+  {The escape velocity is the same for an atom and for a thrown stone.\\[8pt]
+   Earth: 11.2~km/s from the ground, 10.8~km/s from 500~km.}
+  {escape_velocities}
+
+\begin{frame}{The Jeans parameter compares \fwlhl{gravity with heat}}
+  \vspace{4pt}
+  \[ \lambda = \frac{G M_{\rm p} m}{k_{\rm B} T r} = \left(\frac{v_{\rm esc}}{v_{\rm th}}\right)^{2} \]
+  \vspace{2pt}
+
+  $M_{\rm p}$: mass of the planet. $m$: mass of a particle. $r$: distance from the centre. \mbox{$T$: temperature there.} $v_{\rm esc}$: escape velocity. $v_{\rm th}$: most probable speed.\\[8pt]
+  \fwlhl{Small} means easy to lose: light gas, hot gas, weak gravity.\\[8pt]
+  Hydrogen at the exobase of Earth: escape velocity 10.8~km/s, most probable speed 4.1~km/s, so $\lambda = (10.8/4.1)^2 \approx 7$.
+  \slideref{Hunten1973}\slideref{Watson1981}
+\end{frame}
+
+\figureframe{Heat can take \fwlhl{hydrogen} from Earth, but hardly oxygen}
+  {The Jeans parameter of Earth uses the temperature at the exobase, not the equilibrium temperature.}
+  {jeans_parameter}
+
+\wideframe{A \fwlhl{narrow path} limits the loss}
+  {hydrogen_path}{Today the supply of hydrogen from below sets the loss, not the temperature at the top\slideref{Hunten1973}}
+
+\questionframe[Pen and paper, one minute. At 2 planet radii around HD 209458 b, hydrogen atoms move at 11~km/s, and the escape velocity is 31~km/s.]{What is the Jeans parameter of this \fwlhl{hot Jupiter}?}
+
+\begin{frame}{A hot Jupiter holds hydrogen as \fwlhl{weakly} as Earth}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.6}
+  \begin{tabular}{@{}p{0.3\textwidth}p{0.3\textwidth}p{0.3\textwidth}@{}}
+    & Temperature high up & Jeans parameter of hydrogen\\
+    Jupiter & 900 K & 240\\
+    Earth & 1000 K & 7\\
+    \fwlhl{HD 209458 b} & \fwlhl{7000 K} & \fwlhl{8}\\
+  \end{tabular}
+
+  \vspace{14pt}
+  At 2 planet radii the gas of HD 209458 b still \fwlhl{collides}, and starlight heats it and splits its atoms.
+  \slideref{Yelle2004}\slideref{MurrayClay2009}
+\end{frame}
+
+% ---------------------------------------------------------------- Hydrodynamic escape
+\sectionframe{Hydrodynamic escape}{When the whole gas flows away}
+
+\wideframe{Hot gas leaves as a \fwlhl{wind}}
+  {particles_to_wind}{At $\lambda \approx 2$ the whole gas flows away. Heated by starlight, a wind forms even at 8\slideref{Watson1981}\slideref{MurrayClay2009}}
+
+\figureframe{Young stars are bright in \fwlhl{X-rays}}
+  {For a star like the Sun, the highest level lasts 10 to 300 million years.\\[8pt]
+   The rotation at birth decides: slow (red), medium (green) or fast (blue).\slideref{Tu2015}}
+  {tu_2015_xray}
+
+\begin{frame}{The energy of X-ray and UV light \fwlhl{limits} the loss}
+  \vspace{4pt}
+  \[ \dot{M} \simeq \varepsilon \, \frac{\pi F_{\rm XUV} R_{\rm p}^{3}}{G M_{\rm p}} \]
+  \vspace{2pt}
+
+  $F_{\rm XUV}$: X-ray and UV light at the planet. $\varepsilon$: the part of it that lifts the gas.\\[8pt]
+  Sub-Neptune (5 Earth masses, 2.5 Earth radii) at 0.1 au, $\varepsilon=0.1$, young star with 0.001 of the light of the Sun in X-rays and UV: \fwlhl{87 million kg} per second.
+  \slideref{Watson1981}\slideref{MurrayClay2009}
+\end{frame}
+
+\figureframe{A sub-Neptune can lose \fwlhl{almost all} its hydrogen}
+  {The same light, and 100~million years.\\[8pt]
+   The hot Jupiter hardly notices the loss.\slideref{MurrayClay2009}}
+  {mass_lost}
+
+\statementframe{The energy limit is an \fwlhl{estimate}. We assume an efficiency of 0.1. One study finds about 0.4 for five light giant planets, and models give far less for heavy, compact ones.\slideref{Owen2019}\slideref{Vissapragada2022}\slideref{Salz2016}}
+
+% ---------------------------------------------------------------- Observations
+\sectionframe{How we see escape}{A deep transit at one wavelength}
+
+\wideframe{In hydrogen light, gas hides \fwlhl{half} of the star}
+  {ehrenreich_2015_blue_side}{56\,\% of the hydrogen light from gas that moves toward us, 0.69\,\% of the visible light\slideref{Ehrenreich2015}}
+
+\wideframe{\fwlhl{Helium} also shows the slow gas}
+  {why_helium}{Schematic. A measured helium signal: about 0.9\,\% at HD 209458 b\slideref{OrellMiquel2024}}
+
+\wideframe{WASP-121 b: helium along \fwlhl{more than half} of the orbit}
+  {allart_2025_helium}{A hot Jupiter. Black: helium line. Blue and red: wavelengths next to it. Down: more absorption\slideref{Allart2025}}
+
+\statementframe{We measure \fwlhl{absorption}. Kilograms per second come from a model.}
+
+% ---------------------------------------------------------------- Non-thermal escape
+\sectionframe{Loss through particles from the star}{How Mars lost its air}
+
+\wideframe{Mars has probably lost \fwlhl{far more air} than it has left}
+  {mars_loss}{Extrapolated from today, if the oxygen came from CO$_2$. Two models differ by a factor of 10\slideref{Jakosky2018}}
+
+\statementframe{A magnetic field does \fwlhl{not always} protect an atmosphere. Ions can leave along the field lines near the poles.\slideref{Gunell2018}}
+
+% ---------------------------------------------------------------- What escape explains
+\sectionframe{What escape explains}{Valley, desert and shoreline}
+
+\figureframe{Escape can explain the \fwlhl{radius valley}}
+  {In the model, planets lose all their hydrogen or keep about 1\,\%. Few are in the valley between the two dark areas.\\[8pt]
+   Dark green: many observed planets. Black: the model, escape driven by X-rays and ultraviolet light (photoevaporation).\\[8pt]
+   A good fit does not prove the cause.\slideref{Rogers2021}}
+  {rogers_2021_valley}
+
+\figureframe{Escape does not explain the whole \fwlhl{desert}}
+  {Planets with the mass of Neptune are rare close to their stars.\\[8pt]
+   Escape can explain the lower border. Giant planets at the upper border lose gas too slowly.\slideref{Mazeh2016}\slideref{Vissapragada2022}}
+  {neptune_desert}
+
+\figureframe{A shoreline divides worlds \fwlhl{with and without air}}
+  {In the solar system, worlds with strong gravity and weak light have air.\\[8pt]
+   Solar system: filled with air, open without, half filled unclear. Small coloured symbols: exoplanets.\\[8pt]
+   The turquoise line is drawn by eye.\slideref{Zahnle2017}}
+  {zahnle_2017_shoreline}
+
+\wideframe{Around small stars, the shoreline moves to \fwlhl{weaker light}}
+  {berta_thompson_2026_two_panels}{Chance of air: blue high, brown low. Left: stars like the Sun. Right: fainter stars\slideref{BertaThompson2026}}
+
+% ---------------------------------------------------------------- End
+\begin{frame}{How \fwlhl{sure} are we?}
+  \vspace{12pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.7\textwidth}p{0.2\textwidth}@{}}
+    Some close planets lose gas today & \fwlhl{high}\\
+    How much gas they lose & \fwlhl{low to medium}\\
+    Escape made the radius valley & \fwlhl{low to medium}\\
+    Mars lost much air to space & \fwlhl{medium}\\
+    One shoreline holds for rocky exoplanets & \fwlhl{low}\\
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Three points to \fwlhl{remember}}
+  \vspace{16pt}
+  \point{1}{\raggedright Light gases escape first: gravity works against heat.}
+  \point{2}{\raggedright X-ray and UV light can blow away the hydrogen of small planets.}
+  \point{3}{We see the gas, but we calculate the loss.}
+\end{frame}
+
+\closingframe[Tutorial: Thursday 4 March, 11:00, room 5419.0257]{Next week: how a planet and its air \fwlhl{evolve} together}
+
+\end{document}
