@@ -36,7 +36,7 @@ def make():
     note(ax, 2.35, 2.95, 'Mantle\nsilicate rock', color='white', gid='on-fill')
     for r in (0, CORE, SURFACE):
         ax.plot([x0 + r * k] * 2, [y0 - 0.02, y0 - 0.12], color=INK, lw=0.7)
-        note(ax, x0 + r * k + (0.05 if r == 0 else 0), y0 - 0.3, f'{r:,.0f}' + (' km' if r else ''))
+        note(ax, x0 + r * k + (0.05 if r == 0 else 0), y0 - 0.3, f'{r:.0f}' + (' km' if r else ''))
     # Zoom: 100 km of height at the surface
     a = np.radians(33)
     px, py = x0 + SURFACE * k * np.cos(a), y0 + SURFACE * k * np.sin(a)

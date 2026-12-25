@@ -242,10 +242,10 @@ Venus absorbs 319 W/m² at the same albedo. This is more than the limit, so it c
 This assumes that rising and sinking gas mixes the steam down to the surface. Other work, discussed by {cite:t}`Nicholls2024`, finds that this mixing can stop in the lowest layers, so the surface is cooler and may become solid.
 ```
 
-An atmosphere of steam makes the cooling about 8,000 times slower in this estimate ({numref}`fig:w5-cooling-time`), which assumes that thick steam exists from the start.
-In the full model of {cite:t}`Lebrun2013`, Earth becomes solid in 4,000 years without an atmosphere, and in 1.5 million years with one of steam and carbon dioxide.
+An atmosphere of steam makes the cooling about 8000 times slower in this estimate ({numref}`fig:w5-cooling-time`), which assumes that thick steam exists from the start.
+In the full model of {cite:t}`Lebrun2013`, Earth becomes solid in 4000 years without an atmosphere, and in 1.5 million years with one of steam and carbon dioxide.
 A later correction makes the second time shorter {cite:p}`Marcq2017`.
-The factor in this model is thus at most about 400, far below our 8,000.
+The factor in this model is thus at most about 400, far below our 8000.
 The main reason is that bare magma radiates less and less while it cools, whereas our estimate keeps the heat loss of 2000 K.
 
 ```{figure} ../figures/week5/cooling_time.avif
@@ -336,7 +336,7 @@ Two histories of Venus that end with the same dry planet. The bars are schematic
 ### The orbit matters most, but the gases matter too
 
 The estimates above treat the atmosphere as mostly steam, although magma can release many other gases.
-A wider set of calculations therefore covers 1,029 cases of a planet like Earth around a star like the Sun, with different orbits and amounts of hydrogen, carbon and available oxygen (explained below) {cite:p}`Nicholls2024`.
+A wider set of calculations therefore covers 1029 cases of a planet like Earth around a star like the Sun, with different orbits and amounts of hydrogen, carbon and available oxygen (explained below) {cite:p}`Nicholls2024`.
 The models do not include the escape of gas, so they cannot show which planets become dry.
 The orbit has the largest effect on whether a planet becomes solid ({numref}`fig:w5-nicholls`).
 Beyond 2 au all planets become solid, whereas at 0.74 au only a small part does, and at the three smallest distances none.

@@ -109,13 +109,13 @@ One GPa is about ten thousand times the air pressure at sea level.
 This law is fitted to Earth, so that the curves agree with Earth by construction, and for rocky planets with other masses it is extrapolated {cite:p}`Zeng2016`.
 
 The pressure in larger planets is higher than anywhere in Earth, and there we depend on experiments ({numref}`fig:w6-pressure`).
-In laser experiments, **silica**, a simple compound of silicon and oxygen, melts at 8,300 K when the pressure is 500 GPa {cite:p}`Millot2015`.
+In laser experiments, **silica**, a simple compound of silicon and oxygen, melts at 8300 K when the pressure is 500 GPa {cite:p}`Millot2015`.
 This is comparable to the pressure at the base of the mantle of a planet with five Earth masses.
 For other materials we often rely on calculations.
 
 ```{figure} ../figures/week6/pressure_axis.avif
 :name: fig:w6-pressure
-:alt: Vertical pressure axis from below 100 to above 1,000 gigapascal, on which the laser experiments reach the mantle base of a planet with five Earth masses and go far beyond the centre of Earth.
+:alt: Vertical pressure axis from below 100 to above 1000 gigapascal, on which the laser experiments reach the mantle base of a planet with five Earth masses and go far beyond the centre of Earth.
 :width: 65%
 :align: center
 
@@ -199,12 +199,12 @@ The **Rayleigh number** divides the **buoyancy**, which pushes the warm rock up,
 Here $\rho$ is the density of the rock, $g$ the gravity, and $\alpha$ the **thermal expansion**, the relative increase of the volume per kelvin.
 $\Delta T$ is the difference in temperature between the bottom and the top of the mantle, without the warming that the pressure alone causes because it compresses the rock.
 $D$ is the depth of the mantle, $\kappa$ is the thermal diffusivity, and $\eta$ is the viscosity.
-A layer starts to convect when its Rayleigh number exceeds a critical value of about 1,000 {cite:p}`Korenaga2010`.
+A layer starts to convect when its Rayleigh number exceeds a critical value of about 1000 {cite:p}`Korenaga2010`.
 
 ```{admonition} Example in numbers
 :class: note
-The mantle of Earth, with rounded values: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K {cite:p}`Tachinami2011`, $\Delta T = 2500$ K {cite:p}`ONeill2016`, $D = 2{,}900$ km ($2.9\times10^6$ m), $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
-This gives $\mathrm{Ra} = 7.3$ million, about 7,300 times the critical value.
+The mantle of Earth, with rounded values: $\rho = 4000$ kg/m³, $g = 10$ m/s², $\alpha = 3\times10^{-5}$ per K {cite:p}`Tachinami2011`, $\Delta T = 2500$ K {cite:p}`ONeill2016`, $D = 2900$ km ($2.9\times10^6$ m), $\kappa = 10^{-6}$ m²/s and $\eta = 10^{22}$ Pa s.
+This gives $\mathrm{Ra} = 7.3$ million, about 7300 times the critical value.
 With a viscosity of $10^{21}$ Pa s, which is also a reasonable value, the result is ten times larger.
 Papers that use the much lower viscosity of the shallow mantle, about $10^{19}$ Pa s, even quote billions {cite:p}`Korenaga2010`.
 ```
@@ -237,11 +237,11 @@ The measured value is about 47 TW {cite:p}`Davies2010`.
 
 ```{figure} ../figures/week6/heat_flux_rayleigh.avif
 :name: fig:w6-flux
-:alt: Line plot on logarithmic axes that is flat at 1 up to a Rayleigh number of 1,000 and then rises steadily, with the mantle of Earth marked at 19 times.
+:alt: Line plot on logarithmic axes that is flat at 1 up to a Rayleigh number of 1000 and then rises steadily, with the mantle of Earth marked at 19 times.
 :width: 70%
 :align: center
 
-Heat flux relative to conduction alone, against the Rayleigh number. Both axes are logarithmic. Below the critical value of about 1,000 there is no flow, and the ratio is 1. Above it the line follows {eq}`eq:w6-flux`. The point is the example for the mantle of Earth. Course-original figure ({script}`week6/heat_flux_rayleigh`).
+Heat flux relative to conduction alone, against the Rayleigh number. Both axes are logarithmic. Below the critical value of about 1000 there is no flow, and the ratio is 1. Above it the line follows {eq}`eq:w6-flux`. The point is the example for the mantle of Earth. Course-original figure ({script}`week6/heat_flux_rayleigh`).
 ```
 
 The estimate provides only the order of magnitude, because the 34 TW become 74 TW with a viscosity of $10^{21}$ Pa s.
@@ -316,7 +316,7 @@ An early argument was that a planet with a larger mass has plates more easily, b
 {cite:t}`Korenaga2010` tested the early argument again and concluded that the size plays a minor role: the stress is higher, but not high enough to break the lithosphere of a dry planet.
 In this study, surface water, which can weaken faults, mainly controls whether plates move.
 The result also depends on the start.
-In one model, a planet of ten Earth masses is less likely than Earth to have plates if the base of its mantle starts at 6,100 K, and more likely if it starts at 8,100 K {cite:p}`Noack2014`.
+In one model, a planet of ten Earth masses is less likely than Earth to have plates if the base of its mantle starts at 6100 K, and more likely if it starts at 8100 K {cite:p}`Noack2014`.
 
 ```{figure} ../figures/week6/super_earth_models.avif
 :name: fig:w6-models
@@ -468,14 +468,14 @@ The loop that limits tidal heating in a mantle that is already hot and partly mo
 The day side of a planet that is very close to its star can be hot enough to melt rock.
 Such a planet is a **lava planet**.
 One example is K2-141 b, which orbits its star in less than seven hours {cite:p}`Christiansen2025`.
-Infrared observations show a day side at 2,050 ± 360 K, whereas the night side was not detected {cite:p}`Meier2026`.
+Infrared observations show a day side at 2050 ± 360 K, whereas the night side was not detected {cite:p}`Meier2026`.
 
-A surface at 2,000 K radiates about 900,000 W/m², about ten million times the heat flux from the interior of Earth.
+A surface at 2000 K radiates about 900,000 W/m², about ten million times the heat flux from the interior of Earth.
 Almost all of this energy is starlight, which the surface radiates again and which does not heat the deep mantle.
 
 Nevertheless, the contrast between day and night can steer the flow of the mantle.
 In a model of K2-141 b, the magma ocean on the day side is only 200 to 300 km deep, or 2 to 3 percent of the radius ({numref}`fig:w6-lava`) {cite:p}`Meier2026`.
-This model has a day side at 3,000 K, hotter than the measured value.
+This model has a day side at 3000 K, hotter than the measured value.
 If the lithosphere of the model is strong, hot rock rises below the centres of both sides, and cold rock sinks near the border between day and night.
 The night side then has a cold solid surface with some melt below it, so that volcanoes can erupt there.
 
@@ -485,7 +485,7 @@ The night side then has a cold solid surface with some melt below it, so that vo
 :width: 100%
 :align: center
 
-Cut through the lava planet K2-141 b in models with a strong lithosphere and a day side of 3,000 K. Red: hot rock rises. Blue: cold rock sinks. Black: flow towards the border between day and night. Orange: melt. The magma ocean and the shell are drawn too thick. A model result that nobody has observed, sketched after {cite:t}`Meier2026`. Course-original figure ({script}`week6/lava_planet`).
+Cut through the lava planet K2-141 b in models with a strong lithosphere and a day side of 3000 K. Red: hot rock rises. Blue: cold rock sinks. Black: flow towards the border between day and night. Orange: melt. The magma ocean and the shell are drawn too thick. A model result that nobody has observed, sketched after {cite:t}`Meier2026`. Course-original figure ({script}`week6/lava_planet`).
 ```
 
 ## Magnetic fields, and three windows into a planet
@@ -514,7 +514,7 @@ Hence, the magnetic field depends on the convection of the mantle as well as on 
 
 How long the field lasts depends on the model, and the viscosity of deep rock is again a main unknown.
 The model of Tachinami and colleagues covers planets from 0.1 to 10 Earth masses ({numref}`fig:w6-lifetime`).
-If the core starts about 1,000 K hotter than the mantle, the field lasts longest at about one Earth mass, for about 12 billion years.
+If the core starts about 1000 K hotter than the mantle, the field lasts longest at about one Earth mass, for about 12 billion years.
 On heavier planets the pressure makes the mantle so stiff that it no longer cools the core efficiently, and the field disappears much earlier.
 If the core starts even hotter, larger planets can also keep their field for a long time.
 

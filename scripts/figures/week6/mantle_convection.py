@@ -36,7 +36,7 @@ def make():
     label(ax, 'hot rock\nrises', (7.95, 2.2), color=HOT, fontsize=9)
     label(ax, 'cold plate\nsinks', (1.3, 1.95), color=COLD, fontsize=9)
     label(ax, 'a few cm per year', (5.02, 2.95), fontsize=9)
-    label(ax, 'mantle: solid rock,\n2,900 km deep', (5.02, 1.95), fontsize=9, color=ROCK)
+    label(ax, 'mantle: solid rock,\n2900 km deep', (5.02, 1.95), fontsize=9, color=ROCK)
     label(ax, 'core: iron', (5.0, 0.55), color='white', gid='on-fill', fontsize=9)
     label(ax, 'plate', (5.4, 4.78), to=None, fontsize=9)
     label(ax, 'plate', (8.65, 4.12), fontsize=9)

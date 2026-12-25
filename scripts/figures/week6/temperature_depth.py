@@ -16,7 +16,7 @@ def make():
     ax.set(xlim=(0, 1.06), ylim=(2900, 0), xlabel='Temperature', ylabel='Depth (km)')
     ax.set_xticks([0.05, 1], ['cold', 'hot'])
     ax.xaxis.set_minor_locator(plt.NullLocator())
-    ax.set_yticks([0, 1000, 2000, 2900], ['0', '1,000', '2,000', '2,900'])
+    ax.set_yticks([0, 1000, 2000, 2900], ['0', '1000', '2000', '2900'])
     ax.yaxis.set_minor_locator(plt.NullLocator())
     ax.text(0.98, 130, 'cold, stiff lithosphere', ha='right', va='center', color='#124F54')
     ax.text(0.25, 1750, 'only conduction,\nafter a very\nlong time', ha='center', va='center', color=GREY)

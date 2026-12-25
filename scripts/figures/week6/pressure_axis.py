@@ -11,7 +11,7 @@ PLANETS = [
     (EARTH['pc'], 'Earth: centre'),
     (500, '5 Earth masses:\nbase of the mantle'),
 ]
-LASER = [(500, 'silica melts\nat 8,300 K'), (2500, 'silica compressed,\ndensity measured')]
+LASER = [(500, 'silica melts\nat 8300 K'), (2500, 'silica compressed,\ndensity measured')]
 
 
 def make():
@@ -21,10 +21,10 @@ def make():
     ax.spines['bottom'].set_visible(False)
     ax.spines['left'].set_position(('data', 5))
     ax.set_xticks([])
-    ax.set_yticks([100, 1000], ['100', '1,000'])
+    ax.set_yticks([100, 1000], ['100', '1000'])
     ax.yaxis.set_tick_params(which='both', direction='inout')
     ax.tick_params(axis='y', labelleft=False)
-    for p, t in ((100, '100'), (1000, '1,000')):
+    for p, t in ((100, '100'), (1000, '1000')):
         ax.text(5.18, p, t, va='center', color=GREY, fontsize=8)
     ax.text(5, 7600, 'Pressure (GPa)', ha='center', va='center', bbox=dict(fc='white', ec='none', pad=1.5))
     for (p, t), dy in zip(PLANETS, (1, 0.93, 1.16), strict=True):

@@ -409,7 +409,7 @@ The number $n_{\star,j}$ counts the stars of the survey around which this planet
 
 ```{admonition} Example in numbers
 :class: note
-An invented survey watches 10,000 stars like the Sun and finds 40 planets with a period of 10 days, which would be visible around 8,000 of the stars.
+An invented survey watches 10,000 stars like the Sun and finds 40 planets with a period of 10 days, which would be visible around 8000 of the stars.
 Their distance is 0.091 au, so the chance of a transit is 5.1 percent.
 The result is $f = 40 / (0.051 \times 8000) = 0.098$ planets per star, whereas the simple ratio 40/10,000 is too low by a factor of 24.
 At 1 au, the chance of a transit alone makes one detected planet stand for about 215 planets.
@@ -535,7 +535,7 @@ In this model the light of the star is therefore not required for the valley.
 {cite:t}`VanEylen2018` interpret the valley differently: because it is so clear and lies where models with rocky cores predict it, they argue that the planets did not come from outside the snow line.
 
 A new survey adds an argument for water.
-It contains 8,134 M dwarfs ({ref}`week 1 <week1>`), all below 0.4 solar masses, and 77 planet candidates with periods below 30 days {cite:p}`Gillis2026`.
+It contains 8134 M dwarfs ({ref}`week 1 <week1>`), all below 0.4 solar masses, and 77 planet candidates with periods below 30 days {cite:p}`Gillis2026`.
 Around these stars the valley disappears: the distribution has one peak, at 1.25 Earth radii, and super-Earths are about 5.5 times more common than sub-Neptunes.
 The authors see this as support for sub-Neptunes with much water, because models with such planets predict that the valley fades toward small stars.
 However, this is one survey, and only measured masses and atmospheres can confirm the water.

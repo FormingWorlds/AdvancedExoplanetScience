@@ -39,7 +39,7 @@ def make():
         ax.set_xticks([1e-4, 1e-3, 1e-2, 1e-1, 1], ['0.0001', '0.001', '0.01', '0.1', '1'])
     ax, bx = axes
     ax.set(ylabel='Height (km)', title='The lowest 120 km')
-    bx.set(title='The lowest 4,500 km')
+    bx.set(title='The lowest 4500 km')
     bar(ax, h['Earth'], 0.05, BLUE, 'about 8 km', 1.3)
     bar(ax, h['Jupiter'], 0.1, OCHRE, 'about 24 km', 1.3)
     bar(bx, h['WASP-39 b'], 0.1, ORANGE, 'about 900 km', 1.3)

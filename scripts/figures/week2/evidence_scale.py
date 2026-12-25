@@ -24,7 +24,7 @@ def make():
     fig, ax = plt.subplots(figsize=WIDE)
     lo, hi = 0.8, 4e4
     ax.set(xscale='log', xlim=(lo, hi), ylim=(-0.25, 2.55), yticks=[], xlabel='Odds between the 2 models')
-    ax.set_xticks([1, 10, 100, 1e3, 1e4], ['1 : 1', '10 : 1', '100 : 1', '1,000 : 1', '10,000 : 1'])
+    ax.set_xticks([1, 10, 100, 1e3, 1e4], ['1 : 1', '10 : 1', '100 : 1', '1000 : 1', '10,000 : 1'])
     ax.minorticks_off()
     ax.spines['left'].set_visible(False)
     sigma = [(usual_odds(s), f'{s} sigma') for s in (2, 3, 4)]

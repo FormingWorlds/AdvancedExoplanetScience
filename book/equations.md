@@ -89,7 +89,7 @@ f = \sum_{j=1}^{n_{\rm det}} \frac{1}{p_j\, n_{\star,j}}, \qquad p_j \simeq \fra
 ```
 
 - **Holds when** the orbits point in random directions and we know around how many stars each planet would have been visible.
-- **Example:** 40 planets with a period of 10 days, visible around 8,000 stars, correspond to about 0.1 planets per star.
+- **Example:** 40 planets with a period of 10 days, visible around 8000 stars, correspond to about 0.1 planets per star.
 
 ## Week 4: Atmospheric escape
 

@@ -47,7 +47,7 @@ The page {doc}`Words of the course <../glossary>` lists the terms of all weeks.
 ## The question of the course: how unique is Earth?
 
 People have asked for more than two thousand years whether other worlds like ours exist, but only since the 1990s have there been measurements that can answer the question.
-On 24 December 2026 the NASA Exoplanet Archive {cite:p}`Christiansen2025`, which lists the confirmed planets, contained 6,488 of them, and most do not look like any planet of the solar system.
+On 24 December 2026 the NASA Exoplanet Archive {cite:p}`Christiansen2025`, which lists the confirmed planets, contained 6488 of them, and most do not look like any planet of the solar system.
 {numref}`fig:w1-earth-among-thousands` shows the planets with a known size and orbit, and Earth as one more point.
 Earth stands almost alone, either because planets like Earth are rare, or because our methods rarely find them, or for both reasons.
 A large part of this chapter is about telling these explanations apart.
@@ -97,7 +97,7 @@ All methods are explained below.
 
 ```{figure} ../figures/week1/planets_per_year.avif
 :name: fig:w1-planets-per-year
-:alt: Step lines of the number of known planets from 1992 to 2026, in which the total rises to 6,488 and transits overtake radial velocities after the start of Kepler.
+:alt: Step lines of the number of known planets from 1992 to 2026, in which the total rises to 6488 and transits overtake radial velocities after the start of Kepler.
 :width: 100%
 :align: center
 
@@ -366,7 +366,7 @@ $R_{\rm p}$ is the radius of the planet and $R_\star$ the radius of the star.
 The Sun has a radius of 695,700 km.
 Jupiter with 69,911 km blocks 1.0 percent of the light.
 Neptune with 24,622 km blocks 0.13 percent.
-Earth with 6,371 km blocks 0.0084 percent, or 84 parts per million.
+Earth with 6371 km blocks 0.0084 percent, or 84 parts per million.
 ```
 
 Next to a transit of Jupiter, a transit of Earth is invisible ({numref}`fig:w1-transit-depths`).
@@ -585,7 +585,7 @@ Other telescopes can therefore study its planets in detail.
 
 Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
 On 2 December 2026 the fourth data release of Gaia added thousands of candidates {cite:p}`GaiaCollaboration2026`.
-{numref}`fig:w1-gaia-candidates` shows 2,110 candidates that are probably planets.
+{numref}`fig:w1-gaia-candidates` shows 2110 candidates that are probably planets.
 Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
 The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, because both of them shine and the centre of their light hardly moves.
 Each candidate therefore requires a second proof.
@@ -766,7 +766,7 @@ To count planets correctly, a survey has to know what it misses.
 The software of Kepler searches for signals and then tests each signal automatically.
 The team therefore put artificial transits into the data and counted how many of them the software found.
 It also turned the data upside down or changed their order, so that no real transit remained, and counted how often the software still reported a planet {cite:p}`Thompson2018`.
-The final catalogue has 4,034 candidates, and for most of them the result of these tests is good ({numref}`fig:w1-thompson-tests`).
+The final catalogue has 4034 candidates, and for most of them the result of these tests is good ({numref}`fig:w1-thompson-tests`).
 At periods of 200 to 500 days, where a planet like Earth would be, the results are much worse for weak signals (MES below 10 in the figure).
 Only 37 percent of these candidates are real signals and not noise, and for stars like the Sun alone, which the figure does not show, the value is 50.5 percent.
 
