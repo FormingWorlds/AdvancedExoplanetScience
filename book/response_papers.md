@@ -46,6 +46,9 @@ It has three parts:
 2. **The content:** one figure with the interpretation of the authors and your own interpretation of another feature, the assumptions of the authors, a limitation of the work, and how to improve it.
 3. **The next step:** how the paper helps with the current question, and which new questions should follow.
 
+No discussion follows after response paper 7.
+There, in place of new questions, you answer the main question of the course in at most 100 words: what do your seven papers say about how unique Earth is?
+
 You start each response paper in the tutorial, where you can ask questions about your paper.
 
 ## Natural next questions
@@ -71,13 +74,14 @@ Each response paper is marked out of 10 points and counts for 4% of the final gr
 | | An improvement that the authors suggest | 1 |
 | | Another improvement, based on your own knowledge | 1 |
 | **3. The next step** | How the paper helps with the current question | 1 |
-| | New natural next questions | 1 |
+| | New natural next questions (in response paper 7: your answer to the main question) | 1 |
 | **Total** | | **10** |
 
 ## Deadlines and upload
 
 You hand in your response paper on the day of the tutorial, before midnight.
 In week 7 the deadline is earlier, because the discussion is on the same day.
+A paper that comes after the deadline gets only half of its points.
 
 | Response paper | Deadline |
 |---|---|
