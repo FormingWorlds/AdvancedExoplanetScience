@@ -107,7 +107,6 @@ Number of known planets at the end of each year, for all methods together and fo
 ## Planets in numbers: the solar system as the ruler
 
 Astronomers describe planets in units of Earth and Jupiter, because kilograms and kilometres give numbers that nobody can picture.
-One Jupiter mass is 318 Earth masses and one Jupiter radius is 11 Earth radii, while Neptune is between Earth and Jupiter in mass and size.
 Distances are given in **astronomical units** (au), where 1 au is the mean distance between Earth and the Sun.
 The Sun has a radius of 109 Earth radii ({numref}`fig:w1-sun-planets-scale`), so Earth covers less than one part in ten thousand of its disk, which is one reason why a second Earth is so hard to find.
 
@@ -218,13 +217,12 @@ It also does not include the heat from the inside of a planet, which matters for
 Energy balance of a planet with radius $R$. The planet absorbs light on the area of a disk and emits heat from its whole surface, which is four times larger. Course-original figure ({script}`week1/energy_balance`).
 ```
 
-For Earth the equilibrium temperature is about 255 K and the mean surface temperature is 288 K, so the greenhouse effect adds about 33 K.
+On Earth the greenhouse effect adds about 33 K.
 On Venus it adds about 500 K ({numref}`fig:w1-temperatures`).
 The clouds of Venus reflect 77 percent of the sunlight, and its equilibrium temperature of 227 K is therefore lower than that of Earth, although Venus is closer to the Sun.
 Its surface, however, is at 737 K.
 For most exoplanets we know neither the albedo nor the greenhouse effect.
 A published equilibrium temperature is thus a calculated number that helps to compare planets, but it does not give the temperature of a surface.
-{ref}`Week 5 <week5>` explains how Venus and Earth became so different.
 
 ```{figure} ../figures/week1/temperatures.avif
 :name: fig:w1-temperatures
@@ -307,8 +305,7 @@ The method has one basic limit: it measures the product $m_{\rm p}\sin i$ and no
 This product is called the **minimum mass**.
 A planet seen from the side and a heavier body on a tilted orbit produce exactly the same curve ({numref}`fig:w1-minimum-mass`).
 In most cases the difference is small.
-The true mass is more than twice the minimum mass only when the tilt is below 30°, because $\sin 30° = 0.5$.
-For random directions, only about 13 percent of all orbits have such a small tilt, because there are many more directions that show an orbit almost from the side than almost from above.
+The true mass is more than twice the minimum mass only when the tilt is below 30°, which holds for about 13 percent of all orbits with random directions.
 
 ```{figure} ../figures/week1/minimum_mass.avif
 :name: fig:w1-minimum-mass
@@ -469,7 +466,6 @@ In **microlensing**, the gravity of a star bends the light of a more distant sta
 A planet of the nearer star can add a short extra peak.
 Microlensing finds cold planets far away in the Galaxy, but each event happens only once and usually gives only the mass compared with the star.
 A **direct image** shows the planet itself, and today this works mostly for young, hot giant planets on wide orbits.
-{ref}`Week 2 <week2>` explains what the light of a planet tells us.
 
 ```{figure} ../figures/week1/all_methods.avif
 :name: fig:w1-all-methods
@@ -497,7 +493,6 @@ The best known false alarm is **Barnard's star**, one of the nearest stars.
 {cite:t}`vandeKamp1963` reported that a small regular motion of this star on the sky showed a planet.
 In van de Kamp's analysis of 1969, the motion had an amplitude of 0.028 seconds of arc.
 With two other telescopes, however, {cite:t}`Gatewood1973` found only $0.004 \pm 0.003$ seconds of arc, which is consistent with no motion at all.
-Today four small planets with orbits of a few days are known around Barnard's star {cite:p}`Christiansen2025`, but they have nothing to do with the old claim.
 
 {cite:t}`Campbell1988` followed 16 stars for six years with a precision of 13 m/s.
 One of them, **gamma Cephei**, which has a second star as a companion, showed a small extra signal with a period of about 2.7 years ({numref}`fig:w1-campbell-gamma-cephei`).
@@ -518,7 +513,7 @@ An early hint of a planet. Velocity of gamma Cephei against time, after the auth
 ```
 
 {cite:t}`Hatzes2003` added more years, and with 21 years of data the signal was still there with a period of 906 days, or 2.5 years, while the activity of the star did not follow this period ({numref}`fig:w1-hatzes-gamma-cephei`).
-The signal was a planet: its minimum mass is 1.7 Jupiter masses, but the archive now lists a true mass of about 9 Jupiter masses {cite:p}`Christiansen2025`.
+The signal was a planet after all.
 Barnard's star and gamma Cephei are thus two sides of the same problem: one claimed planet did not exist, and the other was real but could not be proven at first.
 In both cases only independent data gave the answer.
 
@@ -535,7 +530,7 @@ Velocity of gamma Cephei during 21 years, without the motion caused by the secon
 The first planets that the community accepted do not even orbit a normal star.
 {cite:t}`Wolszczan1992` found them around a **pulsar**, the rotating remnant of a star that exploded, which sends radio pulses with the precision of a clock.
 Two planets move the pulsar forward and back, so the pulses arrive a little early and a little late ({numref}`fig:w1-wolszczan-periods`).
-Their orbits take 66.6 and 98.2 days, and later data gave masses of 4.3 and 3.9 Earth masses {cite:p}`Christiansen2025`.
+Their orbits take 66.6 and 98.2 days.
 
 <!-- Fig. 3 of Wolszczan and Frail 1992 -->
 ```{figure} ../figures/week1/wolszczan_1992_periods.avif
@@ -552,7 +547,7 @@ Its mass is at least about half that of Jupiter, and its orbit takes only 4.2 da
 By the third law of Kepler a short period means a small distance: the planet is at 0.05 au, far inside the orbit of Mercury.
 The giant planets of the solar system, however, are far from the Sun and need years for one orbit.
 The authors wrote that this orbit was "certainly not predicted by current models of giant planet formation".
-Such planets are now called **hot Jupiters**, and {ref}`week 3 <week3>` asks how they came so close to their stars.
+Such planets are now called **hot Jupiters**.
 
 <!-- Fig. 4 of Mayor and Queloz 1995 -->
 ```{figure} ../figures/week1/mayor_1995_51_pegasi.avif
@@ -566,13 +561,12 @@ Velocity of the star 51 Pegasi against the phase of the orbit: all measurements 
 
 Some astronomers still doubted that such signals came from planets {cite:p}`Gray1997`, because a star that pulsates can change its velocity in a similar way.
 However, a pulsation would also change the shape of the spectral lines, whereas a planet moves the whole star and only shifts them.
-The discovery paper had found no such change {cite:p}`Mayor1995`, and by 1998 further studies of these shapes supported the planet {cite:p}`Hatzes2003`.
+The discovery paper had found no such change {cite:p}`Mayor1995`.
 The direct proof came in September 1999.
 Radial velocities had revealed a planet around the star HD 209458 and predicted when it could pass in front of the star, and {cite:t}`Charbonneau2000` saw the star become fainter at two of these times ({numref}`fig:w1-charbonneau-transit`).
 {cite:t}`Henry2000` independently observed a part of a transit of the same planet.
 The two full transits and the velocities together showed a planet with 0.63 Jupiter masses and 1.27 Jupiter radii, and thus with a density of only about 0.4 g/cm³ {cite:p}`Charbonneau2000`.
 No rock and no ice is so light, so the planet has to be a gas giant.
-Today the archive lists 0.73 Jupiter masses and 1.39 Jupiter radii {cite:p}`Christiansen2025`, which does not change the conclusion.
 
 <!-- Figs. 1 and 2 of Charbonneau et al. 2000 -->
 ```{figure} ../figures/week1/charbonneau_2000_transit.avif
@@ -586,15 +580,13 @@ The first transits of an exoplanet, HD 209458 b, in September 1999. Left: bright
 
 The next step was the change from single planets to large samples.
 Kepler started on 6 March 2009 and watched about 156,000 stars at the same time, with the goal of finding planets of the size of Earth {cite:p}`Borucki2010`.
-Its first five planets were followed by thousands.
 Since 2018 the space telescope TESS has searched almost the whole sky for transits, and its stars are 10 to 100 times brighter than those of Kepler {cite:p}`Ricker2015`.
 Other telescopes can therefore study its planets in detail.
 
 Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
-On 2 December 2026 the fourth data release of Gaia added about 8,200 candidates with less than 30 Jupiter masses, about 3,600 of them with less than 13 {cite:p}`GaiaCollaboration2026`.
+On 2 December 2026 the fourth data release of Gaia added thousands of candidates {cite:p}`GaiaCollaboration2026`.
 {numref}`fig:w1-gaia-candidates` shows 2,110 candidates that are probably planets.
 Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
-Only about 400 confirmed planets with 1 to 13 Jupiter masses are known in this region.
 The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, because both of them shine and the centre of their light hardly moves.
 Each candidate therefore requires a second proof.
 
@@ -636,7 +628,6 @@ Radius of the known planets against their orbital period, for the same planets a
 
 The names super-Earth and sub-Neptune describe a size and nothing else.
 For almost all super-Earths we do not know whether they have land, water or air.
-The largest mass of a planet is also a matter of definition.
 
 ```{admonition} When is a body a planet?
 :class: note
@@ -669,7 +660,6 @@ It increases with the radius for smaller planets, where gravity compresses simil
 This suggests that larger planets contain more light material, but it does not prove the composition of a single planet.
 The limit at 4.4 Earth masses is not sharp either: some rocky planets are heavier, and some planets with much gas are lighter.
 A planet between the curves of rock and water can contain much water, or rock with a little hydrogen.
-{ref}`Week 6 <week6>` returns to this problem.
 
 <!-- Fig. 1 of Mueller et al. 2024 -->
 ```{figure} ../figures/week1/muller_2024_groups.avif
@@ -739,7 +729,6 @@ These deformations are called **tides**, and for an orbit that is almost a circl
 This is called **locked rotation** or tidal locking.
 The planet then always shows the same side to the star, as the Moon does to Earth, so one side has permanent day and the other permanent night ({numref}`fig:w1-locked-rotation`).
 For most planets on such close orbits this is expected, but it has not been measured.
-{ref}`Week 7 <week7>` shows what an atmosphere does on such a planet.
 
 ```{figure} ../figures/week1/locked_rotation.avif
 :name: fig:w1-locked-rotation
@@ -774,9 +763,8 @@ Known planets with a mass or minimum mass, which are about half of all, against 
 This difference between the planets that exist and the planets that we find is called **detection bias**.
 Hot Jupiters, for example, are rare, but they are frequent in the list because they are easy to find.
 To count planets correctly, a survey has to know what it misses.
-The software of Kepler first searches for signals and then tests each signal automatically.
-The team therefore put artificial transits into the data and counted how many of them the software found.
-They also turned the real data upside down or changed their order, so that no real transit remained, and counted how often the software still reported a planet {cite:p}`Thompson2018`.
+The Kepler team therefore put artificial transits into its data and counted how many of them the software found.
+It also turned the data upside down or changed their order, so that every planet found there was false {cite:p}`Thompson2018`.
 The final catalogue has 4,034 candidates, and for most of them the result of these tests is good ({numref}`fig:w1-thompson-tests`).
 At periods of 200 to 500 days, where a planet like Earth would be, the results are much worse for weak signals (MES below 10 in the figure).
 Only 37 percent of these candidates are real signals and not noise, and for stars like the Sun alone, which the figure does not show, the value is 50.5 percent.

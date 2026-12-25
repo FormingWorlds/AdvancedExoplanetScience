@@ -67,8 +67,7 @@ At an open surface it also requires air, because at very low pressure water eith
 
 ### The energy balance, once more
 
-The equilibrium temperature of {ref}`week 1 <week1>` is the temperature at which a planet emits as much heat as it absorbs from its star.
-For Earth, which reflects about 30 percent of the sunlight (its albedo is 0.3), it is about 255 K (-18 °C), whereas the mean temperature of the real surface is about 288 K (15 °C, {numref}`fig:w8-earth-balance`).
+For Earth, which reflects about 30 percent of the sunlight (its albedo is 0.3), the equilibrium temperature ({ref}`week 1 <week1>`) is about 255 K (-18 °C), whereas the mean temperature of the real surface is about 288 K (15 °C, {numref}`fig:w8-earth-balance`).
 The difference of about 33 K is the greenhouse effect of {ref}`week 5 <week5>`, which water vapour, CO₂ and a few other gases produce.
 
 ```{figure} ../figures/week8/earth_balance.avif
@@ -105,9 +104,6 @@ When the surface of the model reaches about 340 K, however, much water vapour ri
 There, ultraviolet light splits it and the hydrogen escapes, as in {ref}`week 4 <week4>`.
 This slow loss of water determines the **inner edge**.
 The runaway greenhouse of {ref}`week 5 <week5>` begins only a little closer to the star, at 0.97 to 0.98 au {cite:p}`Kopparapu2013`.
-A planet there receives 1.04 to 1.06 times the sunlight of Earth.
-This is enough to reach the limit of the heat loss from week 5, because the model has no clouds and its hot planet reflects only about 19 percent of the light, whereas Earth reflects 30 percent today.
-In the older model of week 5 the runaway began at 1.4 times the sunlight of Earth, because the water vapour absorbed less of this light.
 In a model with three dimensions and clouds, dry regions of the air let more heat escape, and the runaway greenhouse begins only at about 0.95 au {cite:p}`Leconte2013`.
 
 Far from the star, a planet requires more CO₂ to stay warm.
@@ -291,10 +287,10 @@ However, the history of Earth shows that life and O₂ do not always occur toget
 Life has existed for at least 3.5 billion years, and photosynthesis that produces O₂ probably for about 3 billion years or longer {cite:p}`Meadows2018`.
 For a long time, the air nevertheless contained almost no O₂, probably because volcanic gases and rock removed it as fast as life produced it {cite:p}`Meadows2018`.
 Some authors, however, place the start of this photosynthesis only shortly before the rise of O₂ {cite:p}`Fischer2016`.
-Rocks record when the O₂ first appeared, and the age of volcanic layers in South Africa dates this record: the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
+Rocks show that the O₂ began to rise between 2.46 and 2.43 billion years ago {cite:p}`Gumsley2017`.
 Between about 2.2 and 2.0 billion years ago the O₂ may even have reached the present value.
 It then fell again and stayed far below this value for much of the next billion years {cite:p}`Meadows2018`.
-For a large part of its history, Earth was therefore a false negative, a living planet without a clear sign of O₂.
+For a large part of its history, Earth was therefore a false negative.
 
 ```{figure} ../figures/week8/oxygen_history.avif
 :name: fig:w8-oxygen-history
@@ -357,7 +353,7 @@ Sources of methane without life: volcanoes, reactions of water with rock, and im
 However, in rare cases volcanoes on other planets may release much more methane than those on Earth.
 The gas CO then helps to separate them from life.
 Methane contains no oxygen, CO₂ contains the most, and CO lies between them.
-A source without life that supplies the first two would normally also supply CO, so much methane and CO₂ with little CO is hard to produce without life.
+A source without life that supplies the first two would normally also supply CO.
 Volcanoes that release much methane probably also release much CO, whereas many microbes use CO as food and remove it ({numref}`fig:w8-methane-table`).
 Therefore, much methane together with CO₂ and little CO is a possible sign of life on a rocky planet in the habitable zone of an old star.
 The rule does not apply to planets with much hydrogen, such as the planet in the next section.
@@ -429,19 +425,15 @@ This water can be in a thick envelope of gas, where it is more than about 10 per
 For the ocean of water, the first problem is the temperature.
 Hydrogen molecules absorb infrared light when they collide ({ref}`week 5 <week5>`), so a layer of hydrogen under pressure is a strong greenhouse.
 In one climate model, the planet is too hot for an ocean under an atmosphere of about 1 bar, unless it reflects more than 50 to 60 percent of the starlight ({numref}`fig:w8-ocean-albedo`) {cite:p}`Leconte2024`.
-{cite:t}`Hu2025` quote another model, in which more than 30 percent is enough, which is the value of Earth.
+{cite:t}`Hu2025` quote another model, in which more than 30 percent is enough.
 The size of this problem is thus debated.
 
-The second problem is the methane.
-Light destroys it high in the atmosphere.
-In a deep atmosphere, reactions in the hot layers below produce it again, whereas in a thin atmosphere above an ocean much of the carbon ends up as CO₂ and CO {cite:p}`Schmidt2025`.
-On an ocean planet, the methane that we see would therefore have to come from a very large store that remains from the formation of the planet, or from another source, such as life.
-Whether chemistry without life could be this source is debated {cite:p}`Hu2025,Madhusudhan2025`.
+The second problem is the methane, because light destroys it high in the atmosphere and a thin atmosphere above an ocean replaces little of it {cite:p}`Schmidt2025`.
+It would therefore have to come from a very large store that remains from the formation of the planet, or from another source, such as life.
 
 For the ocean of magma, the problem is the CO₂.
 One model of a magma ocean predicts far less of it than the first spectrum had shown, and more CO than CO₂ {cite:p}`Rigby2024`.
 The new spectrum, which shows CO₂ but no CO, makes this problem larger.
-Magma removes enough ammonia only if its available oxygen ({ref}`week 5 <week5>`) is very low, and the gas above it then contains less than about 0.001 percent of CO₂, which is much less than observed {cite:p}`Hu2025`.
 
 For the gas-rich planet, the problem is that it should show more water vapour, ammonia and CO than the data allow.
 If the planet reflects enough starlight, the water vapour could condense into clouds below the layers that we observe, which leaves the air above them dry.
@@ -475,8 +467,6 @@ The next test is the ratio of CO₂ to CO.
 Published models predict a ratio above about 3 for an ocean and below about 0.1 for a deep envelope of hydrogen.
 If 10 to 25 percent of the molecules in the envelope are water, one study predicts 0.1 to 1 {cite:p}`Hu2025`.
 The ratio can therefore separate an ocean from an envelope that is rich in hydrogen, but not from one with even more water, where the values overlap.
-A ratio below 1 fits the present data less well, by odds of about 10 to 1.
-It is not excluded.
 
 ### A claimed sign of life
 
@@ -532,8 +522,6 @@ Here $P$ is a probability, the vertical bar means "if", and $D$ is the detection
 The prior $P(\mathrm{life})$ is the probability of life before the detection, and the posterior $P(\mathrm{life}\,|\,D)$ is the probability of life after it.
 $P(D\,|\,\mathrm{life})$ is the probability that a planet with life shows the signal.
 $P(D\,|\,\mathrm{no\ life})$ is the probability that a planet without life shows it, which is the rate of false positives.
-In {ref}`week 1 <week1>` we counted false signals among all candidates, but here we count them among all planets without life.
-The numerator is thus the chance of a detection from life, and the denominator $P(D)$ is the chance of a detection from any cause.
 
 ```{admonition} Example in numbers
 :class: note

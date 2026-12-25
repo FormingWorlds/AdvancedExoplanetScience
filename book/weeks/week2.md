@@ -50,7 +50,7 @@ It has no sharp upper edge, because the gas becomes thinner with height until it
 The pressure at each level carries the weight of all the gas above it, and therefore falls with height.
 The **scale height** is the height over which it falls by a factor of about 2.7.
 It is about 8 km on Earth, about 24 km on Jupiter and about 900 km on WASP-39 b ({numref}`fig:w2-pressure-height`).
-WASP-39 b is a hot giant planet with 0.28 Jupiter masses and 1.27 Jupiter radii {cite:p}`Wakeford2018`, and the main example of this chapter.
+WASP-39 b is a hot giant planet and the main example of this chapter.
 
 ```{figure} ../figures/week2/pressure_height.avif
 :name: fig:w2-pressure-height
@@ -77,7 +77,7 @@ H = \frac{k_{\mathrm{B}}\,T}{\mu\, m_{\mathrm{H}}\, g}
 ```
 
 Here $T$ is the temperature of the gas, $g$ is the gravity of the planet, $\mu$ is the mean mass of a gas particle in units of the hydrogen atom, $m_{\mathrm{H}}$ is the mass of the hydrogen atom, and $k_{\mathrm{B}}$ is the Boltzmann constant.
-A hot and light gas on a planet with low gravity therefore produces a tall atmosphere, whereas a cold and heavy gas produces a thin one.
+A hot and light gas on a planet with low gravity therefore produces a tall atmosphere.
 
 ```{admonition} Example in numbers
 :class: note
@@ -110,7 +110,6 @@ Many neighbouring lines together form a **band**, and the pattern of the bands w
 Single atoms such as sodium absorb in a few separate lines.
 In the infrared, where wavelengths are measured in micrometres (µm), water has many bands between 1 and 8 µm.
 Carbon dioxide has a very strong band at 4.3 µm, where water and methane absorb much less.
-Methane is strong at 3.3 µm and carbon monoxide at 4.7 µm.
 
 ```{figure} ../figures/week2/gas_fingerprints.avif
 :name: fig:w2-gas-fingerprints
@@ -146,7 +145,7 @@ The change of the transit depth is approximately {cite:p}`Brown2001`
 ```
 
 Here $R_{\mathrm{p}}$ is the radius of the planet, $R_\star$ is the radius of the star, and $H$ is the scale height.
-The number $n$ counts the scale heights between the height up to which the ring is opaque at weak absorption and the height up to which it is opaque at strong absorption.
+The number $n$ counts the scale heights between the heights up to which the ring is opaque at weak and strong absorption.
 The equation is the area of the ring between these two heights, $2\pi R_{\mathrm{p}}\, n H$, divided by the area of the star, $\pi R_\star^2$.
 Because the gas thins out exponentially, $n$ is about the natural logarithm of the ratio of the absorption strengths, where we count all gases together.
 If the mixture absorbs 10,000 times more strongly in the band than beside it, $n$ is about 9.
@@ -192,7 +191,7 @@ The small loss is the brightness of the day side, and in the infrared most of it
 The brightness of the planet at many wavelengths is its **emission spectrum**.
 
 In 2005 two studies reported the first eclipses of hot Jupiters, both observed with the infrared space telescope Spitzer: HD 209458 b {cite:p}`Deming2005` and TrES-1 ({numref}`fig:w2-charbonneau-eclipse`) {cite:p}`Charbonneau2005`.
-The eclipse of TrES-1 is 0.066 percent deep at 4.5 µm and 0.225 percent at 8.0 µm, which corresponds to a temperature of about 1060 K if the planet shines like a black body.
+The two eclipse depths of TrES-1 correspond to a temperature of about 1060 K if the planet shines like a black body.
 However, one black body fits the two depths only roughly, as we expect if gases change the brightness at some wavelengths.
 
 <!-- Fig. 1 and Fig. 2 (upper panels) of Charbonneau et al. 2005 -->
@@ -238,14 +237,11 @@ Three planets (b, c and d) around the star HR 8799 in the infrared. The light of
 ```
 
 This method works mainly for young giant planets on wide orbits, because a young planet is still hot from its formation and therefore bright in the infrared.
-Models of how planets cool turn the brightness and the age into a mass, which is about 7 to 10 Jupiter masses for these three planets if the star is about 60 million years old {cite:p}`Marois2008`.
-The NASA Exoplanet Archive lists about 6 to 9 Jupiter masses for them, and it also lists a fourth planet closer to the star {cite:p}`Christiansen2025`.
 Because little light of the star is in the way, the spectra can be very good.
 One example is VHS 1256 b, a companion of less than 20 Jupiter masses that orbits a pair of small stars.
 Its spectrum from the James Webb Space Telescope (JWST) contains water, methane, carbon monoxide and carbon dioxide, and also the trace of clouds of silicate, the material of rock {cite:p}`Miles2023`.
 
 The three views complement each other, because transits favour planets close to their star, whereas images favour planets far from it.
-One planet is rarely seen in all three ways.
 
 ### A planet that never transits
 
@@ -253,9 +249,7 @@ Most planets do not pass in front of their star as seen from Earth.
 If such a planet is hot and orbits close to a bright star, a spectrograph that separates single lines can still find its gases.
 The planet moves quickly on its orbit, so its lines shift back and forth by the Doppler effect, while the lines of the star hardly move.
 In the light of HD 179949 b, observed with the Very Large Telescope, such moving lines of carbon monoxide and water show that the planet reaches a radial velocity of about 143 km/s ({numref}`fig:w2-brogi-velocity`) {cite:p}`Brogi2014`.
-Star and planet move around their common centre of mass, so the ratio of their speeds gives the ratio of their masses.
-The tilt of the orbit reduces both measured speeds by the same factor, so it does not change this ratio.
-With the known mass of the star, the planet has a true mass of 0.98 Jupiter masses.
+The ratio of the speeds of star and planet gives the ratio of their masses, so the planet has a true mass of 0.98 Jupiter masses, although it never transits.
 
 <!-- Fig. 4 of Brogi et al. 2014 -->
 ```{figure} ../figures/week2/brogi_2014_velocity.avif
@@ -334,7 +328,7 @@ Two eclipses in 2023 then tested the two models, and they showed that the day si
 This is almost the highest temperature that a bare rock can reach at this distance from the star, whereas a thick atmosphere would carry heat to the night side and make the day side cooler.
 The light of the day side also lacks the bands of water that an atmosphere rich in water would show.
 Thin or very dry atmospheres remain possible, whereas the data exclude pure water vapour of more than about 0.1 bar and pure carbon dioxide of more than about 0.0001 bar.
-Because the planet may also have lost thin air to space over more than six billion years, the authors conclude that the planet is most likely a rock without air.
+The authors conclude that the planet is most likely a rock without air.
 The eclipses therefore suggest that the spots of the star shaped the signal of the transits.
 
 <!-- Fig. 4 (left panel) of Moran et al. 2023 -->
@@ -410,7 +404,7 @@ If the pressure at the measured radius were known, the overall depth would show 
 Posterior of the example in {numref}`fig:w2-three-models`. The horizontal axis is the amount of water in the gas, and the vertical axis is the pressure at the top of the cloud, with high clouds at the top. Dark blue means probable. The shapes at the sides show the probability of each unknown alone. The circles are the three models. Course-original figure ({script}`week2/posterior_stripe`).
 ```
 
-The shapes at the sides of the plot show each unknown alone, and there the amount of water stays open over a factor of more than a thousand.
+The amount of water alone stays open over a factor of more than a thousand.
 This range begins where the prior begins: the data exclude very much water, but they give no lower limit.
 Where a posterior ends at the same place as its prior, we see our own choice and not a measurement.
 
@@ -427,8 +421,7 @@ With it, the data can give a lower limit on the water, although a cloud of unkno
 
 ### The real case: WASP-39 b
 
-WASP-39 b orbits its star in about four days {cite:p}`Christiansen2025`, and its large scale height makes it one of the best targets.
-Its spectrum from Hubble contains three bands of water, at 0.95, 1.2 and 1.4 µm {cite:p}`Wakeford2018`.
+The spectrum of WASP-39 b from Hubble contains three bands of water, at 0.95, 1.2 and 1.4 µm {cite:p}`Wakeford2018`.
 
 In 2022 JWST observed the same planet, and the first result was a strong band of carbon dioxide at 4.3 µm {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
 A second study then covered the range from 0.5 to 5.5 µm in one piece ({numref}`fig:w2-rustamkulov-spectrum`) {cite:p}`Rustamkulov2023`.
@@ -452,8 +445,7 @@ For WASP-39 b, the published values disagree ({numref}`fig:w2-heavy-elements`).
 A retrieval with data from Hubble, the Very Large Telescope and Spitzer found 151 times the value of the Sun, with an uncertainty of about 50 {cite:p}`Wakeford2018`.
 The JWST data led to about 10 times the value of the Sun in two studies {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Rustamkulov2023`.
 However, the first team stated that it could not provide a reliable error bar, and in the second study one of four sets of models, which fits the data worse, preferred 100.
-In the mid-infrared, models with photochemistry (explained below) led to 7.1 to 8.0 times the value of the Sun, and other models to 10 to 30 times {cite:p}`Powell2024`.
-With the early studies, the published values range from less than the value of the Sun to 300 times this value {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Ma2026`.
+Over all studies, the published values range from less than the value of the Sun to 300 times this value {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023,Ma2026`.
 
 ```{figure} ../figures/week2/heavy_elements.avif
 :name: fig:w2-heavy-elements
@@ -487,11 +479,11 @@ Models in three dimensions predict about 600 to 900 K there, instead of the 1100
 In the cooler part of this range, a gas with the elements of the Sun should contain enough methane to be seen.
 JWST found no clear sign of it {cite:p}`Rustamkulov2023`.
 The missing methane has several possible explanations.
-One is a larger amount of heavy elements: with more oxygen in the gas, a larger part of the carbon forms carbon monoxide and carbon dioxide, and a smaller part forms methane.
+One is a larger amount of heavy elements: with more oxygen, a larger part of the carbon forms carbon monoxide and carbon dioxide.
 Another is a hotter edge, as a later analysis of the same data suggests.
 It finds 889 K where the air comes from the night side (the morning edge) and 1068 K where it comes from the day side (the evening edge), with errors of about 40 to 65 K {cite:p}`Espinoza2024`.
 In our calculation, a gas in balance at these temperatures contains less methane than JWST could detect, even with the elements of the Sun.
-Mixing and starlight, the topic of the next section, can also change the amount of methane.
+Mixing and starlight can also change the amount of methane.
 The missing methane alone therefore does not prove that the planet has more heavy elements, and the strong band of carbon dioxide is the better sign of them {cite:p}`JWSTTransitingExoplanetCommunityEarlyReleaseScienceTeam2023`.
 
 ```{figure} ../figures/week2/balance.avif
@@ -530,7 +522,6 @@ The authors describe the gases as consistent with chemistry in balance, so no ph
 However, they adjusted the amounts to fit the data.
 In one of their own calculations, an extreme case, most of the silicon monoxide disappears when clouds of silicate form.
 They do not exclude sulfur dioxide or claim that their solution is unique.
-Water and carbon dioxide are also part of their solution.
 In {numref}`fig:w2-one-bump` the bump consists of only a few points, but data with higher resolution also show it {cite:p}`Rustamkulov2023`, so noise is an unlikely cause.
 
 ```{figure} ../figures/week2/one_bump.avif

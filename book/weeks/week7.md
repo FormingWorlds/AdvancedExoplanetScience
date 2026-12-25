@@ -38,10 +38,9 @@ After this week you can
 
 The last three weeks explained how a rocky planet loses its air and how its interior can replace it, and now we look for this air.
 In {ref}`week 2 <week2>` we used spectra to find gases, and here we also use them to compare places on a planet.
-The day side and the night side can differ by hundreds of degrees.
 The James Webb Space Telescope (JWST) can now compare the day side with the night side, and the morning with the evening.
 Two questions lead through the chapter: which rocky planets have air, and how does the air of hot planets move?
-The rocky planets that we test in this chapter are hotter than Earth, so they test whether a rocky planet keeps its air, but they cannot tell us how common air like ours is.
+The rocky planets tested here are hotter than Earth, so they test whether a rocky planet keeps its air, not how common air like ours is.
 
 ## Which rocky planets have atmospheres?
 
@@ -86,7 +85,6 @@ It is not always the temperature of the ground, because we see a higher and ofte
 
 ### How hot is a rock without air?
 
-To interpret a measured temperature, we compare it with an expected one.
 For the day side, the expected temperature is {cite:p}`Koll2019`
 
 ```{math}
@@ -112,8 +110,7 @@ Therefore, the bare rock fits, and the planet with full heat transport does not.
 A dark rock without air thus has the hottest day side that is possible in this simple picture.
 Because its night side is very cold, the light of the planet changes strongly during an orbit ({numref}`fig:w7-three-planets`).
 Very thin air moves almost no heat, so the planet looks like bare rock unless the gas absorbs strongly at the observed wavelength {cite:p}`Kreidberg2019`.
-Air of medium thickness moves a part of the heat to the night side.
-Thick air can make both sides almost equally warm, so that the light of the planet hardly changes, but on very hot planets the difference can stay large, as we see below for hot Jupiters.
+Thick air can make both sides almost equally warm, so the light of the planet hardly changes, but on very hot planets the difference can stay large.
 
 ```{figure} ../figures/week7/three_planets.avif
 :name: fig:w7-three-planets
@@ -153,7 +150,7 @@ The space telescope Spitzer observed it for 100 hours ({numref}`fig:w7-kreidberg
 Three results agree with a rock without air.
 The day side is at 1040 ± 40 K, which is the temperature of a dark bare rock.
 The night side is not detected, and the data allow any temperature from 0 to 710 K.
-The light is strongest around the eclipse, which means that the hottest point lies directly below the star, where the star stands overhead.
+The light is strongest around the eclipse, so the hottest point lies directly below the star.
 The measured shift from this point is consistent with zero, with an error of 6 degrees.
 
 <!-- Fig. 1 of Kreidberg et al. 2019 -->
@@ -170,8 +167,8 @@ How much air does this exclude?
 {numref}`fig:w7-kreidberg-pressure` compares the measured depth with model atmospheres of oxygen and carbon dioxide.
 More carbon dioxide makes the eclipse shallower, because it absorbs light at 4.5 micrometres.
 For oxygen with little carbon dioxide, more air also makes it shallower, because air moves heat to the night side.
-All model atmospheres with more than 10 bar are excluded, which includes air as thick as on Venus (about 90 bar, {ref}`week 5 <week5>`).
-An atmosphere of pure carbon dioxide is excluded down to 0.006 bar, the pressure on Mars, but thin oxygen with little carbon dioxide still fits.
+All model atmospheres with more than 10 bar are excluded.
+An atmosphere of pure carbon dioxide is excluded down to 0.006 bar, but thin oxygen with little carbon dioxide still fits.
 In a model of the same study, however, the wind of the star removes such thin air, unless gas from the interior replaces it.
 
 <!-- Fig. 3 of Kreidberg et al. 2019 -->
@@ -186,8 +183,8 @@ Predicted eclipse depth of LHS 3844 b against the surface pressure. Black line w
 
 In three eclipses between 5 and 12 micrometres, JWST measured a day side of 985 K (+16, −17 K) {cite:p}`Zieba2026`.
 This is colder than the Spitzer value but consistent with it.
-Together with the Spitzer data, the JWST spectrum lowers the limit from 10 bar to about 1 bar, the pressure on Earth.
-This limit holds for carbon dioxide or oxygen, both with a trace of the volcanic gas sulfur dioxide and without clouds.
+Together with the Spitzer data, the JWST spectrum lowers the limit from 10 bar to about 1 bar.
+This limit holds for carbon dioxide or oxygen, both with a trace of sulfur dioxide and without clouds.
 Pure oxygen or nitrogen was not tested, and 1 bar of them may still be possible, because these gases absorb almost nothing at the observed wavelengths.
 
 ### TRAPPIST-1 b and c: one clear case and one open case
@@ -277,7 +274,7 @@ Eclipse depth of 55 Cancri e at 4.5 micrometres for five visits of JWST, with er
 
 Two studies of 2026 disagree about the gas.
 {cite:t}`Snellen2026`, in a preprint, searched the same five visits for the many bright lines of carbon monoxide that shift with the orbital motion of the planet.
-The combined signal of these lines reaches about 8σ on 18 November, the visit with the smallest depth.
+The combined signal of these lines reaches about 8σ in one visit.
 Two other visits show weak signs at about 3σ, and two show nothing.
 Bright lines mean that the temperature rises with height, the thermal inversion of {ref}`week 2 <week2>`.
 Lines this strong require a very steep rise, which models of a static atmosphere hardly produce.
@@ -355,7 +352,7 @@ Therefore, a planet that is brightest at this time is hottest in the east (disks
 
 What decides whether the hot spot moves?
 The wind carries the heated gas toward the night side, while the gas loses its heat to space.
-Two times compete: the time that the gas requires to cool, and the time that the wind requires to carry it over a distance of one planetary radius ({numref}`fig:w7-cooling-and-wind`).
+Two times compete: the cooling time of the gas, and the time the wind needs to carry it one planetary radius ({numref}`fig:w7-cooling-and-wind`).
 If the gas cools much faster than the wind moves it, the heat never leaves the day side, so the night side is cold and the hot spot stays below the star.
 The faster the wind, the further the hot spot moves to the east, and the smaller the contrast between day and night becomes.
 If the wind is much faster than the cooling, the whole planet has nearly the same temperature.
@@ -393,7 +390,6 @@ Contrast between day and night of nine hot Jupiters against the equilibrium temp
 
 Spitzer observed the hot Jupiter HD 189733 b for 33 hours, slightly more than half an orbit ({numref}`fig:w7-knutson-map`) {cite:p}`Knutson2007`.
 At 8 micrometres, the faintest side that turned toward us is at 973 ± 33 K and the brightest side 1212 ± 11 K.
-Both values are averages over the half of the planet that we see.
 The night side is thus far from cold, which requires an atmosphere that carries heat there.
 The peak comes 2.3 ± 0.8 hours before the eclipse, or 16 ± 6 degrees in the orbit, so the map has its brightest region in the east.
 
@@ -448,8 +444,7 @@ A phase curve contains almost no information about latitude.
 The edges of an eclipse show how far a bright region lies from the equator, although not whether it lies north or south.
 When the planet slides behind the star, the star covers it strip by strip, and the strips are tilted if the planet does not cross behind the centre of the star.
 Building a map from these strips is called **eclipse mapping**, and {cite:t}`Hammond2024` did this for the hot Jupiter WASP-43 b ({numref}`fig:w7-hammond-map`).
-The map puts the hot spot 7.75 ± 0.36 degrees east.
-This small error holds only for one way to build the map, and other ways lead to about 0 to 20 degrees.
+The map puts the hot spot about 8 degrees east, and other ways to build the map lead to about 0 to 20 degrees.
 
 <!-- Fig. 3, first panel, of Hammond et al. 2024 -->
 ```{figure} ../figures/week7/hammond_2024_map.avif
@@ -550,9 +545,9 @@ A planet with locked rotation in front of its star, as we see it, with north up 
 
 {cite:t}`Espinoza2024` separated the two edges for WASP-39 b, the example planet of {ref}`week 2 <week2>`.
 This is possible because the leading (morning) edge touches the star first, so two edges of different size make the transit slightly asymmetric.
-However, a small error in the time of the transit has a similar effect, so the method requires a very precise orbit, which the authors took from other data.
+However, a small error in the time of the transit has a similar effect, so the method requires a very precise orbit.
 The evening edge has a transit depth that is larger by 405 ± 88 ppm on average ({numref}`fig:w7-espinoza-edges`).
-The best explanation is an evening edge that is hotter by about 180 K, with an error of about 60 K, because hot air extends further out.
+The best explanation is an evening edge hotter by about 180 ± 60 K, because hot air extends further out.
 Models suggest that the morning edge also has more clouds, but the data do not prove this.
 
 <!-- Fig. 2b of Espinoza et al. 2024 -->
@@ -572,10 +567,10 @@ During a transit the night side faces us.
 At the evening edge the jet comes from the day side behind the planet and blows toward us, and at the morning edge it returns to the day side and blows away from us.
 A spectrograph with a very high resolution can therefore see two opposite shifts in the lines of the planet.
 A transit of the hot Jupiter WASP-127 b, observed with the Very Large Telescope, shows water and carbon monoxide, each with two signals ({numref}`fig:w7-nortmann-peaks`) {cite:p}`Nortmann2025`.
-One moves toward us and the other away from us, each at about 8 km/s.
+The two signals move in opposite directions, each at about 8 km/s.
 In the best model the air moves at 9.3 km/s at the equator.
 A locked rotation of the planet explains 1.6 km/s of this speed, so the jet moves at 7.7 ± 0.2 km/s relative to the planet.
-The jet is much faster than the usual 2 to 4 km/s of the models, and faster than sound, which moves at about 3 km/s there.
+The jet is much faster than the usual 2 to 4 km/s of the models.
 
 <!-- Fig. 2, bottom row, of Nortmann et al. 2025 -->
 ```{figure} ../figures/week7/nortmann_2025_peaks.avif

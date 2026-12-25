@@ -50,8 +50,7 @@ In the middle is the **core**, which consists mostly of iron.
 Around it lies the **mantle**, a thick layer of **silicate** rock, which is made of silicon, oxygen and metals such as magnesium and iron.
 In {ref}`week 3 <week3>` and {ref}`week 4 <week4>` the word core mostly meant the whole solid body below the gas, but here it means only the iron centre.
 The mantle is covered by the **crust**, a thin skin of lighter rock.
-In Earth the core reaches out to 3,480 km from the centre, and the mantle fills almost all of the rest up to 6,371 km.
-These borders were derived from the waves of earthquakes, which change their speed from layer to layer {cite:p}`Dziewonski1981`.
+The borders between these layers in Earth were derived from the waves of earthquakes, which change their speed from layer to layer {cite:p}`Dziewonski1981`.
 
 ```{figure} ../figures/week5/earth_cut.avif
 :name: fig:w5-earth-cut
@@ -171,14 +170,11 @@ For one ocean of water (the mass of Earth's oceans), this happens at a surface t
 At such a temperature the rock at the surface begins to melt.
 These models assume that rising and sinking gas mixes the steam down to the ground, and without this mixing the surface stays cooler {cite:p}`Nicholls2024`.
 
-In the classic model of {cite:t}`Kasting1988` without clouds, the runaway starts at 1.4 times the sunlight of Earth today.
-Newer models without clouds find a lower value ({ref}`week 8 <week8>`).
 
 We can now compare Earth and Venus with the limit ({numref}`fig:w5-earth-venus-limit`).
 The young Sun had about 70 percent of its brightness today {cite:p}`Kasting1988`.
 A young Earth that reflected 30 percent of the light therefore absorbed 167 W/m², which is far below the limit.
 A young Venus with the same albedo absorbed 319 W/m², which is above it.
-It received about 1.3 times the sunlight of Earth today, which is less than the classic value for the runaway but more than the newer ones.
 The albedo of the young Venus is unknown, and bright clouds that reflected 70 percent of the light would lower the absorbed sunlight to only 137 W/m².
 For a young planet under steam this is an extreme case, because in newer models atmospheres rich in water reflect little light, even with thick clouds {cite:p}`Marcq2017`.
 A planet reflects more if its air is rich in carbon dioxide and poor in water.
@@ -288,12 +284,8 @@ Earth is clearly type I.
 Venus at 0.72 au, however, is so close to the border that the model cannot say which type it is.
 In the model of {cite:t}`Lebrun2013`, water condenses after 0.1 million years on Mars, 1.5 million years on Earth and 10 million years on Venus ({numref}`fig:w5-first-ocean-times`).
 These times assume that thick clouds reflect 70 percent of the light.
-Venus can also end without any ocean.
-The same group later corrected an error in the atmosphere of this model, which had lost only about half as much heat as it should {cite:p}`Marcq2017`.
-In a test at 1 au, the planet in the corrected model becomes solid about 2.5 times faster, but the two types of planet remain.
-The same authors also assumed that the planet reflects 20 percent of the light instead of 70 percent.
-A darker planet absorbs more sunlight and therefore cools more slowly.
-The young Venus would absorb about 365 W/m², which is above the limit, so in our estimate it would have no ocean, unless air rich in carbon dioxide and poor in water kept it bright.
+The same group later corrected an error in the atmosphere of this model, and the planet in the corrected model becomes solid about 2.5 times faster, but the two types of planet remain {cite:p}`Marcq2017`.
+If the young Venus reflected only 20 percent of the light, it would absorb about 365 W/m², which is above the limit, so in our estimate it would end without an ocean.
 The times in the figure are therefore uncertain, most of all for Venus.
 
 ```{figure} ../figures/week5/first_ocean_times.avif
@@ -344,9 +336,7 @@ Two histories of Venus that end with the same dry planet. The bars are schematic
 The estimates above treat the atmosphere as mostly steam, although magma can release many other gases.
 A wider set of calculations therefore covers 1,029 cases of a planet like Earth around a star like the Sun, with different orbits and amounts of hydrogen, carbon and available oxygen (explained below) {cite:p}`Nicholls2024`.
 The models do not include the escape of gas, so they cannot show which planets become dry.
-In 40 percent of the cases the planet became solid, and in 60 percent it kept a permanent magma ocean.
-This share depends on the chosen distances, so it is not the share among real planets.
-The orbit has the largest effect ({numref}`fig:w5-nicholls`).
+The orbit has the largest effect on whether a planet becomes solid ({numref}`fig:w5-nicholls`).
 Beyond 2 au all planets become solid, whereas at 0.74 au only a small part does, and at the three smallest distances none.
 The amount of hydrogen comes second.
 A thick layer of H₂ causes a strong greenhouse effect, because H₂ molecules absorb infrared light when they collide, although a single one absorbs almost none.
@@ -406,8 +396,7 @@ When only 1 percent of the mantle is still molten, 211 bar are in the air.
 ```
 
 This law was measured in the laboratory ({numref}`fig:w5-sossi-solubility`).
-Mantle rock was melted at 2173 K in gases with a known amount of water vapour and cooled so fast that it became glass.
-Infrared light then showed how much water the glass contains {cite:p}`Sossi2023`.
+Mantle rock was melted at 2173 K in gases with a known amount of water vapour {cite:p}`Sossi2023`.
 The fitted exponent is 0.47, close to the 0.5 of a square root.
 However, the experiments reached only 0.027 bar of water vapour, so the values for a real magma ocean with tens or hundreds of bar are an extrapolation.
 
@@ -512,7 +501,6 @@ Pressure of the gases above a magma ocean while the molten part of the mantle (m
 ## Open question: do sub-Neptunes make their own water?
 
 Sub-Neptunes, the planets with about 1.75 to 3.5 Earth radii from {ref}`week 1 <week1>`, can have a thick envelope of hydrogen gas above hot magma.
-This is one of the two explanations of {ref}`week 3 <week3>` for their size.
 The magma has never been observed, because the gas hides it.
 
 Where hydrogen and magma touch, they can react ({numref}`fig:w5-hydrogen-makes-water`).
@@ -520,7 +508,6 @@ Magma contains iron oxide, FeO, and hydrogen can take the oxygen away from the i
 
 $$ \mathrm{FeO + H_2 \rightarrow Fe + H_2O} $$
 
-At high pressure, hydrogen and metallic iron can also take oxygen from the silicate itself {cite:p}`Kimura2026`.
 
 Therefore, water in an atmosphere does not prove that a planet received ice or formed beyond the snow line of {ref}`week 3 <week3>`.
 
@@ -552,9 +539,8 @@ A sample after an experiment at 22.4 gigapascal and 4100 K. Left: its two sides 
 
 Two models of whole planets use different methods and find the same main effect: added hydrogen dilutes the water ({numref}`fig:w5-two-models`).
 {cite:t}`Werlen2025` took a computed population of planets at the moment when the gas disk is gone, and calculated the chemical balance of metal, magma and gas once.
-Even planets that had received up to 30 percent of their mass as water ice lost most of this water, because its hydrogen became H₂ gas or went into the rock and the metal, and no planet kept more than 1.5 percent of its mass as water.
-The share of water in the mass of the atmosphere alone is often much higher.
-It often lies between 10 and 90 percent if the atmosphere is thin, but mostly below 10 percent if it has more than a tenth of the mass of the planet.
+Even planets that had received up to 30 percent of their mass as water ice lost most of this water, because its hydrogen became H₂ gas or went into the rock and the metal.
+The atmosphere contains mostly less than 10 percent of water by mass if it has more than a tenth of the mass of the planet, and often more if it is thin.
 {cite:t}`Kimura2026` instead followed the growth of a planet step by step, with a fixed store of oxygen that hydrogen can take from the magma.
 Above about 3 Earth masses this store typically runs out before the disk is gone.
 Hydrogen that arrives later then dilutes the water, to about 15 percent of the lower atmosphere at 5 Earth masses in the standard case.
@@ -588,7 +574,7 @@ Interior of a sub-Neptune in which hydrogen and silicate mix (schematic). In the
 
 Can an observation tell where the water comes from?
 In the model of {cite:t}`Kite2020`, hydrogen from the disk that reacts with magma cannot make a gas whose particles have a mean mass above about 7, on a scale where H₂ has 2 and H₂O has 18.
-This corresponds to about 20 percent of hydrogen and 80 percent of water by mass, or to only about 31 percent of water when we count molecules.
+This corresponds to about 20 percent of hydrogen and 80 percent of water by mass.
 Thus, a gas with heavier particles would point to water or carbon that arrived in solid bodies, as long as no hydrogen has escaped since.
 However, the test depends on the model, because {cite:t}`Werlen2025` find some atmospheres with even more water that was made mainly by reactions.
 Mass and radius alone do not answer the question {cite:p}`Lichtenberg2025`, so a spectrum of the atmosphere is required, as for K2-18 b in {ref}`week 8 <week8>`.
