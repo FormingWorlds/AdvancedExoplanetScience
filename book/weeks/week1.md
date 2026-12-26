@@ -584,11 +584,28 @@ Since 2018 the space telescope TESS has searched almost the whole sky for transi
 Other telescopes can therefore study its planets in detail.
 
 Astrometry needed more time, because the motion of a star on the sky is tiny, and only 17 of the confirmed planets were found with it.
-On 2 December 2026 the fourth data release of Gaia added thousands of candidates {cite:p}`GaiaCollaboration2026`.
-{numref}`fig:w1-gaia-candidates` shows 2110 candidates that are probably planets.
-Almost all of these have more than 1 Jupiter mass and are at 1 to 4 au from their star.
-The objects of Gaia, however, are still candidates: a pair of two similar stars can imitate the small motion, because both of them shine and the centre of their light hardly moves.
-Each candidate therefore requires a second proof.
+This changed on 2 December 2026, when the fourth data release of Gaia (DR4) published about 9600 candidates, of which [about 8600 are new](https://www.cosmos.esa.int/web/gaia/dr4-exoplanets).
+Before, about 7700 candidates of Kepler, its second mission K2 and TESS were waiting for a confirmation, so Gaia more than doubled the list ({numref}`fig:w1-gaia-counts`).
+
+The number of confirmed planets, however, has hardly changed, because most candidates still require a second proof, for example with radial velocities.
+In addition, the list goes up to 30 Jupiter masses, whereas a common upper limit for a planet is about 13.
+Of the about 8200 candidates from the motion of the star on the sky, only 3654 can be below this limit, and of the eight new objects that the catalogue confirms, four are above it {cite:p}`GaiaCollaboration2026`.
+A pair of two similar stars can also imitate the small motion, because both of them shine and the centre of their light hardly moves.
+In an earlier release of Gaia, about 30 to 50 percent of the tested candidates around small, cool stars were such pairs {cite:p}`GaiaCollaboration2026`.
+In a sample of nearby stars, a second study of the Gaia team could almost exclude such a pair for 566 giant planets {cite:p}`Segransan2026`.
+
+{numref}`fig:w1-gaia-candidates` shows why these candidates are important.
+Almost all of the 2110 probable planets in it have more than 1 Jupiter mass and are at 1 to 4 au from their star.
+In this region, the NASA Exoplanet Archive contains only about 500 confirmed giant planets with a known mass or minimum mass {cite:p}`Christiansen2025`.
+
+```{figure} ../figures/week1/gaia_counts.avif
+:name: fig:w1-gaia-counts
+:alt: Bar chart with 6488 confirmed planets, about 7700 earlier candidates, and about 9600 candidates of Gaia, of which 3654 can be below 13 Jupiter masses, 2303 are probably planets, and for 566 a pair of stars is almost excluded.
+:width: 85%
+:align: center
+
+Confirmed planets and candidates in December 2026. The lower three bars are parts of the list of Gaia: candidates with a lower mass limit below 13 Jupiter masses, those of them that are planets with a probability above 50 percent, and giant planets for which a pair of stars is almost excluded. This last test was made only for a sample of nearby stars, so the other candidates did not necessarily fail it. The candidates from transits and radial velocities are only in the bar "all", and about 1000 objects in it were known before. Data: {cite:t}`Christiansen2025`, 26 December 2026, [ESA](https://www.cosmos.esa.int/web/gaia/dr4-exoplanets), the catalogue {cite:p}`GaiaCollaboration2026` and a second study of the Gaia team {cite:p}`Segransan2026`. Course-original figure ({script}`week1/gaia_counts`).
+```
 
 ```{figure} ../figures/week1/gaia_candidates.avif
 :name: fig:w1-gaia-candidates
