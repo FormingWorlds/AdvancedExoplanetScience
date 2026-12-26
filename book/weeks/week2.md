@@ -23,7 +23,7 @@ How we measure the spectra of exoplanets, and how we infer the composition and t
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 2 (PDF)](../_static/slides/week2.pdf) |
-| Papers for the student talks | [Charbonneau et al. (2002)](https://doi.org/10.1086/338770), [Snellen et al. (2010)](https://doi.org/10.1038/nature09111), [Tsai et al. (2023)](https://doi.org/10.1038/s41586-023-05902-2) |
+| Papers for the student talks | [Charbonneau et al. (2002)](https://scixplorer.org/abs/2002ApJ...568..377C/abstract), [Snellen et al. (2010)](https://scixplorer.org/abs/2010Natur.465.1049S/abstract), [Tsai et al. (2023)](https://scixplorer.org/abs/2023Natur.617..483T/abstract) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals

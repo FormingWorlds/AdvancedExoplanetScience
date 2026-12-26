@@ -23,7 +23,7 @@ Which rocky planets have atmospheres, what phase curves measure, and how the atm
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 7 (PDF)](../_static/slides/week7.pdf) |
-| Papers for the student talks | [Showman and Guillot (2002)](https://doi.org/10.1051/0004-6361:20020101), [Koll (2022)](https://doi.org/10.3847/1538-4357/ac3b48), [Ducrot et al. (2025)](https://doi.org/10.1038/s41550-024-02428-z) |
+| Papers for the student talks | [Showman and Guillot (2002)](https://scixplorer.org/abs/2002A%26A...385..166S/abstract), [Koll (2022)](https://scixplorer.org/abs/2022ApJ...924..134K/abstract), [Ducrot et al. (2025)](https://scixplorer.org/abs/2025NatAs...9..358D/abstract) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals

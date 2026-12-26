@@ -3,9 +3,9 @@
 Formats bibliography entries in Chicago Manual of Style 17th edition
 author-date format:
 
-  Article:  Author. Year. "Title." *Journal* Volume(Number): Pages. doi:DOI. URL.
-  Book:     Author. Year. *Title*. Edition. Place: Publisher. doi:DOI. URL.
-  Chapter:  Author. Year. "Title." In *Book*, edited by Editor, Pages. Place: Publisher. doi:DOI. URL.
+  Article:  Author. Year. "Title." *Journal* Volume(Number): Pages. doi:DOI, SciX.
+  Book:     Author. Year. *Title*. Edition. Place: Publisher. doi:DOI, SciX.
+  Chapter:  Author. Year. "Title." In *Book*, edited by Editor, Pages. Place: Publisher. doi:DOI, SciX.
 
 Labels are empty (hidden via CSS); inline citations use sphinxcontrib-bibtex's
 author_year reference style instead.
@@ -180,9 +180,14 @@ class Style(BaseStyle):
     # ------------------------------------------------------------------
 
     def format_web_refs(self, e):
+        """Link to the paper's entry in SciX, or to the DOI or URL of an entry without a bibcode."""
+        if 'bibcode' in e.fields:
+            return sentence[
+                optional[join['doi:', field('doi', raw=True)]],
+                self.format_scix(e),
+            ]
         return sentence[
             optional[self.format_doi(e)],
-            optional[self.format_eprint(e)],
             optional[self.format_url(e)],
         ]
 
@@ -190,9 +195,9 @@ class Style(BaseStyle):
         url = join['https://doi.org/', field('doi', raw=True)]
         return href(url)[join['doi:', field('doi', raw=True)]]
 
-    def format_eprint(self, e):
-        url = join['https://arxiv.org/abs/', field('eprint', raw=True)]
-        return href(url)[join['arXiv:', field('eprint', raw=True)]]
+    def format_scix(self, e):
+        bibcode = field('bibcode', apply_func=lambda b: b.replace('&', '%26'), raw=True)
+        return href(join['https://scixplorer.org/abs/', bibcode, '/abstract'])['SciX']
 
     def format_url(self, e):
         url = field('url', raw=True)

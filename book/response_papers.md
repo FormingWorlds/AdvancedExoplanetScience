@@ -21,9 +21,9 @@ You choose one of three papers about the first discoveries of exoplanets, and yo
 
 | Paper | Published in |
 |---|---|
-| Wolszczan and Frail (1992), [A planetary system around the millisecond pulsar PSR1257 + 12](https://doi.org/10.1038/355145a0) | *Nature* 355, 145 |
-| Mayor and Queloz (1995), [A Jupiter-mass companion to a solar-type star](https://doi.org/10.1038/378355a0) | *Nature* 378, 355 |
-| Charbonneau et al. (2000), [Detection of Planetary Transits Across a Sun-like Star](https://doi.org/10.1086/312457) | *The Astrophysical Journal* 529, L45 |
+| Wolszczan and Frail (1992), [A planetary system around the millisecond pulsar PSR1257 + 12](https://scixplorer.org/abs/1992Natur.355..145W/abstract) | *Nature* 355, 145 |
+| Mayor and Queloz (1995), [A Jupiter-mass companion to a solar-type star](https://scixplorer.org/abs/1995Natur.378..355M/abstract) | *Nature* 378, 355 |
+| Charbonneau et al. (2000), [Detection of Planetary Transits Across a Sun-like Star](https://scixplorer.org/abs/2000ApJ...529L..45C/abstract) | *The Astrophysical Journal* 529, L45 |
 
 From week 2 on, you search for your own paper.
 
@@ -76,18 +76,23 @@ Three criteria make it a good question:
 - **Scale** is its length. Can you answer the question, or a large part of it, with one paper per person? It must not be so small that a quick search gives the answer.
 - **Clarity** is how precisely it points. Do all readers understand the question in the same way?
 
-These criteria come from the [Question Productivity Index](https://beaglelearning.com/question-productivity-index-qpi) of Beagle Learning, described by Lindy Elkins-Tanton.
-Each group question gets 0 to 5 points per criterion, so 15 points in total, and counts for 1% of the final grade.
+The question productivity matrix shows how we mark the question of your group.
+Each criterion gets 0 to 5 points, so a question has at most 15 points, and it counts for 1% of the final grade.
 All members of the group who are present get the same points.
 
-| Points | Value | Scale | Clarity |
-|---|---|---|---|
-| 5 | The answer directly helps to answer the main question. | The size is right for one response paper per person. | The question is clear and easy to understand. |
-| 3 | The answer might help. | The question is too big and must be split into smaller ones. | Some words are vague, but others can still understand it. |
-| 1 | The answer does not help. | A quick search gives the answer. | It is not clear what the question means or how to answer it. |
-| 0 | It is not a question. | It is not a question. | It is not a question. |
+```{table} The question productivity matrix of this course. Find the row that fits your question in each column, and add the three numbers. A question between two rows gets 4 or 2 points.
+:name: tab:question-matrix
+:class: question-matrix
 
-We give 4 or 2 points for a question between two rows.
+| Points | Value: does the answer help us to find out how unique Earth is? | Scale: how much work is the answer? | Clarity: do all readers understand the question in the same way? |
+|:---:|---|---|---|
+| 5 | The answer **directly helps** to answer the main question of the course. | The size is **just right** for one response paper per person. | The question is **clear** and easy to understand. |
+| 4 | | | |
+| 3 | The answer **might help** to answer the main question. | The question is **too big**. You must split it into smaller questions. | Some words are **vague**, but others can still understand the question. |
+| 2 | | | |
+| 1 | The answer **does not help** to answer the main question. | The question is **too small**. A quick search gives the answer. | It is **not clear** what the question means or how to answer it. |
+| 0 | It is not a question. | It is not a question. | It is not a question. |
+```
 
 ## Marking scheme
 

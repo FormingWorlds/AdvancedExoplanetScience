@@ -25,7 +25,7 @@ The tutorial and the Friday review session prepare you for the {doc}`exam <../ex
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 8 (PDF)](../_static/slides/week8.pdf) |
-| Papers for the student talks | [Sagan et al. (1993)](https://doi.org/10.1038/365715a0), [Narita et al. (2015)](https://doi.org/10.1038/srep13977), [Wogan et al. (2024)](https://doi.org/10.3847/2041-8213/ad2616) |
+| Papers for the student talks | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Narita et al. (2015)](https://scixplorer.org/abs/2015NatSR...513977N/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals
@@ -86,7 +86,7 @@ The **habitable zone** is the range of distances from a star where a rocky plane
 Here, suitable means an atmosphere of N₂, CO₂ and H₂O, in amounts that can be very different from those on Earth.
 In the classic definition from 1993, the amount of CO₂ adjusts to the temperature and keeps the climate stable between the two edges (next section).
 The edges were calculated again with better data on how H₂O and CO₂ absorb light, in a climate model with one dimension, the height in the atmosphere, and without clouds {cite:p}`Kopparapu2013`.
-For the Sun it predicts a habitable zone from 0.99 to 1.67 au ({numref}`fig:w8-habitable-zone`), which includes a later [correction](https://doi.org/10.1088/0004-637X/770/1/82) by the authors.
+For the Sun it predicts a habitable zone from 0.99 to 1.67 au ({numref}`fig:w8-habitable-zone`), which includes a later [correction](https://scixplorer.org/abs/2013ApJ...770...82K/abstract) by the authors.
 Earth is thus very close to the inner edge in this model.
 
 ```{figure} ../figures/week8/habitable_zone.avif

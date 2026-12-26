@@ -20,6 +20,20 @@
 /* Boxes with learning goals: the {highlights} directive */
 blockquote.highlights { border-left: 4px solid var(--pst-color-primary); background: var(--pst-color-primary-bg); padding: .8em 1em; margin: 1.5em 0; }
 
+/* Question productivity matrix: the points as steps of one colour, narrow rows for 4 and 2 */
+table.question-matrix { table-layout: fixed; border-collapse: separate; border-spacing: 3px; }
+table.question-matrix :is(th, td) { border: 0; padding: .7rem .8rem; vertical-align: top; }
+table.question-matrix th { background: none; font-weight: 500; line-height: 1.35; vertical-align: bottom; }
+table.question-matrix th:first-child, table.question-matrix td:first-child { width: 4.5rem; text-align: center; vertical-align: middle; font-family: var(--pst-font-family-monospace); }
+table.question-matrix tbody td { background: color-mix(in srgb, var(--pst-color-primary) var(--step), var(--pst-color-background)) !important; }
+table.question-matrix tbody tr:nth-child(1) { --step: 34%; }
+table.question-matrix tbody tr:nth-child(2) { --step: 27%; }
+table.question-matrix tbody tr:nth-child(3) { --step: 20%; }
+table.question-matrix tbody tr:nth-child(4) { --step: 14%; }
+table.question-matrix tbody tr:nth-child(5) { --step: 8%; }
+table.question-matrix tbody tr:nth-child(6) { --step: 3%; }
+table.question-matrix tbody tr:is(:nth-child(2), :nth-child(4)) td { padding-block: .2rem; }
+
 /* Author-year bibliography: hanging indent, no labels */
 div.citation span.label, div.citation span.backrefs { display: none; }
 div.citation { display: block; padding-left: 2em; text-indent: -2em; margin-bottom: .5em; }
