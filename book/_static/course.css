@@ -24,7 +24,7 @@ blockquote.highlights { border-left: 4px solid var(--pst-color-primary); backgro
 table.question-matrix { table-layout: fixed; border-collapse: separate; border-spacing: 3px; }
 table.question-matrix :is(th, td) { border: 0; padding: .7rem .8rem; vertical-align: top; }
 table.question-matrix th { background: none; font-weight: 500; line-height: 1.35; vertical-align: bottom; }
-table.question-matrix th:first-child, table.question-matrix td:first-child { width: 4.5rem; text-align: center; vertical-align: middle; font-family: var(--pst-font-family-monospace); }
+table.question-matrix th:first-child, table.question-matrix td:first-child { width: 5.5rem; padding-inline: .4rem; text-align: center; vertical-align: middle; font-family: var(--pst-font-family-monospace); }
 table.question-matrix tbody td { background: color-mix(in srgb, var(--pst-color-primary) var(--step), var(--pst-color-background)) !important; }
 table.question-matrix tbody tr:nth-child(1) { --step: 34%; }
 table.question-matrix tbody tr:nth-child(2) { --step: 27%; }
