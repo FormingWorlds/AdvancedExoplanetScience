@@ -110,6 +110,7 @@ Week 8 · 30 Mar
 ## How to use the week pages
 
 Each page has the full text of the lecture with its figures and references, and a link to the slides.
+All slides are also on {doc}`one page <lecture_slides>` as PDF files.
 It starts with the learning goals.
 Near the end, a table says for the main claims what was measured, what was assumed, and how sure we are.
 After it you find common mistakes, open questions with papers to start from, and links to the other weeks.

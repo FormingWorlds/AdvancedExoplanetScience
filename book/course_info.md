@@ -70,6 +70,7 @@ If you miss a discussion in weeks 1 to 6 without a good reason, you get no point
 ## Course materials
 
 The page of each week has the text of the lecture with its figures and references, the slides, the worksheet, and, from week 2, the papers for the student talks.
+The page {doc}`Lecture slides <lecture_slides>` has the slides of all weeks as PDF files.
 The solutions of the worksheet follow on Thursday, after the tutorial.
 The {doc}`glossary <glossary>` explains the technical words, and one page collects all {doc}`equations <equations>`.
 

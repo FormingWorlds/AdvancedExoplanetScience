@@ -20,6 +20,9 @@ parts:
       - file: weeks/week6
       - file: weeks/week7
       - file: weeks/week8
+  - caption: Slides
+    chapters:
+      - file: lecture_slides
   - caption: Reference
     chapters:
       - file: glossary
