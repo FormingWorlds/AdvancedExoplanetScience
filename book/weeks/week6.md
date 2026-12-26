@@ -621,7 +621,7 @@ Because each test can mislead us, a convincing case requires more than one of th
 | The surface of LHS 3844 b is dark and is not the granite with the most silica {cite:p}`Paragas2026,Zieba2026`. | Eleven eclipses with JWST from 5 to 12 micrometres, and an older measurement with Spitzer. In the first three eclipses, slabs of basalt and of a granite with less silica fit, and the granite with the most silica disagrees at 8.9 sigma. | The surface has no air above it and resembles rocks from laboratory collections. | **High for the dark surface, low for the type of rock.** The combined spectrum of all eleven eclipses has a weak feature beyond 10 micrometres, which none of the rock samples in two laboratory collections fits, unless it comes from the instrument. The first data also fit a powder that small impacts and the stellar wind have darkened. The later data speak against loose grains. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **The mantle of Earth is not liquid magma.** Hot solid rock flows very slowly, and only a small part of it melts, mostly near the surface. A magma ocean ({ref}`week 5 <week5>`) is a different state.
 - **A higher Rayleigh number does not mean plate tectonics.** It means strong convection. Plates also need a lithosphere that breaks.

@@ -112,7 +112,7 @@ Week 8 · 30 Mar
 Each page has the full text of the lecture with its figures and references, and a link to the slides.
 It starts with the learning goals.
 Near the end, a table says for the main claims what was measured, what was assumed, and how sure we are.
-After it you find common mistakes, open questions with papers to start from, and links to the other weeks.
+After it you find common misconceptions, open questions with papers to start from, and links to the other weeks.
 All slides are also on {doc}`one page <lecture_slides>` as PDF files.
 The {doc}`glossary <glossary>` explains the technical words of all weeks, and one page collects the numbered {doc}`equations <equations>`.
 

@@ -571,7 +571,7 @@ Calculated radius of two sub-Neptunes against their age, on a logarithmic axis. 
 | Earth finished its growth with at least one giant impact after the gas disk was gone {cite:p}`Chambers2001,Morbidelli2025,Canup2001,Johansen2021`. | Ages and isotopes of meteorites and of rocks from Earth and Moon, the spin of the system of Earth and Moon, and the small iron core of the Moon. | The computer models start with the correct bodies, and the known meteorites represent the material of Earth. For iron this is not fully true {cite:p}`Hopp2026`. | **Medium.** At least one late impact is part of both models. How much of the mass came from collisions and how much from pebbles is disputed, and new data for iron point to collisions {cite:p}`Hopp2026`. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **Gravity does not pull dust together from the start.** Small grains stick by forces between their surfaces. Gravity becomes important only for dense clumps of pebbles and for bodies of kilometres and larger.
 - **An occurrence rate of 0.13 does not mean that 13 percent of the stars have such a planet.** It is the mean number of planets per star. One star can have several planets, so the percentage of stars with a planet can be lower.

@@ -847,7 +847,7 @@ Published numbers of Earth-like planets per star, called $\eta_\oplus$ (eta Eart
 | Planets with the size and the orbit of Earth are common around stars like the Sun. This claim is still open {cite:p}`Fernandes2025,Thompson2018`. | A few weak candidates at the limit of Kepler, and many planets that are larger or closer to their star. | That the number of planets changes smoothly toward planets like Earth. | **Low.** The published values differ by more than a factor of 10. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **The diagram of known planets is not a map of what exists.** It shows what exists multiplied by what we can detect.
 - **The equilibrium temperature is not the temperature of the surface.** It uses an assumed albedo and no greenhouse effect. The equilibrium temperature of Venus is lower than that of Earth, although its surface is far hotter.

@@ -597,7 +597,7 @@ A spectrum shows only the upper air, however, which can contain less water than 
 | Magma makes an important part of the water in the atmospheres of sub-Neptunes {cite:p}`Miozzi2025,Werlen2025,Kimura2026`. | Laboratory experiments on the reaction of hydrogen with molten rock. No observation of a planet proves this origin of its water. | Magma and gas touch and are in chemical balance, and enough iron oxide is available. | **Low.** The reaction is real, but hydrogen dilutes the water in both models of whole planets. They use different methods and were not compared for the same planets. Hydrogen and rock can also mix completely {cite:p}`Rogers2025`. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **A greenhouse gas is not a glass roof that traps the air.** The gas absorbs infrared light, so the planet radiates to space from a higher and colder layer, and the surface must be warmer to balance the sunlight.
 - **In a runaway greenhouse the temperature does not rise without end.** The heating stops when the planet again gives off as much heat as it absorbs.

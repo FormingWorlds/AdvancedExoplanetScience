@@ -596,7 +596,7 @@ Signal of water (left), carbon monoxide (centre) and both together (right) in WA
 | WASP-43 b has clouds on its night side {cite:p}`Bell2024`. | The spectrum from 5 to 10.5 micrometres during a full orbit: 1524 ± 35 K on the day side and 863 ± 23 K on the night side. | The 31 model runs contain the important physics, and the dark night side does not come from stronger friction {cite:p}`Komacek2016` or another composition. | **Medium.** Models with clouds fit better, but no model fits all data, and the clouds are not detected directly. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **"No thick atmosphere" does not mean "no atmosphere".** The data exclude thick air, for example more than 10 bar on LHS 3844 b. Thinner air is often still possible, and on this planet perhaps even 1 bar of pure oxygen or nitrogen.
 - **A cold day side does not always mean that winds carry heat away.** A bright surface or clouds also make the day side colder, and a gas that absorbs in the observed band makes it look colder. At 1800 to 2150 K, TOI-561 b looks colder than a dark planet with full heat transport, which would be at 2310 K {cite:p}`Teske2025`, so heat transport alone may not be enough.

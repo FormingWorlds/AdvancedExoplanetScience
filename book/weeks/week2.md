@@ -586,7 +586,7 @@ Has the signal been seen more than once, and with more than one instrument?
 | The rocky planet GJ 486 b has an atmosphere rich in water {cite:p}`Moran2023,Rackham2018,WeinerMansfield2024`. | A spectrum from two transits that fits better with water, on the planet or in star spots, than with a flat line. For the spots the odds are between 16 and 255 to 1. | The light behind the planet is the same as the mean light of the star. | **Low.** A star with spots explains the transits equally well, and the hot day side excludes pure water vapour of more than about 0.1 bar. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **Peak or dip?** In a transmission spectrum the vertical axis is usually the transit depth, so an absorbing gas produces a peak. In the light of the planet itself, the same gas produces a dip if the temperature falls with height. Therefore, check first what "up" means in a figure.
 - **A large planet alone does not make a large signal.** The signal grows with the radius of the planet times the scale height, divided by the square of the radius of the star, and an atmosphere made mainly of a heavy gas such as carbon dioxide has a small scale height.

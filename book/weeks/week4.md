@@ -566,7 +566,7 @@ The tests and their results follow in {ref}`week 7 <week7>`.
 | A cosmic shoreline separates rocky exoplanets with and without atmospheres {cite:p}`Zahnle2017,BertaThompson2026`. | Escape velocity and received starlight of planets, and the presence or absence of an atmosphere in the solar system and for a few rocky exoplanets. | One border holds for all planets and stars, and the light of today tells us enough about the X-ray and UV light of the past. Hundreds of exoplanets above 2.2 Earth radii count as worlds with an atmosphere because of their low density. | **Low.** The pattern is clear in the solar system, but few rocky exoplanets have been tested, the amount of gas at the start is unknown, and the slope is uncertain. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **The average speed does not decide.** The average hydrogen atom at the exobase of Earth is much slower than the escape velocity, and hydrogen still escapes. Only the fast tail leaves, but collisions fill it again and again, so a slow loss can matter over billions of years.
 - **The equilibrium temperature does not belong in the Jeans parameter.** The temperature at the exobase counts, and X-ray and UV light can make it much higher. For Earth it is about 1000 K, whereas the equilibrium temperature is about 255 K.

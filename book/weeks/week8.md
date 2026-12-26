@@ -638,7 +638,7 @@ We know no second Earth, but our methods could hardly find one.
 | The atmosphere of K2-18 b contains DMS or DMDS (disputed) {cite:p}`Madhusudhan2025,Luque2025,Hu2025`. | Small changes of the transit depth between about 6 and 12 micrometres with JWST. | The features come from the planet and not from noise, and no other molecule can explain them. | **Low.** The first team gives 3 sigma. A joint analysis of three JWST instruments and a study with four more transits find no strong evidence, and the result depends on the data reduction and on the molecules in the model. |
 ```
 
-## Where beginners get lost
+## Common misconceptions
 
 - **A planet in the habitable zone is not necessarily habitable.** The zone says only that liquid water is possible if the planet has the right atmosphere.
 - **A detection at 3 sigma does not mean life with a probability of 99.7 percent.** The value compares a model with the molecule to a model without it, and even for the molecule it is too optimistic ({ref}`week 2 <week2>`). It does not include errors in the data reduction, molecules that are missing in the model, or lifeless sources of the gas.
