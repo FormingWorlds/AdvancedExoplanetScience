@@ -27,7 +27,7 @@ The papers are not covered in the lecture, so your talk adds something new for t
 | 5 | {doc}`Interior and atmospheric evolution <weeks/week5>` | [Elkins-Tanton (2008)](https://scixplorer.org/abs/2008E%26PSL.271..181E/abstract), [Turbet et al. (2021)](https://scixplorer.org/abs/2021Natur.598..276T/abstract), [Horn et al. (2025)](https://scixplorer.org/abs/2025arXiv251106507H/abstract) |
 | 6 | {doc}`Exoplanetary geophysics <weeks/week6>` | [Valencia et al. (2006)](https://scixplorer.org/abs/2006Icar..181..545V/abstract), [Bonomo et al. (2019)](https://scixplorer.org/abs/2019NatAs...3..416B/abstract), [Boukaré et al. (2022)](https://scixplorer.org/abs/2022ApJ...936..148B/abstract) |
 | 7 | {doc}`Exoplanet atmospheres with JWST <weeks/week7>` | [Showman and Guillot (2002)](https://scixplorer.org/abs/2002A%26A...385..166S/abstract), [Koll (2022)](https://scixplorer.org/abs/2022ApJ...924..134K/abstract), [Ducrot et al. (2025)](https://scixplorer.org/abs/2025NatAs...9..358D/abstract) |
-| 8 | {doc}`Habitability and biosignatures <weeks/week8>` | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Narita et al. (2015)](https://scixplorer.org/abs/2015NatSR...513977N/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
+| 8 | {doc}`Habitability and biosignatures <weeks/week8>` | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Rimmer et al. (2018)](https://scixplorer.org/abs/2018SciA....4.3302R/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
 
 ## Give the talk
 

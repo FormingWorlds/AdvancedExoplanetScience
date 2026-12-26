@@ -25,7 +25,7 @@ The tutorial and the Friday review session prepare you for the {doc}`exam <../ex
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 8 (PDF)](../_static/slides/week8.pdf) |
-| Papers for the student talks | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Narita et al. (2015)](https://scixplorer.org/abs/2015NatSR...513977N/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
+| Papers for the student talks | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Rimmer et al. (2018)](https://scixplorer.org/abs/2018SciA....4.3302R/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
 | Worksheet | Coming soon |
 
 ```{admonition} Learning goals
