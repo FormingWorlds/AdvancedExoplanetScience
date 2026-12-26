@@ -30,9 +30,9 @@ From week 2 on, you search for your own paper.
 ## Find a paper
 
 - **Start from the week page.** The section *Open questions* names papers for each question, and the reference list links to them.
-- **Search in [NASA ADS](https://ui.adsabs.harvard.edu/).** It covers the literature of astronomy and planetary science. You can search for words in the abstract, for authors, and for years.
-- **Follow the citations.** For each paper, ADS lists the older papers that it cites and the newer papers that cite it. The newer ones show whether a result was confirmed or disputed.
-- **Read it for free.** Most papers in astronomy have a free version on [arXiv](https://arxiv.org/), and ADS links to it. From the university network you can also open many journals.
+- **Search in [SciX](https://scixplorer.org/), the Science Explorer.** It covers the literature of astronomy and planetary science. You can search for words in the abstract, for authors, and for years.
+- **Follow the citations.** For each paper, SciX lists the older papers that it cites and the newer papers that cite it. The newer ones show whether a result was confirmed or disputed.
+- **Read it for free.** Most papers in astronomy have a free version on [arXiv](https://arxiv.org/), and SciX links to it. From the university network you can also open many journals.
 
 A *primary source* reports its own observations, experiments, or calculations.
 A *secondary source*, for example a review, summarises the work of others.
