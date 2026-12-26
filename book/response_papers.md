@@ -39,6 +39,9 @@ A *secondary source*, for example a review, summarises the work of others.
 
 ## What you write
 
+Write your paper in the {download}`response paper form (Word file) <_static/documents/response_paper_form.docx>`.
+The boxes of the form follow the marking scheme, and they grow with your text.
+
 A response paper has at most 800 words, without the citation.
 It has three parts:
 
@@ -131,4 +134,3 @@ A paper that comes after the deadline gets only half of its points.
 | 7 | Thu 25 Mar 2027, 15:00 |
 
 Before the first deadline you get a personal link to a folder on Google Drive, where you upload your papers.
-The template will be published here.

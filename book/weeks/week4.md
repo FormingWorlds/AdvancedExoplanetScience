@@ -26,7 +26,8 @@ The date of the lecture and the content of this page are still to be confirmed w
 |---|---|
 | Lecture slides | [Slides of week 4 (PDF)](../_static/slides/week4.pdf) |
 | Papers for the student talks | [Owen and Wu (2013)](https://scixplorer.org/abs/2013ApJ...775..105O/abstract), [Spake et al. (2018)](https://scixplorer.org/abs/2018Natur.557...68S/abstract), [Zhang et al. (2023)](https://scixplorer.org/abs/2023AJ....165...62Z/abstract) |
-| Worksheet | Coming soon |
+| Worksheet | Online on Tuesday 2 March, after the lecture |
+| Solutions of the worksheet | Online on Thursday 4 March, after the tutorial |
 
 ```{admonition} Learning goals
 :class: tip

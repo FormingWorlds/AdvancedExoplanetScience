@@ -10,6 +10,7 @@ myst:
 
 You can download the slides of all eight lectures as PDF files.
 Each deck follows the text on the page of its week.
+The deck of week 1 also explains how the course works.
 The slides have few words, so read the week page for the full explanation and the references.
 
 | Week | Topic | Slides |

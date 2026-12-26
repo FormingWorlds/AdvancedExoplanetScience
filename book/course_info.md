@@ -14,9 +14,11 @@ The official course entry is in [Ocasys](https://ocasys.rug.nl/2026-2027/catalog
 |---|---|
 | **Course code** | WMAS026-05 |
 | **Level** | MSc |
-| **Credits** | 5 ECTS |
+| **Credits** | 5 ECTS (140 hours) |
 | **Period** | February to April 2027 |
 | **Language** | English |
+| **Required knowledge** | No earlier course on exoplanets |
+| **Book** | None, all material is on this website |
 | **Institute** | [Kapteyn Astronomical Institute](https://www.astro.rug.nl/), Faculty of Science and Engineering |
 | **Coordinator and lecturer** | dr. [Tim Lichtenberg](https://timlichtenberg.net/) |
 | **Guest lecturer** | Mara Attia (week 4) |
@@ -33,7 +35,7 @@ We approach it in weekly steps: read a paper, ask the natural next question that
 ## A typical week
 
 - **Tuesday, lecture and student talks:** a lecture of 45 minutes on the topic of the week, followed by two or three student talks. The first lecture, on 9 February, takes 90 minutes and has no student talks.
-- **Thursday, tutorial:** a short recap of the lecture, a worksheet, and time to work on your response paper.
+- **Thursday, tutorial:** a short recap of the lecture, a worksheet, and time to work on your response paper. In weeks 1 to 6 you upload the paper on the same day, before midnight.
 - **Friday, group discussion:** small groups discuss their response papers. In weeks 1 to 6 they also agree on the next question.
 
 The {doc}`schedule <schedule>` lists all dates, including the exceptions in weeks 7 and 8.
@@ -71,7 +73,8 @@ If you miss a discussion in weeks 1 to 6 without a good reason, you get no point
 
 The page of each week has the text of the lecture with its figures and references, the slides, the worksheet, and, from week 2, the papers for the student talks.
 The page {doc}`Lecture slides <lecture_slides>` has the slides of all weeks as PDF files.
-The solutions of the worksheet follow on Thursday, after the tutorial.
+The worksheet comes online on Tuesday after the lecture, and its solutions on Thursday after the tutorial.
+The form for the response papers is on the {doc}`page about the response papers <response_papers>`.
 The {doc}`glossary <glossary>` explains the technical words, and one page collects all {doc}`equations <equations>`.
 
 The material on this website is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse it if you name the author.

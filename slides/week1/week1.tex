@@ -1,5 +1,5 @@
 % !TeX program = lualatex
-% Week 1. The parts follow the chapter book/weeks/week1.md.
+% Week 1. The parts follow the chapter book/weeks/week1.md, with a part about the course after the opening.
 \documentclass[aspectratio=169]{beamer}
 \usepackage{exoplanets}
 \addbibresource{references.bib}
@@ -28,19 +28,95 @@
 \wideframe{Each week answers a part of \fwlhl{one question}}
   {course_path}{The words at the arrows are terms that the next week needs}
 
-\begin{frame}{How the course \fwlhl{works}}
-  \vspace{10pt}
-  \begin{tabular}{@{}p{0.2\textwidth}p{0.7\textwidth}@{}}
-    \fwlhl{Tuesday} & Lecture, then talks by students\\[7pt]
-    \fwlhl{Thursday} & Tutorial: recap, worksheet, response paper\\[7pt]
-    \fwlhl{Friday} & Discussion of the response papers\\[18pt]
-    \fwlhl{Grade} & Exam 40\,\%, response papers 28\,\%, talk 26\,\%,\\
-      & questions of the group 6\,\%\\
-  \end{tabular}
-\end{frame}
-
 \wideframe{The field is young, and it grows \fwlhl{fast}}
   {planets_per_year}{The space telescope Kepler changed the number from hundreds to thousands\slideref{Christiansen2025}}
+
+% ---------------------------------------------------------------- How the course works
+\sectionframe{How the course works}{Your week, your papers, your talk and your grade}
+
+\begin{frame}{Your \fwlhl{week}}
+  \vspace{8pt}
+  \renewcommand{\arraystretch}{1.45}
+  \begin{tabular}{@{}p{0.27\textwidth}p{0.66\textwidth}@{}}
+    \fwlhl{Tuesday}, 13:00 & Lecture of 45 minutes, then student talks (not today)\\
+    \fwlhl{Thursday}, 11:00 & Tutorial: recap, worksheet, start of your response paper\\
+    \fwlhl{Thursday}, 23:59 & You upload your response paper\\
+    \fwlhl{Friday}, 11:00 & Your group discusses the papers and writes the next question\\
+  \end{tabular}
+
+  \vspace{12pt}
+  Always in room 5419.0257. Week 7 is different: paper and discussion on Thursday 25 March, 15:00.
+\end{frame}
+
+\begin{frame}{Your \fwlhl{grade}}
+  \vspace{8pt}
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{@{}p{0.31\textwidth}p{0.11\textwidth}p{0.5\textwidth}@{}}
+    Written exam & \fwlhl{40\,\%} & 6 April, two hours, five questions\\
+    Response papers & \fwlhl{28\,\%} & Seven papers, 4\,\% each\\
+    Student talk & \fwlhl{26\,\%} & Once, in weeks 2 to 8\\
+    Questions of your group & \fwlhl{6\,\%} & Weeks 1 to 6, 1\,\% each\\
+  \end{tabular}
+
+  \vspace{14pt}
+  You pass with an average of at least \fwlhl{5.5} and an exam grade of at least \fwlhl{5.0}.
+\end{frame}
+
+\begin{frame}{A response paper has \fwlhl{three parts}}
+  \vspace{12pt}
+  \point{1}{The paper: the current question, the citation, and the type of source}
+  \point{2}{The content: one figure, two assumptions, a limitation, and two improvements}
+  \point{3}{The next step: how the paper helps, and which question should follow}
+
+  \vspace{2pt}
+  At most 800 words. A paper that comes late gets \fwlhl{half} of its points.
+\end{frame}
+
+\begin{frame}{Your \fwlhl{first paper} is one of these three}
+  \vspace{10pt}
+  \renewcommand{\arraystretch}{1.5}
+  \begin{tabular}{@{}p{0.38\textwidth}p{0.55\textwidth}@{}}
+    Wolszczan and Frail (1992) & Planets around a dead star\\
+    Mayor and Queloz (1995) & The first planet of a star like the Sun\\
+    Charbonneau et al. (2000) & The first planet in front of its star\\
+  \end{tabular}
+
+  \vspace{12pt}
+  Your question this week: \fwlhl{How unique is Earth?} \\[4pt]
+  All three come back later today. From week 2 on, you search for your own paper.
+\end{frame}
+
+\begin{frame}{A good \fwlhl{next question}}
+  \vspace{12pt}
+  \point{1}{Value: does the answer help to find out how unique Earth is?}
+  \point{2}{Scale: is it the right size for one response paper?}
+  \point{3}{Clarity: do all readers understand it in the same way?}
+
+  \vspace{2pt}
+  Each group writes one question on Friday. It guides your search in the next week.
+\end{frame}
+
+\begin{frame}{Your \fwlhl{talk}: 10 minutes, then 5 minutes of questions}
+  \vspace{10pt}
+  \renewcommand{\arraystretch}{1.4}
+  \begin{tabular}{@{}p{0.3\textwidth}p{0.12\textwidth}p{0.5\textwidth}@{}}
+    The content & \fwlhl{6 points} & Question, method, main result, your own judgement, link to the lecture\\
+    The presentation & \fwlhl{3 points} & Slides, speech, structure\\
+    The questions & \fwlhl{1 point} & Your answers to the class\\
+  \end{tabular}
+
+  \vspace{12pt}
+  Show one or two figures, and explain them well.
+\end{frame}
+
+\begin{frame}{Five \fwlhl{rules}}
+  \vspace{12pt}
+  \point{1}{The discussions are mandatory. Without a good reason, you get no points for that week.}
+  \point{2}{You can miss lectures and tutorials.}
+  \point{3}{If you are ill, write to us before the deadline.}
+  \point{4}{AI tools can help you to search, to understand and to correct language. The text is your own.}
+  \point{5}{The worksheets have no grade, but they are the best training for the exam.}
+\end{frame}
 
 % ---------------------------------------------------------------- Planets in numbers
 \sectionframe{Planets in numbers}{The solar system as the ruler}
@@ -110,10 +186,6 @@
 \wideframe{Three different bodies can give the \fwlhl{same curve}}
   {minimum_mass}{Radial velocity gives only a minimum mass}
 
-\figureframe{Some published “planets” are \fwlhl{too heavy}}
-  {Estimates with the space telescope Gaia: seven are too heavy (five shown), 27 confirmed, about 200 open.\\[8pt] 30 Ari B b: at least 9.9, estimated 147 Jupiter masses. Above about 80 it is a star.\\[8pt] Dashed: limit for a planet. Arrows: upper limits.\slideref{Kiefer2021}}
-  {kiefer_2021_true_mass}
-
 \wideframe{A planet in transit makes its star a little \fwlhl{fainter}}
   {transit_steps}{The depth gives the size, and the time between two transits gives the period}
 
@@ -161,9 +233,6 @@
   {Candidates of Kepler: signals that look like a planet, here without noise.\\[8pt] Giant candidates below 25~days: 29\,\%~calculated, 35\,\%~measured.\\[8pt] All giant candidates: 18\,\%~calculated. Up to 400~days, a later sample: 55\,\%~measured.\slideref{Fressin2013}\slideref{Santerne2016}}
   {false_positive_rates}
 
-\wideframe{Changes of the star can \fwlhl{hide} a planet like Earth}
-  {luhn_2023_noise_top}{Signal divided by noise. Grey: quiet star. Orange: realistic star. Blue: noise new each time\slideref{Luhn2023}}
-
 \begin{frame}{How sure are we that it is a \fwlhl{planet}?}
   \vspace{16pt}
   \point{1}{\fwlhl{Candidate}: it looks like a planet.}
@@ -194,8 +263,6 @@
   {The first planet around a star like the Sun.\\[8pt] At least about half the mass of Jupiter, at 0.05 au.\slideref{Mayor1995}}
   {mayor_1995_51_pegasi}
 
-\statementframe{The orbit of 51 Pegasi b was “certainly \fwlhl{not predicted} by current models of giant planet formation”.\slideref{Mayor1995}}
-
 \wideframe{First transit: a known planet passes in front \fwlhl{on time}}
   {charbonneau_2000_transit}{HD 209458 b, 1999: two transits at the predicted times. Left: second night moved down\slideref{Charbonneau2000}}
 
@@ -210,10 +277,6 @@
   \end{tabular}
   \slideref{Borucki2010}\slideref{Ricker2015}
 \end{frame}
-
-\figureframe{December 2026: thousands of \fwlhl{candidates}}
-  {Gold: 2110 likely giant planets from the motion of their star on the sky, most at 1 to 4 au.\\[8pt] Not confirmed yet, masses are lower limits.\\[8pt] Upper edge: limit of 13 Jupiter masses.\slideref{GaiaCollaboration2026}}
-  {gaia_candidates}
 
 % ---------------------------------------------------------------- The planets that we know
 \sectionframe{The planets that we know}{Maps, names and what they hide}
@@ -249,10 +312,6 @@
 
 \wideframe{The TRAPPIST-1 system is \fwlhl{tiny}}
   {compact_systems}{All seven planets would fit inside the orbit of Mercury}
-
-\figureframe{The \fwlhl{nearest} star has a planet}
-  {Proxima Centauri b, 11.2~days.\\[8pt] Data of 2016: 1.4 m/s, at least 1.3 Earth masses. Newer data: about 1.1.\\[8pt] No known transit, so no radius.\slideref{AngladaEscude2016}\slideref{Christiansen2025}}
-  {anglada_2016_proxima}
 
 \wideframe{One side always sees the \fwlhl{star}}
   {locked_rotation}{A planet with locked rotation does rotate: exactly once per orbit}
@@ -297,16 +356,68 @@
   \point{3}{Ask what was measured and what was assumed.}
 \end{frame}
 
-\begin{frame}{This \fwlhl{week}}
+% ---------------------------------------------------------------- After the lecture
+\begin{frame}{Now you \fwlhl{choose} your paper}
+  \vspace{12pt}
+  \point{1}{We draw lots for the order.}
+  \point{2}{You choose one free paper. Its topic decides the date of your talk.}
+  \point{3}{The third paper of a topic is free only when all topics have two talks.}
+
+  \vspace{2pt}
+  You cannot speak on one of the dates? Tell us \fwlhl{before} we draw.
+\end{frame}
+
+\begin{frame}{Which paper is \fwlhl{yours}?}
+  \vspace{4pt}
+  \fwlsize{36}\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.42}
+  \begin{tabular}{@{}p{0.09\textwidth}p{0.145\textwidth}p{0.225\textwidth}p{0.225\textwidth}p{0.19\textwidth}@{}}
+    \fwlhl{16 Feb} & Observations & Charbonneau et al. (2002) & Snellen et al. (2010) & Tsai et al. (2023)\\
+    \fwlhl{23 Feb} & Formation & Lin et al. (1996) & ALMA Partnership et al. (2015) & Petigura et al. (2013)\\
+    \fwlhl{2 Mar} & Escape & Owen and Wu (2013) & Spake et al. (2018) & Zhang et al. (2023)\\
+    \fwlhl{9 Mar} & Evolution & Elkins-Tanton (2008) & Turbet et al. (2021) & Horn et al. (2025)\\
+    \fwlhl{16 Mar} & Geophysics & Valencia et al. (2006) & Bonomo et al. (2019) & Boukaré et al. (2022)\\
+    \fwlhl{23 Mar} & JWST & Showman and Guillot (2002) & Koll (2022) & Ducrot et al. (2025)\\
+    \fwlhl{30 Mar} & Habitability & Sagan et al. (1993) & Rimmer et al. (2018) & Wogan et al. (2024)\\
+  \end{tabular}
+
+  \vspace{6pt}
+  All links are on the website: aes.formingworlds.space, page “Student talks”
+\end{frame}
+
+\begin{frame}{\fwlhl{Before Friday}}
   \vspace{10pt}
   \renewcommand{\arraystretch}{1.5}
-  \begin{tabular}{@{}p{0.27\textwidth}p{0.63\textwidth}@{}}
-    \fwlhl{Now} & The papers for your talks\\
-    \fwlhl{Thursday}, 11:00 & Tutorial: how to search and how to write a response paper\\
-    \fwlhl{Friday}, 11:00 & Discussion of the first papers\\
+  \begin{tabular}{@{}p{0.27\textwidth}p{0.66\textwidth}@{}}
+    \fwlhl{Today} & Open the website, and choose your first paper\\
+    \fwlhl{Thursday}, 11:00 & Bring the paper to the tutorial\\
+    \fwlhl{Thursday}, 23:59 & Upload your response paper with your personal link\\
+    \fwlhl{Friday}, 11:00 & Explain your paper to your group\\
   \end{tabular}
+
+  \vspace{12pt}
+  For your calendar: practice exam online on 15 March, exam on 6 April, resit on 20 May.
 \end{frame}
 
 \closingframe[Tuesday 16 February, 13:00, room 5419.0257]{Next week: what \fwlhl{light} tells us}
+
+% ---------------------------------------------------------------- Extra slides
+\sectionframe{Extra slides}{For questions, or for reading at home}
+
+\figureframe{Some published “planets” are \fwlhl{too heavy}}
+  {Estimates with the space telescope Gaia: seven are too heavy (five shown), 27 confirmed, about 200 open.\\[8pt] 30 Ari B b: at least 9.9, estimated 147 Jupiter masses. Above about 80 it is a star.\\[8pt] Dashed: limit for a planet. Arrows: upper limits.\slideref{Kiefer2021}}
+  {kiefer_2021_true_mass}
+
+\wideframe{Changes of the star can \fwlhl{hide} a planet like Earth}
+  {luhn_2023_noise_top}{Signal divided by noise. Grey: quiet star. Orange: realistic star. Blue: noise new each time\slideref{Luhn2023}}
+
+\statementframe{The orbit of 51 Pegasi b was “certainly \fwlhl{not predicted} by current models of giant planet formation”.\slideref{Mayor1995}}
+
+\figureframe{December 2026: thousands of \fwlhl{candidates}}
+  {Gold: 2110 likely giant planets from the motion of their star on the sky, most at 1 to 4 au.\\[8pt] Not confirmed yet, masses are lower limits.\\[8pt] Upper edge: limit of 13 Jupiter masses.\slideref{GaiaCollaboration2026}}
+  {gaia_candidates}
+
+\figureframe{The \fwlhl{nearest} star has a planet}
+  {Proxima Centauri b, 11.2~days.\\[8pt] Data of 2016: 1.4 m/s, at least 1.3 Earth masses. Newer data: about 1.1.\\[8pt] No known transit, so no radius.\slideref{AngladaEscude2016}\slideref{Christiansen2025}}
+  {anglada_2016_proxima}
 
 \end{document}

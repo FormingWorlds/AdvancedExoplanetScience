@@ -26,7 +26,8 @@ The tutorial and the Friday review session prepare you for the {doc}`exam <../ex
 |---|---|
 | Lecture slides | [Slides of week 8 (PDF)](../_static/slides/week8.pdf) |
 | Papers for the student talks | [Sagan et al. (1993)](https://scixplorer.org/abs/1993Natur.365..715S/abstract), [Rimmer et al. (2018)](https://scixplorer.org/abs/2018SciA....4.3302R/abstract), [Wogan et al. (2024)](https://scixplorer.org/abs/2024ApJ...963L...7W/abstract) |
-| Worksheet | Coming soon |
+| Worksheet | Online on Tuesday 30 March, after the lecture |
+| Solutions of the worksheet | Online on Thursday 1 April, after the tutorial |
 
 ```{admonition} Learning goals
 :class: tip

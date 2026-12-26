@@ -26,6 +26,7 @@ For the first response paper you choose one of {ref}`three papers <first-papers>
 | Material | Link |
 |---|---|
 | Lecture slides | [Slides of week 1 (PDF)](../_static/slides/week1.pdf) |
+| Form for the response papers | {download}`Response paper form (Word file) <../_static/documents/response_paper_form.docx>` |
 | Papers for the first response paper | {ref}`Three papers to choose from <first-papers>` |
 
 ```{admonition} Learning goals

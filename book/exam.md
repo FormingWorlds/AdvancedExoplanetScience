@@ -13,6 +13,11 @@ Each question belongs to one or more of these goals.
 The other parts of a chapter are background, and you do not need to learn them for the exam.
 
 The exam has five questions, and you answer all of them.
+Each question has two or three parts and gives 10 points.
+About two thirds of the points are for quantitative parts.
+There it is not enough to put numbers into an equation: you choose or combine equations, make an estimate, and say what the result means.
+The resit has the same form.
+
 You get a sheet with all {doc}`equations <equations>` of the course, but without the explanations and the examples.
 So you do not need to learn the equations by heart, but you must know which one to use and when it holds.
 

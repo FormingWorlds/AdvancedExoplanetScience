@@ -24,7 +24,8 @@ How the interior and the atmosphere of a rocky planet evolve together, from the 
 |---|---|
 | Lecture slides | [Slides of week 5 (PDF)](../_static/slides/week5.pdf) |
 | Papers for the student talks | [Elkins-Tanton (2008)](https://scixplorer.org/abs/2008E%26PSL.271..181E/abstract), [Turbet et al. (2021)](https://scixplorer.org/abs/2021Natur.598..276T/abstract), [Horn et al. (2025)](https://scixplorer.org/abs/2025arXiv251106507H/abstract) |
-| Worksheet | Coming soon |
+| Worksheet | Online on Tuesday 9 March, after the lecture |
+| Solutions of the worksheet | Online on Thursday 11 March, after the tutorial |
 
 ```{admonition} Learning goals
 :class: tip

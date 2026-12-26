@@ -24,7 +24,8 @@ How the interiors of rocky exoplanets work: structure, mantle convection, volcan
 |---|---|
 | Lecture slides | [Slides of week 6 (PDF)](../_static/slides/week6.pdf) |
 | Papers for the student talks | [Valencia et al. (2006)](https://scixplorer.org/abs/2006Icar..181..545V/abstract), [Bonomo et al. (2019)](https://scixplorer.org/abs/2019NatAs...3..416B/abstract), [Boukaré et al. (2022)](https://scixplorer.org/abs/2022ApJ...936..148B/abstract) |
-| Worksheet | Coming soon |
+| Worksheet | Online on Tuesday 16 March, after the lecture |
+| Solutions of the worksheet | Online on Thursday 18 March, after the tutorial |
 
 ```{admonition} Learning goals
 :class: tip
