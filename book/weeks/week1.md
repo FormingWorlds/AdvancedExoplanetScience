@@ -269,7 +269,7 @@ Astronomers reach this precision because they combine thousands of lines and com
 Left: one line in the spectrum of the star at the four times of {numref}`fig:w1-star-moves`. The shift is drawn far too large, and the dashed line marks the wavelength without a motion. Right: the velocity of the star at the same times. A positive velocity points away from us. The numbers are those of the Sun and Jupiter. Course-original figure ({script}`week1/line_to_velocity`).
 ```
 
-The amplitude $K$ of the velocity curve follows from the law of gravity {cite:p}`Lovis2010`:
+The amplitude $K$ of the velocity curve follows from the law of gravity {cite:p}`WrightGaudi2013`:
 
 ```{math}
 :label: eq:w1-rv
