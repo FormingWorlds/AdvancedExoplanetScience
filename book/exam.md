@@ -21,6 +21,9 @@ The resit has the same form.
 You get a sheet with all {doc}`equations <equations>` of the course, but without the explanations and the examples.
 So you do not need to learn the equations by heart, but you must know which one to use and when it holds.
 
+In the exam and the resit you can use one calculator and a pen or a pencil, and nothing else.
+You cannot use a phone, also not as a calculator, and you cannot bring notes or a sheet of your own.
+
 | Exam | Date | Time |
 |---|---|---|
 | Written exam | Tue 6 Apr 2027 | 11:45 to 13:45 |

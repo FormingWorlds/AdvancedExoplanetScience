@@ -134,3 +134,6 @@ A paper that comes after the deadline gets only half of its points.
 | 7 | Thu 25 Mar 2027, 15:00 |
 
 Before the first deadline you get a personal link to a folder on Google Drive, where you upload your papers.
+
+You get your marked papers back as soon as possible.
+We aim for the Friday or the Monday after the deadline, but it can take a few days longer, so there is no fixed date.
