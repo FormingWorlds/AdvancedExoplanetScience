@@ -121,7 +121,11 @@ Each response paper is marked out of 10 points and counts for 4% of the final gr
 
 You hand in your response paper on the day of the tutorial, before midnight.
 In week 7 the deadline is earlier, because the discussion is on the same day.
-A paper that comes after the deadline gets only half of its points.
+A paper that comes after the deadline gets only half of its points, and a paper that never comes gets none.
+
+If you are ill, write an email to the assistants on the day of the deadline at the latest, and agree on a new date with them.
+Then you lose no points.
+If you write to them later, your paper gets half of its points, like every other late paper.
 
 | Response paper | Deadline |
 |---|---|

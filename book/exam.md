@@ -29,6 +29,8 @@ You cannot use a phone, also not as a calculator, and you cannot bring notes or 
 | Written exam | Tue 6 Apr 2027 | 11:45 to 13:45 |
 | Resit | Thu 20 May 2027 | 15:00 to 17:00 |
 
+If you take the resit, its grade replaces the grade of the exam, also when it is lower.
+
 The room is listed on [rooster.rug.nl](https://rooster.rug.nl/2026-2027?courseOffering=WMAS026-05.2026-2027.1).
 
 ## Prepare for the exam
