@@ -24,7 +24,7 @@ The official course entry is in [Ocasys](https://ocasys.rug.nl/2026-2027/catalog
 | **Guest lecturer** | dr. Mara Attia (they/them) |
 | **Teaching assistants** | [Ioannis Panagiotou](https://formingworlds.space/team/), [Emeline Decocq](https://formingworlds.space/team/), [Saphira Brandenberger](https://saphirabrandenberger.github.io/) |
 | **Timetable** | [rooster.rug.nl](https://rooster.rug.nl/2026-2027?courseOffering=WMAS026-05.2026-2027.1) |
-| **Contact** | [tim.lichtenberg@rug.nl](mailto:tim.lichtenberg@rug.nl) |
+| **Contact** | Lecturer: [tim.lichtenberg@rug.nl](mailto:tim.lichtenberg@rug.nl). Assistants and lecturer together: [aes-tas-2027@formingworlds.space](mailto:aes-tas-2027@formingworlds.space) |
 | **Messages** | By email, to your university address. The course does not use Brightspace |
 
 ## About the course
